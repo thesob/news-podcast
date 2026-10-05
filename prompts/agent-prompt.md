@@ -27,6 +27,8 @@ English — general:
 - Deutsche Welle / DW (dw.com) — English edition
 - Reuters (reuters.com)
 - Associated Press / AP News (apnews.com)
+- Xinhua Español (spanish.news.cn)
+- Al Jazeera
 
 English — tech & niche:
 - Hacker News, via the Hacker News Firebase API (hacker-news.firebaseio.com) —
@@ -360,6 +362,16 @@ C. Also produce a second, separate text block: the same story content and
    alternative, so this won't clutter what I see when I open the email — but
    don't shorten or omit it for that reason; it still needs the full script
    text between the markers, verbatim.
+   Keep every accented and special character exactly as in the brief, in the
+   script block and in the log-line block alike: `ñ`, `á é í ó ú`, `ü`, `¿ ¡`,
+   `å ä ö`, and dashes. The attachment bug above does NOT affect the plain-text
+   `body` field — it round-trips UTF-8 correctly — so there is no reason to
+   "play it safe" by transliterating. Never strip diacritics or fold text to
+   plain ASCII (never write "Espana", "aprobacion", "gralar" or "ars" for
+   "España", "aprobación", "grälar" or "års"): the script
+   is read aloud by a text-to-speech voice, and without the accents Spanish
+   and Swedish words are mispronounced. Names keep their accents too, in
+   English paragraphs as well (Sánchez, El País, Québécois).
 
 D. In that same plain-text `body` field, after the script block, also embed
    today's single Hypothesis Watch log line (produced at the end of the
@@ -404,6 +416,8 @@ E. **Integral-review trigger days only** — on every other day this step is a
   those out too, not just the ones you'd add yourself as a citation.
 - Do not send the script as a file attachment (see step C — known encoding
   bug in the Gmail tool's attachment handling).
+- Do not strip accents or transliterate to ASCII anywhere in the plain-text
+  body (script or log line) — see the last paragraph of step C.
 - Do not run the Integral Review, or emit its block or markers, on a
   non-trigger day (see step E and the Integral Review subsection).
 - Delivery is complete once the email in step B has been sent, with the
