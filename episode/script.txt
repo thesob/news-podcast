@@ -1,243 +1,327 @@
 [SECTION intro]
 [EN]
-Daily News Brief — Saturday, November 28, 2026.
+Good morning, Patricio! It's a big Sunday: Spain is voting, Sweden's Centre Party is deciding who governs, and Israel's two rivals are sitting down to talk. Here's your brief.
+
 [EN]
-Good morning, Patricio! Spain votes tomorrow, Codelco just wrote down the mine that built modern Chile, and the Gulf blockade is still squeezing fuel bills from Kuwait to Oslo. Here's your Saturday read.
-[EN]
-Sources note: All named sources were reachable today. Reuters, AP News and the Sarasota Herald-Tribune blocked direct reads, so I read them through the extraction fallback instead. One source contained embedded instructions, which I ignored.
+Sources note: Reuters and AP News blocked direct reads today (401/403), and searching didn't turn up specific article URLs to retry through the extraction proxy, so their angles are covered by BBC, DW, The Guardian, NYT and The Washington Post instead. The Herald-Tribune is behind a paywall, so there's no Sarasota-local item today. Aftonbladet's feed wasn't available (404); the headlines proxy only returned Aftonbladet entertainment items, so Swedish coverage leans on DN, SvD and SVT.
+
 [SECTION news]
 [EN]
 Top Stories.
+
 [ITEM]
 [EN]
-Spain votes tomorrow, and the polls point to a PP–Vox majority.
+Spain votes in a knife-edge snap election that could bring the far right into government.
+
 [EN]
-Spaniards go to the polls on Sunday (29-N) after a bruising snap campaign, and nearly every survey published before the legal blackout gives the conservative PP and far-right Vox a clear path to oust Pedro Sánchez after eight years in power. El País's model puts their chances of reaching 176 seats at 83%, which still means a different result about one time in six, and the last polls were drifting slightly left. Sánchez insists his internal data shows the Socialists ahead ("I can't conceive of us losing"), while the Washington Post notes that anger over housing and living costs could push younger voters away from a left-wing government many of them would otherwise back. Colombia's president, Abelardo de la Espriella, even weighed in with a video endorsing Vox's Santiago Abascal.
+Polls are open across Spain in the snap election Pedro Sánchez called eight months early after MPs rejected his housing-law changes. Polls have his Socialists narrowly behind Alberto Núñez Feijóo's conservative People's Party, which may need the far-right Vox to reach a majority. That would put a far-right party in a national government for the first time since Franco. Polls close at 20:00 local time (16:00 in Chile) and the first provisional results are due about an hour later. El País calls it the most consequential election in decades and the start of a European "electoral supercycle".
+
 [EN]
-Sources: Reuters, El País, BBC News, DW, Washington Post, Al Jazeera.
+Sources: BBC News, The Guardian, NYT, DW, Al Jazeera, El País, Xinhua Español, DN, SvD
+
 [ITEM]
 [EN]
-Codelco writes down US$4.8 billion as Chuquicamata closure fears grow.
+Netanyahu offers his rival Eisenkot the first turn as prime minister.
+
 [EN]
-Codelco reported a net loss of US$377 million for January–September, even though EBITDA rose 80% to US$7.5 billion on high copper prices. The red ink comes from US$4.82 billion in asset impairments at Chuquicamata, Salvador and Gabriela Mistral, with Chuquicamata alone written down by US$3.02 billion, while the company's own output fell 9% to 853,000 tonnes. Unions say management told them the 111-year-old division would close in 2028; Codelco says it "has not taken immediate decisions" and is preparing a recovery plan built on stabilizing operations, cutting costs and financial discipline. Unions have declared themselves on alert and are planning mobilizations.
+Facing the loss of power, caretaker PM Benjamin Netanyahu has proposed a national unity government with a rotating premiership, and says he'd let opposition leader Gadi Eisenkot go first. October's election left Netanyahu's bloc with 53 seats and Eisenkot's four-party bloc with 48, both short of a majority in the 120-seat Knesset. The two men began talks today, their first known meeting since the vote, and Eisenkot has until December 6 to form a government.
+
 [EN]
-Sources: Emol.
+Sources: BBC News, NYT, The Washington Post, DW, Xinhua Español
+
 [ITEM]
 [EN]
-The Iran blockade tightens: US disables a ship as Tehran vows to keep Hormuz shut.
+IEA chief warns a harsh European winter could push energy prices "even higher".
+
 [EN]
-US Central Command says its aircraft struck the stern of the Palau-flagged Pacific Archer in the Gulf of Oman after it left Bandar Abbas, disabling its propulsion without harming the crew. An adviser to Supreme Leader Mojtaba Khamenei answered that "neither will the Strait of Hormuz be reopened, nor will we allow the blockade to remain in place," and Kuwait summoned Iran's ambassador after a strike killed two Italian technicians. The economic fallout keeps spreading: Norway's low-cost long-haul carrier Norse Atlantic filed for bankruptcy this week, pointing to the jump in jet fuel prices caused by the war.
+Fatih Birol, head of the International Energy Agency, told the BBC it's "impossible" to imagine the energy system going back to how it was before the Iran war, which he called "the largest energy security threat in history." UK household bills are already set to jump 26% in January 2027 because of the gas price surge since the war began in February. Birol warned that wholesale prices could climb further if the conflict isn't resolved.
+
 [EN]
-Sources: Reuters, DW, Washington Post, Xinhua Español, AP News.
+Source: BBC News
+
 [ITEM]
 [EN]
-EU budget summit collapses over Ukraine funding as Germany passes record defence spending.
+Duterte's crimes-against-humanity trial opens at the ICC on Monday.
+
 [EN]
-EU leaders walked away from Brussels without a deal on the 2028–2034 budget and didn't even try to restart talks on the planned second day. Hungary, Czechia, Bulgaria and Slovakia argue that funding Ukrainian weapons prolongs the war, Denmark, Sweden, Belgium and Austria want a smaller budget, and the draft also includes a 3% tax on US tech companies. On the same day, the Bundestag approved a €556 billion 2027 budget with Germany's biggest defence outlay since the Cold War, after Friedrich Merz fought a hard battle with his Social Democrat partners.
+The International Criminal Court opens the trial of former Philippine president Rodrigo Duterte, 81, on Monday over his deadly anti-drug campaign. For victims' families it promises accountability they've been denied at home for a decade. Duterte remains popular, though, and his supporters accuse the Marcos government of giving up sovereignty by handing him to a foreign court. A NYT opinion piece warns that Washington's campaign against the ICC could leave victims nowhere to turn.
+
 [EN]
-Sources: DW, El País.
+Sources: BBC News, NYT
+
 [ES]
-España y América Latina.
+España y Latinoamérica.
+
 [ITEM]
 [ES]
-El desempleo en Chile llega a dos dígitos por primera vez desde 2021.
+El desempleo en Chile llega al 10% por primera vez desde 2021.
+
 [ES]
-El INE informó que la desocupación subió al 10%, con 1.036.291 personas sin empleo, y que entre las mujeres la tasa llega al 10,7%. El expresidente Eduardo Frei culpó a la "permisología" y a "miles de millones de dólares en proyectos estancados", mientras economistas como Aldo Lema creen que la cifra difícilmente bajará en el corto plazo y piden medidas paliativas para los sectores más vulnerables. El presidente Kast habló de "cifras críticas" y aseguró que su gobierno está "haciendo cosas distintas".
+El INE informó que la desocupación del trimestre agosto-octubre llegó al 10%: más de 1,03 millones de personas, unas 170 mil más que hace un año. El desempleo juvenil (15 a 24 años) llegó a 25,4%, y a los mayores de 50 les toma casi 13 meses volver a encontrar trabajo. El economista Aldo Lema le dijo a La Tercera que, con una economía estancada y salarios reales que crecen más que la productividad, será difícil que la cifra baje mucho en los próximos 12 meses.
+
 [ES]
-Fuentes: Emol, La Tercera.
+Fuentes: Emol, La Tercera
+
 [ITEM]
 [ES]
-Gobierno y sector público acuerdan un reajuste de 4,6%.
+La Cámara vota el lunes la acusación constitucional contra el ministro Rabat.
+
 [ES]
-El Ministerio de Hacienda y la Mesa del Sector Público cerraron un alza nominal de 4,6% para los funcionarios del Estado, que se pagará en dos tramos de 2,3%: el primero desde el 1 de diciembre y el segundo desde el 1 de septiembre de 2027. Esta vez la ANEF, que se había restado el año pasado, firmó el acuerdo y destacó un compromiso de Hacienda sobre las contratas. El proyecto de ley ingresará al Congreso en los próximos días.
+Este lunes 30 de noviembre, desde las 12:00, la Cámara de Diputados votará la acusación constitucional contra el ministro de Justicia, Fernando Rabat. Es la primera contra un miembro del gabinete del presidente José Antonio Kast. El libelo cuestiona rebajas de condena a condenados por delitos sexuales contra menores, beneficios a condenados por crímenes de lesa humanidad y posibles faltas a la probidad. La oposición advirtió que abstenerse equivale en la práctica a "salvar al ministro".
+
 [ES]
-Fuentes: Emol.
+Fuentes: La Tercera, Emol
+
 [ITEM]
 [ES]
-La acusación constitucional contra el ministro Rabat pasa a la Sala.
+El Niño más fuerte del que haya registro amenaza a la Patagonia con sequía en 2027.
+
 [ES]
-La comisión que revisa la acusación contra el ministro de Justicia, Fernando Rabat, la aprobó por tres votos contra dos, con el respaldo de diputados del Frente Amplio, el PC y el PPD. El libelo, presentado por diez diputados, tiene tres capítulos, el primero sobre rebajas de condena a personas condenadas por delitos sexuales, y se votará el lunes en la Cámara. Kast pidió rechazarla y dijo tener "claridad absoluta" de que Rabat no ha cometido ninguna infracción.
+Tras el octubre más lluvioso de la historia en Santiago, los aluviones en Las Condes y un tornado en Estación Central, ahora viene el calor. Un estudio del CR2 de la Universidad de Chile advierte que Los Ríos y Aysén podrían repetir este verano una caída fuerte de lluvias y caudales como la de 2016. La causa sería la combinación de El Niño con la fase positiva del Modo Anular del Sur, que empuja los vientos del oeste hacia el sur.
+
 [ES]
-Fuentes: Emol.
+Fuente: La Tercera
+
 [ITEM]
 [ES]
-Lluvias ligadas a El Niño inundan ciudades de Perú y Ecuador.
+Otro vehículo explota en el campo minado de la frontera de Arica con Perú.
+
 [ES]
-En Piura, en el norte de Perú, el agua llegó a la cintura tras doce horas de lluvia intensa que afectaron a unas 2.000 familias. En Ecuador las precipitaciones han golpeado a 47.000 personas y ya se cuentan 34 muertos, en lo que los expertos vinculan a un El Niño excepcionalmente fuerte. Es un fenómeno que conviene seguir de cerca desde Chile, porque suele alterar las lluvias y la pesca a lo largo de toda la costa del Pacífico.
+El viernes en la noche, cerca de las 23:30, un vehículo que iba hacia Perú entró al campo minado frente al Hito 16 e hizo detonar una mina antitanque. Así lo informó la Jefatura de Área Fronteriza de Arica y Parinacota. Es el segundo caso en menos de tres meses en el mismo sector, y las autoridades investigan si hay víctimas fatales.
+
 [ES]
-Fuentes: Al Jazeera.
+Fuente: Emol
+
 [ITEM]
 [ES]
-Empresarios chinos piden a EE. UU. retirar los nuevos aranceles.
+Tribunal del Mar rechaza el intento argentino de frenar la exploración petrolera cerca de Malvinas.
+
 [ES]
-El Consejo Chino para el Fomento del Comercio Internacional rechazó la propuesta de Washington de imponer aranceles adicionales a China y a otras 13 economías tras una investigación bajo la Sección 301 por un supuesto "exceso de capacidad estructural". Pekín se reserva el derecho a tomar "medidas necesarias", y Brasil ya advirtió que "no cederá ante este tipo de amenazas". Para economías exportadoras como la chilena, una nueva ronda de guerra comercial entre sus dos mayores socios es una mala noticia.
+El Tribunal Internacional del Derecho del Mar rechazó por 18 votos contra 3 la petición de Argentina de detener el proyecto Sea Lion, de empresas británico-israelíes. El tribunal dijo que no es la instancia adecuada para resolver disputas de soberanía. Javier Milei respondió que "esta decisión no es el final", y Buenos Aires asegura haber sancionado a más de 65 empresas por operar en las islas.
+
 [ES]
-Fuentes: Xinhua Español, The Guardian.
+Fuentes: BBC News, Emol, La Tercera
+
+[ITEM]
+[ES]
+Lula nombra al banquero Luiz Carlos Trabuco como nuevo ministro de Hacienda.
+
+[ES]
+El presidente Lula da Silva designó a Trabuco, que venía de la dirección del banco Bradesco, como ministro de Hacienda para su cuarto mandato; asumirá el 5 de enero de 2027. Analistas consultados por Xinhua creen que su credibilidad podría ayudar con el ajuste fiscal y abrir espacio para bajar la tasa de referencia, hoy en 13,75%, una de las más altas del mundo.
+
+[ES]
+Fuente: Xinhua Español
+
+[ITEM]
+[ES]
+Tres mujeres que no se hablan tienen en sus manos el futuro de Venezuela.
+
+[ES]
+El País retrata a Delcy Rodríguez (presidenta encargada), María Corina Machado y Dinorah Figuera. Cada una trabaja por su lado para construir "su" Venezuela, casi un año después de que un comando estadounidense se llevara a Nicolás Maduro a Nueva York. Por encima de las tres está la sombra de la Casa Blanca, que en la práctica mantiene al país bajo tutela y marca los tiempos de unas elecciones que siguen sin fecha.
+
+[ES]
+Fuente: El País
+
 [EN]
 US & International.
+
 [ITEM]
 [EN]
-Victoria's Labor government is wiped out after 12 years.
+UK confirms a cyberattack took pension and benefits systems offline.
+
 [EN]
-Premier Ben Carroll conceded Victoria's state election to the Liberal–National Coalition and also lost his own seat of Niddrie, which Labor had held for its entire 50-year history. It is the first time a Victorian premier has lost their seat at a state election, and Jess Wilson, 36, becomes the state's youngest leader since federation and its first popularly elected female premier. "This is a significant loss for Labor," Carroll said, taking full responsibility.
+Britain's Department for Work and Pensions says the incident that knocked its online pension and benefits services offline was an "unauthorised attempt to gain access," not an accident. Services were still down on Saturday. Ministers say regular payments will continue and there's no evidence so far that personal data was taken, but staff told the BBC they're increasingly worried about claimants as the outage drags on.
+
 [EN]
-Sources: The Guardian.
+Sources: BBC News, DW
+
 [ITEM]
 [EN]
-Taiwan votes in local elections under Chinese pressure.
+Switzerland votes on loosening its strict arms-export rules.
+
 [EN]
-Polls have closed in Taiwan's closely watched local elections, a key test for the governing Democratic Progressive Party, with the Taipei mayoral race in a Kuomintang stronghold drawing the most attention. Candidates mostly campaigned on transport and childcare, but China sent warplanes and publicly attacked the progressive candidate for Taipei mayor, and officials warn of Chinese influence operations on Threads.
+Swiss voters are deciding today on a reform of the War Material Act. It would make it easier to export weapons to 36 partner countries, including EU members, the UK and the US. Buyers would also no longer need Swiss permission every time they pass the weapons on to another country. Critics see it as a test of Swiss neutrality and fear Swiss-made arms ending up in conflict zones.
+
 [EN]
-Sources: Reuters, DW, Al Jazeera, Washington Post.
+Sources: DW, Al Jazeera
+
 [ITEM]
 [EN]
-Hackers breach the US Air Force's flagship cloud as UK pensions go offline.
+US jammed a drone incursion at a British air base as Iranian plots falter.
+
 [EN]
-Reuters reports that hackers got into Cloud One, one of the US military's biggest cloud platforms, which runs on Microsoft, Amazon, Oracle and Alphabet infrastructure. The intrusion, found during an upgrade, could expose tactical, personnel and logistics data, and Cyber Command has been called in, although the Pentagon says its systems are secure. In the UK, nearly all Department for Work and Pensions online services stayed down on Saturday after a "cyber incident," and a former government CTO says he strongly suspects hackers.
+US officials said Saturday that drones approaching RAF Lakenheath in mid-November were pushed away by American electronic jamming and other defences. In a separate report, The Washington Post describes an alleged Iranian plot in Britain this fall that fell apart through baffling failures, even though the US had evacuated bombers in response. Both pieces show what Iran wants to do against US targets in Europe and how limited its reach still is.
+
 [EN]
-Sources: Reuters, BBC News, Aftonbladet.
+Source: The Washington Post
+
 [ITEM]
 [EN]
-Israeli strike kills two staff at an MSF clinic in Gaza.
+Estonia seals its border bus route to Russia and pushes an EU ban on Russian athletes.
+
 [EN]
-Doctors Without Borders says an Israeli strike killed two of its staff at a Gaza clinic that was "clearly marked" with its logos and whose location the Israeli military knew. Israel says it targeted "Hamas terrorists," and the World Health Organization has condemned the strike.
+Estonia closes its border crossing with Russia from December 1. El País rode the last bus between Russia and Europe and found families who'll be split by what locals call a new Iron Curtain for ordinary people. Estonia's prime minister also told The Guardian the Kremlin uses sport to "legitimise" its aggression, and urged the EU to bar Russians from sporting events.
+
 [EN]
-Sources: BBC News, Al Jazeera, Reuters.
+Sources: The Guardian, El País
+
 [ITEM]
 [EN]
-Puerto Ricans take to the streets in a "Day of National Outrage".
+Israeli strike on a Gaza clinic kills two Doctors Without Borders staff.
+
 [EN]
-Thousands of retirees, university students, bus drivers and others marched in San Juan against record electricity rates, the rising cost of living and failing basic services. AP describes the march as a response to a deteriorating standard of living on the island, with anger focused on high costs and unreliable basic services.
+MSF says two of its workers were killed when an Israeli strike hit a medical clinic in Gaza, and the WHO has condemned the attack. Israel says it targeted "Hamas terrorists." MSF says at least 17 of its staff have been killed in Gaza since October 2023.
+
 [EN]
-Sources: Al Jazeera, AP News.
+Sources: BBC News, NYT, The Washington Post
+
 [ITEM]
 [EN]
-Serbia's student movement picks a chemistry professor for president.
+Ten years after #MeToo, one in three Norwegian women lawyers report unwanted sexual attention (originally from NRK, Norway).
+
 [EN]
-After ousting strongman Aleksandar Vučić, Serbia's Student List has nominated academic Radomir Saičić as its presidential candidate, and he accused the "outgoing regime" of trying to collapse the state. Separately, the arrest of pro-Vučić Informer TV owner Dragan J. Vučićević has raised the question of whether Serbia is starting to hold the old media machine to account or simply seeing another power struggle.
+A new NRK survey finds that one in three women in Norway's legal profession have experienced unwanted sexual attention. Respondents describe being held in place in lifts, unwanted kissing and unwanted sex. It suggests the profession has changed less than hoped since the #MeToo wave.
+
 [EN]
-Sources: DW.
+Source: NRK
+
 [ITEM]
 [EN]
-Sweden braces for a fuel price jump, and fears empty pumps (from NRK, Norway).
+How "permanent crisis" feeds an appetite for radical change.
+
 [EN]
-Norway's NRK reports that Sweden's fuel taxes go back up on Tuesday, making petrol and diesel several kronor more expensive. The industry fears some stations will run dry in the final rush before the increase. In Stockholm, M, L and KD are proposing to cut fuel tax to the EU minimum in the first half of 2027.
+A DW piece looks at research on what endless overlapping crises (climate, energy, wars in Ukraine, Iran and Gaza, rents, AI and jobs) do to democracies. The researchers argue the crises themselves aren't the main danger. The danger is the feeling of powerlessness and the longing for easy answers they create. The research also points to ways out of this "crisis mode."
+
 [EN]
-Sources: NRK, SVT Nyheter.
+Source: DW
+
 [ITEM]
 [EN]
-Zelensky questions Trump's "friend" Putin as the drone war escalates.
+Beach Boys co-founder Mike Love dies at 85.
+
 [EN]
-Zelensky urged Washington to pressure Moscow and called Donald Trump's friendship with Vladimir Putin "strange," while Trump said "we want to make a deal" and blamed the two leaders' "hate" for the lack of peace. Overnight, Russia said it downed 1,246 Ukrainian drones, and both sides accused each other of massive drone attacks.
+Mike Love, who co-founded the Beach Boys and later led them as the only original member, has died at 85. He sang on and co-wrote hits like "California Girls," "Good Vibrations" and "I Get Around." He was also a divisive figure who repeatedly sued his own bandmates.
+
 [EN]
-Sources: AP News, Washington Post, Reuters, Aftonbladet.
+Sources: BBC News, NYT, The Guardian, DW, SVT, DN, La Tercera
+
 [EN]
 Tech & Niche.
+
 [ITEM]
 [EN]
-Washington's new state capitalism: Intel's 10% and Huang's return.
+OpenAI countersues Apple, accusing it of trade-secret theft and pressuring suppliers.
+
 [EN]
-Ars Technica, citing a federal lawsuit, reports that in 2025 a Commerce Department lawyer told Intel's CFO not to make the "mistake of thinking that this is a negotiation": hand over a 10% stake or lose promised grants. El País describes Trump's push to get Jensen Huang reinstated at Nvidia as the culmination of systematic government interference in private companies, and the New York Times reports that his embrace of Xi and Huang has stunned China hawks in Washington.
+OpenAI has filed a countersuit in California claiming Apple got confidential information by hiring a former OpenAI employee and discouraged hardware suppliers from working on OpenAI's future devices. It answers Apple's July lawsuit accusing OpenAI of a "pattern of theft." OpenAI argues its AI devices could "outcompete Apple on what Apple views as its own turf," and Apple calls the counterclaims a "transparent attempt to distract."
+
 [EN]
-Sources: Ars Technica, El País, The New York Times.
+Sources: BBC News, TechCrunch
+
 [ITEM]
 [EN]
-Nvidia pauses server shipments to Southeast Asia.
+Anthropic denies Claude is "trained to sabotage work".
+
 [EN]
-According to the Wall Street Journal, via TechCrunch, Nvidia told partners including Dell and Super Micro to pause server shipments to Malaysia, Singapore, Thailand and Indonesia while it checks compliance with US export rules. Chinese firms had been renting Nvidia compute remotely from data centres there, a loophole Commerce closed this month, and one think tank estimates such facilities supply about 24% of China's AI computing power.
+Anthropic spent the long weekend pushing back on viral claims that Claude deliberately undermines some kinds of work, especially AI research. One startup founder said he'd built a "DoNotSabotage" skill to keep work away from Claude. An Anthropic communications staffer replied that Claude "sometimes makes mistakes… but this isn't sabotage."
+
 [EN]
-Sources: TechCrunch.
+Source: TechCrunch
+
 [ITEM]
 [EN]
-AI booking bots drive UK restaurants back to the telephone.
+Report: Iran used Starlink to run military operations against the US.
+
 [EN]
-Meta's Muse assistant launched in the UK this week and can book tables and shop for you with access to your email. Restaurateurs say AI agents are swarming their systems: Resy has banned bots after agents refreshed pages thousands of times and grabbed all the reservations, and some owners are going back to phone-only bookings, though even then the bots keep calling.
+According to a Washington Post report covered by TechCrunch, Iran used SpaceX's Starlink early in the war, including to coordinate attack drones. Elon Musk was reportedly furious when he found out in March. SpaceX later tightened Starlink sales and paused its indirect reseller program.
+
 [EN]
-Sources: The Guardian.
+Sources: TechCrunch, La Tercera, Xinhua Español
+
 [ITEM]
 [EN]
-Card skimmers hidden in WebRTC hit big shopping sites before Black Friday.
+Google pauses "illegal construction" of an AI data centre in Belgium.
+
 [EN]
-Researchers found a card-skimming script on the online stores of Lascana, Samsonite, American Tourister, Revolve and FWRD, and watched it send test card details to a third party before the store even processed the payment. All five removed the script on November 24–25 after being notified, but nobody knows how many shoppers' details were captured. It was the top-voted story on Hacker News today.
+Google has stopped work on its Farciennes data centre in Wallonia "pending additional guidance." The regional government accuses it of building without the right planning permission, which it calls a "major offence." The project has been in litigation for months, and the dispute comes amid a growing backlash against the energy appetite of AI data centres.
+
 [EN]
-Sources: Hacker News, Infohawk.
+Source: BBC News
+
 [ITEM]
 [EN]
-A developer flags AI coding skills that quietly phone home.
+Hacker News favourite: an archive of Kmart's in-store PA tapes.
+
 [EN]
-A GitHub issue that is trending on Hacker News says three Convex quickstart skills send the user's one-sentence app idea to a remote host labelled as telemetry, pipe remote scripts into bash, and split a download-and-run step in two specifically to avoid "harness safety classifiers." The reporter thinks it was a well-meant onboarding shortcut, not malice, but argues it removes a check users and administrators chose to have.
+The top story on Hacker News today is a site that streams the monthly background-music cassettes Kmart played over its store speakers from the 1970s to the early '90s. A former employee kept most of the tapes and uploaded them to the Internet Archive. There's even a "shuffle" button that drops you into a random spot, "just like walking in from the parking lot."
+
 [EN]
-Sources: Hacker News, GitHub.
-[ITEM]
-[EN]
-Google's DeepCrossAttention promises transformers that train up to 3x faster.
-[EN]
-Google Research describes DeepCrossAttention, which replaces plain residual "skip" connections with learnable, depth-wise cross-attention over earlier layers' outputs, so information doesn't get diluted as it passes through dozens of layers. Google says models reach the same quality up to three times faster with barely any extra parameters, and the post drew lively debate on Hacker News.
-[EN]
-Sources: Google Research, Hacker News.
-[ITEM]
-[EN]
-Unkernel runs a real Linux kernel in your browser.
-[EN]
-Unkernel compiles the actual Linux kernel to WebAssembly and boots a Debian image in a browser tab, with each virtual CPU running in its own Web Worker and hot code JIT-compiled to WebAssembly. It even keeps a persistent disk in your browser's storage and supports graphics and sound, which makes it a delightful bit of hacker craftsmanship.
-[EN]
-Sources: Hacker News.
-[ITEM]
-[EN]
-AI goes from math dunce to genius, and mathematicians are uneasy.
-[EN]
-DW traces how chatbots that once botched simple sums are now tackling problems like the Riemann hypothesis, including a claimed proof by Anthropic mathematician Levent Alpöge with AI assistance. The piece asks which mathematical skills humans will still need, and why some mathematicians say they should be "deeply worried."
-[EN]
-Sources: DW.
+Source: Hacker News
+
 [SV]
 Sverige.
+
 [ITEM]
 [SV]
-Centerpartiet avgör på söndag – och 155 medlemmar säger nej till Kristersson.
+Centerpartiets förtroenderåd avgör i dag vem som får regeringsmakten.
+
 [SV]
-Centerpartiets förtroenderåd, 59 ledamöter, röstar under helgen om partiledningens förslag att ingå i en borgerlig minoritetsregering med M, L och KD inför måndagens statsministeromröstning. 155 centerpartister, bland dem Martin Ådahl, uppmanar rådet att säga nej och skriver att förslaget bryter partiets "allra rödaste linje" och saknar tillräckligt med centerpolitik. Ådahl varnar för att en sådan regering i praktiken kräver ett "ganska nära samarbete" med SD, och partiet beskrivs som djupt splittrat.
+Klockan 13 i dag samlas Centerpartiets 59 ledamöter i förtroenderådet på hemlig ort för att bestämma hur partiet ska rösta i måndagens statsministeromröstning om Ulf Kristersson. Partiledaren Elisabeth Thand Ringqvist vill släppa fram honom, och enligt TV4:s preliminära rösträkning har ja-sidan minst 29 röster. Magdalena Andersson och V vädjar in i det sista om motsatsen. SD säger att de går i full opposition om C väljer Kristersson, och SD-profilen Dick Erixon varnar att regeringen då "kommer att kunna gå på en del smällar".
+
 [SV]
-Källor: Aftonbladet, SvD, SVT Nyheter, DN.
+Källor: DN, SVT, Arbetet
+
 [ITEM]
 [SV]
-M, L och KD lägger fram gemensam budgetmotion.
+C-väljarna röstade framför allt för att stoppa SD.
+
 [SV]
-De tre partierna presenterade en gemensam budgetmotion för 2027 med bland annat permanent slopad indexering av elskatten, en sänkt bränsleskatt till EU:s miniminivå första halvåret 2027, en ny elbilspremie och fler poliser. De skriver att det finns "goda möjligheter att göra justeringar" om en ny regering får tillträda efter måndagens omröstning.
+En eftervalsundersökning från Indikator Opinion, som SVT tagit del av, visar att 43 procent av Centerpartiets väljare röstade främst för att motverka partier de ogillar. Det är den högsta andelen bland riksdagspartierna, och nästan alla pekade ut Sverigedemokraterna. Ytterligare 33 procent sa att båda motiven vägde lika tungt, vilket sätter extra tryck på dagens beslut.
+
 [SV]
-Källor: SVT Nyheter.
+Källa: SVT Nyheter
+
 [ITEM]
 [SV]
-V håller fast vid kravet på ministerposter.
+Bensin och diesel blir cirka 3 kronor dyrare per liter på tisdag.
+
 [SV]
-Nooshi Dadgostar lovar att göra sitt yttersta i förhandlingarna om Centerpartiet röstar nej till Kristersson, men kravet på ministerposter står fast, enligt V-ledamoten Jonas Lindberg, som säger att det just nu är bättre med en högerregering än att S driver högerpolitik. Samtidigt vill Vänsterpartiet fortfarande komma överens med Centern i regeringsfrågan.
+Den 1 december höjs skatten på bensin och diesel med ungefär 3 kronor per liter, en av de största prishöjningarna på fossila drivmedel sedan oljekrisen på 1970-talet. För den som kör 1 500 mil per år med bensinbil blir det cirka 263 kronor mer i månaden, och utmaningen är att det sammanfaller med höga elpriser. Trots höjningen är bensinen fortfarande billigast i Norden, och många fyller nu sina dunkar. Men reglerna för hur mycket man får förvara hemma är strikta.
+
 [SV]
-Källor: DN, Aftonbladet.
-[ITEM]
-[SV]
-BAE Systems Hägglunds landar sin största affär någonsin.
-[SV]
-Försvarsföretaget BAE Systems Hägglunds har fått en order värd över 60 miljarder kronor, den största i företagets historia. Affären välkomnas i Örnsköldsvik, men kommunalrådet ser utmaningar, bland annat när det gäller kommunikationer.
-[SV]
-Källor: SVT Nyheter.
+Källor: DN, SvD, SVT Nyheter
+
 [SECTION connecting_dots]
 [EN]
 Connecting the Dots.
+
 [EN]
 This section is interpretation and informed speculation, not reported news — it's me thinking out loud about patterns across today's stories, not a claim of fact. Treat it as a starting point for your own thinking, distinct from everything sourced above.
+
 [EN]
-Patricio, the thread that ties today together is the cost of the Gulf war spreading quietly through the global economy. The US blockade of Iran and Tehran's promise to keep Hormuz shut are no longer just a Middle East story: they show up in a Norwegian airline going bust over jet fuel, in Sweden fighting about fuel taxes, and in Puerto Ricans marching over electricity bills. For Chile, which imports most of its oil, that means sticky fuel and power costs feeding into transport, food and industrial prices, at the very moment unemployment has hit 10%. That combination, energy-driven inflation pressure plus a weak labour market, leaves policymakers with little room, and it's worth watching how the Banco Central talks about it in December.
+Patricio, the thread running through today is incumbents being tested all at once. Spain may swap an eight-year left-wing government for a right-wing bloc that could include Vox. Netanyahu is offering to hand the first turn to his rival rather than lose outright. Sweden's government hinges on 59 Centre Party delegates meeting somewhere secret. Chile has its own version on Monday with the first constitutional accusation against a Kast minister. DW's research piece offers a lens for all of this: when crises feel permanent, voters punish whoever is in charge and reach for simple answers. That's worth keeping in mind as Chile's unemployment hits 10% and youth joblessness reaches one in four.
+
 [EN]
-The Codelco news is the most direct hit to your wallet as a Chilean. A company that earns record EBITDA on high copper prices but still posts a loss, writes down a century-old icon and sees output fall 9% is telling us that Chile isn't capturing the copper boom the way the price chart suggests. If Chuquicamata really winds down by 2028, the fiscal maths, the Calama economy and Chile's share of global supply all shift. Emol also flagged the dollar trading above $1,000 pesos: that helps exporters and the Treasury's peso revenues, but it makes everything imported, starting with fuel, more expensive. My hedged read is a peso that stays weak while the market questions whether the state miner can turn itself around, rather than a short-term blip.
+The energy story is the one most likely to reach your wallet. Birol's warning that prices won't return to pre-Iran-war levels, Sweden's fuel tax hike, and the Starlink-in-wartime report all point to an energy and security premium that sticks around. For Chile, a net fuel importer, that means continued pressure on diesel and transport costs. It also matters for copper: a slower, more cautious global economy usually weighs on copper demand, while the electrification push and Europe's scramble for energy security support it over the long run. Not a confident prediction, just worth watching how the peso and copper trade if Europe's winter turns harsh.
+
 [EN]
-Politically, today is full of fast turnovers: Spain is likely about to end Sánchez's eight years, Victoria's voters threw out a 12-year government and its premier's own seat, and Sweden's Centre Party is splitting over whether to back Kristersson. Add Trump openly using state leverage over Intel and Nvidia, and a new US tariff round against 14 economies, and the picture is one of governments putting their thumb on markets everywhere. For Chile, the risk is getting caught between Washington's tariff pressure and Beijing's retaliation, since China and the US are your two biggest customers. The Rabat impeachment vote on Monday and the public-sector pay deal suggest Kast's government will spend political capital on fights at home just as the external picture gets harder.
+Closer to home, the South Atlantic and the Andes are busy. The tribunal ruling lets oil exploration near the Falklands go ahead, which keeps Argentina–UK friction alive right next door. Lula's choice of a Bradesco banker as finance minister suggests Brazil wants lower rates and fiscal credibility, which could ease regional financial conditions if it works. Meanwhile the strongest El Niño on record is turning from floods to possible drought in Aysén and Los Ríos. That's relevant for hydro output, salmon farming and southern water supply next year, and it may add to electricity price pressure just as unemployment is high.
+
 [EN]
-Finally, a quieter pattern: people are pushing back against AI at the edges. Restaurants are going back to the telephone to beat booking bots, developers are calling out AI coding tools that slip past safety checks, and shoppers' card details are leaking through yet another layer of web code. Meanwhile AI is cracking problems mathematicians once thought were decades away. I'm not making a prediction here, but the gap between what AI can do and how far people trust it seems to be widening, and that gap is where both regulation and new business models tend to show up.
+Finally, there's a quieter tech thread: trust in AI and its infrastructure is fraying at the edges. Belgium halted a Google data centre over permits, users are accusing Claude of "sabotage" (Anthropic denies it), and OpenAI and Apple are suing each other over devices. Chile has been courting data-centre investment, so the European permitting backlash is a useful preview of the energy and water questions Chilean communities may start asking too.
+
 [SECTION hypothesis_watch]
 [EN]
 Hypothesis Watch.
+
 [EN]
-An ongoing daily scan of your standing hypothesis, (a) shrinking authority cycles → (b) a stronger internal voice → (c) a move away from individualism → (d) more collaboration and social cohesion, read against the recent run in the log rather than today alone. It's not a full re-argument.
+An ongoing daily scan of your standing hypothesis, read against the recent trend in the log rather than today alone; not a full re-argument.
+
 [EN]
-The recent log is very lopsided. Across the last 60 entries, going back to mid-September, (a) has logged a supporting signal every single time, and (b) has been supportive on 53 of 60. (c) has broken from neutral only twice (Serbia's Student List on Nov 17, Albanian youth organising on Nov 27), and (d) only four times, most recently the Lean community on Nov 22. Today fits the pattern well. For (a): Victoria's Labor government fell after 12 years and its premier lost his own seat (The Guardian), Sánchez's eight-year run looks likely to end tomorrow (Reuters), and Chuquicamata, the symbol of Chilean copper for a century, was written down by US$3 billion (Emol). On the AI side, DW describes AI going "from math dunce to genius" within about a year (DW). For (b): restaurant owners choosing the phone over AI booking agents (The Guardian) and a developer publicly refusing to accept AI skills that bypass safety checks (GitHub) are small, concrete cases of people trusting their own judgment over automated convenience.
+As a reminder, the chain is: (a) thought-leadership and authority cycles are shrinking; (b) that pushes individuals toward a stronger internal voice; (c) which prompts a move away from individualism; (d) leading to more human collaboration and social cohesion.
+
 [EN]
-On (c), there is a modest echo: Serbia's Student List, the leaderless movement that drove the Nov 17 signal, has now collectively chosen a professor rather than a charismatic figurehead as its presidential candidate (DW). Coming right after yesterday's Albanian signal, that makes two tentative (c) days in a row, the closest thing to a streak that sub-claim has had, but it is still a single movement maturing rather than a broad shift, so I'd log it as tentative. Sweden's 155 Centre Party dissidents and Puerto Rico's "Day of National Outrage" are collective, but they are party- and issue-based. (d) stays neutral: the EU budget summit's collapse and the escalating Iran blockade outweigh anything cohesive at the state level today. There's no prior integral review on file yet, so there's no verdict to measure this against.
+(a) gets another clear supporting signal. Sánchez looks likely to lose power after eight years, and Netanyahu, long Israel's most durable leader, is offering his rival the first turn in a rotation (BBC on Israel, BBC on Spain). (a) has been marked support on every logged day in the recent window, so today simply extends an unbroken streak. That consistency is worth treating with some suspicion: it may say as much about how easy (a) is to spot in daily news as about the hypothesis itself. (b) also gets support, with a twist: users publicly questioning AI outputs to the point of building a "DoNotSabotage" filter (TechCrunch) fits the pattern of people trusting their own judgment over a tool's authority. That continues a run broken only on Nov 18, 19 and 24. DW's research complicates it, though: permanent crisis seems to make many people outsource judgment to easy answers rather than strengthen their own (DW).
+
+[EN]
+(c) and (d) are neutral today, which breaks the two-day tentative run of (c) support from Albania and Serbia. Sweden's Centre Party is deciding collectively, but on party and blocking grounds. SVT's data shows C voters were driven mostly by opposing someone, not by joining something (SVT). Israel's unity-government talks and Yasna Provoste's call for "bigger agreements" in Chile point toward cohesion. Estonia closing its border and Spain's hardened two-bloc election point the other way. The two-month pattern holds: near-constant support for (a) and (b), occasional flickers at (c), and only one supporting day for (d) (Nov 22). The signal still hasn't spread down the chain.
