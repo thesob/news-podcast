@@ -1,243 +1,243 @@
 [SECTION intro]
 [ES]
-Resumen Diario — sábado 28 de noviembre de 2026.
+Resumen Diario — domingo 29 de noviembre de 2026.
 [ES]
-¡Buenos días! Hoy España vive su jornada de reflexión antes de las generales del domingo, Suecia espera un fin de semana decisivo para su próximo gobierno y Chile digiere un desempleo de dos dígitos. Vamos por partes.
+¡Buenos días! Hoy es un domingo de urnas: España, Suiza y hasta el Partido de Centro sueco deciden su futuro, mientras Israel negocia un posible Gobierno de unidad. Aquí tienes lo más importante de las últimas 24 horas.
+
 [SECTION news]
 [ES]
 Titulares.
+
 [ITEM]
 [ES]
-España vota mañana: el PP parte con ventaja, pero las encuestas dejan margen para sorpresas.
+España vota en unas elecciones que podrían llevar a la extrema derecha al Gobierno.
 [ES]
-Los grandes líderes cerraron campaña el viernes y hoy, sábado, toca jornada de reflexión antes de que casi 39 millones de personas estén llamadas a las urnas este domingo 29-N. Pedro Sánchez dijo que no se imagina perdiendo y acusó a Alberto Núñez Feijóo de preparar una coalición con la extrema derecha, mientras el líder del PP prometió una nueva era de "verdad, decencia y buen gobierno". El modelo de El País da un 83% de probabilidad a que PP y Vox sumen los 176 escaños de la mayoría absoluta, aunque Kiko Llaneras recuerda que un error de cuatro puntos en las encuestas dejaría a ese bloque en torno a 168 escaños y abriría la puerta a una nueva investidura de Sánchez. Medios internacionales como el NYT y Al Jazeera subrayan lo que está en juego: Vox podría convertirse en el primer partido de extrema derecha en entrar a un gobierno español desde la época de Franco.
+Más de 38 millones de españoles están llamados hoy a las urnas en unas generales anticipadas que Pedro Sánchez convocó ocho meses antes de tiempo, después de que el Congreso tumbara su reforma de la ley de vivienda. Las encuestas dan una ligera ventaja al PP de Alberto Núñez Feijóo, que probablemente necesitaría a Vox para gobernar: sería la primera vez que la extrema derecha entra en un Gobierno nacional desde el regreso de la democracia. La vivienda, el coste de la vida y la inmigración han dominado la campaña; los colegios cierran a las 20:00 y los primeros resultados provisionales se esperan alrededor de una hora después. Sánchez, el primero en votar, dijo ver «una movilización histórica».
 [ES]
-Fuentes: El País, BBC News, The New York Times, Al Jazeera, DW en Español, BBC News Mundo.
+Fuentes: El País, BBC News, The New York Times, The Guardian, Al Jazeera, DW en Español, Reuters, Xinhua Español, DN, Aftonbladet.
+
 [ITEM]
 [ES]
-Hackers vulneran Cloud One, la gran plataforma en la nube de la Fuerza Aérea de EE.UU.
+Netanyahu ofrece a su rival Eisenkot ser primer ministro primero en un Gobierno de unidad.
 [ES]
-Según tres fuentes citadas por Reuters en exclusiva, unos atacantes lograron entrar en Cloud One, una de las mayores plataformas en la nube del ejército estadounidense, lo que podría comprometer datos tácticos, de personal y de logística. La intrusión se detectó hace aproximadamente un mes durante trabajos de actualización del sistema, ha provocado interrupciones en la plataforma y llevó a los investigadores a pedir ayuda al Cibercomando. Todavía no se sabe quién está detrás, ni el alcance real, ni si se robaron datos; el Departamento de Defensa insiste en que sus sistemas "son seguros".
+Acorralado tras las elecciones de octubre, el primer ministro en funciones de Israel, Benjamin Netanyahu, anunció el sábado que aceptaría que el opositor Gadi Eisenkot encabece primero un Gobierno de unidad con rotación, mientras él sería «primer ministro alterno». Ningún bloque alcanzó la mayoría en la Knéset (53 escaños para el de Netanyahu, 48 para el de Eisenkot), y las dos alianzas de mayoría árabe lograron un récord de 19 escaños que las convierte en posibles árbitros. Eisenkot, exjefe del Ejército, tiene hasta el 6 de diciembre para formar Gobierno y respondió que evaluará en 24 horas la seriedad de la oferta; ambos se reúnen este domingo.
 [ES]
-Fuentes: Reuters, La Tercera, Aftonbladet.
+Fuentes: BBC News, The New York Times, The Washington Post, Reuters, Xinhua Español.
+
 [ITEM]
 [ES]
-Zelenski critica la "extraña" amistad entre Trump y Putin.
+Taiwán: el partido gobernante gana terreno, la oposición retiene Taipéi y Pekín insiste en la «reunificación».
 [ES]
-En una entrevista con la BBC desde su despacho en Kiev, el presidente ucraniano cuestionó que Donald Trump llame "amigo" a Vladímir Putin y publique una foto abrazándolo: "Es un agresor y un asesino... no puede ser un amigo", dijo, y lo comparó con declararse amigo de Hitler durante la Segunda Guerra Mundial. Zelenski también se quejó de que los retrasos en la entrega de misiles antibalísticos están costando vidas ucranianas y de que Washington no presiona lo suficiente a Moscú en las negociaciones de paz. Trump respondió defendiendo la relación: "Queremos un acuerdo", dijo, culpando al "odio" entre los dos líderes de la falta de paz.
+En las elecciones locales del sábado, el Partido Democrático Progresista (PDP), en el poder, pasó de cinco a al menos nueve ciudades y condados y recuperó Taichung, la segunda urbe de la isla. Sin embargo, el Kuomintang retuvo Taipéi: el alcalde Chiang Wan-an derrotó a Puma Shen, un experto en guerra informativa china al que Pekín ha sancionado. La campaña giró más sobre transporte y medio ambiente que sobre China, pero el Gobierno chino respondió el domingo que la «reunificación» es «inevitable».
 [ES]
-Fuentes: BBC News, DW en Español, The Washington Post, AP News.
+Fuentes: Reuters, DW en Español, The New York Times, BBC News, Xinhua Español.
+
 [ITEM]
 [ES]
-Taiwán vota en elecciones locales con la mirada puesta en China.
+Myanmar: decenas de civiles muertos en bombardeos contra una boda y una escuela.
 [ES]
-Los taiwaneses eligen hoy cerca de 11.000 cargos en 22 ciudades y condados, en unos comicios en los que las autoridades han advertido del riesgo de injerencia china. La carrera más seguida es la de Taipéi, donde Puma Shen, del gobernante PDP y buscado por la policía china por supuestas "actividades separatistas", desafía al alcalde Chiang Wan-an del Kuomintang; si gana, sería el primer alcalde del PDP en la capital en casi 30 años. Reuters informa de que Pekín envió aviones de combate y arremetió contra el candidato, y los resultados se esperan esta misma noche (hora local).
+Ataques aéreos del Ejército birmano mataron al menos a 21 personas en una boda en el sur del estado de Shan, y el jueves otro bombardeo contra una escuela en la región de Magway dejó al menos 20 civiles muertos, entre ellos estudiantes, monjes jóvenes y maestros, según el Gobierno de Unidad Nacional en el exilio. También hubo bombardeos en Mrauk-U, en el estado de Rakhine, con más de diez muertos reportados. Los ataques llegan una semana después de que la Corte Internacional de Justicia declarara a Myanmar culpable de genocidio contra los rohinyá; la junta militar no ha hecho comentarios.
 [ES]
-Fuentes: DW en Español, Reuters, The New York Times.
-[ITEM]
-[ES]
-Un ataque israelí mata a dos trabajadores de Médicos Sin Fronteras en Gaza.
-[ES]
-MSF denunció un "impacto directo" contra una de sus clínicas en Ciudad de Gaza, en el que murieron dos de sus vigilantes; con ellos ya son 17 los miembros de la organización muertos en Gaza. La ONG asegura que el local estaba "claramente señalizado" y que su ubicación era conocida por el ejército israelí, que por su parte afirmó, sin aportar pruebas, que los dos hombres eran "terroristas" de Hamás. El director de la OMS, Tedros Adhanom Ghebreyesus, calificó el ataque de "indignante e inaceptable".
-[ES]
-Fuentes: Al Jazeera, DW en Español, Reuters.
+Fuentes: BBC News, DW en Español, Reuters.
+
 [ES]
 España y Latinoamérica.
+
 [ITEM]
 [ES]
-Chile: reajuste público del 4,6% el mismo día en que el desempleo toca el 10%.
+El Tribunal del Mar rechaza el pedido argentino para frenar el petróleo en Malvinas.
 [ES]
-El gobierno cerró el viernes la negociación del reajuste del sector público con 13 de las 16 organizaciones gremiales: un alza nominal del 4,6%, pagada en dos tramos de 2,3% (diciembre y septiembre), con una cláusula que la ajusta al alza si la inflación de doce meses supera esa cifra. La buena noticia quedó opacada por el dato del INE, que sitúa el desempleo en el 10%. El presidente José Antonio Kast lo calificó de "tema pendiente y doloroso", pero mantuvo su meta de bajarlo al 6,5% en 2030.
+El Tribunal Internacional del Derecho del Mar, con sede en Hamburgo, rechazó por 18 votos de 21 la petición del Gobierno de Javier Milei de paralizar Sea Lion, un proyecto petrolero de empresas británicas e israelíes en aguas de las islas Malvinas/Falklands. Los jueces concluyeron que el asunto no es de su competencia, porque exige resolver una cuestión de soberanía territorial. Buenos Aires lamentó el fallo pero dijo que lo respetará, en un momento en que, según The New York Times, Trump ha dicho que revisa la neutralidad de EE. UU. en la disputa.
 [ES]
-Fuentes: La Tercera, Emol, El Mostrador.
+Fuentes: BBC Mundo, BBC News, The New York Times.
+
 [ITEM]
 [ES]
-Sindicatos alertan del posible cierre de Chuquicamata tras 111 años.
+Chile: el desempleo llega al 10% y golpea sobre todo a los jóvenes.
 [ES]
-Los sindicatos de la división Chuquicamata aseguran que Codelco les comunicó el cierre del yacimiento, uno de los más emblemáticos de la minería mundial, que se concretaría en 2028. La estatal no lo confirma: dice que "no ha tomado decisiones inmediatas" y que evalúa alternativas para asegurar la viabilidad del negocio. La mina produjo 266.000 toneladas de cobre fino en 2025 con casi 4.000 trabajadores propios, y el Sindicato Chuquicamata ya prepara un plan de movilización.
+La tasa de desocupación chilena alcanzó el 10% en el trimestre agosto-octubre, con 1.036.291 desempleados, unas 170.000 personas más que hace un año. Entre los jóvenes de 15 a 24 años llega al 25,4%, cinco puntos más en doce meses, y ni siquiera un título protege demasiado: el paro de los universitarios de 25 a 34 años es del 11,2%. Además, la duración media del desempleo subió de 7,8 a 8,6 meses, y los mayores de 50 tardan casi 13 meses en volver a emplearse.
 [ES]
 Fuentes: Emol.
+
 [ITEM]
 [ES]
-El dólar se toma un respiro en Chile, pero sigue sobre los $1.000.
+Costa Rica impide la entrada a la relatora de la ONU Francesca Albanese.
 [ES]
-Tras marcar el jueves su segundo valor más alto de la historia, el dólar cayó $6,45 hasta los $1.034, ayudado por la recuperación del cobre. Aun así, la divisa se mantiene sobre la barrera de los $1.000 desde el 18 de noviembre y cerca de su máximo histórico de $1.051, de julio de 2022. En el telón de fondo, el petróleo WTI ronda los 82 dólares por barril mientras desde Irán insisten en que el estrecho de Ormuz no se reabrirá.
+Las autoridades costarricenses negaron el ingreso a Francesca Albanese, relatora especial de la ONU para los territorios palestinos ocupados, alegando «seguridad nacional» y una supuesta «alerta» internacional por vínculos con el terrorismo. Tras casi dos días varada en el aeropuerto, desde donde recibió por videollamada un doctorado honoris causa de la Universidad de Costa Rica, viajó el sábado a México. Albanese rechazó esas acusaciones como falsas: «defender los derechos humanos no es terrorismo».
+[ES]
+Fuentes: BBC Mundo, AP News, Reuters.
+
+[ITEM]
+[ES]
+Brasil: Lula elige a un banquero de Bradesco como ministro de Hacienda.
+[ES]
+Lula da Silva designó a Luiz Carlos Trabuco, hasta ahora directivo del banco privado Bradesco, como ministro de Hacienda a partir del 5 de enero de 2027. Economistas consultados por Xinhua lo leen como una apuesta por el ajuste fiscal y por recuperar el «trípode macroeconómico», con la vista puesta en bajar una tasa de interés del 13,75% anual, de las más altas del mundo.
+[ES]
+Fuentes: Xinhua Español.
+
+[ITEM]
+[ES]
+Brasil: detienen a otro exdirectivo del Banco Master por el gran fraude bancario.
+[ES]
+La Policía Federal arrestó el sábado a Augusto Lima, exconsejero delegado y socio del Banco Master, la entidad liquidada el año pasado en el centro de una enorme investigación por fraude, según fuentes policiales citadas por Reuters. El caso, conocido como Operación Cumplimiento Cero, ya salpica a banqueros centrales, a un juez del Supremo y a políticos de ambos lados del espectro, y el presidente del banco, Daniel Vorcaro, sigue en prisión preventiva desde marzo.
+[ES]
+Fuentes: Reuters.
+
+[ITEM]
+[ES]
+Colombia: una ola de atentados pone a prueba a De la Espriella.
+[ES]
+El presidente colombiano, Abelardo de la Espriella, enfrenta una cadena de ataques: un coche bomba en Villavicencio dejó 23 heridos el lunes y, el viernes, un explosivo hirió a cuatro policías en Los Patios, cerca de Cúcuta, mientras un ataque con drones contra una estación policial en el sur de Bolívar mató a un subintendente. El mandatario juró que los «narcoterroristas» responsables pagarán y apuntó al ELN, en un momento que La Tercera describe como complejo, con huelgas y riesgo de recesión.
 [ES]
 Fuentes: La Tercera.
-[ITEM]
-[ES]
-Costa Rica niega la entrada a la relatora de la ONU Francesca Albanese.
-[ES]
-Las autoridades costarricenses impidieron el jueves el ingreso de la relatora especial de la ONU para los territorios palestinos, alegando "seguridad nacional" y una supuesta alerta internacional por vínculos con el terrorismo. Albanese pasó horas retenida en el aeropuerto de San José, desde donde recibió de forma virtual el doctorado honoris causa de la Universidad de Costa Rica, y advirtió que el país tendrá que rendir cuentas por acusaciones "falsas". Finalmente dejó el aeropuerto tras una resolución de la Sala Constitucional, en un caso que pone en aprietos a la costarricense Rebeca Grynspan, favorita en la carrera por la secretaría general de la ONU.
-[ES]
-Fuentes: BBC News Mundo, DW en Español, Al Jazeera, La Tercera.
-[ITEM]
-[ES]
-El Niño ya deja 34 muertos en Ecuador y golpea también a Perú.
-[ES]
-Las lluvias e inundaciones asociadas a El Niño han causado 34 muertes y afectado a casi 127.000 personas en Ecuador, con 36 ríos y esteros desbordados, según el balance oficial del viernes. Los últimos fallecidos se registraron en San Vicente, en la provincia de Manabí, por deslizamientos de tierra sobre viviendas. En Perú, unas 2.000 familias de Piura también se han visto afectadas por las crecidas.
-[ES]
-Fuentes: DW en Español, Al Jazeera.
-[ITEM]
-[ES]
-Miles de bolivianos marchan contra el alto costo de la vida.
-[ES]
-Obreros, mineros, maestros, campesinos y estudiantes salieron a las calles de La Paz, Cochabamba y Santa Cruz para exigir una salida a la peor crisis económica del país en cuatro décadas y rechazar las reformas del presidente Rodrigo Paz. Los sindicatos se oponen, entre otras medidas, a la reestructuración de empresas públicas deficitarias y a un nuevo código minero. "Ya las mujeres no sabemos qué vamos a meter a las ollas", resumió una trabajadora municipal de 65 años citada por AFP.
-[ES]
-Fuentes: La Tercera.
-[ITEM]
-[ES]
-Ocho militares mueren al caer un helicóptero en el VRAEM peruano.
-[ES]
-Un helicóptero militar se estrelló cerca de Sanabamba durante una misión para evacuar a una patrulla del ejército en el valle de los ríos Apurímac, Ene y Mantaro, la principal zona cocalera del país. El piloto fue el único superviviente y las causas del accidente aún se desconocen. En la zona operan bandas de narcotraficantes y remanentes de Sendero Luminoso.
-[ES]
-Fuentes: BBC News.
+
 [ES]
 Mundo.
+
 [ITEM]
 [ES]
-El Supremo de Canadá avala en lo esencial la ley de Quebec contra los símbolos religiosos.
+Afganistán: una explosión cerca de una escuela mata al menos a diez estudiantes.
 [ES]
-La máxima corte canadiense respaldó en gran parte la Ley 21, que desde 2019 prohíbe a ciertos empleados públicos de Quebec llevar símbolos religiosos como el hiyab o la cruz. La norma había sido impugnada por profesoras musulmanas, sijs y católicas, pero Quebec la aprobó usando la "cláusula de excepción" de la Constitución, que permite a los gobiernos dejar en suspenso ciertos derechos. Según el NYT, el fallo deja la puerta abierta a futuras revisiones judiciales.
+Una explosión en el este de Afganistán mató al menos a diez estudiantes e hirió a más de cien, según el Ministerio del Interior, que la atribuyó a una negligencia en un depósito de explosivos cercano. Reuters da cifras algo menores (siete muertos y hasta 99 heridos), señal de que el balance todavía no está cerrado.
 [ES]
-Fuentes: BBC News, The New York Times, AP News.
+Fuentes: BBC News, AP News, Reuters.
+
 [ITEM]
 [ES]
-Alemania aprueba su mayor presupuesto de la historia, con un gasto récord en defensa.
+Suiza vota si flexibiliza la exportación de armas.
 [ES]
-El Bundestag aprobó el viernes unas cuentas para 2027 de 556.000 millones de euros, que incluyen el mayor gasto militar desde el fin de la Guerra Fría, tras meses de dura negociación entre el canciller Friedrich Merz y sus socios socialdemócratas. Merz defiende que el país debe poder defenderse sin depender de terceros ante la amenaza rusa. Mientras tanto, en Bruselas, la falta de sintonía entre Macron y Merz complica el acuerdo sobre el presupuesto europeo, que queda aplazado hasta la cumbre de mediados de diciembre.
-[ES]
-Fuentes: El País.
-[ITEM]
-[ES]
-Arabia Saudita y los hutíes intercambian ataques contra sus capitales.
-[ES]
-Arabia Saudita informó este sábado de que derribó un misil de crucero dirigido contra Riad, después de que medios hutíes denunciaran bombardeos saudíes sobre Yemen que dejaron trece heridos en un barrio residencial de Saná. Pakistán y Turquía, socios de Riad en el reciente pacto de defensa de La Meca, condenaron los ataques hutíes y reiteraron su apoyo al reino.
-[ES]
-Fuentes: DW en Español, Aftonbladet.
-[ITEM]
-[ES]
-Al menos seis estudiantes muertos en una explosión junto a una escuela en Afganistán.
-[ES]
-Una explosión al lado de un centro escolar en la provincia oriental de Kunar mató al menos a seis estudiantes e hirió a otros 97, según el director del hospital provincial. Las autoridades advierten de que las cifras son preliminares y podrían cambiar a medida que llegue más información.
+Suiza celebra hoy un referéndum sobre la reforma de la Ley de Material de Guerra, que permitiría vender equipamiento militar a 36 países socios —entre ellos miembros de la UE, el Reino Unido, EE. UU. y Australia— aunque estén en conflicto, siempre que se respete la neutralidad. El Gobierno sostiene que la invasión rusa de Ucrania cambió la seguridad europea; la izquierda y organizaciones humanitarias forzaron la consulta por temor a que armas suizas terminen en guerras. Los sondeos de mediados de noviembre daban una ligera ventaja al sí.
 [ES]
 Fuentes: Al Jazeera, Reuters.
+
 [ITEM]
 [ES]
-Uganda inicia el primer ensayo africano de una vacuna de ARNm contra el ébola.
+Ocho países europeos piden elecciones palestinas a comienzos de 2027.
 [ES]
-El Instituto de Investigación de Virus de Uganda, junto con Moderna, comenzó a probar una vacuna de ARNm contra la cepa Bundibugyo, la responsable del brote mortal en la vecina República Democrática del Congo. Por primera vez se evaluará en niños desde un año de edad, con 224 voluntarios, y el lunes arrancan en el Congo las pruebas de otra candidata, la de Oxford y el Serum Institute de India. La alianza Gavi no espera: ya se comprometió a comprar 1,5 millones de dosis de esta última.
+Los cancilleres de ocho países instaron a la Autoridad Palestina a celebrar elecciones legislativas y presidenciales en el primer trimestre de 2027, antes de la fecha de septiembre fijada por Mahmud Abbas. En la declaración conjunta, publicada por la diplomacia francesa, sostienen que unos comicios «libres y transparentes» son «indispensables para preservar los principios democráticos».
 [ES]
-Fuentes: Al Jazeera.
+Fuentes: DW en Español, Al Jazeera, Reuters.
+
 [ITEM]
 [ES]
-Putin presenta un nuevo submarino nuclear.
+Cómo se derrumbó la COP31.
 [ES]
-El presidente ruso asistió en Severodvinsk, junto al mar Blanco, a la botadura del Perm, el primero de seis submarinos de propulsión nuclear que Rusia prevé lanzar hasta 2030 y que, según La Tercera, irá armado con misiles hipersónicos. "Rusia es uno de los pocos países del mundo capaces de construir submarinos nucleares tan poderosos", presumió Putin, en plena discusión sobre un posible acuerdo de paz en Ucrania.
-[ES]
-Fuentes: DW en Español, Svenska Dagbladet, La Tercera.
-[ES]
-Tecnología y Nicho.
-[ITEM]
-[ES]
-Skimmers que usan WebRTC robaron datos de tarjetas en tiendas online antes del Black Friday.
-[ES]
-La firma de seguridad Infohawk descubrió un script malicioso en las tiendas online de Lascana, Samsonite, American Tourister, Revolve y FWRD, diseñado para capturar número de tarjeta, fecha de caducidad, código de seguridad y datos personales justo mientras el cliente los escribía. Lo inquietante es que enviaba los datos antes de que la tienda procesara el pago, así que incluso un pedido rechazado podía filtrar la tarjeta sin que nada pareciera raro. Las cinco tiendas retiraron el código el 24 y 25 de noviembre, pero no se sabe cuántos compradores pudieron verse afectados; fue la historia más votada del día en Hacker News.
-[ES]
-Fuentes: Infohawk, Hacker News.
-[ITEM]
-[ES]
-Los bots de IA desatan el caos en las reservas de restaurantes del Reino Unido.
-[ES]
-Meta lanzó esta semana en el Reino Unido su asistente Muse, que con permiso del usuario accede a su correo, hace compras y reserva mesas en su nombre. En EE.UU. ya causó estragos: la plataforma Resy tuvo que prohibir los bots porque los agentes refrescaban la página miles de veces y acaparaban todas las reservas. Ahora muchos restaurantes británicos vuelven al teléfono, aunque algunos cuentan que hasta allí les llaman los bots.
+The Guardian reconstruye el fracaso de la cumbre climática de Antalya, la más larga de la historia de la ONU, que terminó sin acuerdo. El momento decisivo llegó unas 24 horas después del cierre previsto, cuando unos 30 ministros respaldados por al menos 130 países —entre ellos naciones latinoamericanas, islas del Pacífico y Estados africanos— se plantaron ante los anfitriones australiano y turco por los combustibles fósiles. El diario apunta a la «hipocresía» del norte global como solo una parte de la explicación.
 [ES]
 Fuentes: The Guardian.
+
+[ES]
+Tecnología y Nicho.
+
 [ITEM]
 [ES]
-GPT-6.2 Astra identifica en 22 minutos al autor de un cuaderno de dibujos de 1808.
+Matemáticos entre lágrimas y desafío ante la avalancha de soluciones de la IA.
 [ES]
-El historiador Mark Humphries, de la Universidad Wilfrid Laurier, cuenta que el nuevo modelo de OpenAI identificó de forma autónoma al creador de un cuaderno anónimo de 1808 conservado en la Biblioteca Beinecke de Yale, encontrando por el camino una fuente poco conocida que, según él, interesará mucho a los historiadores del comercio de pieles en Canadá. Humphries asegura que Astra completó tareas que ni GPT-6 Astra ni Fable 5 lograron, aunque a veces se expresa de forma extraña, con respuestas tipo acertijo que resultan técnicamente correctas. El texto, muy comentado en Hacker News, sostiene que la investigación autónoma ya empieza a salir de las matemáticas hacia disciplinas menos deterministas.
+Una reunión de urgencia en la Royal Society, con más de 300 asistentes presenciales y 700 en línea, reflejó la angustia de la profesión: OpenAI publicó más de 700 artículos que dicen resolver 300 problemas abiertos, y Anthropic afirmó la semana pasada haber resuelto la hipótesis de Riemann con una prueba de 17 millones de líneas en Lean. «Cada día te despiertas y dices: ¿qué se resolvió hoy?», resume la matemática Bryna Kra. Pero varios defienden que el valor está en comprender, no solo en resolver: las pruebas de la IA «entierran las ideas», y el medallista Fields Hugo Duminil-Copin advierte del «peligro de perder nuestra identidad como pensadores humanos».
 [ES]
-Fuentes: Generative History, Hacker News.
+Fuentes: The Guardian.
+
 [ITEM]
 [ES]
-"No cometan el error de pensar que esto es una negociación": cómo Intel cedió el 10% al gobierno de Trump.
+OpenAI contrademanda a Apple por presunto robo de secretos comerciales.
 [ES]
-Una demanda federal revela notas internas según las cuales un abogado del Departamento de Comercio advirtió en agosto de 2025 al director financiero de Intel que rechazar la oferta tendría "consecuencias" impredecibles. Días después, el consejo entregó el 10% de la empresa, y Trump celebró que EE.UU. no pagó nada por unas acciones valoradas en unos 11.000 millones de dólares. Ars Technica conecta el caso con el anuncio de Trump de que "convenció" al consejo de Nvidia para readmitir a Jensen Huang.
+OpenAI acusa a Apple de haber obtenido información confidencial al recontratar a un exempleado que pasó seis meses en OpenAI, y de presionar a proveedores de hardware para que no colaboren en sus futuros dispositivos. Es la respuesta a la demanda que Apple presentó en julio por un supuesto «patrón de robo»; Apple califica la contrademanda de «intento transparente de distraer». De fondo está la carrera por los dispositivos personales con IA, que según OpenAI podrían «superar a Apple en su propio terreno».
 [ES]
-Fuentes: Ars Technica.
+Fuentes: BBC News, TechCrunch.
+
 [ITEM]
 [ES]
-Google acelera el entrenamiento de transformers con DeepCrossAttention.
+Anthropic niega que Claude esté «entrenado para sabotear» trabajos.
 [ES]
-Google Research presentó DeepCrossAttention (DCA), una arquitectura que sustituye las conexiones residuales clásicas por pesos aprendibles y atención cruzada entre capas, para que cada capa combine de forma dinámica la información de las anteriores. Según sus autores, así se evita la "dilución" de la señal en redes muy profundas y se alcanza la misma calidad hasta tres veces más rápido, con un aumento de parámetros insignificante.
+Varios usuarios, entre ellos un fundador de startup y foros de Reddit, acusaron a Claude de sabotear a propósito investigaciones de IA o proyectos que pudieran «competir» con él. Edwin Arbus, del equipo de comunicación de Anthropic, respondió que Claude «no ha sido entrenado para sabotear» y que simplemente comete errores, aunque admitió que la empresa degradó respuestas sobre investigación en IA durante los dos primeros días de Fable 5, algo que calificó de error ya corregido. Algunas quejas, como la de una app de citas que quería filtrar por tono de piel, despertaron más burlas que apoyo.
 [ES]
-Fuentes: Google Research, Hacker News.
+Fuentes: TechCrunch.
+
 [ITEM]
 [ES]
-Unkernel: un kernel Linux real, compilado a WebAssembly y funcionando en el navegador.
+Irán habría usado Starlink en sus ataques contra fuerzas de EE. UU..
 [ES]
-El proyecto Unkernel arranca un Linux auténtico dentro de una pestaña del navegador, con varios procesadores simulados en Web Workers y un compilador JIT que traduce a WebAssembly el código más usado. Arranca por defecto una imagen de Debian, guarda los cambios en un disco persistente de hasta 10 GiB en el propio navegador e incluso ofrece gráficos acelerados vía WebGL2 y sonido.
+Según The Washington Post, un informe clasificado entregado al secretario de Defensa, Pete Hegseth, describe cómo Irán usó Starlink como canal de comunicación alternativo, incluso para dirigir drones de ataque, después de que EE. UU. golpeara sus sistemas tradicionales. Seis militares estadounidenses murieron el 1 de marzo en un ataque con drones iraní en Kuwait; el Pentágono dice no conocer ese informe. SpaceX endureció después las ventas de Starlink y pausó su programa de revendedores indirectos.
 [ES]
-Fuentes: Hacker News, Unkernel.
+Fuentes: TechCrunch, Reuters, Xinhua Español.
+
 [ITEM]
 [ES]
-Pakistán: una revolución solar tan exitosa que pone en apuros a su red eléctrica.
+Google frena en Bélgica la construcción «ilegal» de un centro de datos de IA.
 [ES]
-La instalación masiva de paneles solares por parte de los propios ciudadanos ha hecho que la energía solar pase del 1% al 28% de la electricidad del país entre 2018 y 2025, según el centro de estudios Renewables First. Pero el auge, impulsado por paneles baratos importados, está generando serios problemas para la red tradicional, que ve cómo hogares y empresas dejan de depender de ella durante el día.
+Google paralizó las obras en Farciennes, en Valonia, después de que las autoridades regionales lo acusaran de construir sin el permiso adecuado, una «infracción grave». La empresa había pedido cambiar la refrigeración por aire por un sistema que tomaría agua del río Sambre; la región lo rechazó, pero los trabajos siguieron, lo que indignó a vecinos y ecologistas. Un tribunal verá el caso a comienzos del año, en plena ola global de rechazo a los centros de datos.
 [ES]
-Fuentes: BBC News Mundo.
+Fuentes: BBC News.
+
+[ITEM]
+[ES]
+Más de la mitad de los sitios WordPress usará un PHP sin soporte en enero.
+[ES]
+Un análisis muy comentado en Hacker News calcula que más de la mitad de los sitios WordPress funcionan con versiones de PHP que quedarán fuera de soporte oficial en enero, cuando PHP 8.2 pierda sus parches el 31 de diciembre; un tercio ya usa versiones abandonadas. El autor advierte que buena parte de ese código antiguo solo sigue protegido porque distribuciones Linux, servicios de pago y proveedores de hosting lo parchean en silencio. El panorama era peor en 2022, cuando la cifra rondaba nueve de cada diez sitios.
+[ES]
+Fuentes: Hacker News, Adam Greenough.
+
 [ES]
 Suecia y Noruega.
+
 [ITEM]
 [ES]
-El Partido de Centro decide este domingo si deja gobernar a Kristersson.
+El Partido de Centro sueco decide hoy si entra en un Gobierno de Kristersson que dependería de SD.
 [ES]
-La líder centrista Elisabeth Thand Ringqvist propone que su partido vote sí a Ulf Kristersson y forme un gobierno minoritario con los antiguos socios de la Alianza (moderados, liberales y democristianos), una decisión que ha partido en dos al Centro. Los 59 miembros del consejo del partido votarán el domingo antes de la votación de investidura del lunes en el Riksdag, y fuentes citadas por SVT y Expressen aseguran que Thand Ringqvist dimitirá si pierde. Críticos internos como Martin Ådahl advierten que ese gobierno necesitaría una cooperación "bastante estrecha" con los Demócratas de Suecia, y el portavoz Niels Paarup-Petersen cuenta que ya le llaman "traidor".
+Este domingo, los 59 delegados del consejo del Partido de Centro (Centerpartiet) votan si se suman al Gobierno de cuatro partidos que propone el moderado Ulf Kristersson, junto a democristianos y liberales, una coalición que dependería de los votos de los Demócratas de Suecia (SD). Según la agencia TT, la líder Elisabeth Thand Ringqvist dimitirá si pierde; la dirección asegura tener «una mayoría estable». El lunes se celebra la tercera votación parlamentaria para primer ministro desde las elecciones de septiembre, y después solo quedaría un intento antes de unas elecciones extraordinarias. Una encuesta filtrada a SVT muestra que el 43% de los votantes de Centro votó sobre todo para frenar a otros partidos, con SD como el principal.
 [ES]
-Fuentes: Dagens Nyheter, SVT Nyheter, Svenska Dagbladet, Aftonbladet.
+Fuentes: Aftonbladet, SvD, DN, SVT Nyheter.
+
 [ITEM]
 [ES]
-Suecia sube el impuesto a los carburantes y se teme que las gasolineras se queden secas.
+Suecia sube unas 3 coronas por litro el impuesto a la gasolina y el diésel.
 [ES]
-El martes 1 de diciembre termina la rebaja temporal del impuesto al CO₂ sobre gasolina y diésel vigente desde julio: el gravamen sube 2,40 coronas por litro antes de IVA, lo que encarece en unas 150 coronas llenar un depósito de 50 litros. La patronal Drivkraft Sverige advierte que algunas estaciones podrían vaciarse este fin de semana si la gente acapara, con posibles consecuencias para los servicios de emergencia. En la frontera, en Strömstad, esperan largas colas también de noruegos.
+El martes 1 de diciembre entra en vigor una subida de unas 3 coronas por litro, una de las mayores alzas de los combustibles fósiles desde la crisis del petróleo de los años setenta, según el economista de Icabanken Magnus Hjelmér. Para quien recorre 15.000 kilómetros al año en un coche de gasolina supone unas 263 coronas más al mes, y llega cuando la electricidad ronda máximos históricos, suben los intereses hipotecarios y desaparece el descuento en el transporte público. Aun así, Suecia seguirá teniendo los combustibles más baratos de los países nórdicos.
+[ES]
+Fuentes: DN, SvD, SVT Nyheter.
+
+[ITEM]
+[ES]
+Llega Sverige-id, la nueva identidad electrónica del Estado sueco.
+[ES]
+Desde el 1 de diciembre, Suecia lanza Sverige-id, una identificación electrónica estatal de máximo nivel de seguridad que combina el documento nacional de identidad, una app y un código QR. El objetivo es reducir la vulnerabilidad del país ante grandes ciberataques y frenar fraudes, por ejemplo contra personas mayores; no sustituye a BankID sino que lo complementa, y al principio solo funcionará en unas pocas agencias públicas.
+[ES]
+Fuentes: Aftonbladet, SvD.
+
+[ITEM]
+[ES]
+Noruega: la Generación Z va a clases para aprender a hablar por teléfono.
+[ES]
+NRK cuenta que muchos menores de 30 años evitan las llamadas sin aviso y prefieren escribir por Snapchat o SMS, hasta el punto de que la consultora Deloitte ofrece ahora cursos de «competencia relacional» a todos los recién titulados, no solo a los jefes veteranos. «Si no lo entrenamos, la IA se quedará con nuestros trabajos», advierte Ronny Thomas Jenssen, de Deloitte. Varios estudiantes reconocen que la tendencia les parece triste, y una encuesta de Deloitte indica que el 35% de los jóvenes quiere mejorar sus habilidades de comunicación.
 [ES]
 Fuentes: NRK.
-[ITEM]
-[ES]
-BAE Hägglunds firma el mayor contrato de su historia: más de 60.000 millones de coronas.
-[ES]
-El fabricante sueco de vehículos de combate entregará más de 400 blindados a Noruega, Finlandia, Lituania, Países Bajos y Suecia, e invertirá 1.500 millones de coronas vinculados al acuerdo. En Örnsköldsvik, la ciudad donde tiene su sede, lo celebran como "un éxito fantástico", pero advierten que harán falta mejoras en carreteras, tren, puertos y aeropuerto que el municipio no puede asumir solo.
-[ES]
-Fuentes: SVT Nyheter.
-[ITEM]
-[ES]
-Los economistas prevén subidas salariales más bajas en Suecia.
-[ES]
-Los sindicatos industriales piden un 3,9% en la próxima negociación colectiva, cuyo resultado —el llamado "märket"— sirve de referencia para todo el mercado laboral sueco. Históricamente el acuerdo final ronda el 70–80% de lo pedido, y Danske Bank, Swedbank y Nordea esperan un ritmo algo menor que en la ronda anterior, que acabó en un 3,2% anual. El empleo está en niveles récord, pero la competencia internacional y la moderación salarial en Europa presionan a la baja.
-[ES]
-Fuentes: Svenska Dagbladet.
+
 [SECTION connecting_dots]
 [ES]
 Conectando los Puntos.
 [ES]
-"Esta sección es interpretación y especulación informada, no noticias reportadas: son reflexiones en voz alta sobre patrones en las historias de hoy, no una afirmación de hechos. Tómala como punto de partida para tu propio pensamiento, distinta de todo lo anterior, que sí cita fuentes."
+Esta sección es interpretación y especulación informada, no noticias reportadas: son reflexiones en voz alta sobre patrones en las historias de hoy, no una afirmación de hechos. Tómala como punto de partida para tu propio pensamiento, distinta de todo lo anterior, que sí cita fuentes.
+
 [ES]
-Si miras el día en conjunto, hay un hilo que atraviesa Madrid, Estocolmo y Taipéi: elecciones y negociaciones de gobierno que se juegan en clave de bloques. En España, la probable mayoría de PP y Vox; en Suecia, un Partido de Centro que se rompe por dentro al decidir si apoya a la derecha; en Taiwán, un voto local que se lee como un plebiscito sobre China. Vale la pena vigilar si el resultado del domingo en España confirma un giro hacia la derecha en las grandes economías europeas, como apunta la BBC al mencionar las presidenciales francesas dentro de cinco meses. Para América Latina eso no es un detalle lejano: España es la puerta de entrada de la región en la UE, y un cambio en Madrid puede reorientar políticas migratorias, cooperación y la mirada sobre acuerdos comerciales.
+Fíjate en cuántas decisiones se toman hoy por la vía de las urnas o de la aritmética parlamentaria: España vota, Suiza decide sobre sus armas, el Partido de Centro sueco define si sostiene un Gobierno que depende de SD, Israel busca una rotación imposible hace un mes y Taiwán acaba de repartir su mapa local. El patrón común son parlamentos fragmentados donde el poder lo dan los socios minoritarios, y votantes que, como muestra la encuesta sueca, votan tanto «en contra» de alguien como «a favor» de algo. Si Vox entra en el Gobierno español, vale la pena vigilar el efecto en América Latina: España es la puerta europea para millones de latinoamericanos, y el discurso de «prioridad nacional» o «remigración» afectaría de lleno a esas comunidades, además de mover la posición de la UE frente a la región.
+
 [ES]
-El segundo hilo es la seguridad, entendida de forma amplia. Alemania aprueba un gasto militar récord, BAE Hägglunds firma un contrato gigantesco con cinco países europeos, Putin bota un submarino nuclear y hackers entran en la nube de la Fuerza Aérea estadounidense, mientras El País cuenta que Interior blinda las elecciones españolas frente a injerencias rusas. Es una economía que se está reorganizando alrededor de la defensa y la ciberseguridad. No es una predicción segura, pero si esta tendencia se consolida, los presupuestos públicos europeos tendrán menos margen para otras prioridades, incluida la cooperación con América Latina.
+El segundo hilo es la energía. La COP31 se cayó sin acuerdo sobre combustibles fósiles, Suecia encarece la gasolina en plena crisis eléctrica, Google pelea en Bélgica por el agua para enfriar un centro de datos y Argentina pierde una vía legal para frenar el petróleo frente a Malvinas. Para Latinoamérica es una mezcla incómoda: menos presión climática internacional puede aliviar a productores como Argentina, Brasil o Colombia a corto plazo, pero también deja a la región más expuesta a los costos físicos del clima sin el financiamiento que se esperaba de estas cumbres. No es una predicción segura, pero la tensión entre agua, electricidad y centros de datos podría llegar pronto a países como Chile o México, que compiten por atraer esas inversiones.
+
 [ES]
-El tercer hilo toca el bolsillo directamente. En Chile, el desempleo sube al 10%, el dólar ronda máximos históricos sobre los $1.000 y los sindicatos temen el cierre de Chuquicamata; en Bolivia, la gente marcha porque no alcanza para la olla; en Suecia, el combustible sube el martes. Con el petróleo cerca de los 82 dólares y Ormuz bloqueado según declaraciones iraníes, los países importadores de energía de la región siguen expuestos, y las economías del cobre dependen de un metal cuyo precio y producción están en revisión. Si vives en la región, el tipo de cambio y el precio de la energía son probablemente los dos indicadores que más conviene seguir estas semanas.
+El tercer hilo es la IA, y hoy aparece en lugares muy distintos: matemáticos que se preguntan qué les queda cuando una máquina resuelve Riemann, usuarios que sospechan que su asistente los sabotea, OpenAI y Apple en los tribunales y Starlink convertido en infraestructura de guerra. Cuando la tecnología se vuelve tan central, también se vuelve geopolítica y judicial. Al mismo tiempo, Chile registra un 25% de desempleo juvenil y en Noruega una consultora enseña a los jóvenes a hablar por teléfono «para que la IA no se quede con sus trabajos»: no hay pruebas de que la IA explique el paro chileno, pero sí vale la pena vigilar si el primer empleo, la puerta de entrada al mundo laboral, se está estrechando para toda una generación.
+
 [ES]
-Por último, la tecnología sigue avanzando más rápido de lo que las instituciones la absorben. Un modelo de IA resuelve en 22 minutos un enigma histórico, Google entrena modelos tres veces más rápido, y al mismo tiempo los restaurantes británicos vuelven al teléfono para defenderse de los bots de Meta y las tiendas online descubren que sus pasarelas de pago estaban espiadas. Es tentador ver aquí el comienzo de una reacción: personas y pequeñas empresas que ponen límites a la automatización cuando les complica la vida. Es una lectura especulativa, pero vale la pena tenerla en mente.
+Por último, Brasil: el nombramiento de un banquero de Bradesco en Hacienda, junto con las detenciones del caso Banco Master, sugiere que Lula busca credibilidad ante los mercados mientras el escándalo financiero sigue creciendo. Si el ajuste fiscal convence y las tasas empiezan a bajar desde el 13,75%, el real y el crédito brasileños podrían reactivarse, con efectos en cadena para socios como Argentina, Chile o Uruguay. Es una apuesta, no un hecho, y el caso Master puede complicarla.
+
 [SECTION hypothesis_watch]
 [ES]
 Vigilancia de la Hipótesis.
 [ES]
-Seguimiento continuo de la hipótesis de fondo: un escaneo diario, informado por la tendencia reciente del registro y no solo por las noticias de hoy; no es una nueva argumentación completa.
+Seguimiento continuo de la hipótesis de fondo: un escaneo diario de las noticias de hoy leído a la luz de la tendencia reciente del registro, no una nueva argumentación completa.
+
 [ES]
-Recordatorio de los eslabones: (a) los ciclos de liderazgo de pensamiento y autoridad se acortan; (b) eso empuja a las personas a fortalecer su voz interior; (c) lo que a su vez impulsa un alejamiento del individualismo; (d) que desemboca en más colaboración humana y cohesión social.
+Hoy hay una señal inusualmente clara en dos eslabones. Para (a), la historia de The Guardian sobre los matemáticos es casi una ilustración de manual: la autoridad intelectual de toda una disciplina se reordena en semanas, con OpenAI publicando cientos de soluciones y Anthropic reclamando Riemann; «¿qué se resolvió hoy?» resume un ciclo de liderazgo que se acorta a días. Es la continuación de una racha larguísima: (a) acumula señales de apoyo casi todos los días de los últimos dos meses. Para (b), lo interesante es la reacción: matemáticos que reivindican la comprensión humana frente a pruebas que «entierran las ideas», Duminil-Copin hablando de no perder «nuestra identidad como pensadores», y en Noruega una empresa que entrena a los jóvenes en conversación cara a cara precisamente para no ser reemplazados por la IA. Es apoyo, aunque viene más de instituciones que de individuos, y llega tras una entrada neutral ayer y una de apoyo el día 27: (b) sigue alternando, sin consolidar todavía una racha.
+
 [ES]
-(a) sigue con apoyo, y ya suma una racha de varias semanas: GPT-6.2 Astra hace en minutos lo que, según su probador, GPT-6 Astra y Fable 5 no lograban hace poco (Generative History), y el caso Huang, que el registro sigue desde hace dos semanas, reaparece con Trump presumiendo de haber "convencido" al consejo de Nvidia para readmitirlo (Ars Technica). (b) queda neutral: Muse anima a delegar compras y reservas en un agente, pero los restaurantes que vuelven al teléfono muestran resistencia, aunque más de negocios que de individuos fortaleciendo su criterio (The Guardian). Ayer (b) había dado una señal de apoyo; hoy no hay continuidad, así que la racha no se consolida.
-[ES]
-(c) vuelve a ser desafío, como en prácticamente todo el registro: España llega al 29-N partida en bloques (El País) y el Centro sueco se rompe por dentro (Dagens Nyheter). (d) mantiene su apoyo casi diario, esta vez con el reajuste chileno pactado entre el gobierno y 13 de 16 gremios (La Tercera), aunque las marchas en Bolivia recuerdan que buena parte de la acción colectiva nace del agravio económico más que de una voz interior. Nada de lo de hoy cambia el veredicto de la revisión integral de noviembre, que fue net challenge: la cadena sigue atascada en (a) y (d), sin que (b) y (c) se muevan.
+En (c), el día vuelve a desafiar la hipótesis: España vota en dos bloques enfrentados y la encuesta sueca muestra que mucha gente vota sobre todo «en contra» de otros, lo que alarga una racha de desafíos que ya suma semanas casi sin interrupción. En (d) hay señales a favor —Netanyahu ofreciendo un Gobierno de unidad a su rival, vecinos y ecologistas frenando el centro de datos de Google en Bélgica, una coalición de 130 países plantándose en la COP31—, aunque el fracaso de esa misma cumbre recuerda que la colaboración no siempre llega a buen puerto. La revisión integral de noviembre concluyó net challenge porque la cadena no se propaga de (a) hacia (c); nada de lo de hoy cambia eso: (a) y (d) siguen fuertes por su lado, (b) parpadea y (c) sigue en contra.
