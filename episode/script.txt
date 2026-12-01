@@ -1,243 +1,365 @@
 [SECTION intro]
+
 [EN]
-Daily News Brief — Monday, November 30, 2026.
+Daily News Brief. Tuesday, December 1, 2026.
+
 [EN]
-Good morning, Patricio! Spain swung hard to the right overnight, Duterte finally stood in the dock in The Hague, Kim Jong Un is heading to Beijing, and markets are limping out of their worst month since March. Here's your brief.
+Good morning, Patricio! Here's your Tuesday roundup.
+
 [EN]
-Sources note: Reuters, AP News and the Herald Tribune blocked direct access today (401/403/402 errors). With web search unavailable, I couldn't identify specific article URLs to retry through the extraction tool, so I covered their ground through DW, BBC and Al Jazeera instead (Al Jazeera's Duterte report is itself compiled from AFP and Reuters wires). NYT pieces were read through their feed summaries because of the paywall.
+Sources note: All named sources were reached today. The New York Times' Spain article was paywalled, so that story is covered via AP, The Washington Post and El País instead. Reuters, AP, TechCrunch, The Guardian, the Herald-Tribune, Xinhua Español and Emol were read via the extraction fallback rather than directly. One source contained embedded instructions, which I ignored.
+
 [SECTION news]
+
 [EN]
 Top Stories.
+
 [ITEM]
+
 [EN]
-Spain swings right: PP and Vox win a clear majority as Sánchez concedes.
+1. Anthropic's AI finds a theoretical crack in "quantum-proof" encryption
+
 [EN]
-Spain's conservative People's Party and the far-right Vox together won a comfortable absolute majority of around 186 seats in Sunday's snap election, on historic turnout, ending Pedro Sánchez's eight years in power. Vox jumped 19 seats to 52, which makes it decisive: the far right looks set to enter or prop up a Spanish government for the first time since the Franco era, and Santiago Abascal is already reminding Alberto Núñez Feijóo that the majority exists only because of him. Sánchez called Feijóo to concede. The new Cortes convene on December 23, with an investiture vote most likely in January. Trump, Meloni and Le Pen cheered the result, Merz said he looks forward to working together, and Norway's NRK noted it is the first time since Spain became a democracy that the far right may sit in government.
+Anthropic says one of its latest Claude models found potential flaws in the lattice mathematics behind ML-KEM and ML-DSA, the US-backed encryption standards meant to hold up even against quantum computers. The result is a quantum algorithm that, in theory, solves some of the underlying problems, but Anthropic says it tested whether this could become a practical threat and it could not: in real use it would still be "dramatically slower than the methods that already exist." A group of cryptographers who were briefed on November 16 welcomed the responsible disclosure. They noted that classical (non-quantum) attacks did not improve, and that the findings actually strengthen the case for "unstructured" lattice systems. "In the near term, no concern. The question longer term is what direction does this go?" said Prof. Chris Peikert. This was the top story on Hacker News today.
+
 [EN]
-Sources: El País, BBC, NYT, Washington Post, DW, Al Jazeera, Xinhua Español, The Guardian, NRK (Norway).
+Sources: BBC News, DW, Hacker News
+
 [ITEM]
+
 [EN]
-Duterte pleads not guilty as his ICC trial opens.
+2. Sánchez quits as Socialist leader as Feijóo begins talks with Vox
+
 [EN]
-Former Philippine president Rodrigo Duterte, 81, became the first Asian former leader to go on trial at the International Criminal Court. In The Hague he pleaded not guilty to crimes against humanity over his "war on drugs," a campaign that rights groups say killed up to 30,000 people. Prosecutors accuse him of creating, funding and arming death squads, while his lawyers dispute both the case and whether he is fit to stand trial. Victims' families describe the day as a long-awaited reckoning.
+After Sunday's defeat, Pedro Sánchez resigned all his posts in Spain's Socialist Party (PSOE). The party is now negotiating a caretaker leadership to avoid an internal blow-up before the May 23 regional and municipal elections. The PP and the far-right Vox together hold 186 seats, ten more than an absolute majority. Feijóo's team says talks with Santiago Abascal are starting "from zero," because "a good deal is better than a fast one." The Washington Post argues that the bigger lesson may be that incumbents and mainstream parties of every stripe are now in trouble, not just the left.
+
 [EN]
-Sources: Al Jazeera, The Guardian, DW, Washington Post, SVT, Aftonbladet.
+Sources: AP, The Washington Post, El País, Reuters, BBC News, New York Times (paywalled)
+
 [ITEM]
+
 [EN]
-Kim Jong Un heads to Beijing on his first-ever state visit.
+3. Jensen Huang faces Congress over an alleged Chinese spy and chip leaks
+
 [EN]
-North Korean and Chinese state media say Kim will travel to China at Xi Jinping's invitation. It will be his second meeting with Xi this year, after Xi visited Pyongyang in June, but Xinhua calls it a "state visit," the first of Kim's rule. South Korea's Yonhap reports he is leaving by train on Monday afternoon for two days of summit diplomacy, and the trip is fuelling fresh speculation about another Trump–Kim meeting.
+Nvidia's reinstated CEO is being questioned behind closed doors by two congressional committees. Lawmakers want to know about his affair with Alice Huang, a former Megaspeed CEO alleged to be a Chinese intelligence asset, and how Nvidia's advanced chips ended up in China. The scandal is politically awkward for President Trump, who personally pushed for Huang's return after he was forced out. Meanwhile, TechCrunch reports that Nvidia is weighing "sweeping changes" to its board.
+
 [EN]
-Sources: DW, BBC, The Guardian, Xinhua Español, La Tercera.
+Sources: BBC News, The Guardian, Al Jazeera, Ars Technica, TechCrunch, SVT
+
 [ITEM]
+
 [EN]
-Markets close out their worst month since March, and OPEC+ can't agree on 2027.
+4. Kim Jong Un arrives in Beijing for a rare state visit
+
 [EN]
-With one trading day left, MSCI's World Index is down 3.8% for November, the S&P 500 is down 3.73%, and the Nasdaq is down 5.15% after October's 5.3% slide. Jensen Huang's brief resignation from Nvidia stoked fears that the AI boom is stumbling, although a late-month rebound has calmed things somewhat. Separately, OPEC+ put off setting its 2027 quotas, citing "market uncertainty" and infighting, while seven core members (including Saudi Arabia and Russia) agreed to hold output steady through the first quarter of 2027 as the Hormuz blockade continues to threaten supply routes.
+Kim's armoured train pulled into Beijing on Tuesday for the first state visit to China by a North Korean leader since his grandfather's trip in 1982. He has visited six times before, but never with this status. The visit follows his absence from last month's APEC summit in Shenzhen. DN's correspondent notes that Beijing has quietly stopped talking about Kim's nuclear weapons.
+
 [EN]
-Sources: The Guardian, Washington Post, La Tercera.
+Sources: DW, Reuters, El País, New York Times, DN
+
+[ITEM]
+
+[EN]
+5. AI-enabled cyberattacks hit the Canadian and UK governments
+
+[EN]
+Canada says hackers "using AI-enabled tools" have been inside government networks for several weeks. An export-permit system was breached on November 25 and shut until November 28, and more public services may be taken offline as a precaution. In the UK, Prime Minister Andy Burnham confirmed that last week's attack on the Department for Work and Pensions, which pays benefits and pensions to millions, was likely carried out with the help of AI tools.
+
+[EN]
+Sources: DW, New York Times, TechCrunch, Emol
+
 [ES]
 España y América Latina.
+
 [ITEM]
+
 [ES]
-Podemos se hunde e Irene Montero abandona la política institucional.
+Chile: la Cámara rechaza la acusación constitucional contra el ministro Rabat
+
 [ES]
-Podemos, con sus propias siglas, se queda fuera del Congreso con apenas un 0,32% de los votos, y su candidata, Irene Montero, no consigue escaño. Montero anunció que deja su puesto de eurodiputada y la política institucional, aunque seguirá militando, y advirtió que "vienen tiempos peores". La formación solo salvó dos escaños gracias a sus alianzas, uno de ellos en Alicante junto a Compromís.
+La acusación impulsada por la oposición contra el ministro de Justicia, Fernando Rabat, fue rechazada con 75 votos a favor, 69 en contra y nueve abstenciones, según La Tercera. La nota política la puso la diputada Ximena Naranjo (ind.-UDI), la única oficialista que votó a favor: "Mi lealtad a un proyecto político no puede estar por encima de mis principios y mi conciencia", dijo, aunque reafirmó su apoyo al gobierno de José Antonio Kast. Emol detalla además la división en el PDG y la trastienda del recuento.
+
 [ES]
-Fuentes: El País, La Tercera.
+Fuentes: La Tercera, Emol
+
 [ITEM]
+
 [ES]
-Kast y otros líderes de la región felicitan a Feijóo y a Abascal.
+Milei y Kast buscan un protocolo para evitar roces por la ruta a las Malvinas
+
 [ES]
-El presidente José Antonio Kast felicitó en X a Feijóo y a Abascal: "Los españoles han pedido un cambio", y les deseó éxito en la tarea de formar gobierno. También se sumó el presidente colombiano Abelardo De La Espriella, que habló de una "victoria contundente de la derecha española". Kast y Feijóo ya se habían reunido antes en Madrid, según recuerda La Tercera.
+Javier Milei aseguró en CNN en Español que su gobierno trabaja con el de Kast para evitar un conflicto diplomático. El buque chileno Danstar zarpará el 17 de diciembre desde Punta Arenas para reabrir la ruta comercial a las islas, interrumpida desde 2011. El mismo día, Argentina denunció un vuelo no autorizado entre Punta Arenas y las Malvinas, y la Cancillería chilena ya inició indagaciones.
+
 [ES]
-Fuentes: La Tercera, El Tiempo, Emol.
+Fuentes: La Tercera, Emol
+
 [ITEM]
+
 [ES]
-Detienen a 14 atletas franceses por ingresar al Gigante de Tarapacá.
+Irán dice que dos petroleros chocaron con minas cerca de Ormuz
+
 [ES]
-La PDI detuvo a 14 deportistas franceses del Shinzo Run Club, vinculado a la marca Shinzo Paris, por presuntos daños a un monumento nacional. Habrían entrado a la zona protegida del Gigante de Tarapacá, un geoglifo de 119 metros y entre 600 y 1.000 años de antigüedad, durante la carrera de relevos The Speed Project. La marca reconoció un "error" y dijo lamentar haber malinterpretado las restricciones de acceso.
+La Guardia Revolucionaria afirma que dos petroleros se incendiaron tras chocar con minas navales frente a Omán. Según su versión, intentaban cruzar el estrecho de Ormuz por una ruta "no autorizada" con apoyo aéreo estadounidense. Teherán pidió a las navieras no confiar en la escolta de Washington. Es una versión iraní aún sin confirmación independiente, pero toca de lleno el precio del petróleo.
+
 [ES]
-Fuentes: Emol, BBC.
+Fuente: La Tercera
+
 [ITEM]
+
 [ES]
-Hoy se vota la acusación constitucional contra el ministro Rabat.
+Más de 100 sismos en 24 horas en la cordillera de la Región Metropolitana
+
 [ES]
-Tras más de un mes de polémica por las rebajas de penas a condenados por delitos sexuales contra menores, el ministro de Justicia, Fernando Rabat, enfrenta este lunes la votación de la acusación constitucional. La Moneda pasó el fin de semana llamando a parlamentarios para alinearlos y cree que el libelo será rechazado. Las dudas se concentran en el Partido de la Gente, que comunicará hoy su decisión.
+La Red Geocientífica de Chile registró 104 movimientos entre el Monumento Natural El Morado y Los Chacayes, a unos 26 kilómetros de San José de Maipo. Son de origen cortical, con profundidades de 6 a 15 km y una magnitud máxima de 3,5. La zona ya tuvo enjambres este año, entre ellos más de 500 eventos en dos días en septiembre. Este episodio tiene menos sismos, pero una magnitud máxima mayor.
+
 [ES]
-Fuente: La Tercera.
+Fuente: La Tercera
+
 [ITEM]
+
 [ES]
-Cadem: los chilenos miran 2027 con pesimismo.
+La costarricense Grynspan lidera la carrera para suceder a Guterres en la ONU
+
 [ES]
-Según la última Plaza Pública Cadem, un 45% cree que 2027 será peor para Chile y solo un 29% espera que sea mejor. Las expectativas personales siguen cayendo (del 48% optimista en 2024 al 24% hoy), y un 66% anticipa que el costo de la vida empeorará.
+Tras diez votaciones informales, la sucesión se estrecha entre Rebeca Grynspan y la emiratí Lana Nusseibeh, que va en ascenso. El embajador de EE. UU., Mike Waltz, advirtió que quizá no haya consenso antes del 1 de enero, cuando termina el mandato de Guterres. Eso abriría un interinato inédito en los más de 80 años de la ONU.
+
 [ES]
-Fuente: La Tercera.
+Fuentes: El País, The Guardian
+
 [ITEM]
+
 [ES]
-Netanyahu presiona a Trump para un tercer ataque contra Irán.
+El alma de Lisboa, en jaque por la especulación inmobiliaria
+
 [ES]
-Según El País, Netanyahu aprovecha los que podrían ser sus últimos días en el poder para convencer a Trump de lanzar un nuevo ataque contra la República Islámica. La ventana podría cerrarse en enero, cuando la victoria demócrata en las legislativas se traduzca en un cambio de mayorías en el Congreso. Mientras tanto, Irán y EE. UU. libran una guerra de baja intensidad en torno al estrecho de Ormuz.
+En Alfama, la taberna Sardinha, regentada por dos septuagenarios desde hace 45 años, resiste el desalojo. Un empresario francés de criptomonedas compró el edificio y les ofrecieron 7.500 euros para irse sin ruido. El reportaje retrata cómo el turismo masivo y la crisis de vivienda vacían los barrios históricos de Lisboa.
+
 [ES]
-Fuente: El País.
+Fuente: El País
+
+[EN]
+US & International.
+
 [ITEM]
-[ES]
-Zelenski se abre a un alto el fuego en la línea de contacto.
-[ES]
-En una entrevista con Al Jazeera, Volodímir Zelenski dijo que Kiev está preparada para "parar y quedarnos donde estamos", y lo calificó como "un gran compromiso". Trump respondió que esa disposición supone "un progreso" en las conversaciones para poner fin a la guerra.
-[ES]
-Fuentes: La Tercera, Al Jazeera.
+
+[EN]
+UN investigators say Israel likely committed war crimes in Lebanon
+
+[EN]
+A report from the UN rights office found "reasonable grounds to believe" that Israel committed war crimes in Lebanon this year, and possibly crimes against humanity. It cites intentional killings, the razing of whole villages and the displacement of hundreds of thousands of people. Lebanon says Israeli attacks since March have killed more than 4,300 people, and the UN is calling for international action against "impunity."
+
+[EN]
+Sources: Al Jazeera, Reuters, Aftonbladet
+
 [ITEM]
-[ES]
-Alerta de tsunami tras un sismo de magnitud 7,5 cerca de Alaska.
-[ES]
-El Sistema de Alerta de Tsunamis de Estados Unidos emitió una alerta tras un terremoto de magnitud 7,5 registrado el domingo cerca de la estación Attu, en las Aleutianas. El sismo tuvo una profundidad de 31 kilómetros, según el Servicio Geológico de EE. UU.
-[ES]
-Fuente: Xinhua Español.
+
 [EN]
-US and International.
+Estonia shuts its border with Russia for at least six months
+
+[EN]
+Tallinn closed its road and pedestrian crossings after a foiled Russian sabotage plot: an attempted arson attack on a drone factory near Tallinn. The border could reopen if Moscow ends its "aggressive acts" against Europe, while the Kremlin promises "political and diplomatic measures" in response. The BBC notes the human cost for families split across the Narva river.
+
+[EN]
+Sources: DW, BBC News, Al Jazeera, The Guardian
+
 [ITEM]
+
 [EN]
-Israel's unity talks stall, and Eisenkot heads toward a minority government.
+Duterte pleads not guilty as his ICC trial opens
+
 [EN]
-Caretaker PM Benjamin Netanyahu and opposition leader Gadi Eisenkot met for their first known sit-down since the October 27 election, after Netanyahu offered to let Eisenkot rotate in first. The talks ended without a deal and no further meetings are planned. According to El País, Eisenkot is now moving toward a minority government backed from outside by Arab and ultra-Orthodox parties.
+Rodrigo Duterte, 81, is charged with crimes against humanity over killings during his anti-drug campaign: 49 incidents involving 76 murders between 2011 and 2019. Prosecutors say he "used police and hitmen," while his defence will argue it was only tough-talking rhetoric. The BBC calls it the most high-profile trial the court has ever seen.
+
 [EN]
-Sources: NYT, Washington Post, DW, BBC, El País.
+Sources: BBC News, The Washington Post
+
 [ITEM]
+
 [EN]
-Pakistan sends troops to Saudi Arabia as Houthis hit Saudi gas sites.
+Washington issues a rare warning on doing business in China
+
 [EN]
-Pakistan confirmed it is deploying troops to defend Saudi Arabia under the "Mecca Defense Alliance" with Saudi Arabia and Turkey. It is Pakistan's first known deployment under the pact, although it didn't disclose numbers or timing. The move comes as the Houthis say they targeted Saudi gas facilities and the port of Jeddah, while Saudi-led coalition forces struck the Houthi-held port of Ras Isa.
+The State Department, Homeland Security and the US Trade Representative say six new Chinese decrees are "a significant deterioration" for American firms. They point to Beijing's expanded power to punish companies for complying with US law and its use of rare-earth dominance. The warning comes weeks before Trump hosts Xi Jinping at the G20 in Miami.
+
 [EN]
-Sources: DW, Al Jazeera, BBC.
+Source: BBC News
+
 [ITEM]
+
 [EN]
-Switzerland narrowly votes to loosen arms-export rules.
+Macron warns Trump to stay out of France's election
+
 [EN]
-Swiss voters approved by 54% a change that will allow weapons sales to 36 Western countries even while they are at war. The referendum was seen as a test of Swiss neutrality, and opponents warn that Swiss-made arms could end up in conflict zones.
+Trump has repeatedly praised far-right frontrunner Marine Le Pen. Macron told Politico, "I never interfered in US politics… it's much better not to interfere in the elections of others." The first round is on April 18, and Macron himself cannot run for a third term.
+
 [EN]
-Sources: DW, BBC, La Tercera.
+Source: DW
+
 [ITEM]
+
 [EN]
-UK households told to lock in energy tariffs before a 26% price-cap jump.
+OPEC+ can't agree on 2027 quotas as oil posts a steep monthly fall
+
 [EN]
-In a first, the chancellor will write to millions of households advising them to consider fixing their energy tariffs. From January, Ofgem's price cap rises 26% and a typical dual-fuel bill reaches £2,166 a year for about 22 million households. It's a sharp reminder of how volatile wholesale energy costs remain for import-dependent economies.
+The producer group delayed setting 2027 output targets, citing "market uncertainty" over the Middle East and Ukraine, amid a projected surplus and pressure from Washington. Oil prices fell around 20% in November, their first monthly loss since June, despite the war risks around Iran.
+
 [EN]
-Sources: The Guardian, BBC.
+Sources: The Washington Post, Iran International (via GNews)
+
 [ITEM]
+
 [EN]
-Ebola deaths in DR Congo pass 6,000, as gold's boom spreads disease.
+Norway's defence industry is booming (from NRK, Norway)
+
 [EN]
-Deaths in the Ebola outbreak in DR Congo have passed 6,000 out of just over 12,000 confirmed cases, according to official figures seen by AFP, and the true toll is likely higher. Separately, the NYT reports that record gold prices have fuelled a boom in illegal mining, and those mines have become incubators for some of the world's deadliest diseases, from tuberculosis and malaria to Ebola.
+Defence is now Norway's fastest-growing industry, NRK reports. One drone maker in Ringerike, Robot Aviation, has grown from 3 to 60 employees in a year and a half. It builds about 500 surveillance drones a year, which are being used on the battlefield in Ukraine, and it aims to triple output to meet almost limitless demand.
+
 [EN]
-Sources: Dagens Nyheter (via AFP), NYT.
+Source: NRK (translated from Norwegian)
+
 [EN]
-Tech and Niche.
+Tech & Niche.
+
 [ITEM]
+
 [EN]
-Jensen Huang faces Congress behind closed doors on Tuesday.
+Anthropic pauses its next training run, and OpenAI echoes the call to pace AI
+
 [EN]
-Reinstated just 11 days after resigning in disgrace, Nvidia's CEO will answer lawmakers' questions about his relationship with Alice Huang (no relation), the former head of Megaspeed, Nvidia's biggest Southeast Asian customer, who is alleged to have spied for China. China denies the espionage claims. The core worry is whether advanced chips were funnelled to China around export controls, and three investigations, including one by the FBI, are still open.
+Dario Amodei announced a six-week delay to pretraining Anthropic's next model, pushing it from November to January. He also announced a 14-day waiting period meant as a "speed limit" on AI self-improvement, and said dozens of engineers, with over 100 more to follow, are moving to alignment and security work. Hours later, Sam Altman and Greg Brockman proposed "evolving limits on how smart superintelligence becomes relative to people." TechCrunch notes their post had far fewer details than Anthropic's and no role for government.
+
 [EN]
-Sources: BBC, La Tercera.
+Sources: Ars Technica, TechCrunch
+
 [ITEM]
+
 [EN]
-"Claude and I found a dwarf planet candidate".
+Valve cancels February's Steam Next Fest as new games swamp its review queue
+
 [EN]
-In a post at the top of Hacker News, Joshua Wolk describes finding a roughly 590 km object, about the 27th-largest known minor planet, in 2025 data from Chile's Rubin Observatory. For a week it wouldn't show up anywhere else, until Claude Fable 5.2 spotted a bug in the orbit code. After that, testing 50 billion orbits turned up 13 archival sightings going back to 2013 that had sat unnoticed in public archives for 12 years.
+Valve says a "substantial increase" in games shipping on Steam has stretched its usual 3–5 day review into weeks. It is skipping February's demo festival to fix the process. Ars Technica puts the glut down to AI-aided game development, which is a striking case of human curation struggling to keep up with machine-speed output.
+
 [EN]
-Source: Hacker News (https://www.google.com/url?q=http://joshuawolk.com&source=gmail&ust=1796120392536000&sa=E).
+Source: Ars Technica
+
 [ITEM]
+
 [EN]
-SpaceX denies Iran used Starlink against US forces.
+China tightens exports of robots and robotics parts
+
 [EN]
-The Washington Post reported that a classified report shared with Defense Secretary Pete Hegseth found Iran had used Starlink to coordinate operations, including drone attacks, after the US knocked out its usual communications. SpaceX called the story "patently false," saying it has no evidence, internally or from the Pentagon, that this happened.
+China's commerce ministry will treat many legged and wheeled robots (those over 65 kg, or with satellite links or extreme-weather capability) as "dual-use" items, with controls starting by year's end. US firms like Tesla still depend heavily on China's robotics supply chain, so this is the export-control fight running in reverse.
+
 [EN]
-Sources: TechCrunch, DW, Xinhua Español.
+Source: Ars Technica
+
 [ITEM]
+
 [EN]
-Indian vibe-coding startup Rocket shuts down.
+Cloudflare releases open weights for its "Clairic" extraction models
+
 [EN]
-Rocket, an Accel- and Salesforce Ventures-backed rival to Lovable and Replit, will close on December 31 and is telling users to download their code and data. Investors cancelled a planned funding round after the CEO fell seriously ill in September, leaving the company with only a couple of months of runway, a sign of how unforgiving the AI-tools funding market has become.
+Cloudflare, now calling itself a "neolab," published the full weights of its redesigned Clairic models on Hugging Face. The models are built to pull structured data from messy inputs like receipts and support tickets. Another frontier-ish AI lab is emerging from an infrastructure company, and it is choosing to go open.
+
 [EN]
-Source: TechCrunch.
-[ITEM]
-[EN]
-Blanchett, Winslet and McKellen demand "personality rights" against AI deepfakes.
-[EN]
-UK performers' union Equity has published an open letter, with more than two dozen signatories including Kenneth Branagh and Judi Dench, calling on the government to bring in a form of copyright over a person's voice, mannerisms, movements and appearance. The goal is to stop unauthorised AI deepfakes.
-[EN]
-Source: The Guardian.
-[ITEM]
-[EN]
-England plans an AI GCSE in a "once-in-a-generation" curriculum overhaul.
-[EN]
-Prime Minister Andy Burnham's government wants new vocational GCSEs, including AI, along with lessons on spotting misinformation and financial literacy, saying the system was "built for some but not all." The new curriculum would start in September 2028, but critics warn that squeezing core subjects like science could be "a disaster."
-[EN]
-Source: BBC.
-[ITEM]
-[EN]
-HN pick: "If you want failover to work well, use it often".
-[EN]
-Benjamin Cane argues that a warm standby is only as good as the last time it carried real traffic. Idle environments quietly accumulate stale connections, changed firewall rules and expired credentials that health checks never catch. It's a short, practical read for anyone running critical systems.
-[EN]
-Source: Hacker News (https://www.google.com/url?q=http://bencane.com&source=gmail&ust=1796120392536000&sa=E).
+Source: Hacker News
+
 [SV]
 Sverige.
+
 [ITEM]
+
 [SV]
-Kristersson mot statsministeromröstning – C splittrat efter högersvängen.
+Kristersson omvald – Sverige har en regering efter 78 dagar
+
 [SV]
-Centerpartiets förtroenderåd röstade efter fyra timmars dragkamp 36–23 för att släppa fram Ulf Kristersson (M) som statsminister, och vägen ligger nu öppen för en borgerlig fyrpartiregering. Beslutet har splittrat partiet: distriktsordförandena Effie Kourlos (Jämtland) och Kevin Ny (Blekinge) avgår i protest, och flera riksdagsledamöter väntas rösta emot partilinjen. Både SVT och DN:s ledarsida beskriver den kommande regeringen som historiskt svag, med risk för nederlag i riksdagen.
+Riksdagen valde på måndagen om Ulf Kristersson till statsminister efter 78 dagars turbulens. Det blev en minoritetsregering, och Sverigedemokraterna lade ner sina röster. Sju centerpartister röstade emot partilinjen och förtroenderådets beslut. Mittenvänstern fick fler röster i valet i september, men oenighet stoppade deras väg till makten. Regeringsförklaringen väntas redan på fredag, och statsvetaren Jonas Hinnfors ser "massor med scenarier" där det kan gå bra eller dåligt.
+
 [SV]
-Källor: Aftonbladet, SVT, SvD, DN.
+Källor: SVT Nyheter, DN, New York Times, El País
+
 [ITEM]
+
 [SV]
-Andersson tänker sitta kvar: ”Vi går mot en turbulent tid”.
+Sju länder, däribland Sverige, ska evakuera sjuka barn från Gaza
+
 [SV]
-Magdalena Andersson (S) säger att hon utan tvekan kan sitta kvar som partiledare, trots att hon inte ser ut att bli statsminister. Hon varnar för att Jimmie Åkesson ”sitter på avtryckaren” och kan fälla den svaga regeringen när som helst, och hon visar svalt intresse för samarbete.
+Nederländerna, Tyskland, Danmark, Irland, Luxemburg, Schweiz och Sverige bildar en barnkoalition. Målet är att få ut 1 000 sjuka barn från Gaza till Jordanien, och initiativet har hittills drygt 150 miljoner kronor. "Vad vi gör nu stöttar några barn, men det är inte tillräckligt för alla", säger Nederländernas biståndsminister Sjoerd Sjoerdsma.
+
 [SV]
-Källa: Aftonbladet.
+Källor: Aftonbladet, Reuters
+
 [ITEM]
+
 [SV]
-Palantir-chefen Alex Karp om fjällköpet: ”Åka skidor”.
+EU:s bistånd kan kapas ännu mer i nästa budgetförslag
+
 [SV]
-Techmiljardären Alex Karp kommenterar för första gången sitt stora markköp i Härjedalsfjällen. Han säger att området är två och en halv gånger så stort som Manhattan och har ”riktigt goda möjligheter att åka skidor”.
+Rådsordförande António Costa väntas lägga ett nytt kompromissförslag för långtidsbudgeten 2028–2034 inom kort. Han är pressad mellan länder som vill behålla jordbruks- och regionalstödet och länder som Sverige som vill skära rejält. Biståndet har redan minskat med 20 procent, alltså 34 miljarder euro, och kan stå på tur igen.
+
 [SV]
-Källa: SVT.
+Källa: Aftonbladet
+
 [ITEM]
+
 [SV]
-Hovrätten stoppar rekonstruktionen av Bikupa Datacenter.
+AI-åldern ger humaniora en revansch
+
 [SV]
-Hovrätten har upphävt företagsrekonstruktionen för Bikupa Datacenter i Boden och dess systerbolag, som Skatteverket kräver på hundratals miljoner kronor. Bolagen överklagar nu till Högsta domstolen.
+Antropologi, filosofi, språk och historia efterfrågas allt mer i arbetslivet, enligt DN. Studievägledaren Malin Karlsson menar att det behövs fler som kan sätta den snabba AI-utvecklingen i ett sammanhang och ställa de avgörande frågorna om teknikens roll.
+
 [SV]
-Källa: SVT.
-[ITEM]
-[SV]
-Kriget kryper närmare finlandssvenskarna i Finska viken.
-[SV]
-På Pellinge hittade en yrkesfiskare en rysk drönare på stranden i september, och sedan dess har oron vuxit i skärgården. Invånarna vägrar visa rädsla för Ryssland, men experter beskriver läget i Finska viken som allt mer riskabelt.
-[SV]
-Källa: DN.
+Källa: DN
+
 [SECTION connecting_dots]
+
 [EN]
 Connecting the Dots.
+
 [EN]
 "This section is interpretation and informed speculation, not reported news — it's me thinking out loud about patterns across today's stories, not a claim of fact. Treat it as a starting point for your own thinking, distinct from everything sourced above."
+
 [EN]
-Patricio, the clearest thread today is how quickly incumbents are being swept out. Sánchez falls in Spain, Netanyahu may be in his last days, Kristersson is about to lead a government that everyone already calls historically weak, and even Jensen Huang, so recently untouchable, is answering questions from Congress. Voters and boards seem to be punishing whoever is holding the wheel when the cost of living, wars and technological upheaval all hit at once. Spain's result fits a European right turn, but El País warns it is only the start of a "superciclo electoral," and the picture is not one-directional: Trump's party just lost the US midterms. Worth watching whether this is ideological realignment or simply a broad anti-incumbent mood.
+Patricio, the thread I keep pulling on today is trust in systems that were supposed to be settled. A Claude model has dented, in theory, the encryption standard the world was migrating to precisely because it was meant to outlast quantum computers. In the same 24 hours, Canada and the UK said AI-assisted intruders had been in government systems for weeks. Neither is a practical emergency today. But together they suggest the "harvest now, decrypt later" problem and the "attack at machine speed" problem are converging. For Chile, a country that digitised its state services and banking quickly, the realistic implication is less about panic and more about procurement. Banks, the CMF and the agencies behind ClaveÚnica will likely face pressure to plan for crypto-agility (being able to swap algorithms quickly) rather than betting on one standard. That's worth watching in 2027 budgets.
+
 [EN]
-For Chile specifically, Kast's quick congratulations to Feijóo and Abascal suggest a Madrid–Santiago affinity that could make it easier for Spanish capital to flow into Chilean infrastructure and utilities. It could also tie Chile's image more closely to Europe's hard-right bloc, for better or worse. Meanwhile at home, Cadem's 66% expecting the cost of living to get worse sits uneasily next to minister Quiroz telling people that "en economía las cosas no ocurren así" in 100 days. Today's Rabat vote will be a quick read on how disciplined the governing coalition really is.
+The second pattern is energy and geopolitics pulling in opposite directions. Oil fell about 20% in November and OPEC+ can't agree on quotas, which in principle is good news for a net fuel importer like Chile. Yet Iran is now claiming tankers hit mines near Hormuz. That combination usually means cheaper average prices with sharper spikes, so the risk to Chilean fuel prices is volatility rather than level. Meanwhile, the US–China split keeps deepening on both sides: Washington's warning to businesses, China's robotics export controls, and Huang's grilling over chips leaking to China. As a copper exporter whose biggest customer is China and whose security partner is the US, Chile is better off the longer both sides keep buying copper for AI data centres, grids and drones (note Norway's defence boom). The risk is being asked to pick a side on processing, lithium or data infrastructure.
+
 [EN]
-On markets, the worst global month since March, a weak pound and OPEC+'s inability to agree on 2027 add up to a risk-off, energy-anxious backdrop. For an oil importer like Chile, a Hormuz-driven price floor feeds straight into transport and electricity costs, and a stronger dollar usually weighs on the peso (an Emol interview last week already called it the worst-performing emerging-market currency). The copper side is more ambiguous. If the AI-infrastructure wobble around Nvidia deepens, data-centre copper demand forecasts could be marked down, but Kim's Beijing trip and the production gauge in China's manufacturing PMI returning to expansion (Xinhua) hint that Chinese demand is not collapsing. That is not a confident prediction, just the tension to keep an eye on.
+Third, politics. Spain's swing to the right, read alongside The Washington Post's "incumbents of all stripes are in trouble," fits a broader story of short political cycles, and it lands close to home. Chilean parties are already reading Spain as a mirror (Boric and the Frente Amplio, per Emol). Spanish capital is everywhere in Chile's banking, telecoms and utilities, though a PP–Vox government is unlikely to change that much. The Malvinas shipping route is the more concrete regional flashpoint: a Chilean ship sails from Punta Arenas on December 17, and how Kast and Milei handle it will test whether ideological kinship actually smooths bilateral friction.
+
 [EN]
-Finally, a small but lovely Chile angle: the dwarf-planet candidate came out of Rubin Observatory data from the Chilean Andes, found by one person plus an AI that caught a bug in the code. It's a reminder that Chile's skies are becoming global scientific infrastructure, and that AI's most visible effects today, deepfake fights, an AI GCSE, chip-smuggling hearings, are running alongside quieter, genuinely productive collaborations.
+Finally, a small but telling Chilean moment: Ximena Naranjo voting her conscience against her own bloc. Seven Swedish Centre Party MPs did something similar. In a fragmenting landscape where coalitions are thin, individual votes matter more, and that cuts both ways for governability. Not a prediction, just a pattern worth keeping an eye on as Kast's legislative agenda gets harder.
+
 [SECTION hypothesis_watch]
+
 [EN]
 Hypothesis Watch.
+
 [EN]
-An ongoing daily scan of your standing hypothesis, read against the recent trend in the log rather than today's stories alone; not a full re-argument.
+An ongoing daily scan of your standing hypothesis — (a) shrinking authority cycles → (b) a stronger internal voice → (c) a turn away from individualism → (d) more collaboration and social cohesion — read against the recent trend in the log, not a full re-argument.
+
 [EN]
-(a) Shrinking authority cycles: support again, and strongly. Sánchez is out after eight years (El País), Podemos collapses and Irene Montero quits institutional politics (El País), and Huang goes from "beyond criticism" to a congressional grilling within weeks (BBC). This continues an unbroken streak: (a) has read support in every logged entry this month. (b) Stronger internal voice: moderate support. Performers are insisting on owning their own voice and likeness against deepfakes (Guardian), England wants to teach pupils to spot misinformation alongside AI (BBC), and the dwarf-planet researcher kept doubting a too-convenient result until it was verified (Joshua Wolk). That keeps (b)'s run of mostly supportive days going, interrupted only by neutral days on Nov 18, 19 and 24.
+Today continues the long streak on the first two links. For (a), Sánchez's resignation from the PSOE after eight years, the CIS's polling miss putting its director "in the stocks," and The Washington Post's "incumbents of all stripes" framing all show authority turning over fast. More subtly, the "gold standard" of post-quantum encryption, considered unbreakable, had its theoretical footing shaken by an AI in a single disclosure (BBC). That makes 70 readings in a row supporting (a). For (b), Ximena Naranjo's "my loyalty cannot be above my principles and my conscience" (La Tercera), seven Swedish Centre MPs defying their party council, and DN's piece on humanities regaining value in the AI age (DN) are a clean supporting signal, in line with the run of recent days.
+
 [EN]
-(c) Away from individualism and (d) collaboration and cohesion stay neutral. The Swedish Centre Party split is individuals defying their party on conscience (Aftonbladet), which is closer to (b) than to a collective turn. Spain's bloc politics and the Gulf's new military alliances (DW) are cohesion at the level of states, not people. The human-plus-AI discovery is a faint collaborative note for (d), but it is a single case. Over the past month (c) has shown tentative support only three times (Nov 17, 27, 28) and (d) once (Nov 22), so the pattern of signals piling up at the first two links of the chain holds. No integral review has been published yet. With more than 20 days now logged, tomorrow's brief (the first of December) should trigger the first one.
+(c) and (d) stay quiet again. The European coalition evacuating Gaza's children is collaborative, but it's state-level, which the log has consistently treated as neutral. The cryptographers jointly vetting Anthropic's result echoes the November 22 Lean-verification signal, but it is a single expert community, offset by Estonia's border closure, the Hormuz mine claims and OPEC+ infighting. So: neutral on both, consistent with the last week. The new integral review below makes the larger point.
+
+[EN]
+Integral Review.
+
+[EN]
+The periodic full-log review of the hypothesis as one causal chain, run on the first brief of each month. It is not a daily reading.
+
+[EN]
+Patricio, the full log now holds 69 readings, from September 11 to November 30. The headline numbers tell most of the story. (a) was marked supporting on all 69 days. (b) was supporting on 60, with the rest neutral. (c) was supporting on just 3, and (d) on 6. Not a single day recorded a challenge for any link. Taken as four separate tallies, that might look like a strong hypothesis. Taken as a chain, a → b → c → d, it looks like a pipe that fills at the top and stays dry at the bottom.
+
+[EN]
+On linkage, the evidence is thin but not empty. The three (c) signals all arrive late, on November 17, 27 and 28, after more than two months of uninterrupted (a) and (b). That is the order the hypothesis predicts. But all three are tagged "tentative," and they come from one small region: Serbia's leaderless Student List (twice) and young Albanians organising rather than emigrating. The Serbian movement also showed up as a (d) signal on October 26, before it registered as (c), which is the reverse of the proposed sequence. Of the six (d) supports, four (September 15–20) were state-level pacts and trust polls the log later stopped counting. The two grassroots ones (Serbia, and the Lean community verifying an AI proof on November 22) are each single cases. So the honest answer is that (a) and (b) drift together, but there's little sign that either is causing anything downstream yet.
+
+[EN]
+Two cautions about the measurement itself. First, a link that scores 69 out of 69 is close to unfalsifiable as currently defined: almost any leadership change, model release or scandal counts as "shrinking authority cycles." That says more about how loose the criterion is than about how true the claim is. Second, many (b) signals are individualistic in flavour: self-hosting, local AI, GrapheneOS, opting out of platforms. They show people strengthening an inner voice by withdrawing, not by reaching for one another. If that pattern holds, (b) may be feeding a more sovereign individualism rather than the collective turn that (c) needs.
+
+[EN]
+Verdict: net challenge. The chain is stalled at its first two links, with only faint, geographically narrow flickers further down. It is not trending toward disconfirmation yet, since two and a half months is short for a claim about social change. A full disconfirmation would look like this: (a) and (b) keep firing through mid-2027 while (c) and (d) stay at or near zero, and the (b) signals increasingly take the form of withdrawal and self-sufficiency rather than people seeking each other out. Before next month's review, it would be worth tightening the (a) criterion and explicitly tagging whether each (b) signal points toward withdrawal or toward reconnection.
