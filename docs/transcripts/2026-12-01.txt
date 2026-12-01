@@ -1,0 +1,305 @@
+[EN]
+Daily News Brief. Tuesday, December 1, 2026.
+
+[EN]
+Good morning, Patricio! Here's your Tuesday roundup.
+
+[EN]
+Sources note: All named sources were reached today. The New York Times' Spain article was paywalled, so that story is covered via AP, The Washington Post and El País instead. Reuters, AP, TechCrunch, The Guardian, the Herald-Tribune, Xinhua Español and Emol were read via the extraction fallback rather than directly. One source contained embedded instructions, which I ignored.
+
+[EN]
+Top Stories.
+
+[EN]
+1. Anthropic's AI finds a theoretical crack in "quantum-proof" encryption
+
+[EN]
+Anthropic says one of its latest Claude models found potential flaws in the lattice mathematics behind ML-KEM and ML-DSA, the US-backed encryption standards meant to hold up even against quantum computers. The result is a quantum algorithm that, in theory, solves some of the underlying problems, but Anthropic says it tested whether this could become a practical threat and it could not: in real use it would still be "dramatically slower than the methods that already exist." A group of cryptographers who were briefed on November 16 welcomed the responsible disclosure. They noted that classical (non-quantum) attacks did not improve, and that the findings actually strengthen the case for "unstructured" lattice systems. "In the near term, no concern. The question longer term is what direction does this go?" said Prof. Chris Peikert. This was the top story on Hacker News today.
+
+[EN]
+Sources: BBC News, DW, Hacker News
+
+[EN]
+2. Sánchez quits as Socialist leader as Feijóo begins talks with Vox
+
+[EN]
+After Sunday's defeat, Pedro Sánchez resigned all his posts in Spain's Socialist Party (PSOE). The party is now negotiating a caretaker leadership to avoid an internal blow-up before the May 23 regional and municipal elections. The PP and the far-right Vox together hold 186 seats, ten more than an absolute majority. Feijóo's team says talks with Santiago Abascal are starting "from zero," because "a good deal is better than a fast one." The Washington Post argues that the bigger lesson may be that incumbents and mainstream parties of every stripe are now in trouble, not just the left.
+
+[EN]
+Sources: AP, The Washington Post, El País, Reuters, BBC News, New York Times (paywalled)
+
+[EN]
+3. Jensen Huang faces Congress over an alleged Chinese spy and chip leaks
+
+[EN]
+Nvidia's reinstated CEO is being questioned behind closed doors by two congressional committees. Lawmakers want to know about his affair with Alice Huang, a former Megaspeed CEO alleged to be a Chinese intelligence asset, and how Nvidia's advanced chips ended up in China. The scandal is politically awkward for President Trump, who personally pushed for Huang's return after he was forced out. Meanwhile, TechCrunch reports that Nvidia is weighing "sweeping changes" to its board.
+
+[EN]
+Sources: BBC News, The Guardian, Al Jazeera, Ars Technica, TechCrunch, SVT
+
+[EN]
+4. Kim Jong Un arrives in Beijing for a rare state visit
+
+[EN]
+Kim's armoured train pulled into Beijing on Tuesday for the first state visit to China by a North Korean leader since his grandfather's trip in 1982. He has visited six times before, but never with this status. The visit follows his absence from last month's APEC summit in Shenzhen. DN's correspondent notes that Beijing has quietly stopped talking about Kim's nuclear weapons.
+
+[EN]
+Sources: DW, Reuters, El País, New York Times, DN
+
+[EN]
+5. AI-enabled cyberattacks hit the Canadian and UK governments
+
+[EN]
+Canada says hackers "using AI-enabled tools" have been inside government networks for several weeks. An export-permit system was breached on November 25 and shut until November 28, and more public services may be taken offline as a precaution. In the UK, Prime Minister Andy Burnham confirmed that last week's attack on the Department for Work and Pensions, which pays benefits and pensions to millions, was likely carried out with the help of AI tools.
+
+[EN]
+Sources: DW, New York Times, TechCrunch, Emol
+
+[ES]
+España y América Latina.
+
+[ES]
+Chile: la Cámara rechaza la acusación constitucional contra el ministro Rabat
+
+[ES]
+La acusación impulsada por la oposición contra el ministro de Justicia, Fernando Rabat, fue rechazada con 75 votos a favor, 69 en contra y nueve abstenciones, según La Tercera. La nota política la puso la diputada Ximena Naranjo (ind.-UDI), la única oficialista que votó a favor: "Mi lealtad a un proyecto político no puede estar por encima de mis principios y mi conciencia", dijo, aunque reafirmó su apoyo al gobierno de José Antonio Kast. Emol detalla además la división en el PDG y la trastienda del recuento.
+
+[ES]
+Fuentes: La Tercera, Emol
+
+[ES]
+Milei y Kast buscan un protocolo para evitar roces por la ruta a las Malvinas
+
+[ES]
+Javier Milei aseguró en CNN en Español que su gobierno trabaja con el de Kast para evitar un conflicto diplomático. El buque chileno Danstar zarpará el 17 de diciembre desde Punta Arenas para reabrir la ruta comercial a las islas, interrumpida desde 2011. El mismo día, Argentina denunció un vuelo no autorizado entre Punta Arenas y las Malvinas, y la Cancillería chilena ya inició indagaciones.
+
+[ES]
+Fuentes: La Tercera, Emol
+
+[ES]
+Irán dice que dos petroleros chocaron con minas cerca de Ormuz
+
+[ES]
+La Guardia Revolucionaria afirma que dos petroleros se incendiaron tras chocar con minas navales frente a Omán. Según su versión, intentaban cruzar el estrecho de Ormuz por una ruta "no autorizada" con apoyo aéreo estadounidense. Teherán pidió a las navieras no confiar en la escolta de Washington. Es una versión iraní aún sin confirmación independiente, pero toca de lleno el precio del petróleo.
+
+[ES]
+Fuente: La Tercera
+
+[ES]
+Más de 100 sismos en 24 horas en la cordillera de la Región Metropolitana
+
+[ES]
+La Red Geocientífica de Chile registró 104 movimientos entre el Monumento Natural El Morado y Los Chacayes, a unos 26 kilómetros de San José de Maipo. Son de origen cortical, con profundidades de 6 a 15 km y una magnitud máxima de 3,5. La zona ya tuvo enjambres este año, entre ellos más de 500 eventos en dos días en septiembre. Este episodio tiene menos sismos, pero una magnitud máxima mayor.
+
+[ES]
+Fuente: La Tercera
+
+[ES]
+La costarricense Grynspan lidera la carrera para suceder a Guterres en la ONU
+
+[ES]
+Tras diez votaciones informales, la sucesión se estrecha entre Rebeca Grynspan y la emiratí Lana Nusseibeh, que va en ascenso. El embajador de EE. UU., Mike Waltz, advirtió que quizá no haya consenso antes del 1 de enero, cuando termina el mandato de Guterres. Eso abriría un interinato inédito en los más de 80 años de la ONU.
+
+[ES]
+Fuentes: El País, The Guardian
+
+[ES]
+El alma de Lisboa, en jaque por la especulación inmobiliaria
+
+[ES]
+En Alfama, la taberna Sardinha, regentada por dos septuagenarios desde hace 45 años, resiste el desalojo. Un empresario francés de criptomonedas compró el edificio y les ofrecieron 7.500 euros para irse sin ruido. El reportaje retrata cómo el turismo masivo y la crisis de vivienda vacían los barrios históricos de Lisboa.
+
+[ES]
+Fuente: El País
+
+[EN]
+US & International.
+
+[EN]
+UN investigators say Israel likely committed war crimes in Lebanon
+
+[EN]
+A report from the UN rights office found "reasonable grounds to believe" that Israel committed war crimes in Lebanon this year, and possibly crimes against humanity. It cites intentional killings, the razing of whole villages and the displacement of hundreds of thousands of people. Lebanon says Israeli attacks since March have killed more than 4,300 people, and the UN is calling for international action against "impunity."
+
+[EN]
+Sources: Al Jazeera, Reuters, Aftonbladet
+
+[EN]
+Estonia shuts its border with Russia for at least six months
+
+[EN]
+Tallinn closed its road and pedestrian crossings after a foiled Russian sabotage plot: an attempted arson attack on a drone factory near Tallinn. The border could reopen if Moscow ends its "aggressive acts" against Europe, while the Kremlin promises "political and diplomatic measures" in response. The BBC notes the human cost for families split across the Narva river.
+
+[EN]
+Sources: DW, BBC News, Al Jazeera, The Guardian
+
+[EN]
+Duterte pleads not guilty as his ICC trial opens
+
+[EN]
+Rodrigo Duterte, 81, is charged with crimes against humanity over killings during his anti-drug campaign: 49 incidents involving 76 murders between 2011 and 2019. Prosecutors say he "used police and hitmen," while his defence will argue it was only tough-talking rhetoric. The BBC calls it the most high-profile trial the court has ever seen.
+
+[EN]
+Sources: BBC News, The Washington Post
+
+[EN]
+Washington issues a rare warning on doing business in China
+
+[EN]
+The State Department, Homeland Security and the US Trade Representative say six new Chinese decrees are "a significant deterioration" for American firms. They point to Beijing's expanded power to punish companies for complying with US law and its use of rare-earth dominance. The warning comes weeks before Trump hosts Xi Jinping at the G20 in Miami.
+
+[EN]
+Source: BBC News
+
+[EN]
+Macron warns Trump to stay out of France's election
+
+[EN]
+Trump has repeatedly praised far-right frontrunner Marine Le Pen. Macron told Politico, "I never interfered in US politics… it's much better not to interfere in the elections of others." The first round is on April 18, and Macron himself cannot run for a third term.
+
+[EN]
+Source: DW
+
+[EN]
+OPEC+ can't agree on 2027 quotas as oil posts a steep monthly fall
+
+[EN]
+The producer group delayed setting 2027 output targets, citing "market uncertainty" over the Middle East and Ukraine, amid a projected surplus and pressure from Washington. Oil prices fell around 20% in November, their first monthly loss since June, despite the war risks around Iran.
+
+[EN]
+Sources: The Washington Post, Iran International (via GNews)
+
+[EN]
+Norway's defence industry is booming (from NRK, Norway)
+
+[EN]
+Defence is now Norway's fastest-growing industry, NRK reports. One drone maker in Ringerike, Robot Aviation, has grown from 3 to 60 employees in a year and a half. It builds about 500 surveillance drones a year, which are being used on the battlefield in Ukraine, and it aims to triple output to meet almost limitless demand.
+
+[EN]
+Source: NRK (translated from Norwegian)
+
+[EN]
+Tech & Niche.
+
+[EN]
+Anthropic pauses its next training run, and OpenAI echoes the call to pace AI
+
+[EN]
+Dario Amodei announced a six-week delay to pretraining Anthropic's next model, pushing it from November to January. He also announced a 14-day waiting period meant as a "speed limit" on AI self-improvement, and said dozens of engineers, with over 100 more to follow, are moving to alignment and security work. Hours later, Sam Altman and Greg Brockman proposed "evolving limits on how smart superintelligence becomes relative to people." TechCrunch notes their post had far fewer details than Anthropic's and no role for government.
+
+[EN]
+Sources: Ars Technica, TechCrunch
+
+[EN]
+Valve cancels February's Steam Next Fest as new games swamp its review queue
+
+[EN]
+Valve says a "substantial increase" in games shipping on Steam has stretched its usual 3–5 day review into weeks. It is skipping February's demo festival to fix the process. Ars Technica puts the glut down to AI-aided game development, which is a striking case of human curation struggling to keep up with machine-speed output.
+
+[EN]
+Source: Ars Technica
+
+[EN]
+China tightens exports of robots and robotics parts
+
+[EN]
+China's commerce ministry will treat many legged and wheeled robots (those over 65 kg, or with satellite links or extreme-weather capability) as "dual-use" items, with controls starting by year's end. US firms like Tesla still depend heavily on China's robotics supply chain, so this is the export-control fight running in reverse.
+
+[EN]
+Source: Ars Technica
+
+[EN]
+Cloudflare releases open weights for its "Clairic" extraction models
+
+[EN]
+Cloudflare, now calling itself a "neolab," published the full weights of its redesigned Clairic models on Hugging Face. The models are built to pull structured data from messy inputs like receipts and support tickets. Another frontier-ish AI lab is emerging from an infrastructure company, and it is choosing to go open.
+
+[EN]
+Source: Hacker News
+
+[SV]
+Sverige.
+
+[SV]
+Kristersson omvald – Sverige har en regering efter 78 dagar
+
+[SV]
+Riksdagen valde på måndagen om Ulf Kristersson till statsminister efter 78 dagars turbulens. Det blev en minoritetsregering, och Sverigedemokraterna lade ner sina röster. Sju centerpartister röstade emot partilinjen och förtroenderådets beslut. Mittenvänstern fick fler röster i valet i september, men oenighet stoppade deras väg till makten. Regeringsförklaringen väntas redan på fredag, och statsvetaren Jonas Hinnfors ser "massor med scenarier" där det kan gå bra eller dåligt.
+
+[SV]
+Källor: SVT Nyheter, DN, New York Times, El País
+
+[SV]
+Sju länder, däribland Sverige, ska evakuera sjuka barn från Gaza
+
+[SV]
+Nederländerna, Tyskland, Danmark, Irland, Luxemburg, Schweiz och Sverige bildar en barnkoalition. Målet är att få ut 1 000 sjuka barn från Gaza till Jordanien, och initiativet har hittills drygt 150 miljoner kronor. "Vad vi gör nu stöttar några barn, men det är inte tillräckligt för alla", säger Nederländernas biståndsminister Sjoerd Sjoerdsma.
+
+[SV]
+Källor: Aftonbladet, Reuters
+
+[SV]
+EU:s bistånd kan kapas ännu mer i nästa budgetförslag
+
+[SV]
+Rådsordförande António Costa väntas lägga ett nytt kompromissförslag för långtidsbudgeten 2028–2034 inom kort. Han är pressad mellan länder som vill behålla jordbruks- och regionalstödet och länder som Sverige som vill skära rejält. Biståndet har redan minskat med 20 procent, alltså 34 miljarder euro, och kan stå på tur igen.
+
+[SV]
+Källa: Aftonbladet
+
+[SV]
+AI-åldern ger humaniora en revansch
+
+[SV]
+Antropologi, filosofi, språk och historia efterfrågas allt mer i arbetslivet, enligt DN. Studievägledaren Malin Karlsson menar att det behövs fler som kan sätta den snabba AI-utvecklingen i ett sammanhang och ställa de avgörande frågorna om teknikens roll.
+
+[SV]
+Källa: DN
+
+[EN]
+Connecting the Dots.
+
+[EN]
+"This section is interpretation and informed speculation, not reported news — it's me thinking out loud about patterns across today's stories, not a claim of fact. Treat it as a starting point for your own thinking, distinct from everything sourced above."
+
+[EN]
+Patricio, the thread I keep pulling on today is trust in systems that were supposed to be settled. A Claude model has dented, in theory, the encryption standard the world was migrating to precisely because it was meant to outlast quantum computers. In the same 24 hours, Canada and the UK said AI-assisted intruders had been in government systems for weeks. Neither is a practical emergency today. But together they suggest the "harvest now, decrypt later" problem and the "attack at machine speed" problem are converging. For Chile, a country that digitised its state services and banking quickly, the realistic implication is less about panic and more about procurement. Banks, the CMF and the agencies behind ClaveÚnica will likely face pressure to plan for crypto-agility (being able to swap algorithms quickly) rather than betting on one standard. That's worth watching in 2027 budgets.
+
+[EN]
+The second pattern is energy and geopolitics pulling in opposite directions. Oil fell about 20% in November and OPEC+ can't agree on quotas, which in principle is good news for a net fuel importer like Chile. Yet Iran is now claiming tankers hit mines near Hormuz. That combination usually means cheaper average prices with sharper spikes, so the risk to Chilean fuel prices is volatility rather than level. Meanwhile, the US–China split keeps deepening on both sides: Washington's warning to businesses, China's robotics export controls, and Huang's grilling over chips leaking to China. As a copper exporter whose biggest customer is China and whose security partner is the US, Chile is better off the longer both sides keep buying copper for AI data centres, grids and drones (note Norway's defence boom). The risk is being asked to pick a side on processing, lithium or data infrastructure.
+
+[EN]
+Third, politics. Spain's swing to the right, read alongside The Washington Post's "incumbents of all stripes are in trouble," fits a broader story of short political cycles, and it lands close to home. Chilean parties are already reading Spain as a mirror (Boric and the Frente Amplio, per Emol). Spanish capital is everywhere in Chile's banking, telecoms and utilities, though a PP–Vox government is unlikely to change that much. The Malvinas shipping route is the more concrete regional flashpoint: a Chilean ship sails from Punta Arenas on December 17, and how Kast and Milei handle it will test whether ideological kinship actually smooths bilateral friction.
+
+[EN]
+Finally, a small but telling Chilean moment: Ximena Naranjo voting her conscience against her own bloc. Seven Swedish Centre Party MPs did something similar. In a fragmenting landscape where coalitions are thin, individual votes matter more, and that cuts both ways for governability. Not a prediction, just a pattern worth keeping an eye on as Kast's legislative agenda gets harder.
+
+[EN]
+Hypothesis Watch.
+
+[EN]
+An ongoing daily scan of your standing hypothesis — (a) shrinking authority cycles → (b) a stronger internal voice → (c) a turn away from individualism → (d) more collaboration and social cohesion — read against the recent trend in the log, not a full re-argument.
+
+[EN]
+Today continues the long streak on the first two links. For (a), Sánchez's resignation from the PSOE after eight years, the CIS's polling miss putting its director "in the stocks," and The Washington Post's "incumbents of all stripes" framing all show authority turning over fast. More subtly, the "gold standard" of post-quantum encryption, considered unbreakable, had its theoretical footing shaken by an AI in a single disclosure (BBC). That makes 70 readings in a row supporting (a). For (b), Ximena Naranjo's "my loyalty cannot be above my principles and my conscience" (La Tercera), seven Swedish Centre MPs defying their party council, and DN's piece on humanities regaining value in the AI age (DN) are a clean supporting signal, in line with the run of recent days.
+
+[EN]
+(c) and (d) stay quiet again. The European coalition evacuating Gaza's children is collaborative, but it's state-level, which the log has consistently treated as neutral. The cryptographers jointly vetting Anthropic's result echoes the November 22 Lean-verification signal, but it is a single expert community, offset by Estonia's border closure, the Hormuz mine claims and OPEC+ infighting. So: neutral on both, consistent with the last week. The new integral review below makes the larger point.
+
+[EN]
+Integral Review.
+
+[EN]
+The periodic full-log review of the hypothesis as one causal chain, run on the first brief of each month. It is not a daily reading.
+
+[EN]
+Patricio, the full log now holds 69 readings, from September 11 to November 30. The headline numbers tell most of the story. (a) was marked supporting on all 69 days. (b) was supporting on 60, with the rest neutral. (c) was supporting on just 3, and (d) on 6. Not a single day recorded a challenge for any link. Taken as four separate tallies, that might look like a strong hypothesis. Taken as a chain, a → b → c → d, it looks like a pipe that fills at the top and stays dry at the bottom.
+
+[EN]
+On linkage, the evidence is thin but not empty. The three (c) signals all arrive late, on November 17, 27 and 28, after more than two months of uninterrupted (a) and (b). That is the order the hypothesis predicts. But all three are tagged "tentative," and they come from one small region: Serbia's leaderless Student List (twice) and young Albanians organising rather than emigrating. The Serbian movement also showed up as a (d) signal on October 26, before it registered as (c), which is the reverse of the proposed sequence. Of the six (d) supports, four (September 15–20) were state-level pacts and trust polls the log later stopped counting. The two grassroots ones (Serbia, and the Lean community verifying an AI proof on November 22) are each single cases. So the honest answer is that (a) and (b) drift together, but there's little sign that either is causing anything downstream yet.
+
+[EN]
+Two cautions about the measurement itself. First, a link that scores 69 out of 69 is close to unfalsifiable as currently defined: almost any leadership change, model release or scandal counts as "shrinking authority cycles." That says more about how loose the criterion is than about how true the claim is. Second, many (b) signals are individualistic in flavour: self-hosting, local AI, GrapheneOS, opting out of platforms. They show people strengthening an inner voice by withdrawing, not by reaching for one another. If that pattern holds, (b) may be feeding a more sovereign individualism rather than the collective turn that (c) needs.
+
+[EN]
+Verdict: net challenge. The chain is stalled at its first two links, with only faint, geographically narrow flickers further down. It is not trending toward disconfirmation yet, since two and a half months is short for a claim about social change. A full disconfirmation would look like this: (a) and (b) keep firing through mid-2027 while (c) and (d) stay at or near zero, and the (b) signals increasingly take the form of withdrawal and self-sufficiency rather than people seeking each other out. Before next month's review, it would be worth tightening the (a) criterion and explicitly tagging whether each (b) signal points toward withdrawal or toward reconnection.
