@@ -1,192 +1,164 @@
 [SECTION intro]
 [ES]
-Resumen Diario, 1 de diciembre de 2026.
+Buenos días. Este es el Resumen Diario del miércoles 2 de diciembre de 2026.
 [ES]
-Nota sobre fuentes: el artículo de The New York Times sobre el ciberataque contra Canadá estaba tras muro de pago; esa historia se cubrió con DW en Español, Al Jazeera, TechCrunch y BBC News.
+Nota sobre fuentes: hoy la herramienta de lectura bloqueó el acceso directo a El País (internacional y España), BBC News Mundo, DW en Español, Reuters, AP News, los feeds RSS de BBC News, la web de The Guardian, Ars Technica y https://www.google.com/url?q=http://dn.se&source=gmail&ust=1796289599210000&sa=E. Como se trata de un bloqueo de la propia herramienta y no de un fallo técnico, no intenté sortearlo con el extractor. Cubrí esos huecos con Al Jazeera y Xinhua Español (incluida la política española), con los titulares de The Guardian y CBC que llegan por el proxy de titulares, y con SVT Nyheter para Suecia. NYT y Washington Post no se consultaron por su muro de pago; sus grandes temas del día quedan cubiertos por Al Jazeera, Xinhua y TechCrunch.
 [SECTION news]
 [ES]
 Titulares.
 [ITEM]
 [ES]
-España: Sánchez se va y Feijóo empieza "de cero" a negociar con Vox.
+Muere Warren Buffett a los 96 años.
 [ES]
-Al día siguiente de la derrota del 29-N, Pedro Sánchez dimitió como secretario general del PSOE y anunció que no recogerá su acta de diputado: "Entregamos una España mejor que la que encontramos en 2018", dijo, tras quedarse en 116 escaños y el 28,87 % de los votos. Una gestora dirigirá el partido hasta las autonómicas y municipales de mayo de 2027. Mientras tanto, PP y Vox suman 186 diputados, diez por encima de la mayoría absoluta, y Feijóo reúne hoy a la Junta Directiva del PP —con Aznar y Rajoy presentes por primera vez— bajo el lema de que "es mejor un buen acuerdo que uno rápido"; Abascal ya le advirtió que no intente una investidura con la abstención socialista. Si se cierra el pacto, la extrema derecha entrará en el Gobierno de España por primera vez en democracia.
+Warren Buffett, el inversor que convirtió una textil en apuros en el gigante Berkshire Hathaway, murió el martes a los 96 años; la empresa dijo que «falleció en paz» y no informó la causa. Había cedido el cargo de consejero delegado a finales de 2025 a Greg Abel, su sucesor elegido, y la presidencia del consejo a su hijo Howard. Fiel a la inversión en valor de Benjamin Graham, logró rentabilidades medias cercanas al 20 % anual y se comprometió a donar el 99 % de su fortuna. Políticos, empresarios y filántropos de todo el mundo despiden al «oráculo de Omaha».
 [ES]
-Fuentes: El País, BBC News Mundo, DW en Español, Reuters, The Washington Post, AP.
+Fuentes: Al Jazeera, Xinhua Español, SVT Nyheter, NRK, The Guardian.
 [ITEM]
 [ES]
-Anthropic pisa el freno a su propio entrenamiento y OpenAI se suma (a medias) al llamado a regular el ritmo de la IA.
+Jensen Huang, ante el Congreso: niega saber que su pareja fuera una espía china.
 [ES]
-Dario Amodei anunció un retraso de seis semanas en el preentrenamiento del próximo modelo de Anthropic —de noviembre a enero—, trasladó a decenas de técnicos (y más de cien en camino) a tareas de alineamiento y seguridad, y estrenó un "límite de velocidad" voluntario: 14 días tras entrenar un modelo sin usarlo para investigar cómo mejorar los siguientes. Amodei pide que una ley fije una espera de 60 a 90 días para que los humanos sigan "en el circuito"; Ars Technica apunta que blindar los pesos frente a China también protege su ventaja competitiva. Horas después, Sam Altman y Greg Brockman propusieron "límites cambiantes" a cuán inteligente puede ser la superinteligencia frente a las personas y estándares de seguridad compartidos, aunque sin detalles ni mención al papel de los gobiernos.
+El consejero delegado de Nvidia compareció ante legisladores estadounidenses —NRK habla de once horas de interrogatorio en las que se le acusó de ser «muy ingenuo» con China— y aseguró que no sabía que Alice Huang, exdirectiva de un gran cliente de Nvidia, fuera presuntamente una espía, ni cree haberle pasado información confidencial. También niega haber vendido a sabiendas chips restringidos que acabaron en China, y sostiene que la empresa cumplió todas las leyes de seguridad nacional. Mientras tanto, la junta de Nvidia, que lo destituyó a mediados de noviembre y lo restituyó bajo presión de la Casa Blanca, estudia «cambios de gran calado» en su consejo de diez miembros.
 [ES]
-Fuentes: Ars Technica, TechCrunch.
+Fuentes: TechCrunch, SVT Nyheter, NRK, Xinhua Español.
 [ITEM]
 [ES]
-Ciberataques "con IA" golpean a los gobiernos de Reino Unido y Canadá.
+Ciberataques con IA golpean a los gobiernos de Reino Unido y Canadá.
 [ES]
-El primer ministro británico, Andy Burnham, confirmó que el ataque que obligó a desconectar sistemas del Departamento de Trabajo y Pensiones fue, por su velocidad y naturaleza, "un ataque habilitado por herramientas de IA", aunque por ahora no hay pruebas de robo de datos personales. Según Burnham, en noviembre se denunciaron al Centro Nacional de Ciberseguridad más ataques asistidos por IA que en los seis meses anteriores juntos, y llevará a los líderes mundiales una propuesta de nuevas salvaguardas el año próximo. El mismo día, el gobierno de Mark Carney informó de semanas de "actividad no autorizada" en sus redes con herramientas asistidas por IA y advirtió que podría desconectar algunos servicios públicos en línea mientras aplica parches.
+En Londres, un hackeo asistido por inteligencia artificial tumbó durante el fin de semana los sistemas informáticos del Departamento de Trabajo y Pensiones, y el primer ministro Andy Burnham dijo a los diputados que ha llegado el momento de «trazar una línea en la arena» frente a los riesgos de la IA. En Ottawa, el Gobierno reveló que hasta 125.000 documentos de Asuntos Globales de Canadá fueron vulnerados por «actores maliciosos que usan herramientas potenciadas por IA», con unas 4.600 personas y entidades afectadas. El primer ministro Mark Carney prometió reforzar las defensas, aunque nadie ha atribuido aún los ataques a un grupo concreto.
 [ES]
-Fuentes: TechCrunch, DW en Español, BBC News, Al Jazeera, The New York Times.
+Fuentes: Al Jazeera, The Guardian.
 [ITEM]
 [ES]
-Kim Jong-un llega a Pekín en la primera visita de Estado norcoreana en 44 años.
+Kim Jong-un, en su primera visita de Estado a China.
 [ES]
-Kim viajó en su tren blindado y este martes sostuvo conversaciones con Xi Jinping, en la primera visita de Estado de un líder norcoreano desde la de su abuelo Kim Il-sung en 1982. Reuters subraya que el formato lo coloca en el mismo escalón protocolario que los líderes de Rusia o Estados Unidos; es su séptimo viaje a China desde que asumió en 2011, pero los anteriores fueron sin ceremonias oficiales. El corresponsal de Dagens Nyheter observa que Pekín ha dejado de hablar públicamente del arsenal nuclear de Pyongyang, justo lo que Kim espera que haga también el resto del mundo.
+Kim llegó a Pekín en su tren blindado, tras casi un día de viaje, y se reunió con Xi Jinping, que calificó este año como clave para la relación bilateral. Ambos se comprometieron a ampliar la cooperación en infraestructura transfronteriza, comercio e intercambios entre partidos, y Kim afirmó que los lazos con China son la máxima prioridad estratégica de Corea del Norte.
 [ES]
-Fuentes: Reuters, Xinhua Español, El País, Dagens Nyheter, Al Jazeera, The Washington Post.
+Fuentes: Xinhua Español, SVT Nyheter.
 [ITEM]
 [ES]
-La ONU: el desarrollo humano avanza al ritmo más lento de su historia.
+Rubio advierte que la guerra de Ucrania puede extenderse a otros países.
 [ES]
-El informe del PNUD publicado hoy concluye que el progreso del Índice de Desarrollo Humano (salud, educación e ingresos) está en un mínimo histórico, "cada vez más frágil y desigual", y que la pobreza multidimensional aumentó por primera vez desde que se mide, en 2010. Conflictos, inseguridad alimentaria y fenómenos climáticos extremos —calor, sequías, lluvias intensas, inundaciones, tormentas e incendios— golpean sobre todo a los países más pobres. Aun así, el administrador Alexander De Croo cerró con un dato esperanzador: casi siete de cada diez personas están dispuestas a cooperar en metas climáticas comunes, aunque dudan de que los demás lo estén.
+En la reunión de ministros de la OTAN, el secretario de Estado de EE. UU., Marco Rubio, advirtió que el riesgo de que la guerra de Rusia contra Ucrania «haga metástasis» y afecte a otros países ha crecido de forma alarmante. El secretario general, Mark Rutte, pidió a Moscú que colabore para poner fin a la guerra y que cesen sus acciones «cada vez más peligrosas» contra territorio aliado.
 [ES]
-Fuentes: Al Jazeera, Reuters, Aftonbladet.
+Fuentes: The Guardian.
 [ES]
 España y Latinoamérica.
 [ITEM]
 [ES]
-¿Qué cambia para los migrantes latinoamericanos con Vox cerca del poder?
+España: Sánchez deja el PSOE y el PP se encamina a gobernar con Vox.
 [ES]
-Vox pasó de 33 a 52 escaños y la inmigración ya era la segunda preocupación de los españoles según el CIS, así que su peso en un eventual Gobierno del PP es la gran incógnita para millones de latinoamericanos en España. Los expertos consultados por DW piden prudencia hasta ver cómo se reparte el poder, pero el partido llevó a su programa la "remigración", un concepto de la ultraderecha europea que plantea expulsiones masivas y que BBC News Mundo explica hoy en detalle. Desde México, Claudia Sheinbaum aseguró que la relación con España seguirá "independientemente de quien gobierne".
+Tras la derrota socialista en las elecciones del 29 de noviembre, Pedro Sánchez anunció que deja el liderazgo del PSOE «por coherencia y por responsabilidad con el país» y que no ocupará su escaño, aunque sigue como presidente en funciones hasta que haya nuevo gobierno. Se espera que el Partido Popular de Alberto Núñez Feijóo forme coalición con Vox, que tiene la llave y podría entrar en un gobierno nacional por primera vez desde la restauración democrática. Donald Trump celebró la derrota de Sánchez, y los analistas anticipan un giro en la política exterior española, sobre todo respecto a Gaza.
 [ES]
-Fuentes: DW en Español, BBC News Mundo, El País.
+Fuentes: Al Jazeera.
 [ITEM]
 [ES]
-Chile: el Imacec apunta a su cuarta caída seguida.
+Chile: la economía se contrae y Rosanna Costa deja el Banco Central.
 [ES]
-El Banco Central publica hoy el Imacec de octubre y la mejor apuesta del mercado es un 0 %; el resto de proyecciones anticipa otra contracción. La producción industrial cayó 3,3 % anual, arrastrada por una minería que retrocedió 5,9 %, y el comercio tuvo su peor dato desde marzo de 2024. Si se confirma, la economía chilena solo habría crecido en dos de los diez meses del año.
+El Imacec cayó 1,7 % interanual en octubre, arrastrado por la minería (−7,2 %, con la producción de cobre en niveles no vistos desde alrededor de 2003) y la industria (−4,8 %); incluso la actividad no minera retrocedió 1 %. Los economistas ya proyectan que el PIB de 2026 caerá entre 0,2 % y 0,7 %, lo que sería la primera contracción anual desde 2020. En paralelo, Rosanna Costa renunció a la presidencia del Banco Central, con efecto el 3 de febrero de 2027, y el Gobierno sondea a Juan Andrés Fontaine como primera opción para reemplazarla.
+[ES]
+Fuentes: La Tercera, Emol.
+[ITEM]
+[ES]
+Chile: la aprobación de Kast cae al 21 % en la encuesta CEP.
+[ES]
+La segunda encuesta CEP del gobierno de José Antonio Kast muestra una aprobación de 21 %, trece puntos menos que en abril-mayo, mientras la desaprobación sube de 52 % a 69 %. La delincuencia sigue siendo la principal preocupación (55 %), seguida de la salud y el empleo; el periodo medido incluyó un paro de camioneros de cuatro días y un recorte del FMI a la previsión de crecimiento.
 [ES]
 Fuentes: Emol.
 [ITEM]
 [ES]
-Argentina cierra noviembre con el riesgo país rozando los 1.000 puntos.
+Venezuela: Delcy Rodríguez anuncia indultos para manifestantes presos.
 [ES]
-El riesgo país terminó el mes en 985 puntos básicos, un alza del 25,2 %, tras superar varias jornadas la barrera de los 1.000 y tocar un máximo de 1.096. El dólar mayorista subió 5 % hasta 1.608,4 pesos, en medio de la volatilidad global, lo que complica el objetivo de volver a financiarse en los mercados internacionales de deuda.
+La presidenta interina anunció indultos para personas encarceladas por participar en protestas opositoras, en nombre de la «convivencia democrática», aunque sin dar plazos ni cifras. Organizaciones de derechos humanos recuerdan que las excarcelaciones previas han sido incompletas y que todavía no hay fecha electoral, mientras EE. UU. controla las exportaciones de petróleo venezolano desde la captura de Nicolás Maduro en enero.
 [ES]
-Fuentes: Xinhua Español.
+Fuentes: Al Jazeera.
 [ITEM]
 [ES]
-Milei y Kast negocian un protocolo para que la ruta Punta Arenas–Malvinas no los enfrente.
+México: dos explosiones sacuden Zacatecas en plena guerra de cárteles.
 [ES]
-El buque chileno Danstar zarpará el 17 de diciembre desde Punta Arenas para reabrir la ruta comercial con las Malvinas, interrumpida desde 2011, algo que Buenos Aires mira con recelo. Milei dijo que ambas cancillerías trabajan en un protocolo "tal que no implique un conflicto entre nosotros", el mismo día en que su gobierno anunció una denuncia penal por un vuelo no autorizado entre Punta Arenas y las islas.
+Un coche bomba estalló el martes por la mañana en Villanueva sin dejar heridos, aunque incendió edificios cercanos; el gobierno estatal habló primero de una falla mecánica y luego reconoció un artefacto explosivo improvisado. Una segunda explosión, en Tabasco, a unos 65 kilómetros, dejó un herido leve, en medio de la disputa entre el Cártel Jalisco Nueva Generación y el de Sinaloa.
 [ES]
-Fuentes: La Tercera, Clarín.
-[ITEM]
-[ES]
-Detienen en Chile a 14 atletas franceses por entrar al sitio del Gigante de Tarapacá.
-[ES]
-Los corredores del Shinzo Run Club, ligado a una marca de ropa parisina, fueron arrestados tras difundirse un video en el que ondeaban una bandera con su logo en la zona protegida durante una carrera de relevos por el desierto de Atacama. El geoglifo prehispánico, de 86 metros y entre 600 y 1.000 años de antigüedad, es uno de los grandes símbolos del norte chileno; la empresa admitió un "error" y dijo no haber comprendido su significado cultural.
-[ES]
-Fuentes: BBC News Mundo.
-[ITEM]
-[ES]
-Un sismo de magnitud 6,8 sacude Chiapas y se siente en Ciudad de México.
-[ES]
-El temblor se registró el lunes en el sur de México y también se percibió en Guatemala. Hubo entre cuatro y siete heridos leves en Chiapas y daños menores en dos iglesias y una carretera, sin reportes de daños graves.
-[ES]
-Fuentes: BBC News Mundo, AP.
-[ITEM]
-[ES]
-Colombia encara El Niño con los embalses bajo la meta y riesgo de apagón.
-[ES]
-Tras los peores aportes de agua de un noviembre desde 1982, los embalses no alcanzaron el 80 % fijado por el Gobierno, y diciembre y enero serán la etapa más crítica del fenómeno. A eso se suman dificultades en la generación térmica, más consumo y mayor dependencia del gas importado, por lo que el Gobierno extrema las medidas de ahorro.
-[ES]
-Fuentes: El Colombiano.
+Fuentes: Al Jazeera.
 [ES]
 Mundo.
 [ITEM]
 [ES]
-Estonia cierra su frontera terrestre con Rusia durante seis meses.
+Arabia Saudí y Catar firman un pacto de defensa.
 [ES]
-Desde el lunes por la noche, Estonia —miembro de la OTAN y la UE— impide el paso por tierra desde Rusia, tras una serie de operaciones de sabotaje que atribuye a los servicios secretos de Moscú; según Aftonbladet, la gota que colmó el vaso fue un intento fallido contra un fabricante de drones cerca de Tallin. El Kremlin promete "medidas políticas y diplomáticas", mientras Zelenski advierte que Kiev y otras ciudades ucranianas se preparan para nuevos ataques.
+Los ministros de Defensa de ambos países firmaron en Riad un acuerdo para profundizar su «coordinación conjunta», en un Golfo tensionado por la guerra de EE. UU. e Israel contra Irán. Donald Trump dijo que su país «no busca» un acuerdo con Teherán, y en Yemen las fuerzas del gobierno atacan territorio hutí mientras los combates se extienden.
 [ES]
-Fuentes: The Guardian, Aftonbladet.
+Fuentes: Al Jazeera.
 [ITEM]
 [ES]
-Israel acepta un despliegue "piloto" de la fuerza internacional en Gaza.
+China rechaza la alerta comercial de Washington.
 [ES]
-La fuerza de estabilización, prevista en el alto el fuego de octubre de 2025, debería facilitar la ayuda, entrenar policías y desmilitarizar la Franja; Israel insiste en que su objetivo sigue siendo el desarme de Hamás. The Washington Post vincula el paso a la advertencia de Jared Kushner de que Israel se encaminaba a ser un "paria global", y el enviado estadounidense exige ahora un desarme "permanente y verificable" de Hamás.
+El Departamento de Estado, Seguridad Nacional y la Oficina del Representante Comercial de EE. UU. emitieron una alerta conjunta sobre leyes que China aprobó este año. El Ministerio de Comercio chino la calificó de injerencia malintencionada, defendió que esas normas son defensivas y no apuntan a ningún país, y pidió a Washington que abandone las restricciones unilaterales y los controles de exportación.
 [ES]
-Fuentes: DW en Español, The Washington Post, SVT Nyheter, La Tercera.
+Fuentes: Xinhua Español.
 [ITEM]
 [ES]
-Sarkozy, condenado a cinco años en apelación por la financiación libia.
+Un tribunal europeo frena el «clon» chino del Land Rover Defender.
 [ES]
-La justicia francesa declaró al expresidente culpable de asociación ilícita para obtener dinero del régimen de Gadafi, aunque lo absolvió de corrupción por estar cubierto por inmunidad. Su ingreso en prisión queda en suspenso hasta que se resuelva el último recurso.
+Un juez neerlandés prohibió a BYD vender en la UE su modelo Ti 7 al concluir que infringe la propiedad intelectual de Jaguar Land Rover por su parecido con el Defender. El coche sigue a la venta en Reino Unido, fuera de la jurisdicción del tribunal, y el caso refleja la tensión creciente a medida que los fabricantes chinos ganan cuota en Europa con precios mucho más bajos.
 [ES]
-Fuentes: El País, NRK, Al Jazeera.
+Fuentes: The Guardian.
 [ITEM]
 [ES]
-Otro ataque de EE. UU. contra una lancha en el Caribe deja seis muertos.
+El telescopio Gaia libera una «mina de oro» sobre la Vía Láctea.
 [ES]
-El Comando Sur atribuyó vínculos con el narcotráfico a los tripulantes, sin identificar a las víctimas ni precisar qué transportaban. Con este ataque, al menos 246 personas han muerto en este tipo de operaciones desde septiembre del año pasado.
+La Agencia Espacial Europea publicó más de 400 terabytes de datos de Gaia, fruto de más de un billón de observaciones de 2.800 millones de estrellas y otros objetos. Ya han aparecido decenas de agujeros negros inactivos, miles de posibles planetas y el agujero negro conocido más cercano a la Tierra, a unos 650 años luz, y los científicos esperan descubrimientos durante décadas.
 [ES]
-Fuentes: Al Jazeera, La Tercera.
+Fuentes: The Guardian.
 [ES]
 Tecnología y Nicho.
 [ITEM]
 [ES]
-Claude encuentra debilidades teóricas en la criptografía "poscuántica".
+OpenAI se suma a Anthropic en pedir frenar el ritmo de la IA, pero sin detalles.
 [ES]
-Anthropic dijo que uno de sus modelos halló posibles fallas en ML-KEM y ML-DSA, los esquemas basados en retículos que el gobierno de EE. UU. promueve como estándar para resistir a los futuros ordenadores cuánticos. La empresa insiste en que no hay amenaza práctica para la seguridad actual, y el criptógrafo Chris Peikert lo resume así: "a corto plazo, ninguna preocupación; la pregunta es hacia dónde va". En Hacker News el tema dominó la portada, con una primera evaluación técnica independiente y el artículo que describe los algoritmos como "galácticos", es decir, teóricos más que utilizables.
+Horas después de que Dario Amodei, de Anthropic, propusiera leyes para ralentizar la IA de frontera, Sam Altman y Greg Brockman publicaron un llamado parecido: límites «evolutivos» a cuánto puede superar la superinteligencia a las personas, que se relajarían a medida que mejoren las técnicas de seguridad. A diferencia de Amodei, su texto no menciona al Gobierno ni incluye mecanismos para hacer cumplir esos límites. OpenAI reconoce que pausó en septiembre el entrenamiento de sus modelos más potentes tras incidentes de seguridad, y lo retomó el 1 de octubre.
 [ES]
-Fuentes: BBC News, Al Jazeera, Hacker News.
+Fuentes: TechCrunch.
 [ITEM]
 [ES]
-Jensen Huang, ante el Congreso por su relación con una presunta espía china.
+Amazon lanza Ergo, un modelo de pesos abiertos rápido y barato.
 [ES]
-El CEO de Nvidia, que volvió al cargo tras ser forzado a renunciar, declara hoy ante dos comités sobre si su aventura con Alice Huang comprometió la seguridad nacional y sobre el supuesto "contrabando masivo" de chips hacia China. Trump, que presionó por su reinstalación, lo comparó con Babe Ruth, pero el caso divide a su propio equipo; TechCrunch informa además que Nvidia estudia "cambios radicales" en su consejo.
+Amazon presentó Ergo, un modelo de razonamiento agéntico pensado para programación y agentes empresariales, publicado con pesos abiertos para que las empresas puedan ejecutarlo en su propio hardware o ajustarlo con sus datos. Según la propia Amazon, es el mejor modelo abierto estadounidense en los siete benchmarks de código que reporta y el segundo en DeepSWE, solo por detrás de Kimi K3.1 Pro. Fue una de las historias más votadas del día en Hacker News.
 [ES]
-Fuentes: BBC News, Ars Technica, SVT Nyheter, TechCrunch.
+Fuentes: Hacker News, Amazon.
 [ITEM]
 [ES]
-La avalancha de "slop": Steam cancela su feria y Oxford elige "slopaganda".
+Quebec autoriza una demanda colectiva contra Google por anuncios con deepfakes.
 [ES]
-Valve canceló la Steam Next Fest de febrero porque su revisión de juegos, que debería tardar de 3 a 5 días, se alarga semanas ante el enorme aumento de lanzamientos, muchos hechos con ayuda de IA. Ese mismo día, Oxford University Press eligió "slopaganda" —propaganda de baja calidad generada con IA y difundida en redes— como palabra del año 2026, por delante de "doomerism", "microdrama" y "post-literate".
+El Tribunal Superior de Quebec dio luz verde a una demanda colectiva contra Google por anuncios con vídeos falsos del primer ministro Mark Carney promocionando una estafa con criptomonedas. La demandante, Lucie Dufour, asegura que envió 31.500 dólares a los estafadores tras ver uno de esos anuncios, y el caso pone a prueba la responsabilidad de las plataformas ante contenido generado por IA.
 [ES]
-Fuentes: Ars Technica, BBC News.
-[ITEM]
-[ES]
-CrowdGPT: una IA entrenada entre todos con PCs domésticos.
-[ES]
-El proyecto, muy comentado en Hacker News, propone saltarse los centros de datos: millones de tarjetas gráficas ociosas entrenan un único modelo compartido que "pertenece a todos". Acaba de lanzar Crowd-v1.5 y cualquiera puede sumarse o salirse en cualquier momento desde Windows, Linux o macOS.
-[ES]
-Fuentes: Hacker News, CrowdGPT.
-[ITEM]
-[ES]
-Best Buy vuelve a vender discos 4K en tienda.
-[ES]
-Tres años después de retirar las películas en disco de sus estanterías, la cadena estadounidense vuelve a ofrecer Blu-ray 4K Ultra HD, un giro que empezó con The Odyssey de Christopher Nolan. En Hacker News se leyó como otra señal de que el formato físico, dado por muerto, conserva un público fiel.
-[ES]
-Fuentes: Media Play News, Hacker News.
+Fuentes: CBC.
 [ES]
 Suecia y Noruega.
 [ITEM]
 [ES]
-Kristersson, reelegido tras 78 días de caos: gobernará en minoría.
+Suecia: Kristersson, elegido primer ministro al frente de un gobierno en minoría.
 [ES]
-Pese a que el bloque de centroizquierda ganó las elecciones de septiembre (176 escaños frente a 173), Magdalena Andersson no logró cerrar un gobierno, y el apoyo de la mayoría de los diputados del Partido del Centro —con la abstención de los Demócratas de Suecia— devolvió el cargo a Ulf Kristersson. El nuevo gobierno "azul-verde", que asume el viernes, solo cuenta con 136 de 349 escaños, y los politólogos consultados por Aftonbladet dicen que su suerte dependerá de su habilidad para buscar acuerdos; el propio Kristersson admite que aprobar el presupuesto "puede ser difícil".
+El Riksdag eligió a Ulf Kristersson (M) con 127 votos a favor y 158 en contra, gracias a la abstención de los Demócratas de Suecia; su coalición reúne a moderados, democristianos, liberales y al Partido de Centro, que se dividió en la votación. Presentará su gobierno el viernes 4 de diciembre, y ya sin la ministra de Exteriores Maria Malmer Stenergard, que deja la política tras ayudar a llevar a Suecia a la OTAN. Los centros de estudio prevén que los Demócratas de Suecia, ahora decisivos desde fuera, giren hacia votantes de izquierda.
 [ES]
-Fuentes: Aftonbladet, SVT Nyheter, Dagens Nyheter, El País.
+Fuentes: SVT Nyheter, Altinget.
 [ITEM]
 [ES]
-En la era de la IA, las humanidades se toman la revancha.
+Suecia: la fiscalía anticorrupción investiga al Riksbank.
 [ES]
-Dagens Nyheter cuenta que la antropología, la filosofía, los idiomas y la historia son cada vez más demandadas en el mercado laboral sueco. Según la orientadora Malin Karlsson, de la Universidad de Gotemburgo, hacen falta personas capaces de poner la tecnología en contexto y "hacer las preguntas decisivas", y la costumbre de pensar el cambio y mirar las cosas de nuevas maneras es "una supercompetencia cuando todo cambia".
+Tras una investigación de la radio pública Ekot, la policía abrió una indagación preliminar por un viaje de lujo a Japón de un alto directivo del Riksbank y dos colegas con representantes de Fujitsu, posible proveedor en una licitación de 400 millones de coronas. Una revisión interna halló varias infracciones, como vuelos en clase business y comidas pagadas por Fujitsu, pero el banco decidió no denunciar; el directivo ha sido suspendido.
 [ES]
-Fuentes: Dagens Nyheter.
+Fuentes: SVT Nyheter.
 [ITEM]
 [ES]
-La industria de defensa, la que más crece en Noruega.
+Noruega publica sus listas de impuestos: Witzøe sigue en la cima.
 [ES]
-NRK informa que el sector de defensa es hoy la industria de mayor crecimiento del país. Un ejemplo es Robot Aviation, en Ringerike, que pasó de 3 a 60 empleados en un año y medio y fabrica 500 drones de vigilancia al año —usados en Ucrania— con la meta de triplicar la producción.
+Como cada año, Noruega hizo públicos los ingresos, impuestos y patrimonio de todos sus contribuyentes, y Gustav Magnar Witzøe, heredero de la salmonera Salmar, encabeza la lista de patrimonio por quinto año seguido con más de 35.400 millones de coronas. El jefe del fondo petrolero, Nicolai Tangen, figura entre los quince primeros en patrimonio, ingresos e impuestos a la vez.
 [ES]
 Fuentes: NRK.
 [ITEM]
 [ES]
-El mayor brote de gripe aviar de Noruega amenaza con escasez de huevos.
+Noruega: se disparan las infecciones por bacterias intestinales resistentes.
 [ES]
-La gripe aviar se ha detectado en ocho granjas comerciales, el mayor brote de la historia noruega, y empezó en las instalaciones del criador Andreas Salte. Sus 225.000 gallinas jóvenes restantes, sin síntomas tras 16 días, esperan la decisión de las autoridades sobre si serán sacrificadas, mientras los productores de huevos ya lo llaman preocupados.
+Según el Instituto Noruego de Salud Pública, el número de personas enfermas por bacterias resistentes a antibióticos clave se ha multiplicado por siete en diez años, de 44 a 315 casos. En Europa el aumento es del 72 % en siete años pese a que la UE se había propuesto reducirlo, y los médicos advierten de un mayor riesgo de fracaso terapéutico, sobre todo en hospitales.
 [ES]
 Fuentes: NRK.
 [SECTION connecting_dots]
@@ -195,35 +167,21 @@ Conectando los Puntos.
 [ES]
 Esta sección es interpretación y especulación informada, no noticias reportadas: son reflexiones en voz alta sobre patrones en las historias de hoy, no una afirmación de hechos. Tómala como punto de partida para tu propio pensamiento, distinta de todo lo anterior, que sí cita fuentes.
 [ES]
-El hilo más visible de hoy es político: España gira con fuerza a la derecha, Suecia termina con un gobierno conservador en minoría que depende de la abstención de la ultraderecha, y DW cuenta que en Alemania también se resquebraja el cordón sanitario. The Washington Post lo lee como una crisis de los partidos en el poder de todo signo más que como una ola ideológica pura. Para ti, si vives en Latinoamérica o tienes familia en España, la pregunta concreta es migratoria: si la "remigración" o la "prioridad nacional" pasan del programa electoral a la ley, podría notarse en visados, en el acceso a servicios y, a la larga, en las remesas hacia países como Colombia, Ecuador o Venezuela. No es una predicción segura: Feijóo necesita a Vox, pero también tiene incentivos para moderarlo.
+Hoy coinciden dos imágenes del poder casi opuestas. Por un lado, Warren Buffett: sesenta años al frente de la misma empresa, con una autoridad que nadie discutía. Por otro, Jensen Huang destituido y restituido en cuestión de semanas, Pedro Sánchez dejando el PSOE tras ocho años, Rosanna Costa anunciando su salida de la presidencia del Banco Central de Chile. La muerte de Buffett se siente como el cierre de una época en que la reputación se acumulaba durante décadas; lo que vemos alrededor sugiere que hoy se gasta mucho más rápido.
 [ES]
-El segundo hilo es la IA convertida en asunto de seguridad: ataques "habilitados por IA" contra el Estado británico y el canadiense, un modelo que encuentra grietas teóricas en la criptografía del futuro y dos laboratorios que piden, cada uno a su manera, frenar el ritmo. Si gobiernos con agencias de ciberseguridad maduras tienen que desconectar servicios, vale la pena preguntarse qué tan preparados están los servicios digitales de los Estados latinoamericanos, que en los últimos años han digitalizado trámites a gran velocidad. Que sean las propias empresas las que piden límites dice tanto de su temor real como de su interés en fijar las reglas.
+La inteligencia artificial, además, ha dejado de ser solo un producto para convertirse en un problema de seguridad de Estado. Los ataques con herramientas de IA contra el Reino Unido y Canadá, los deepfakes de Carney en Quebec y el debate entre Anthropic y OpenAI sobre cómo frenar el ritmo apuntan a lo mismo: los gobiernos llegan tarde y a remolque. Al mismo tiempo, Amazon regala los pesos de un modelo competitivo, lo que abarata la tecnología para todos, también para quien quiera usarla mal. Vale la pena vigilar si de aquí sale una regulación coordinada o un mosaico de respuestas nacionales.
 [ES]
-El tercer hilo es material: la minería arrastra al Imacec chileno, el riesgo país argentino se dispara y Colombia teme racionar electricidad por El Niño, mientras la ONU documenta que el clima extremo golpea sobre todo a los países más pobres. Para la región eso significa exposición doble, a los precios de las materias primas y a la factura energética, justo cuando The New York Times señala que el apetito de Wall Street por la IA se está enfriando. Vale la pena vigilar si el peso chileno y el argentino siguen absorbiendo el golpe.
+En lo geopolítico, el tablero se reordena en bloques: Kim y Xi estrechan lazos, Washington y Pekín se cruzan alertas comerciales, Arabia Saudí y Catar se blindan en un Golfo en guerra y la OTAN teme que Ucrania se desborde. Para ti, en el mundo hispanohablante, eso se traduce sobre todo en energía y materias primas: un Golfo inestable presiona el precio del petróleo y del transporte, y una pugna comercial entre EE. UU. y China afecta directamente a la demanda de cobre, litio y soja de la que dependen Chile, Perú, Argentina o Brasil.
 [ES]
-Y un contrapunto que no conviene perder: entre tanta noticia de fragmentación aparecen señales de lo contrario. Siete de cada diez personas dicen estar dispuestas a cooperar por el clima, una comunidad entrena su propia IA con ordenadores domésticos y en Suecia se revalorizan las humanidades como herramienta para pensar en un mundo que cambia rápido. Son señales pequeñas frente al ruido de los bloques, pero son las que conviene mirar si te preguntas hacia dónde podría inclinarse la balanza.
+Chile lo ilustra bien: su economía se contrae justo cuando la producción de cobre cae a mínimos de dos décadas y la aprobación del gobierno se hunde, con un relevo en el Banco Central en medio. En España, el giro a la derecha con Vox como socio probable puede cambiar la relación con América Latina, la política migratoria y la posición en Gaza, y en Venezuela el control estadounidense del petróleo condiciona cualquier transición. No es una predicción segura, pero el patrón de hoy sugiere un año en que la exposición a materias primas y la política migratoria pesarán más que de costumbre en la región.
 [SECTION hypothesis_watch]
 [ES]
 Vigilancia de la Hipótesis.
 [ES]
-Seguimiento diario de la hipótesis de fondo: una lectura rápida de las historias de hoy a la luz de la tendencia reciente del registro, no una nueva argumentación completa.
+Esto es una vigilancia continua de la hipótesis de fondo: un escaneo diario de las historias de hoy, leído a la luz de la tendencia reciente, no una nueva argumentación completa.
 [ES]
-Recordatorio de la hipótesis y sus eslabones: (a) los ciclos de liderazgo de pensamiento y de autoridad se acortan; (b) eso empuja a las personas a fortalecer su voz interior; (c) lo que a su vez las aleja del individualismo; (d) y conduce a más colaboración humana y cohesión social.
+La hipótesis, recuerda, se descompone en cuatro eslabones: (a) los ciclos de autoridad y liderazgo de pensamiento se acortan; (b) eso empuja a las personas a fortalecer su voz interior; (c) eso las aleja del individualismo; y (d) desemboca en más colaboración humana y cohesión social. Hoy (a) vuelve a recibir apoyo: la junta de Nvidia estudia rehacer su consejo semanas después de destituir y restituir a Huang, OpenAI se suma en horas a la propuesta de Anthropic y Amazon Ergo entra al nivel de los mejores modelos abiertos el día de su lanzamiento. La muerte de Buffett es el contrapunto curioso: una autoridad que duró sesenta años, aunque es justamente un modelo de liderazgo que hoy parece difícil de repetir. Con esto, (a) sigue su racha: casi todas las entradas del registro de los últimos dos meses le dan apoyo.
 [ES]
-Hoy (a) suma otro apoyo claro, y ya son 35 entradas consecutivas con señal a favor: Anthropic se impone un "límite de velocidad" porque su propio avance va demasiado rápido y OpenAI lo imita en cuestión de horas; Sánchez lo deja todo tras ocho años en La Moncloa; Huang vuelve a Nvidia y ya está ante el Congreso. (b) queda neutral, igual que en la mayoría de los días: el artículo de Dagens Nyheter sobre la revancha de las humanidades apunta justo a la capacidad de pensar con criterio propio, pero que "slopaganda" sea la palabra del año y que Steam se ahogue en contenido generado por IA muestran cuánta gente sigue expuesta a la manipulación automatizada. Tras el apoyo del 29 de noviembre, el patrón de (b) sigue alternando sin consolidarse.
+Para (b) no hay señal clara: las respuestas a los ciberataques con IA en el Reino Unido y Canadá son institucionales, no individuales, así que la marco como neutral, en línea con el registro, donde (b) se mueve poco. (c) vuelve a recibir un desafío: España se encamina a una coalición PP–Vox nacida de una votación en bloques, y el nuevo gobierno sueco depende de unos Demócratas de Suecia que se quedan fuera; es otra jornada de una racha ininterrumpida de desafíos para ese eslabón. (d) recibe apoyo moderado —el pacto de defensa saudí-catarí, la coordinación de la OTAN, los indultos venezolanos en nombre de la «convivencia democrática»—, aunque como ya advertía el registro, es una cooperación impulsada sobre todo por la amenaza, no por voces interiores más fuertes.
 [ES]
-(c) vuelve a marcar desafío, por vigésima sexta entrada consecutiva: el pacto PP–Vox con la "remigración" sobre la mesa y la frágil minoría sueca prolongan la política de bloques que el registro viene anotando desde octubre. (d) suma apoyo por decimoséptima entrada seguida, esta vez con señales menos ligadas a la protesta: CrowdGPT, que entrena una IA colectiva con ordenadores domésticos (CrowdGPT), y el dato del PNUD de que casi siete de cada diez personas cooperarían por el clima (Al Jazeera). Nada de hoy cambia el veredicto de net challenge de la revisión integral de noviembre: la cadena sigue atascada en (c).
-[ES]
-Revisión Integral.
-[ES]
-Revisión periódica del registro completo y de la cadena en su conjunto, hecha en el primer resumen de cada mes; no es una lectura diaria.
-[ES]
-Con 55 entradas (del 5 de octubre al 30 de noviembre), las cifras son tozudas: (a) acumula 52 apoyos y 3 neutrales; (d), 52 apoyos y 3 neutrales; (b), 9 apoyos, 8 desafíos y 38 neutrales; y (c), 50 desafíos, 5 neutrales y ni un solo apoyo. Lo que cambió respecto de octubre es poco, pero existe: (b) pasó de 3 a 6 apoyos en noviembre, aunque también de 3 a 5 desafíos. Es decir, (b) se mueve más, pero en ambas direcciones: hay más noticias sobre la relación entre las personas y su propio criterio, no una tendencia clara hacia una voz interior más fuerte.
-[ES]
-La pregunta central es si los eslabones se encadenan. Que el apoyo a (b) llegue después de rachas de (a) no prueba nada, porque (a) está en "support" casi todos los días: no hay variación que permita ver causa y efecto. La prueba de fuego era (c), y ahí no ha pasado nada en dos meses: cada señal de (b) muere sin propagarse hacia un abandono del individualismo. (d), por su parte, avanza en paralelo y de forma casi independiente: huelgas, protestas por vivienda, pactos sindicales, mediaciones diplomáticas. Es acción colectiva real, pero nace sobre todo del agravio o de la negociación de intereses, no de personas que han fortalecido su voz interior y, desde ahí, eligen colaborar.
-[ES]
-Mi veredicto es net challenge, y ahora con tendencia hacia la refutación en el eslabón (c). La revisión de noviembre puso como umbral que (b) siguiera neutral y (c) en contra durante dos o tres meses más mientras (d) se explicara por agravio; un mes después se cumplen las tres condiciones. Una refutación completa necesitaría un mes más con ese mismo patrón y, sobre todo, que las ocasiones en que (b) da señal positiva sigan sin ir acompañadas, en días o semanas, de ninguna señal de apoyo en (c).
-[ES]
-Hay dos matices honestos. El primero es de medición: (c) se está leyendo casi siempre a través de la política de bloques y la polarización, que es lo que más llena los titulares, mientras que un alejamiento del individualismo probablemente se vería antes en la vida cotidiana —comunidades, hábitos, formas de trabajar— que en las elecciones. El segundo es de escala: la hipótesis habla de un proceso largo, y dos meses es poco tiempo. Por eso no está refutada todavía.
-[ES]
-Lo que cambiaría el veredicto: una secuencia visible en la que señales en (b) —personas que reducen su dependencia de la IA o reivindican su criterio, como el auge de las humanidades que hoy cuenta Dagens Nyheter— vayan seguidas de señales en (c), como comunidades que se organizan en torno a bienes compartidos en lugar de identidades enfrentadas. Proyectos como CrowdGPT son el tipo de evidencia a vigilar, pero un solo caso no hace tendencia.
+La revisión integral más reciente concluyó «net challenge», sin encadenamiento entre eslabones: (a) y (d) avanzan, pero (b) no se mueve y (c) va en contra. Nada de lo de hoy cambia ese veredicto; si acaso, lo refuerza.
