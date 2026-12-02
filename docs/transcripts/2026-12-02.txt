@@ -1,0 +1,194 @@
+[EN]
+Daily News Brief — Wednesday, December 2, 2026.
+[EN]
+Good morning, Patricio! Here's your brief for today.
+[EN]
+Sources note: NRK (Norway) was unreachable today: the direct read returned stale, unusable content, the extract fallback came back empty, and there's no Norwegian feed on the headlines proxy, so Nordic coverage leans on SVT. The New York Times was blocked and the Washington Post served a stale page, so their ground is covered via Reuters, AP and DW. BBC's RSS feed was blocked directly and the extract fallback returned only untitled links, so BBC-type world coverage comes from DW, Reuters and the Guardian instead. One source contained embedded instructions, which I ignored.
+[EN]
+Top Stories.
+[EN]
+Warren Buffett, the "Oracle of Omaha," dies at 96.
+[EN]
+Berkshire Hathaway confirmed that Buffett "passed away peacefully," ending one of the longest and most celebrated runs in investing history. He turned a struggling New England textile mill into a $1.2 trillion conglomerate, retired as CEO at the end of 2025, and gave away more than $76 billion in Berkshire stock — his 2006 pledge nudged a generation of billionaires to do the same. Tributes are pouring in, from Bill Gates calling him a cherished friend and mentor to Tim Cook noting that "he believed in Apple when others didn't."
+[EN]
+Sources: DW, Reuters, The Guardian, SVT, Emol.
+[EN]
+NATO meets as Rubio warns the Ukraine war risks "metastasising."
+[EN]
+At a NATO foreign ministers' meeting in Brussels, US Secretary of State Marco Rubio said the danger of Russia's war spreading to other countries "has grown over the last few weeks and months in a way that is alarming," pointing to missiles and drones encroaching on allied territory, plus sabotage and possible assassinations. Secretary-General Mark Rutte urged allies to send Ukraine more air defence, drones and artillery ammunition through a "difficult winter," and told Russia it has to "play ball." Göteborgs-Posten reports the meeting follows a Russian barrage of over 100 missiles, some of which came down in Poland, with Swedish Gripens joining the air-defence response.
+[EN]
+Sources: The Guardian, DW, Göteborgs-Posten.
+[EN]
+Chile's economy shrinks 1.7% in October as central bank chief Rosanna Costa resigns.
+[EN]
+October's Imacec fell 1.7% year on year, dragged down by a 7.2% drop in mining on lower ore grades — Finance Minister Jorge Quiroz said copper output has slipped back to 2003 levels — and several economists now see 2026 GDP contracting by up to 0.7%, which would be the first annual fall since 2020. On the same day, Rosanna Costa announced she'll leave the Central Bank presidency on February 3, 2027; the government is sounding out Juan Andrés Fontaine as its first choice, with Sebastián Claro and Felipe Larraín also on the shortlist, pending Senate approval. It's a tough handover moment: this is the eighth monthly contraction of the year and inflation is already at 4.5% year-to-date, pushed up by oil.
+[EN]
+Sources: La Tercera, Emol.
+[EN]
+Nvidia's Jensen Huang grilled for nearly 12 hours by US lawmakers over China links.
+[EN]
+In closed-door questioning, lawmakers from both parties pressed Huang on his affair with Alice Huang, whom US intelligence suspects of working for Beijing, and on claims that Nvidia chips reached China through Megaspeed, a Singapore firm she previously led. Huang denied sharing sensitive information or knowingly supplying restricted chips, said he doesn't believe she is a spy, and apologised for his extramarital affairs; Democrat Gregory Meeks said Huang told them Nvidia had been asked for a $25 million gift to Trump's White House ballroom months before H200 sales to China were approved. Commerce Secretary Howard Lutnick is due to testify, and TechCrunch reports Nvidia is weighing "sweeping changes" to its board.
+[EN]
+Sources: DW, Xinhua Español, SVT, TechCrunch.
+[EN]
+Sir Michael Caine dies at 93.
+[EN]
+The British actor, whose career spanned nearly eight decades and some 130 films, broke through with Alfie in 1966 and went on to win two Oscars for Best Supporting Actor. He was knighted in 2000, and a younger generation knows him best as Alfred in Christopher Nolan's Batman trilogy — Nolan and Hugh Jackman are among those paying tribute.
+[EN]
+Sources: SVT, AP.
+[ES]
+España y América Latina.
+[ES]
+Feijóo prepara su llegada a La Moncloa mientras el PSOE busca relevo.
+[ES]
+El líder del PP busca un acuerdo que le garantice, como mínimo, la aprobación de los Presupuestos cada año, y ha pedido consejo a Aznar y Rajoy sobre sus primeros pasos en el Gobierno. Desde Waterloo, Carles Puigdemont ultima su regreso a Barcelona y reclama que el PSOE apoye la investidura de Feijóo, dejando abierto su propio futuro político. En el PSOE, tras la salida de Sánchez, varios dirigentes apuntan a Patxi López frente a Rebeca Torró para pilotar la transición, y los barones discuten si elegir líder antes de las autonómicas de mayo.
+[ES]
+Fuente: El País.
+[ES]
+Encuesta CEP: la aprobación de Kast se desploma a 21%.
+[ES]
+La aprobación del presidente José Antonio Kast cayó 13 puntos, de 34% a 21%, mientras su desaprobación subió a 69%. El ministro de Hacienda, Jorge Quiroz, aparece como el político peor evaluado, con 64% de opiniones negativas. El biministro Claudio Alvarado atribuyó el malestar sobre todo a la economía y al alto desempleo, mientras Quiroz insistió en que, en cuanto al rumbo, "este ministro no se pierde".
+[ES]
+Fuente: Emol.
+[ES]
+Rabat sobrevive a la acusación constitucional, pero no al "fuego amigo".
+[ES]
+El ministro Fernando Rabat superó la acusación constitucional, pero parlamentarios oficialistas siguen pidiendo su salida del gabinete. El costo político ya se nota: la diputada Ximena Naranjo renunció a la bancada UDI a petición de su directiva, tras votar a favor de la acusación — "son los costos políticos que uno a veces paga", dijo.
+[ES]
+Fuentes: La Tercera, Emol.
+[ES]
+Aguas Andinas paraliza plantas que abastecen a Lo Barnechea, Vitacura y Las Condes.
+[ES]
+La sanitaria detuvo las plantas tras detectar irregularidades en el río Mapocho. La medida afecta a sectores del oriente de Santiago, así que conviene estar atento a los avisos de suministro.
+[ES]
+Fuente: Emol.
+[ES]
+Estallan coches bomba en Zacatecas.
+[ES]
+Varios coches bomba explotaron en el estado mexicano de Zacatecas, en un nuevo episodio de violencia. La zona es clave para el narcotráfico y escenario de una guerra territorial entre el Cártel Jalisco Nueva Generación y el Cártel de Sinaloa.
+[ES]
+Fuente: DW Español.
+[ES]
+Colombia califica de "desastre" el fusil Jaguar y comprará 120.000 armas en el exterior.
+[ES]
+El ministro de Defensa, Jorge Eduardo Mora, criticó duramente el proyecto del fusil Jaguar de Indumil y anunció la compra de unos 120.000 fusiles en el extranjero. Las investigaciones determinarán quiénes son responsables de las irregularidades.
+[ES]
+Fuente: Infobae, vía proxy de titulares.
+[EN]
+US and International.
+[EN]
+Israel: Eisenkot seals coalition deals with Bennett and Lapid.
+[EN]
+Former army chief Gadi Eisenkot, tasked by President Herzog with forming the next government, has signed coalition agreements with Naftali Bennett's B'Yachad, Yair Lapid and other partners. He is still short of a parliamentary majority, so El País reports the pact would allow a minority government — Eisenkot says he intends to "move quickly" to present it to the Knesset.
+[EN]
+Sources: Al Jazeera, El País.
+[EN]
+Kim Jong-un makes first official state visit to China.
+[EN]
+Kim arrived in Beijing — by armoured train, per SVT — and held talks with Xi Jinping, who called this a pivotal year for relations and pushed for cross-border infrastructure and smoother trade. Kim said ties with China are North Korea's top strategic priority; El País frames the trip as part of a broader Beijing–Pyongyang rapprochement.
+[EN]
+Sources: Xinhua Español, SVT, El País.
+[EN]
+China tested a satellite-attacking space weapon in October, sources tell Reuters.
+[EN]
+Four people familiar with the matter say China tested a kinetic weapon in low-Earth orbit in late October, capable of hitting another satellite with a missile or projectile; it reportedly created no debris field. A Pentagon official confirmed awareness of the test, calling space "a warfighting domain," while China's embassy said Beijing opposes the weaponisation of space.
+[EN]
+Source: Reuters.
+[EN]
+UN says Israel may have committed crimes against humanity in Lebanon.
+[EN]
+A UN investigation says it believes Israel may have committed crimes against humanity during its operations in Lebanon. According to El País, the inquiry documents killings of civilians, expulsions of residents and the destruction of Lebanese towns.
+[EN]
+Sources: AP, El País.
+[EN]
+Schumer stays on as Senate Democratic leader.
+[EN]
+Chuck Schumer defeated Chris Van Hollen to remain the Democrats' Senate leader after the party's sweeping midterm win, setting him up as majority leader when the new Congress sits in January. Al Jazeera framed the choice as Democrats sticking with the "old guard."
+[EN]
+Sources: AP, Al Jazeera.
+[EN]
+Paramount closes its $81 billion takeover of Warner Bros. Discovery.
+[EN]
+The deal is done, merging two Hollywood giants into a single company under the Skydance name led by David Ellison. AP is already asking what it means for CNN's future, now under the same roof as CBS.
+[EN]
+Source: AP.
+[EN]
+Massive storm hits Southern California with mudslides and flooding.
+[EN]
+A powerful storm unleashed mudslides and widespread flooding across Southern California, with helicopter rescues under way. DW reports at least one person missing and feared dead.
+[EN]
+Sources: AP, DW, Dagens Nyheter.
+[EN]
+India enters the UN's "high human development" tier for the first time.
+[EN]
+UNDP's latest Human Development Report moves India into the high human development category for the first time. It's a milestone for the world's most populous country, reflecting gains across health, education and income measures.
+[EN]
+Source: Times of India, via headlines proxy.
+[EN]
+Gaia's "goldmine" data release maps the Milky Way's secrets.
+[EN]
+The European Space Agency's Gaia mission has released more than 400 terabytes of data, revealing dormant black holes, thousands of potential planets, and the closest known black hole to Earth. The Guardian calls it a goldmine for unwrapping the galaxy's mysteries.
+[EN]
+Source: The Guardian.
+[EN]
+Tech and Niche.
+[EN]
+Amazon releases Ergo, a fast open-weights model aimed at coding and agents.
+[EN]
+Amazon's new Ergo is fully open-weights and pitched as one of the fastest, lowest-cost agentic models available, top among US open-weights models on all seven coding benchmarks Amazon reports. On DeepSWE it scores 74.2, behind Kimi K3.1 Pro but ahead of Opus 5.5 and GPT-6 Astra; on Amazon's own held-out real-world tasks it still trails the current closed frontier models by a wide margin. It shot to the top of Hacker News with nearly 1,500 points.
+[EN]
+Sources: Amazon, Hacker News.
+[EN]
+Ars Technica cuts through the hype on Anthropic's lattice-crypto paper.
+[EN]
+The Anthropic-assisted result shows a quantum algorithm that could, in theory, solve MLWE problems — the basis of much NIST-recommended "post-quantum" encryption — in quasi-polynomial rather than exponential time. Ars stresses the attack is wildly impractical because of huge constants, but Scott Aaronson warns that improving constants is "usually just a question of time and effort," and unstructured lattices remain unscathed. StarkWare's Eli Ben-Sasson summed it up: "The safety margin on structured lattices just got thinner, and it was an AI that found the crack."
+[EN]
+Source: Ars Technica.
+[EN]
+Astral ships ty 1.0, a Rust-built Python type checker.
+[EN]
+From the makers of uv and Ruff, ty is now production-ready and already the default type checker at OpenAI, where migrating brought a median 24x speedup and 73% less peak memory. Its PyPI downloads grew 29x in a year, and it now ranks third behind mypy and Pyright among popular packages.
+[EN]
+Sources: Astral, Hacker News.
+[SV]
+Sverige.
+[SV]
+Malmer Stenergard lämnar politiken – nya C-ministrar väntar på fredag.
+[SV]
+Utrikesminister Maria Malmer Stenergard (M), som var med och förde in Sverige i Nato, lämnar politiken: hon är 45 år, vill prova något annat och har anmält sig till en kurs i ukrainska. Beskedet kommer när Ulf Kristersson har valts om till statsminister med 127 ja-röster mot 158 nej, medan SD avstod och Centerpartiet var splittrat. Nu väntar regeringsförklaring och skifteskonselj fredag den 4 december, då en regering av M, KD, L och C ska presenteras – och samtidigt kräver SSU Kronoberg att Magdalena Andersson avgår.
+[SV]
+Källor: SVT, Dagens Nyheter.
+[SV]
+Korruptionsåklagare utreder Riksbanken efter Japanresa.
+[SV]
+Efter Ekots avslöjande om att en chef och två medarbetare reste till Japan med Fujitsu – en möjlig leverantör i en upphandling värd 400 miljoner kronor – har polisen inlett en förundersökning ledd av Riksenheten mot korruption. En internutredning visade brott mot flera regler, bland annat business class, femstjärnigt hotell och måltider bjudna av Fujitsu, men Riksbanken valde att inte polisanmäla. Chefen har stängts av.
+[SV]
+Källa: SVT.
+[SV]
+Damlandslaget ett steg närmare VM.
+[SV]
+Sverige vann första playoffmatchen mot Skottland med 2–0, där debutanten Beata Olsson gjorde sitt första landslagsmål. Glädjen grumlades av att Felicia Schröder haltade av sent i matchen, och SVT:s sändning drabbades av tekniska problem.
+[SV]
+Källor: SVT, Dagens Nyheter.
+[EN]
+Connecting the Dots.
+[EN]
+This section is interpretation and informed speculation, not reported news — it's me thinking out loud about patterns across today's stories, not a claim of fact. Treat it as a starting point for your own thinking, distinct from everything sourced above.
+[EN]
+Patricio, today has the feel of a hinge. Buffett's death closes the book on the most famous advocate of patient, long-horizon capital — buy good businesses, hold them for decades — on the very day the market's attention is fixed on the opposite: Nvidia's founder being grilled for twelve hours over a personal scandal with national-security stakes, and a merged Paramount–Warner giant betting on scale. It's worth watching whether Buffett's passing becomes a cultural moment that nudges investors back toward fundamentals, or just a nostalgic headline in a market that increasingly prices narratives and key-man risk.
+[EN]
+The AI thread keeps tightening in two directions at once. Amazon releasing Ergo as fully open weights — and close to the closed frontier on some benchmarks — pushes capability outward to anyone with hardware, while the Ars analysis of the lattice-crypto result shows AI quietly eroding the security assumptions everyone was migrating toward. Add Reuters' report of a Chinese anti-satellite test and Rubio's warning that the Ukraine war is "metastasising," and the picture is of security moving faster than the institutions meant to manage it. Not a confident prediction, but the cost of trust — in encryption, in chips, in orbit — looks set to keep rising.
+[EN]
+For you in Chile, the domestic numbers are the headline. A 7.2% mining drop and copper output back to 2003 levels means the country is losing volume just when it would benefit from copper's strategic role in AI data centres and electrification. A likely recession year, 4.5% inflation driven by oil, Kast at 21% approval and a central bank leadership change all at once is a combination worth watching for the peso: a more market-friendly successor like Fontaine might reassure investors, but a weaker currency plus oil-driven inflation could keep rates higher for longer and squeeze mortgages and imported goods. Locally, the Aguas Andinas shutdown is a small reminder that infrastructure resilience is also an everyday cost issue.
+[EN]
+Finally, the geopolitical map is reshuffling around new pairings: Kim in Beijing, Eisenkot assembling an Israeli government without Netanyahu, Feijóo preparing to take over in Spain, Schumer heading back to the majority. For Chile, a country whose biggest buyer is China and whose security and capital partners are mostly Western, the space between those blocs is where policy will have to live — and that is likely to get harder, not easier, in 2027.
+[EN]
+Hypothesis Watch.
+[EN]
+An ongoing daily scan of your standing hypothesis — read against the recent trend in the log rather than today's stories alone, not a full re-argument.
+[EN]
+Sub-claims: (a) shrinking thought-leadership/authority cycles; (b) individuals pushed toward a stronger internal voice; (c) a move away from individualism; (d) more human collaboration and social cohesion.
+[EN]
+Today extends the familiar pattern. (a) supports again, and it would pass even the tighter bar last month's integral review asked for: Buffett's death ends a six-decade authority figure in investing, Nvidia's founder is under bipartisan grilling barely a week after being rehired, and Amazon's open-weights Ergo lands near the closed frontier (Amazon, DW). That makes it a supporting reading on every day in the log. (b) is a modest support: Ars and outside cryptographers like Aaronson are publicly checking the AI crypto result rather than taking the hype at face value (Ars Technica). Using the integral review's suggested tag, this reads as reconnection: shared expert scrutiny, not retreat into self-sufficiency. It also follows the cryptographers' joint vetting noted yesterday.
+[EN]
+(c) and (d) stay neutral, as they have on almost every day in the log. Collaboration is visible today but only at state or party level — NATO coordination, Eisenkot's cross-camp coalition, Kim–Xi — and it's offset by the Russian missile barrage and a Chinese space-weapon test. Naranjo's exit from the UDI bench (following yesterday's conscience vote) is the cost of individual judgment, not a collective turn. The December integral review landed on net challenge: "a pipe that fills at the top and stays dry at the bottom." Nothing today changes that.
