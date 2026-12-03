@@ -1,0 +1,227 @@
+[EN]
+Daily News Brief. Thursday, the third of December, 2026.
+
+[EN]
+Good morning, Patricio! A big day for cryptography, a grim day in Ukraine, and some hard numbers for Chile's economy. Here's the rundown.
+
+[EN]
+Sources note: Several named outlets blocked direct access from my tools today, and I couldn't find specific article links for them to retry through the extraction proxy: El País, BBC News RSS, Deutsche Welle, Reuters, AP News, Ars Technica,     and  The  page I got was an old cached copy, and NRK's page and RSS feed didn't load. I covered the gaps with Al Jazeera, The Guardian (read through the extraction proxy), TechCrunch, Emol, La Tercera, Xinhua Español and SVT Nyheter (the backup for the Swedish outlets and NRK), plus the headlines proxy. The Swedish headlines proxy returned an error, so the Sweden section comes from SVT alone.
+
+[EN]
+Top Stories.
+
+[EN]
+NSA and big tech say: switch to post-quantum encryption now.
+
+[EN]
+The US National Security Agency told organisations to move to post-quantum cryptography right away. It said unspecified discoveries by leading AI companies pose "a significant threat to cryptographic systems protecting sensitive information." Within hours, Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI and Oracle issued a joint statement backing the advice. A related government statement adds that the advances aren't "an immediate and widespread threat" yet. Cryptographer Filippo Valsorda reads between the lines that today's 256-bit elliptic curves may be weaker than believed, and that key exchange should move to hybrid post-quantum schemes first. The WireGuard VPN project, meanwhile, is starting work on a "v2" built so its encryption methods can be swapped out.
+
+[EN]
+Sources: The Guardian, NSA, OpenAI (joint statement), Filippo Valsorda, WireGuard mailing list, Hacker News.
+
+[EN]
+Russian barrage kills at least 24 across Ukraine and damages the German embassy in Kyiv.
+
+[EN]
+Russian drone and missile strikes on 2 December killed at least 24 people across Ukraine, 10 of them in Kyiv. The strikes damaged the German embassy's facade and the National Opera, and a hit on a Kharkiv bus station killed six more. Germany has summoned Russia's ambassador. At NATO's Brussels meeting, US Secretary of State Marco Rubio warned the war could spread, and he didn't rule out Polish air defence over western Ukraine. Estonia closed its last border crossings with Russia after a suspected attack on an Estonian drone maker.
+
+[EN]
+Sources: Al Jazeera, The Guardian, SVT.
+
+[EN]
+Chile's economy shrank 1.7% in October, and the slowdown has spread beyond mining.
+
+[EN]
+Chile's Imacec activity index fell 1.7% year on year in October. Manufacturing was down 4.8%, retail 1.8% and services 0.7%. More worrying, the non-mining index also fell 1.0%, when Itaú had expected a small rise. Economists now expect 2026 GDP to shrink by 0.3% to 1%, and Emol's headline sums up the mood: it's "practically impossible to save the year."
+
+[EN]
+Sources: Emol.
+
+[EN]
+Spain's PP and Vox negotiate a government as migrants worry about what comes next.
+
+[EN]
+Alberto Núñez Feijóo's People's Party won the snap election with 134 seats, short of the 176 needed for a majority. The far-right Vox won 52, and the two parties are negotiating either a coalition or Vox support from outside government. Santiago Abascal has made reversing the Socialist government's immigration policies his central demand, including deportations and scrapping the arraigo residency route. Long-settled migrants told Al Jazeera they no longer know what to expect.
+
+[EN]
+Sources: Al Jazeera.
+
+[ES]
+España y América Latina.
+
+[ES]
+Encuesta CEP: la aprobación de Kast cae a 21%.
+
+[ES]
+La aprobación del presidente José Antonio Kast bajó 13 puntos, desde el 34% de abril-mayo hasta el 21%, mientras su desaprobación subió de 52% a 69%. La delincuencia sigue siendo la gran preocupación: el 55% quiere que el gobierno la priorice, seguida de salud (38%) y empleo (35%). El trabajo de campo coincidió con el recorte de la proyección del FMI para Chile y con un paro de camioneros de cuatro días.
+
+[ES]
+Fuente: Emol.
+
+[ES]
+Rosanna Costa renuncia al Banco Central.
+
+[ES]
+La presidenta del Banco Central, Rosanna Costa, renunció como consejera, con efecto a partir del 3 de febrero de 2027. Esa fecha coincide con el fin de su periodo como presidenta, aunque su mandato como consejera seguía hasta 2029. El Ejecutivo tendría a Juan Andrés Fontaine como primera opción, con respaldo republicano, y también suenan Sebastián Claro, Felipe Larraín y Rodrigo Cerda. El Senado deberá aprobar el nombre por mayoría simple.
+
+[ES]
+Fuentes: La Tercera, Emol.
+
+[ES]
+Todos los multifondos de las AFP cayeron en noviembre, golpeados por acciones de IA.
+
+[ES]
+Los cinco multifondos de las AFP tuvieron rentabilidad real negativa en noviembre, afectados por la caída de las acciones extranjeras ligadas a la inteligencia artificial y por los bonos locales. El fondo C tuvo la mayor caída del mes (1,7%) y el E la menor (0,83%), aunque en 36 meses todos siguen en positivo.
+
+[ES]
+Fuente: La Tercera.
+
+[ES]
+Argentina: polémica por la pobreza, la UCA dice 43,4% y el Gobierno defiende al INDEC.
+
+[ES]
+El Observatorio de la Deuda Social de la UCA estima la pobreza en 43,4%, muy por encima del 32,3% oficial del INDEC para el primer semestre. La ministra Sandra Pettovello respondió que las mediciones alternativas tienen menor cobertura y pueden distorsionar el dato real, lo que reabrió la pelea entre el Gobierno y el director del Observatorio, Agustín Salvia.
+
+[ES]
+Fuente: Clarín.
+
+[ES]
+Venezuela firma alianza petrolera con Continental Resources por más de US$6.000 millones.
+
+[ES]
+La presidenta Delcy Rodríguez encabezó el 2 de diciembre la firma de un contrato de participación productiva entre PDVSA y la estadounidense Continental Resources en el Bloque Ayacucho II. Según el medio, la inversión asociada al acuerdo supera los 6.000 millones de dólares y abarca petróleo y gas.
+
+[ES]
+Fuente: La Iguana.
+
+[EN]
+US & International.
+
+[EN]
+Bernie Sanders calls AI a "national emergency".
+
+[EN]
+In a Senate speech, Senator Bernie Sanders called for AI to be declared a national emergency. He cited a rise in sophisticated cyberattacks and warned of threats to finance, healthcare, water systems and millions of jobs. He also repeated his call for the Ban Artificial Superintelligence Act, which would freeze advanced-model development until a federal regulator exists.
+
+[EN]
+Sources: Al Jazeera.
+
+[EN]
+Winter storm floods 20,000 tents in Gaza.
+
+[EN]
+A severe storm flooded at least 20,000 tents in Gaza, and officials say more than 2,000 damaged buildings are at risk of collapse. Doctors fear meningitis as rainwater mixes with sewage. Médecins Sans Frontières says the problem is access, not supply, and is calling on Israel to lift its blockade.
+
+[EN]
+Sources: Al Jazeera.
+
+[EN]
+Pennsylvania measles outbreak climbs past 1,700 cases.
+
+[EN]
+Pennsylvania has now recorded 1,771 measles cases, with nine deaths and 370 hospitalisations. It is at the centre of the worst US outbreak in decades. Across the Atlantic, NHS England says flu hospitalisations are at a record level for this time of year.
+
+[EN]
+Sources: The Guardian.
+
+[EN]
+Australia warns of "heightened" terror threat to Jewish communities as Hanukah begins.
+
+[EN]
+Australia's domestic intelligence agency, ASIO, keeps the national threat level at "probable" and warns of heightened risk to Jewish communities over Hanukah. It points to a rise in antisemitic attacks.
+
+[EN]
+Sources: The Guardian.
+
+[EN]
+Tech & Niche.
+
+[EN]
+Jensen Huang faces a public Senate grilling.
+
+[EN]
+The Nvidia CEO will testify before the Senate banking committee about his affair with Alice Huang, an executive at a Singaporean firm under US investigation for allegedly smuggling Nvidia-linked chips into China, and about how Nvidia's chips reached China. House committee chairs said he showed "willful blindness" during nearly 12 hours of closed-door questioning, and members said Nvidia's general counsel contradicted him. Huang resigned over the affair but was reinstated last week after pressure from tech leaders and the White House.
+
+[EN]
+Sources: The Guardian, TechCrunch.
+
+[EN]
+AWS will run Claude inside customers' own data centres.
+
+[EN]
+At re:Invent, AWS and Anthropic said enterprises can now run Claude on premises for the first time, through AWS "AI Factories" installed in their own facilities and through Bedrock. A new Claude Managed Agents service runs agents inside a customer's own AWS setup. AWS says its Nitro v7 hardware keeps prompts and files inaccessible to both AWS and Anthropic.
+
+[EN]
+Sources: TechCrunch.
+
+[EN]
+Nvidia and SpaceX plan to put AI datacentres in orbit.
+
+[EN]
+Nvidia unveiled Kyber Galaxy, a space-ready version of its Vera Rubin rack co-designed with SpaceX. It holds 72 GPUs and will fly on SpaceX's solar-powered Starmind satellites starting next year. Boston Consulting Group estimates orbital compute could be viable in five to ten years, at 1.5 to 3 times the cost of datacentres on the ground, as "a complementary layer" rather than a replacement.
+
+[EN]
+Sources: The Next Platform.
+
+[SV]
+Sverige.
+
+[SV]
+Ulf Kristersson vald till statsminister.
+
+[SV]
+Riksdagen godkände Ulf Kristersson (M) som statsminister med 127 röster för och 158 emot. SD lade ner sina röster och Centerpartiet var splittrat. Det krävdes 175 nej-röster för att fälla honom. Den nya regeringen består av M, KD, L och C. Kristersson läser upp regeringsförklaringen fredag 4 december klockan 09.00, och skifteskonseljen hos kungen hålls samma dag.
+
+[SV]
+Källa: SVT Nyheter.
+
+[SV]
+SD stödjer övergångsbudget, S, V och MP lägger eget alternativ.
+
+[SV]
+SD röstar först på sin egen budget, men om den faller stödjer partiet regeringens övergångsbudget. Henrik Vinge vill "sätta stopp för höstens politiska turbulens" och ge Sverige "julfrid". S, V och MP vill i sitt alternativ bland annat stärka a-kassan, avskaffa karensavdraget och höja barnbidraget med 200 kronor i månaden, men finansieringen är ännu oklar. Riksdagen debatterar budgeten 9–18 december.
+
+[SV]
+Källa: SVT Nyheter.
+
+[SV]
+Brist på influensavaccin i Västerbotten.
+
+[SV]
+Region Västerbotten har fått färre influensadoser än beställt på grund av produktionsproblem hos leverantören. ”Det går inte att beställa mer”, säger vaccinationssamordnaren Martin Angelin. Riskgrupper och vårdpersonal prioriteras, och nästa leverans väntas först vecka 1.
+
+[SV]
+Källa: SVT Nyheter.
+
+[EN]
+Connecting the Dots.
+
+[EN]
+"This section is interpretation and informed speculation, not reported news — it's me thinking out loud about patterns across today's stories, not a claim of fact. Treat it as a starting point for your own thinking, distinct from everything sourced above."
+
+[EN]
+Patricio, today's loudest signal is that AI has started weakening things we treat as basic infrastructure. The NSA is telling everyone to replace their encryption because of what AI labs have found, Bernie Sanders wants a national emergency declared, and Nvidia is designing datacentres for orbit. That's the same technology showing up as both a security risk and a reason for huge spending. Markets seem to be feeling that tension too. Your own pension system took a hit from it: every AFP multifondo lost money in November partly because of falling AI-linked foreign stocks. If AI turns from a growth story into an expensive security-upgrade cycle, that could keep weighing on the global equity part of Chilean retirement savings for a while. It's worth watching rather than panicking about, since all funds are still positive over three years.
+
+[EN]
+The encryption story also lands close to home in a practical way. Chilean banks, the CMF, Transbank and every exporter that signs digital contracts run on the same elliptic-curve cryptography Filippo Valsorda now thinks may be weaker than believed. Upgrades like this usually reach emerging markets late, so this could become a quiet compliance and IT-spending pressure in Chile in 2027. If you use a VPN or self-host anything, it could also be a personal to-do item.
+
+[EN]
+Domestically, the numbers fit together uncomfortably. October's activity fell even outside mining, Kast's approval has dropped to 21% with crime still the top worry, and Rosanna Costa is leaving the Central Bank just as the economy heads for a possible contraction year. A new Central Bank president arriving in a recession, with a government low in the polls, raises the chance of political pressure for faster rate cuts. That could weigh on the peso, which matters for anything you buy priced in dollars. Petrol prices are falling, which helps a little in the short term.
+
+[EN]
+Regionally, Spain's turn toward a PP–Vox government and Venezuela's opening to US oil capital are two different faces of the same rightward, deal-driven shift running through the Ibero-American world. Meanwhile Europe's eastern edge is hardening: an embassy hit in Kyiv, Estonia closing its border, Rubio warning of spillover. None of this is a confident prediction. But a more security-focused Europe and a cheaper-oil Americas could make Chile's copper and lithium pitch more about reliability and less about price. It's something to keep an eye on.
+
+[EN]
+Hypothesis Watch.
+
+[EN]
+An ongoing daily scan of your standing hypothesis about AI, the inner voice and social cohesion, read against the recent trend in the log, not a full re-argument.
+
+[EN]
+(a) Shrinking authority cycles: support. Today's sharpest example is the cryptography news. The NSA and eight rival AI and cloud companies are effectively saying that encryption assumptions treated as settled for two decades may not hold, after AI-driven discoveries (The Guardian). This follows the 1 December entry about "unbreakable" lattice crypto being shaken. Political authority is wearing down fast too: Kast's approval fell 13 points in about six months (Emol), and Huang faces a public grilling a week after his reinstatement. That extends (a)'s unbroken run since 11 September. Keep in mind this month's integral review warning that the (a) criterion is so loose almost anything counts. The crypto story is a genuinely strong signal, while the poll slide is ordinary political wear.
+
+[EN]
+(b) Stronger internal voice: support. Independent experts like Filippo Valsorda and WireGuard's maintainer read the NSA notice in public, reached their own conclusions and gave concrete advice instead of waiting for official guidance (Filippo Valsorda, WireGuard). Using the review's suggested tagging, this is reconnection-type: individual judgment shared openly with a community, not withdrawal. That continues the 2 December pattern of public expert vetting.
+
+[EN]
+(c) and (d): neutral. Nothing today shows people moving away from individualism. The closest thing to cohesion is eight competing companies and the NSA issuing a joint statement, which is institutional coordination and not the grassroots cohesion (d) is about. Ukraine's escalation and Spain's polarisation pull the other way. That matches this month's integral review verdict of net challenge, its image of "a pipe that fills at the top and stays dry at the bottom," and nothing today changes it.
