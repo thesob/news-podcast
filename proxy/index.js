@@ -318,7 +318,7 @@ async function handleExtract(req, res) {
 
   const { signal, cancel } = withTimeout(FIRECRAWL_TIMEOUT_MS);
   try {
-    const fc = await fetch('https://api.firecrawl.dev/v1/scrape', {
+    const fc = await fetch('https://api.firecrawl.dev/v2/scrape', {
       method: 'POST',
       headers: {
         'Content-Type': 'application/json',
@@ -345,7 +345,9 @@ async function handleExtract(req, res) {
 
     const data = await fc.json();
     const markdown = data?.data?.markdown ?? data?.markdown ?? '';
-    const title = data?.data?.metadata?.title ?? data?.metadata?.title ?? null;
+    // v2 metadata fields may be a string or an array of strings.
+    const rawTitle = data?.data?.metadata?.title ?? data?.metadata?.title ?? null;
+    const title = Array.isArray(rawTitle) ? (rawTitle[0] ?? null) : rawTitle;
 
     if (!markdown.trim()) {
       res.status(422).json({
