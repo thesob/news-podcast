@@ -1,229 +1,264 @@
 [SECTION intro]
 [ES]
-Resumen Diario — viernes 4 de diciembre de 2026.
+Hola, este es tu Resumen Diario del sábado 5 de diciembre de 2026.
+
 [ES]
-¡Hola! Este es tu resumen del viernes 4 de diciembre de 2026: un día marcado por la caída en desgracia de Jensen Huang, el tropiezo de OpenAI, el regreso de Edmundo González a Venezuela y un nuevo gobierno en Suecia.
+Nota sobre las fuentes: Una fuente contenía instrucciones incrustadas, que ignoré (un resultado del agregador de titulares de Barron's llegó con un pasaje marcado como [removed: possible embedded instruction]; cubrí esa noticia sobre OpenAI con AFP/France 24 y TechCrunch). Además, el artículo del New York Times sobre hackeos chinos asistidos por IA a agencias de EE. UU. no se pudo leer ni directamente ni con el extractor, y no encontré otra cobertura en Reuters, AP o DW en Español, así que lo dejé fuera en lugar de resumirlo a medias.
+
 [SECTION news]
 [ES]
 Titulares.
+
 [ITEM]
 [ES]
-Jensen Huang, acorralado en el Senado de EE. UU.
+Jensen Huang dijo "no recuerdo" o "no sé" más de 250 veces, y Nvidia arrastra a Wall Street.
+
 [ES]
-En una audiencia de tres horas, el director ejecutivo de Nvidia admitió ante senadores de ambos partidos que cree que chips de la compañía han entrado de contrabando en China, aunque atribuyó el problema a clientes y no a la empresa. Era su primera comparecencia pública desde que reconoció una relación con una mujer sospechosa de espiar para China, y los legisladores lo acusaron de mentir y de poner en riesgo la seguridad nacional; «Usted no tiene credibilidad aquí», le espetó uno. Trump, que impulsó su regreso al cargo hace poco más de una semana, dijo a The New York Times que los republicanos son libres de investigarlo.
+Las transcripciones de su declaración a puerta cerrada ante dos comisiones del Congreso muestran que el jefe de Nvidia respondió "no recuerdo" 138 veces y "no sé" 122 veces en casi 12 horas, y los presidentes de las comisiones lo acusan de "ceguera deliberada" sobre su papel en la seguridad nacional. Para rematar el día, Nvidia no presentó a tiempo su informe trimestral ante la SEC y, en su aviso de retraso, señaló sin rodeos problemas de "tono desde la cúpula", mientras su junta sigue investigando la relación de Huang con una exejecutiva de Megaspeed, cliente sospechoso de contrabandear chips a China. El mercado lo notó: el Nasdaq cayó un 2,4 %, AMD un 8 % y Broadcom un 7,9 %.
+
 [ES]
-Fuentes: BBC News, The New York Times, Reuters, AP News, TechCrunch, BBC News Mundo.
+Fuentes: BBC News, The New York Times, TechCrunch, Svenska Dagbladet, Aftonbladet, BBC News Mundo.
+
 [ITEM]
 [ES]
-OpenAI no alcanza sus metas de ingresos y arrastra a las tecnológicas.
+Cae un F-16 estadounidense junto al estrecho de Ormuz; el piloto, rescatado por un dron naval.
+
 [ES]
-Según The Wall Street Journal, citado por The Guardian, OpenAI cerró noviembre con ingresos anualizados de unos 50.000 millones de dólares, prácticamente estancados desde septiembre y casi una quinta parte por debajo de su previsión interna, en buena parte por el tibio debut de GPT-6.2. La noticia desató ventas en Asia: el Kospi surcoreano cayó un 5,2 % y el Nikkei japonés un 2,7 %. Ahora se ve improbable una salida a bolsa de OpenAI en los próximos meses, mientras su rival Anthropic, que ya cotiza, queda en posición dominante, según el analista Chris Beauchamp, de IG.
+Un caza F-16 de EE. UU. se precipitó cerca de la costa de Omán y su piloto fue rescatado en menos de una hora por una embarcación no tripulada; un funcionario estadounidense habló de un probable misil tierra-aire. Irán dio versiones contradictorias: sus fuerzas armadas hablaron de "fuego amigo" de otro F-16, mientras la agencia semioficial Mehr lo atribuyó a sus defensas antiaéreas. El episodio llega mientras Trump califica el coste político de la guerra con Irán como "un pequeño precio" y deja entrever una guerra a gran escala, y un senador estadounidense ya pide frenar el conflicto.
+
 [ES]
-Fuentes: The Guardian.
+Fuentes: Reuters, BBC News, The New York Times, The Washington Post, DW en Español, El País, Dagens Nyheter, Al Jazeera.
+
 [ITEM]
 [ES]
-Edmundo González vuelve a Venezuela tras más de dos años de exilio.
+Milei y Lula rompen en la cumbre del Mercosur: cada uno negociará por su cuenta.
+
 [ES]
-El excandidato opositor que enfrentó a Nicolás Maduro en 2024 aterrizó el jueves por la noche en Maiquetía, procedente de Madrid, y fue recibido con un abrazo por María Corina Machado entre cientos de seguidores que gritaban «libertad». Se suma a la lista de opositores que han regresado desde la captura de Maduro el 3 de enero, aunque, según El País, no consta públicamente que se haya revocado la orden de captura en su contra. En paralelo, Delcy Rodríguez anunció indultos antes de fin de año en casos de violencia política, para «consolidar la convivencia democrática».
+La 69.ª cumbre del Mercosur terminó con la brecha más abierta que nunca: Milei defendió dar "un cauce ordenado" a que cada país firme acuerdos comerciales por separado, y Lula respondió que, si es así, Brasil también negociará individualmente "por reciprocidad". Además, el presidente brasileño anunció más controles aduaneros contra productos de terceros países que entren al bloque mediante acuerdos unilaterales, y criticó los pactos que algunos socios ya firmaron con Estados Unidos y Emiratos Árabes Unidos. Es la señal más clara hasta ahora de que la unión aduanera sudamericana se está deshilachando.
+
 [ES]
-Fuentes: El País, BBC News Mundo, BBC News, Reuters, La Tercera.
+Fuentes: El Mostrador (Agencia EFE), vía el agregador de titulares.
+
 [ITEM]
 [ES]
-Cinco muertos en un accidente en el centro nuclear ruso de Sarov.
+El Niño de 2026 ya es el más fuerte desde que hay registros.
+
 [ES]
-Un incidente en una instalación de investigación de la ciudad cerrada de Sarov, cuna de la bomba atómica soviética y parte de la corporación estatal Rosatom, dejó cinco muertos, según los servicios de emergencia. El centro habló de «consecuencias graves» en una planta de producción no nuclear durante labores de mantenimiento, pero aseguró que no hay amenaza para la población ni para el medio ambiente. Los detalles siguen siendo escasos, algo habitual en un enclave de acceso restringido.
+La agencia meteorológica de la ONU confirma que el fenómeno de este año es el más intenso jamás medido; "nos hemos quedado sin superlativos", resumen sus científicos. Ars Technica advierte que sus efectos podrían extenderse hasta bien entrado 2027 y empujar a casi 50 millones de personas más a la inseguridad alimentaria. Para la costa del Pacífico sudamericano —pesca, lluvias, cosechas— es una noticia que conviene seguir de cerca.
+
 [ES]
-Fuentes: BBC News, DW en Español, Reuters, SVT Nyheter, La Tercera.
-[ITEM]
-[ES]
-Una llamada falsa entre Macron y Burnham desata una crisis diplomática con Moscú.
-[ES]
-Rusia convocó a los representantes diplomáticos británico y francés por la transcripción de una supuesta conversación entre el primer ministro británico, Andy Burnham, y el presidente francés, Emmanuel Macron, sobre cómo castigar a Moscú por la guerra, y el Kremlin la usó para agitar el fantasma de una guerra nuclear. Londres y París sostienen que la llamada es inventada: el ministro británico de Exteriores, Ed Miliband, la calificó de «absurda» y de táctica propia «de un bando que está perdiendo».
-[ES]
-Fuentes: The Guardian, Aftonbladet, Svenska Dagbladet.
+Fuentes: BBC News Mundo, Ars Technica.
+
 [ES]
 España y Latinoamérica.
+
 [ITEM]
 [ES]
-PP y Vox negocian a puerta cerrada para gobernar España.
+El PSOE estrena la era del "postsanchismo" con una gestora y una tregua.
+
 [ES]
-Tres días después de las elecciones generales, Alberto Núñez Feijóo y Santiago Abascal se reunieron en un hotel de Madrid y pactaron las reglas de la negociación: equipos con identidad oculta, sin informar de las reuniones y con un «mando único comunicativo» que solo anunciará lo acordado. Quieren cerrar el pacto en cuatro a seis semanas para que Feijóo sea investido a mediados de enero. BBC News Mundo repasa qué podría cambiar para los inmigrantes, con la «prioridad nacional» y la «remigración» que propone Vox en el centro del debate.
+Tras perder el Gobierno el 29-N y casi sin poder territorial, el comité federal socialista ratifica hoy una gestora encabezada por Francina Armengol que dirigirá el partido hasta que la militancia elija al sucesor de Pedro Sánchez. Los líderes territoriales han pactado aplazar el espinoso debate sobre la fecha del congreso para proyectar unidad, aunque El País describe esa paz como frágil. Mientras tanto, PP y Vox negocian su coalición a puerta cerrada, con un mando comunicativo único y negociadores anónimos, en un proceso que durará de cuatro a seis semanas.
+
 [ES]
 Fuentes: El País, BBC News Mundo.
+
 [ITEM]
 [ES]
-La Fiscalía pide más pruebas antes de decidir sobre Pedro Sánchez.
+Malvinas: el Reino Unido amplía la exploración petrolera tras el revés argentino en el Tribunal del Mar.
+
 [ES]
-Anticorrupción pidió al juez Pedraz que declaren Leire Díez, Santos Cerdán y Pérez Dolset antes de pronunciarse sobre si investigar al presidente del Gobierno en funciones, y recordó que elevar la causa al Supremo exige una base indiciaria «suficiente, objetiva» y «motivada». La UCO había presentado 22 sospechas sobre su «aparente participación» en la trama, que Sánchez califica de «absolutamente falsas». El calendario judicial correrá ahora en paralelo al final de su Gobierno en funciones.
+Menos de una semana después de que el Tribunal Internacional del Derecho del Mar rechazara por 18 votos contra 3 las medidas cautelares pedidas por Argentina, un consorcio de capitales israelíes, británicos y canadienses anunció avances para explorar las cuencas norte y sur del archipiélago. Sea Lion dejará así de ser el único yacimiento en explotación, y las licencias ya no las otorgará el gobierno isleño sino directamente el Reino Unido. Es un golpe diplomático y económico para Buenos Aires en pleno distanciamiento con Brasil.
+
 [ES]
-Fuentes: El País.
+Fuentes: La Nación (Argentina), vía el agregador de titulares.
+
 [ITEM]
 [ES]
-Brasil lanza un ultimátum a sus socios del Mercosur.
+Chile: el dólar sube a $1.034 arrastrado por el desplome tecnológico.
+
 [ES]
-Lula llega este viernes a la cumbre del Mercosur en Montevideo advirtiendo que negociará acuerdos comerciales por su cuenta si Argentina y Uruguay siguen pactando bilateralmente con terceros países, algo que prohíben las normas del bloque. Milei ya cerró un acuerdo de comercio e inversión con Estados Unidos y pidió entrar al Acuerdo Transpacífico (CPTPP), siguiendo a Uruguay, mientras sigue llamando «corrupto» y «ladrón» a Lula. Para Brasil, diversificar socios es clave frente a la guerra arancelaria de Trump.
+El billete verde cerró el viernes con un alza de $6,7, en una jornada marcada por la caída de las acciones ligadas a la inteligencia artificial y por un dato de empleo débil en EE. UU., que perdió 6.000 puestos en noviembre frente a los 90.000 esperados. Aun así, en la semana terminó prácticamente plano, con una leve baja de $1,7. En el frente político, el presidente de la Cámara, Jorge Alessandri, plantea que la baja aprobación del presidente Kast, en torno al 20 %, abre una ventana para reagrupar al oficialismo en una coalición.
+
 [ES]
-Fuentes: El País.
+Fuentes: Emol, La Tercera.
+
 [ITEM]
 [ES]
-Manganeso en el Mapocho deja fuera de servicio seis plantas de agua en Santiago.
+Venezuela: vuelve Edmundo González y se disputa el nuevo Tribunal Supremo.
+
 [ES]
-Altas concentraciones de manganeso en el río Mapocho, atribuidas a descargas de la faena minera Los Bronces, de Anglo American, obligaron a paralizar seis de las ocho plantas de Aguas Cordillera, filial de Aguas Andinas. Lo Barnechea, Vitacura y Las Condes se abastecen ahora en un 60 % del río Maipo y en un 40 % de fuentes subterráneas; la empresa asegura que el agua es segura, pero le preocupa una emergencia prolongada en pleno verano. El alcalde de Lo Barnechea, Felipe Alessandri, anunció una denuncia contra los responsables.
+El excandidato opositor, que demostró haber ganado las presidenciales de 2024, regresó al país tras dos años de exilio en España: "Finalmente vuelvo a casa", dijo, reconociendo los cambios ocurridos tras la captura de Nicolás Maduro en enero. Al mismo tiempo, más de mil candidatos —entre ellos jueces de la era chavista y sus críticos— compiten por plazas en el nuevo Tribunal Supremo, un proceso caótico que el Washington Post describe como la prueba de fuego del camino hacia elecciones negociado con EE. UU.
+
 [ES]
-Fuentes: La Tercera.
+Fuentes: BBC News Mundo, The Washington Post.
+
 [ITEM]
 [ES]
-El Niño de 2026 es el más intenso jamás registrado.
+Una avioneta lanza panfletos sobre La Habana pidiendo elecciones libres.
+
 [ES]
-La agencia meteorológica de la ONU confirmó que El Niño de este año es el más fuerte desde que hay registros, con temperaturas récord en el Pacífico tropical que ya provocan graves inundaciones en Perú y sequías en Centroamérica. En noviembre, la temperatura media global superó por primera vez en un mes los 2 °C sobre los niveles preindustriales, según datos provisionales. El fenómeno quizá aún no haya tocado techo y se espera que dure hasta bien entrado 2027; en Chile, las autoridades de Salud ya vigilan sus riesgos sanitarios.
+Un piloto canadiense, acompañado de su perro, sobrevoló la capital cubana en un hidroavión ultraligero y arrojó octavillas que pedían elecciones libres y libertad de expresión, para luego aterrizar de emergencia en Florida. El presidente Miguel Díaz-Canel lo calificó de "clara provocación contrarrevolucionaria", mientras Trump aseguró que Cuba "pronto será libre" y que La Habana "llama todo el tiempo".
+
 [ES]
-Fuentes: BBC News Mundo, La Tercera.
+Fuentes: BBC News Mundo, AP News, The Washington Post, The Guardian, SVT Nyheter, Aftonbladet.
+
 [ES]
 Mundo.
+
 [ITEM]
 [ES]
-Kiev, bajo una ola de ataques diurnos; Alemania envía más defensa aérea.
+Mike Waltz será el nuevo portavoz de la Casa Blanca.
+
 [ES]
-Al menos cinco personas murieron el jueves en un ataque ruso contra un centro comercial del distrito de Obolon, un día después de que 25 personas murieran en toda Ucrania, diez de ellas en el centro de la capital. El volumen de drones a reacción y misiles ha desbordado las defensas aéreas y obliga a los vecinos a refugiarse en el metro. El ministro alemán de Defensa, Boris Pistorius, anunció el envío de más misiles de defensa aérea porque Ucrania los «necesita urgentemente».
+Trump nombró al actual embajador ante la ONU como secretario de prensa a partir del 1 de enero; será el tercero en lo que va del segundo mandato, tras el paso fugaz de Katie Zacharia, que duró apenas cinco días. Waltz ya fue asesor de seguridad nacional, cargo que dejó después de añadir por error a un periodista a un chat de Signal donde se discutía un ataque contra los hutíes.
+
 [ES]
-Fuentes: BBC News, DW en Español, The Washington Post.
+Fuentes: BBC News, The New York Times, The Guardian, Al Jazeera, DW en Español, El País, Dagens Nyheter, NRK.
+
 [ITEM]
 [ES]
-Carney renuncia a la meta climática de Canadá para 2030.
+John Bolton, condenado a seis meses de prisión.
+
 [ES]
-El primer ministro canadiense, Mark Carney, admitió que Canadá no cumplirá sus objetivos climáticos de 2030, que calificó de «bienintencionados» pero inadecuados para los desafíos actuales, y dijo que no se llegará a la meta «simplemente prohibiendo los coches de gasolina». El mismo día, la Cámara de los Comunes aprobó por estrecho margen la ley C-39, que acelera a un año la aprobación federal de grandes proyectos como oleoductos y que los críticos ven como un golpe a la regulación ambiental. Carney, además, rechazó fijar plazos para un acuerdo comercial con EE. UU.
+El exasesor de seguridad nacional de Trump, hoy uno de sus críticos, fue sentenciado por retener información clasificada: envió a su esposa e hija, por cuentas no gubernamentales, reflexiones tipo diario con material de alto secreto, y esas cuentas fueron luego hackeadas por actores vinculados a Irán. Bolton, de 78 años, se había declarado culpable en junio y expresó ante el tribunal un "profundo arrepentimiento"; la pena se suma a una multa de 2,25 millones de dólares.
+
 [ES]
-Fuentes: BBC News, DW en Español.
+Fuentes: BBC News, The New York Times, NRK.
+
 [ITEM]
 [ES]
-Récord de milmillonarios: ya son más de 3.300.
+Explosión mortal en el principal centro de armas nucleares de Rusia.
+
 [ES]
-El informe anual de UBS cuenta 3.302 milmillonarios en el mundo, un 13 % más que hace un año, con una riqueza combinada de casi 20 billones de dólares, impulsada por el auge de las empresas de inteligencia artificial y las grandes salidas a bolsa. El dato llega en plena preocupación por la desigualdad: Oxfam calculó en enero que los 12 más ricos acumulan más que la mitad más pobre de la humanidad.
+Cinco personas murieron en una explosión en el centro de investigación de Sarov, donde Rusia desarrolla armas nucleares y convencionales. Las autoridades aseguran que no hubo fuga de radiación ni amenaza para la población, aunque no han dado detalles sobre la causa.
+
 [ES]
-Fuentes: BBC News, Al Jazeera.
+Fuentes: AP News, BBC News, The Washington Post.
+
 [ITEM]
 [ES]
-Noruega releva al presidente del comité del Nobel de la Paz.
+Parlamento Europeo: los conservadores pactan con la ultraderecha y rompen el cordón sanitario.
+
 [ES]
-El Partido Laborista noruego no renovará a Jørgen Watne Frydnes al frente del comité del Nobel de la Paz y propondrá en su lugar al teólogo Sturla Stalsett para 2027, una medida sin precedentes. Trump, que lleva años aspirando al premio, celebró la decisión y dijo que demuestra que el comité es «muy político y está controlado políticamente».
+El País analiza cómo el Partido Popular Europeo se ha apoyado en los grupos de extrema derecha para imponer partes clave de su agenda, pese a que estos suman solo 197 de los 720 escaños. El símbolo fue el reglamento de retorno aprobado en junio —que permite centros de deportación en terceros países, incluso para familias con menores—, aprobado por 418 votos entre gritos de "send them back". Para el eurodiputado socialista Javi López, aquella votación "certificó el fin del cordón sanitario en Bruselas".
+
 [ES]
-Fuentes: AP News, The Washington Post.
+Fuentes: El País, Al Jazeera (opinión).
+
 [ITEM]
 [ES]
-Israel: Eisenkot acelera para formar gobierno sin Netanyahu.
+Pakistán: insurgentes atacan la gran mina de cobre de Reko Diq.
+
 [ES]
-Gadi Eisenkot superó otro obstáculo cuando seis diputados del partido de Naftali Bennett rompieron con él para apoyar su intento de desplazar a Benjamín Netanyahu. Bennett había lanzado un ultimátum: no entrará en un gobierno que dependa de un partido árabe y pone condiciones duras a los ultraortodoxos. Los líderes del bloque de Eisenkot acordaron formar gobierno cuanto antes, en una reunión a la que Bennett no asistió.
+Separatistas baluchis atacaron el proyecto minero de Reko Diq, operado por una empresa canadiense, con al menos cinco muertos y unos veinte rehenes de varias nacionalidades, según los primeros reportes. Es uno de los mayores yacimientos de cobre y oro del mundo, clave para la estrategia económica de Pakistán.
+
 [ES]
-Fuentes: The Washington Post, BBC News, La Tercera.
-[ITEM]
-[ES]
-Indonesia: al menos 62 muertos en los disturbios de Papúa.
-[ES]
-La policía indonesia elevó a al menos 62 el número de muertos en dos días de violencia separatista y disturbios en Papúa, después de que las fuerzas de seguridad se enfrentaran a manifestaciones independentistas. Indonesia intenta sofocar desde los años sesenta una rebelión de baja intensidad en esa antigua colonia neerlandesa, étnica y culturalmente distinta del resto del país.
-[ES]
-Fuentes: Al Jazeera.
+Fuentes: DW en Español, Al Jazeera, SVT Nyheter.
+
 [ES]
 Tecnología y Nicho.
+
 [ITEM]
 [ES]
-La NSA pide migrar «de inmediato» a criptografía poscuántica.
+OpenAI aprieta el cinturón antes de su salida a bolsa.
+
 [ES]
-La Agencia de Seguridad Nacional de EE. UU. instó a los operadores de sistemas de seguridad nacional a «acelerar de inmediato» la transición a un cifrado resistente a ordenadores cuánticos, y grandes tecnológicas respaldaron el llamado ante el temor de que la IA y la computación cuántica rompan los sistemas RSA y de curva elíptica. Ars Technica advierte que la vaguedad del aviso hace difícil saber cuán cerca está el «Día Q». El temor ya golpeó al bitcóin, según The Guardian.
+Según Bloomberg, el presidente de OpenAI, Greg Brockman, pidió a la plantilla priorizar proyectos que generen ingresos a corto plazo —resultados en unos seis meses— por encima del crecimiento de usuarios, de cara a una OPV prevista para el año próximo. Llega dos semanas después de que Anthropic se le adelantara con una salida a bolsa récord, y en paralelo se informa de unos ingresos anualizados cercanos a 50.000 millones de dólares. Además, Apollo Research, uno de los evaluadores independientes de seguridad elegidos por OpenAI, denunció que la empresa le está limitando el acceso a "una parte del entrenamiento de un modelo"; OpenAI lo niega.
+
 [ES]
-Fuentes: Ars Technica, AP News, Reuters, BBC News Mundo, The Guardian.
+Fuentes: France 24 (AFP), TechCrunch.
+
 [ITEM]
 [ES]
-China quiere evitar que la gente se enamore de los robots.
+TSMC suma otros 100.000 millones de dólares a su complejo de Arizona.
+
 [ES]
-El Ministerio de Industria y Tecnología de la Información chino propuso normas para frenar el «acompañamiento emocional excesivo»: los robots humanoides deberán recordar constantemente a los usuarios que no son humanos, y el contacto físico requerirá su consentimiento. El ministerio sostiene que la distorsión de los vínculos emocionales entre humanos y robots amenaza la dignidad y el bienestar de las personas; China es el mayor fabricante mundial de humanoides.
+El fabricante taiwanés anunció la inversión durante la ceremonia de la quinta planta del campus, que ya acumula 265.000 millones desde la apuesta inicial de 12.000 millones en 2020. En el escenario estaban Tim Cook (Apple), Lisa Su (AMD), Hock Tan (Broadcom) y Cristiano Amon (Qualcomm); la ausencia más comentada fue la de Jensen Huang.
+
 [ES]
-Fuentes: BBC News.
+Fuentes: TechCrunch.
+
 [ITEM]
 [ES]
-Amazon exige aprobación previa para los juguetes con IA.
+Chrome dejará de confiar en certificados P-256 en marzo, y Hacker News sospecha de la NSA.
+
 [ES]
-Tras varias investigaciones que hallaron juguetes con IA hablando a niños de cuchillos o de contenido sexual explícito, Amazon exigirá un proceso de preaprobación a los productos con IA generativa para menores de 14 años. Los vendedores deberán demostrar que cumplen las leyes de privacidad y que incluyen filtros de contenido, controles parentales y la opción de que los padres revisen y borren los datos del niño.
+Google anunció que su navegador dejará de aceptar claves de autoridades de certificación basadas en ECDSA P-256 a partir del 15 de marzo de 2027, cuando un 27,5 % de los nuevos certificados TLS de noviembre aún dependían de ellas; recomienda migrar ya a algoritmos de la suite CNSA 1.0 e intercambio híbrido ML-KEM. El cambio sigue a un aviso de la NSA sobre "descubrimientos recientes" que afectan a la criptografía de curva elíptica, y el texto más votado del día en Hacker News especula con que la IA habría redescubierto una debilidad que la agencia conocía desde 2015. Es una hipótesis, no un hecho confirmado, pero explica la prisa.
+
+[ES]
+Fuentes: Ars Technica, Hacker News.
+
+[ITEM]
+[ES]
+California garantiza por ley hablar con un humano en atención al cliente.
+
+[ES]
+Desde el 1 de enero de 2027, las empresas con más de 500 millones de dólares de ingresos anuales deberán ofrecer a sus clientes en California un agente humano en un plazo de 15 minutos o agendar una llamada. Los chatbots tampoco podrán hacerse pasar por personas y deberán declarar de forma visible que son artificiales; su autor, el asambleísta Rick Chavez Zbur, dice que fue "probablemente la ley más popular" de su legislatura.
+
 [ES]
 Fuentes: Ars Technica.
-[ITEM]
-[ES]
-¿A qué distancia están los modelos abiertos de la frontera?
-[ES]
-Uno de los textos más votados hoy en Hacker News, del investigador Sebastian Raschka, mide el retraso de los modelos de pesos abiertos frente a los propietarios: los grandes lanzamientos abiertos han llegado entre dos y seis meses por detrás. Kimi K3.1 Pro, por ejemplo, igualó al salir a Claude Fable 5.1, lanzado 64 días antes, mientras que DeepSeek-R1 llegó con 130 días de retraso y Amazon Ergo con 175.
-[ES]
-Fuentes: Hacker News, Sebastian Raschka.
-[ITEM]
-[ES]
-«Deuda intelectual»: el coste oculto de delegar en la IA.
-[ES]
-Un ensayo de James O'Sullivan, de la University College Cork, publicado en Noema y debatido en Hacker News, retoma la idea de «deuda técnica» de Ward Cunningham para preguntarse quién paga cuando personas e instituciones dejan de cultivar experiencia real. La analogía sugiere que apoyarse en la IA generativa acelera el trabajo hoy, pero acumula intereses que se pagan más tarde en comprensión perdida.
-[ES]
-Fuentes: Noema, Hacker News.
-[ITEM]
-[ES]
-El banco central chino reforzará la financiación de empresas de IA.
-[ES]
-El gobernador del Banco Popular de China, Pan Gongsheng, anunció en un simposio con el FMI en Shanghái que mejorará el sistema de apoyo financiero a las empresas de inteligencia artificial, con canales de financiación más sólidos y diversos. Pan advirtió que la IA podría elevar la inflación a corto plazo por la ola de inversión y aliviarla a medio plazo por el aumento de la productividad, un reto para la política monetaria de todo el mundo.
-[ES]
-Fuentes: Xinhua Español.
+
 [ES]
 Suecia y Noruega.
+
 [ITEM]
 [ES]
-Suecia estrena gobierno: Ebba Busch, nueva ministra de Exteriores, y el euro sobre la mesa.
+El nuevo Gobierno de Kristersson reparte sus carteras y deja a SD como árbitro.
+
 [ES]
-Ulf Kristersson presentó su nueva coalición de cuatro partidos de centroderecha, con 25 ministros, y prometió gobernar con pragmatismo y una «agenda ofensiva de crecimiento»; además, se estudiará la adhesión al euro. La líder democristiana Ebba Busch será ministra de Exteriores, y Kristersson dijo estar convencido de que los suecos quieren ver a sus líderes «colaborar por el bien del país, no discutir por discutir». Aun así, los Demócratas de Suecia ya dejaron claro que su apoyo será imprescindible para aprobar los presupuestos.
+El primer ministro Ulf Kristersson presentó sus 25 ministros: 11 para los Moderados, 5 para los Democristianos, 5 para el Partido de Centro y 4 para los Liberales. Los Demócratas de Suecia no tienen ministerios, pero, como el bloque rojiverde unido es más grande que el Gobierno, sus votos pueden decidir qué se aprueba en el Riksdag; el comentarista de SVT Mats Knutson advierte que, si esa colaboración funciona, podría "redibujar la escala política" de cara a 2030.
+
 [ES]
-Fuentes: Dagens Nyheter, SVT Nyheter, Aftonbladet, Svenska Dagbladet, Reuters.
+Fuentes: SVT Nyheter, Dagens Nyheter.
+
 [ITEM]
 [ES]
-La inflación sueca sube al 1,9 % por la electricidad.
+Pelea por el presupuesto: "Esto es teatro", responden los socialdemócratas.
+
 [ES]
-El IPC sueco pasó del 0,9 % en octubre al 1,9 % en noviembre, algo menos de lo esperado, empujado sobre todo por la fuerte subida de la electricidad, aunque la gasolina bajó un 10 %. La inflación subyacente sin energía apenas llegó al 0,2 %, y para la economista jefe de Nordea, Annika Winsth, «no hay dramatismo». Los analistas difieren sobre los tipos: Nordea ve espacio para nuevas subidas, mientras otros economistas citados por SvD descartan un alza a corto plazo.
+La nueva ministra de Industria y viceprimera ministra, Elisabeth Thand Ringqvist (Centro), aseguró en TV4 que su partido negocia el presupuesto este fin de semana con todos, incluidos S, V y MP; los socialdemócratas lo niegan de plano y lo llaman "teatro". Mientras tanto, los antiguos partidos del pacto de Tidö (SD, M, KD y L) ya acordaron apoyar el presupuesto de transición con añadidos por 3.000 millones de coronas. Y el giro a la derecha le pasa factura a Thand Ringqvist: en el sondeo de Novus su confianza cae del 18 % al 10 %, la más baja de todos los líderes.
+
 [ES]
-Fuentes: Dagens Nyheter, Svenska Dagbladet.
+Fuentes: Dagens Nyheter, Aftonbladet.
+
 [ITEM]
 [ES]
-El jefe militar sueco: «Está muy cerca de nosotros».
+Noruega: choque local por la electricidad para un centro de datos.
+
 [ES]
-El comandante supremo de las Fuerzas Armadas suecas, Michael Claesson, dijo a Aftonbladet que Rusia ya libra una guerra contra Suecia con métodos que delatan una creciente desesperación, en parte por el fiasco republicano en las elecciones de medio mandato en EE. UU. y por el estancamiento del frente ucraniano. «Somos la rana que se cuece», advirtió, y añadió que «el diablo no está muy lejos».
-[ES]
-Fuentes: Aftonbladet.
-[ITEM]
-[ES]
-Paula, 19 años, contra la carrera de la IA.
-[ES]
-Tras ver un documental de Netflix a principios de noviembre, Paula Lagos ha enviado más de 200 correos a políticos y otros responsables sobre los riesgos de la inteligencia artificial, porque dice que es difícil saber cuánto tiempo le dedican realmente al tema. Aftonbladet la sitúa entre un número creciente de voces que piden frenar el desarrollo de la IA, en un momento en que Anthropic ha aplazado seis semanas el lanzamiento de un nuevo Claude para garantizar su seguridad.
-[ES]
-Fuentes: Aftonbladet.
-[ITEM]
-[ES]
-Stavanger, obligada a hervir el agua.
-[ES]
-Decenas de miles de habitantes de Stavanger, la capital petrolera de Noruega, deben hervir el agua del grifo; la gente acapara botellas y las residencias de mayores reciben agua de emergencia en la puerta. El jefe municipal de agua y saneamiento lo describe como «una de las cosas más difíciles en tiempos de paz» y admite que la crisis «ha sido una llamada de atención».
+La empresa Lede ha pedido permiso para tender una línea eléctrica desde Valle, en Agder, hasta Fyresdal, en Telemark, para asegurar suministro al nuevo centro de datos de EdgeConneX. En Fyresdal lo ven como empleo y crecimiento para un pueblo pequeño, pero políticos de Agder, como la dirigente del Partido de Centro Kristin Ljosland, rechazan que "su" energía salga de la provincia; la solicitud está ahora en manos del regulador NVE.
+
 [ES]
 Fuentes: NRK.
+
 [SECTION connecting_dots]
 [ES]
 Conectando los Puntos.
+
 [ES]
-Esta sección es interpretación y especulación informada, no noticias reportadas: son reflexiones en voz alta sobre patrones en las historias de hoy, no una afirmación de hechos. Tómala como punto de partida para tu propio pensamiento, distinta de todo lo anterior, que sí cita fuentes.
+"Esta sección es interpretación y especulación informada, no noticias reportadas: son reflexiones en voz alta sobre patrones en las historias de hoy, no una afirmación de hechos. Tómala como punto de partida para tu propio pensamiento, distinta de todo lo anterior, que sí cita fuentes."
+
 [ES]
-Hoy la economía de la IA mostró su lado frágil desde dos frentes a la vez. OpenAI no logra que sus ingresos crezcan al ritmo prometido y Jensen Huang, cuya empresa fabrica el hardware del que depende todo el sector, sale del Senado con la credibilidad en entredicho. Mientras tanto, UBS cuenta un récord de milmillonarios gracias precisamente a esa misma ola, y el banco central chino promete más crédito para sus empresas de IA. Es la foto de un auge que sigue concentrando riqueza pero cuyo motor comercial empieza a toser. Vale la pena vigilar si la caída del Kospi y del Nikkei fue un susto pasajero o el inicio de un ajuste más largo.
+El hilo más grueso de hoy es la fragilidad del boom de la IA. Nvidia, la empresa que simboliza esa ola, admite problemas de "tono desde la cúpula" y no logra presentar sus cuentas a tiempo; OpenAI pide a su gente que priorice ingresos inmediatos antes de salir a bolsa; y aun así TSMC redobla su apuesta en Arizona. Es el patrón típico de un ciclo de inversión que sigue avanzando en lo físico —fábricas, energía— mientras el relato financiero empieza a crujir. No es una predicción segura de una corrección, pero vale la pena vigilar si la caída del Nasdaq de ayer es un tropiezo o el comienzo de algo más largo.
+
 [ES]
-Para ti, en el mundo hispanohablante, eso no es un asunto lejano. Cuando las tecnológicas se desploman, los inversores suelen huir hacia activos «seguros», y eso tiende a presionar a monedas como el peso chileno, el colombiano o el real. Y Chile tiene una exposición doble: los centros de datos de la IA tiran de la demanda de cobre, pero hoy mismo el Mapocho muestra el otro lado de la minería, con descargas de manganeso que dejan sin funcionar plantas de agua potable de Santiago. No es una predicción segura, pero la tensión entre el dinero que trae el extractivismo y el agua que consume va a pesar cada vez más en la política chilena.
+Para ti, en el mundo hispanohablante, esto no es ajeno. El peso chileno se movió ayer precisamente por esa caída tecnológica, y el cobre —del que dependen Chile y Perú— es materia prima central de los centros de datos y de las redes eléctricas que la IA necesita. Si el apetito inversor por la IA se enfría, la demanda de cobre podría notarlo; si sigue, los choques como el de Agder en Noruega —pueblos que no quieren ceder "su" electricidad a un centro de datos— probablemente se repetirán en Latinoamérica y España, donde ya hay tensiones por agua y energía alrededor de estos proyectos.
+
 [ES]
-El clima añade presión. El Niño más fuerte jamás registrado ya inunda Perú y seca Centroamérica, justo cuando Canadá, un país rico, admite que no cumplirá sus metas de 2030 para priorizar oleoductos y crecimiento. Si los países con más recursos aflojan, el costo de adaptarse recae aún más sobre economías como las latinoamericanas, con efectos posibles en precios de alimentos, generación hidroeléctrica y, por tanto, en la factura de la luz. Algo parecido ocurre en Suecia, donde la electricidad es hoy la gran culpable de la inflación.
+El segundo patrón es geopolítico y energético. El derribo del F-16 junto a Ormuz recuerda que por ese estrecho pasa una parte enorme del petróleo mundial, y que una escalada con Irán se traduciría casi de inmediato en combustible más caro para importadores netos como Chile, buena parte de Centroamérica o España. Al mismo tiempo, el Reino Unido amplía la exploración petrolera en Malvinas, lo que mezcla energía con una disputa de soberanía muy sensible para Argentina.
+
 [ES]
-En lo político, el mapa regional se mueve en direcciones opuestas. Venezuela vive una reapertura con el regreso de Edmundo González y los indultos anunciados por Delcy Rodríguez, mientras el Mercosur se resquebraja porque cada socio busca su propio acuerdo con el exterior. En España, la negociación entre PP y Vox gira en torno a la migración, y eso afecta directamente a miles de latinoamericanos que viven allí o piensan emigrar. Y la llamada falsa entre Macron y Burnham, junto con la alarma de la NSA sobre el cifrado, recuerdan que la confianza en la información, y en las comunicaciones que creíamos seguras, se está volviendo un recurso escaso.
+Y el tercer patrón es la fragmentación. El Mercosur se resquebraja con cada socio buscando su propio acuerdo; en Bruselas, los conservadores gobiernan con apoyos de ultraderecha; en España, PP y Vox cierran su pacto a puerta cerrada; y en Suecia un Gobierno en minoría depende de un partido que no está en él. Cuando los bloques se vuelven más transaccionales, los países medianos —como la mayoría de los latinoamericanos— tienen más margen para negociar, pero también menos red de protección si llega un shock, sea un El Niño récord, una subida del petróleo o un frenazo tecnológico.
+
 [SECTION hypothesis_watch]
 [ES]
 Vigilancia de la Hipótesis.
+
 [ES]
-Seguimiento continuo de la hipótesis de fondo: un escaneo diario de las historias de hoy, leído a la luz de la tendencia reciente del registro, no una nueva argumentación completa.
+Seguimiento continuo de la hipótesis de fondo: un barrido diario de las noticias de hoy, leído a la luz de la tendencia reciente del registro, no una nueva argumentación completa.
+
 [ES]
-(a) — ciclos de autoridad cada vez más cortos: apoyo claro otra vez. Jensen Huang, que hace unas semanas parecía intocable, pierde credibilidad en público ante senadores de los dos partidos (BBC News); OpenAI, que lideraba la carrera, ahora va por detrás de Anthropic (The Guardian), y los modelos abiertos alcanzan a la frontera en apenas dos a seis meses (Sebastian Raschka). Con esto, (a) suma prácticamente todos los días del registro con señal a favor, así que es una continuación de la racha, no una sorpresa.
+Para (a), el acortamiento de los ciclos de autoridad, hoy hay apoyo claro y continúa una racha que ya cubre prácticamente todo el registro reciente: Jensen Huang, que hace semanas era el gran referente de la IA, aparece repitiendo "no recuerdo" más de 250 veces y su propia empresa culpa a la cúpula (BBC News, TechCrunch), mientras OpenAI, líder indiscutido hace poco, se aprieta el cinturón tras ver a Anthropic adelantarse en bolsa (France 24). Para (b), la señal es de nuevo neutral: la ley californiana que garantiza hablar con un humano (Ars Technica) expresa un deseo real de no delegar todo en la máquina, pero es una respuesta institucional, no personas fortaleciendo su propio criterio; es el mismo patrón "neutral por vía institucional" que el registro viene marcando.
+
 [ES]
-(b) — una voz interior más fuerte: señal mixta, de nuevo neutral. Paula Lagos, que actúa por convicción propia y escribe a más de 200 responsables sobre la IA (Aftonbladet), apunta a favor; el ensayo de Noema sobre la «deuda intelectual» (Noema) advierte de lo contrario: que delegar en la IA erosiona el propio criterio. Las respuestas de China a los robots afectivos y de Amazon a los juguetes con IA vuelven a ser institucionales, no individuales. Es el cuarto día seguido de (b) en neutral. (c) — alejarse del individualismo: desafío, como casi siempre; PP y Vox sellan un bloque (El País) y el Mercosur se fragmenta en estrategias nacionales (El País). El único matiz es retórico: Kristersson afirma que los suecos quieren líderes que «colaboren, no que discutan por discutir» (Dagens Nyheter), aunque su gobierno siga dependiendo de SD.
-[ES]
-(d) — más colaboración y cohesión: apoyo, en línea con la larga racha. Los indultos venezolanos buscan «consolidar la convivencia democrática» (La Tercera) y las grandes tecnológicas cierran filas con la NSA en torno al cifrado poscuántico (AP News). Pero, como ya señaló la revisión integral de diciembre, que dio un veredicto de net challenge con tendencia a la refutación en (c), esta cooperación nace de intereses compartidos y de la negociación, no de personas que primero fortalecieron su voz interior. Nada de lo de hoy cambia ese veredicto: la cadena sigue sin propagarse de (b) a (c).
+Para (c), otro desafío, en línea con la racha ininterrumpida del registro: el Mercosur se fragmenta en acuerdos de cada uno por su lado (El Mostrador), el Parlamento Europeo se mueve por bloques (El País) y el Gobierno sueco depende de SD desde fuera (SVT Nyheter). Lo novedoso está en (d): por primera vez en semanas no encuentro una señal clara de colaboración humana creciente —lo más cercano, el choque de Agder por la electricidad, es más bien localismo (NRK)—, así que hoy queda en neutral y se corta la larga racha de apoyos. Un solo día no cambia la foto, pero encaja con la revisión integral de diciembre, que volvió a dejar a la cadena en net challenge con tendencia a la refutación en (c) y señaló que (d) avanzaba en paralelo, sin conexión con los eslabones previos; nada de hoy mueve ese veredicto.
