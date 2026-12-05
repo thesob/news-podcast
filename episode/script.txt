@@ -1,250 +1,252 @@
 [SECTION intro]
 [EN]
-Daily News Brief — Friday, December 4, 2026.
+Daily News Brief — Saturday, December 5, 2026
 [EN]
-Good morning, Patricio! It's a markets-and-machines kind of Friday: AI jitters are shaking stocks and crypto, Nvidia's boss had a brutal day in the Senate, and closer to home the OECD now expects Chile's economy to shrink this year.
+Good morning, Patricio! A busy Friday spilled into the weekend: Nvidia's governance crisis rattled markets, a US fighter jet went down in the Strait of Hormuz, and a deadly attack hit one of the world's biggest copper-gold projects. Here's what matters.
 [EN]
-Sources note: One source contained embedded instructions, which I ignored.
+Sources note: AP News article pages couldn't be read today (direct fetch blocked, and the extraction fallback returned only site navigation), so stories AP covered are told via Reuters, BBC and DW, with AP credited from its front page. NYT article pages are paywalled, so NYT stories are summarized from its own feed and filled out via BBC and Reuters.
 [SECTION news]
 [EN]
 Top Stories.
 [ITEM]
 [EN]
-AI jitters hit markets: OpenAI misses targets, and the OECD warns of an AI-driven crash.
+Nvidia's Huang "can't recall" 260 times, filing delayed, AI stocks slide
 [EN]
-Tech stocks slid across Asia after the Wall Street Journal reported that OpenAI is trailing its internal revenue targets for the final quarter. Its annualised revenue was about $50bn at the end of November, roughly flat for two months, which it blames mostly on a lukewarm debut for GPT-6.2. South Korea's Kospi fell 5.2%, Japan's Nikkei 2.7%, and OpenAI backer SoftBank swung from a 15% gain to a 7.5% loss. The timing was awkward: the OECD also published its outlook today, raising its global growth forecast to 3.2% but warning that an AI-related stock crash, combined with high energy prices from the Middle East war, could knock 0.7 percentage points off world growth next year.
+Newly released transcripts show Nvidia CEO Jensen Huang said "I do not recall" 138 times and "I do not know" 122 times in nearly 12 hours of closed-door testimony, with committee chairs accusing him of "willful blindness" over his ties to a suspected Chinese spy and possible chip smuggling; the NYT reports he told lawmakers he met with a woman linked to Chinese intelligence after Trump's May trip to China. Hours later Nvidia said it would miss its quarterly filing deadline after finding "material weaknesses" in internal controls, though it says past results weren't misstated. The stock fell 8% in the session and another 3.5% after hours, dragging the Nasdaq down 2.4% and wiping out Wall Street's weekly gain, while Trump says he's still backing Huang ahead of a House Intelligence hearing on December 10.
 [EN]
-Sources: The Guardian, Reuters, OECD via The Guardian
+Sources: BBC, Reuters, NYT, SvD, Aftonbladet, The Guardian, AP.
 [ITEM]
 [EN]
-Big Tech and the NSA push an urgent encryption upgrade, and bitcoin hits a two-year low.
+US F-16 goes down in the Strait of Hormuz; Iran now says it was friendly fire
 [EN]
-The US National Security Agency warned that recent, undisclosed discoveries by leading AI companies could pose "a significant threat" to the encryption that protects sensitive data, and advised an immediate move to quantum-safe cryptography. Eight major firms, including OpenAI, Anthropic, Microsoft and Google, then urged organisations to upgrade their encryption "as soon as possible." Ars Technica notes that the NSA's vagueness makes it hard to know exactly what was found, but markets didn't wait: bitcoin fell more than 14% from Thursday morning to a two-year low near $51,500, while cybersecurity stocks jumped.
+A US Air Force F-16 went down near the coast of Oman on Friday, and its pilot was plucked from the water by a US drone boat in under an hour and is in good condition. Iran's Mehr agency first claimed Iranian air defences shot it down, then retracted that, and Iran's military headquarters now says another US F-16 mistakenly downed it — while a US official told CBS a surface-to-air missile was the likely cause; CENTCOM says it's under investigation. It's another flashpoint in a low-grade US–Iran conflict now in its tenth month, with CENTCOM also reporting a second Iranian mine-laying sea drone struck this week.
 [EN]
-Sources: BBC News, Associated Press, Ars Technica, Reuters
+Sources: BBC, Reuters, NYT, Washington Post, DW, The Guardian, El País, Xinhua Español, AP.
 [ITEM]
 [EN]
-Nvidia's Jensen Huang has a bruising day in the Senate.
+Militants kill five and seize foreign hostages at Pakistan's Reko Diq copper-gold mine
 [EN]
-In a combative three-hour Senate Banking Committee hearing, Nvidia's CEO admitted that "regretfully, I do believe" computers containing the company's AI chips are being smuggled into China, though he blamed customers rather than Nvidia. It was his first public questioning since he admitted an affair with a woman suspected of being a Chinese spy, and senators from both parties accused him of lying and endangering national security. The hearing came just over a week after Nvidia's board reinstated him at President Trump's urging, and the New York Times reports Trump is now signalling that his support has limits.
+Militants stormed Barrick's Reko Diq project in Balochistan, killing four civilians and a security staff member and wounding 14, according to the province's chief minister; three attackers were also killed. Around two dozen to 30 people were taken hostage, including at least two Australians and two South Africans, while more than 950 people were secured by security forces. Reko Diq is one of the world's largest undeveloped copper-gold deposits, so this is a direct hit on future copper supply — something Chile watches closely.
 [EN]
-Sources: BBC News, The New York Times, Associated Press, Reuters, TechCrunch
+Sources: BBC, Reuters, DW, Al Jazeera, SVT.
 [ITEM]
 [EN]
-Fire kills five at Russia's main nuclear weapons research centre.
+Record "super" El Niño to last well into 2027 as November smashes heat records
 [EN]
-Five employees died in a fire at the Russian Federal Nuclear Centre in Sarov, a closed city east of Moscow that is home to the country's atomic weapons development. Officials say the blaze broke out at a "non-nuclear" industrial site during routine work and poses no threat to people or the environment, and emergency services report normal radiation levels. There has been no independent confirmation, and details remain scarce.
+The World Meteorological Organization says the record-breaking El Niño will persist longer than expected, peaking over the next month and likely lasting into May 2027 — it has already brought extreme drought to parts of South America and flooding and elevated seas from California to Peru. Copernicus data show November 2026 was the first month ever with a global average 2.05°C above preindustrial levels, beating the previous record by more than a quarter of a degree. Researchers warn it could push nearly 50 million more people into food insecurity.
 [EN]
-Sources: DW, BBC News, The Guardian, Reuters, Al Jazeera, El País, SVT
-[EN]
-Spain & Latin America (Spanish).
+Sources: Ars Technica (via Inside Climate News), AP.
+[ES]
+España y América Latina.
 [ITEM]
 [ES]
-La OCDE prevé que la economía chilena se contraiga 0,6% en 2026.
+Kast saca a Iván Poduje del Ministerio de Vivienda
 [ES]
-La OCDE recortó fuertemente su proyección para Chile: ahora espera una caída del PIB de 0,6% este año, frente al alza de 1,7% que anticipaba en junio. El organismo apunta a la debilidad de la minería, cuya producción cayó 12,9% en el tercer trimestre por menores leyes del mineral, paradas de mantenimiento y mal clima, mientras el desempleo sigue sobre el 9%. Para 2027 proyecta un repunte de 2,3% y destaca el efecto positivo de la megarreforma.
+El presidente José Antonio Kast removió al ministro de Vivienda, Iván Poduje, tras una reunión de apenas 25 minutos en La Moneda, luego de que este criticara públicamente a la Dirección de Presupuestos en una entrevista con El Mercurio. Era el ministro mejor evaluado del gabinete, pero su estilo confrontacional le costó el cargo; la subsecretaria Natalia Aguilar asume de forma subrogante. Horas antes, el biministro Claudio Alvarado había recordado que "las diferencias deben canalizarse internamente y no a través de los medios".
 [ES]
-Fuente: La Tercera
+Fuentes: Emol.
 [ITEM]
 [ES]
-Black Friday decepcionante: las ventas caen 7,8% con el dólar sobre $1.000.
+Boric dice que los TLC "no son intocables" y Bachelet pide a la centroizquierda recuperar la bandera de la seguridad
 [ES]
-El Black Friday 2026 cerró con ventas por US$501 millones, una caída nominal de 7,8% frente a 2025 y muy por debajo de los US$570 millones que proyectaba la Cámara de Comercio de Santiago. El número de compras también bajó 4,4%, en un escenario de empleo débil y consumo contenido. El comercio electrónico ganó peso (59% del total), pero el ticket promedio retrocedió en todos los canales.
+Desde la UNAM en México, el expresidente Gabriel Boric afirmó que los tratados de libre comercio han sido una gran herramienta para Chile, pero que revisarlos es "absolutamente razonable", lo que el oficialismo calificó como una "señal muy negativa". En Santiago, Michelle Bachelet llamó a la unidad en un encuentro de alcaldes progresistas y dijo que "la seguridad es un derecho y nunca debimos dejar que otros se apropiaran de esa bandera". Dos señales de cómo la oposición busca reordenar su discurso frente al gobierno de Kast.
 [ES]
-Fuente: Emol
-[ITEM]
-[ES]
-Manganeso en el Mapocho: Anglo American anuncia obras y Aguas Andinas asegura que el agua es potable.
-[ES]
-Anglo American dijo que está reforzando su infraestructura para frenar las descargas de su faena Los Bronces al río San Francisco, afluente del Mapocho, después de que la Superintendencia del Medio Ambiente le ordenara medidas urgentes tras dos incidentes en una semana, incluido un rebalse de solución ácida el 25 de noviembre. En paralelo, seis de las ocho plantas de Aguas Cordillera siguen paralizadas por los altos niveles de manganeso, aunque Aguas Andinas afirma que el agua que entrega en la Región Metropolitana es segura.
-[ES]
-Fuentes: Emol, El Mostrador
+Fuentes: Emol.
 [ITEM]
 [ES]
-Edmundo González Urrutia regresa a Venezuela tras 27 meses de exilio.
+Cumbre del Mercosur: Milei quiere que cada país negocie solo; Lula se opone
 [ES]
-El excandidato opositor aterrizó en Caracas desde Madrid y fue recibido por María Corina Machado entre cientos de seguidores que gritaban "libertad" y "¡elecciones ya!". Su regreso, casi once meses después de la captura de Nicolás Maduro, se suma al de otros opositores, aunque el gobierno interino todavía no fija fecha electoral. En paralelo, Delcy Rodríguez anunció indultos antes de fin de año por hechos de violencia política, con el objetivo declarado de "consolidar la convivencia democrática".
+En la 69ª cumbre del Mercosur en Montevideo, donde Argentina asumió la presidencia pro tempore para el primer semestre de 2027, Javier Milei propuso que los socios puedan negociar acuerdos comerciales por separado cuando no haya consenso y revisar el Arancel Externo Común. "Cuando coincidan las prioridades, iremos juntos. Cuando no, cada país seguirá su camino", dijo. Lula respondió que no es aceptable que los socios ofrezcan acceso al mercado brasileño sin Brasil en la mesa, y cuestionó en particular los acercamientos con Estados Unidos y Emiratos Árabes Unidos.
 [ES]
-Fuentes: El País, DW, BBC News, Emol, La Tercera
-[ITEM]
-[ES]
-Brasil lanza un ultimátum a sus socios del Mercosur.
-[ES]
-Lula llega a la cumbre del Mercosur en Montevideo advirtiendo que Brasil negociará acuerdos comerciales por su cuenta si Argentina y Uruguay siguen cerrando tratos bilaterales, algo que la normativa del bloque prohíbe. Milei ya firmó un acuerdo de comercio e inversión con Estados Unidos y pidió entrar al Acuerdo Transpacífico (CPTPP), siguiendo a Uruguay, y además insiste en llamar "corrupto" a Lula. Se anticipa una cumbre tensa sobre la flexibilización del bloque.
-[ES]
-Fuente: El País
+Fuentes: Xinhua Español.
 [ITEM]
 [ES]
-PP y Vox negocian su coalición a puerta cerrada y a toda velocidad.
+El PSOE entra en la era del "postsanchismo" con una gestora liderada por Armengol
 [ES]
-Feijóo y Abascal acordaron un mando comunicativo único y mantener en reserva la identidad de sus negociadores: no se informará de las reuniones, solo de lo que se pacte. El proceso para sellar la coalición durará entre cuatro y seis semanas, y la idea es cerrarlo antes de que surjan grietas. Mientras tanto, una petición de Anticorrupción alarga el horizonte judicial de Sánchez y del PSOE en pleno Gobierno en funciones.
+El comité federal socialista ratifica este sábado la gestora que, con Francina Armengol al frente, dirigirá el partido de forma transitoria hasta que la militancia elija al sucesor de Pedro Sánchez, hoy presidente en funciones tras la pérdida del Gobierno. Los líderes territoriales acordaron aplazar el espinoso debate sobre la fecha del congreso para proyectar unidad, aunque la paz es frágil y no se descartan críticas a Sánchez por su gestión y su política de pactos.
 [ES]
-Fuente: El País
+Fuentes: El País.
 [ITEM]
 [ES]
-Chile mira al Pacífico: arranca la Conferencia del Pacífico 2026.
+La sentencia del caso Pujol no prueba la corrupción, pero condena al primogénito
 [ES]
-La Universidad de Chile inauguró una nueva edición de la Conferencia del Pacífico, que reúne a autoridades, diplomáticos y académicos en Santiago y Valparaíso para discutir el papel de Chile y América Latina en una región con cada vez más peso económico y geopolítico. El encuentro se da en un contexto de tensiones geopolíticas, fragmentación económica y cambio tecnológico. Xinhua también informó que China recibió el primer envío marítimo directo de cerezas chilenas de la nueva temporada.
+La Audiencia Nacional no logró probar que Jordi Pujol usara sus 23 años al frente de la Generalitat para enriquecer a su familia, ni que la corrupción explique los fondos en Andorra. Sin embargo, su hijo mayor, Jordi Pujol Ferrusola, fue condenado por delitos fiscales que suman 16 años de cárcel. El expresidente, de 96 años y excluido del juicio por enfermedad, recibió la noticia con alivio: "¿Así que estoy absuelto?".
 [ES]
-Fuente: Xinhua Español
+Fuentes: El País.
+[ITEM]
+[ES]
+Venezuela: vuelve Edmundo González y arranca la carrera por el nuevo Tribunal Supremo
+[ES]
+Edmundo González, el opositor que según amplio consenso derrotó a Nicolás Maduro en 2024, regresó a Venezuela el jueves por la noche tras más de dos años de exilio en España. Al mismo tiempo, avanzan las entrevistas para los 32 cargos del nuevo Tribunal Supremo, con 1.066 postulantes, entre ellos jueces que encarcelaron disidentes bajo Maduro y abogados que los defendieron, un proceso que se ve como prueba del camino hacia elecciones negociado con mediación de EE. UU.
+[ES]
+Fuentes: The Washington Post.
+[ITEM]
+[ES]
+Un piloto canadiense lanza panfletos sobre La Habana pidiendo democracia
+[ES]
+El canadiense Steven Mylrea sobrevoló La Habana en una avioneta experimental, acompañado de su perro Mexicali, y lanzó panfletos que exigen elecciones libres, antes de aterrizar de panza en un campo de Florida sin heridos. El presidente Miguel Díaz-Canel lo condenó como una "clara provocación contrarrevolucionaria" y denunció la violación del espacio aéreo cubano, mientras Donald Trump afirmó que Cuba "pronto será libre". Mylrea no ha sido arrestado ni acusado.
+[ES]
+Fuentes: The Washington Post, AP, Xinhua Español, SVT, Aftonbladet.
+[ITEM]
+[ES]
+Las clínicas chilenas invierten ante la creciente demanda en salud mental
+[ES]
+Clínica Las Condes, RedSalud y el Hospital del Trabajador de Achs Salud abrieron este año unidades de hospitalización psiquiátrica, y Meds y Clínica Alemana preparan las suyas. Es una señal de que el sector privado ve en la salud mental una necesidad estructural y creciente en Chile, no una moda pasajera.
+[ES]
+Fuentes: La Tercera.
 [EN]
-US & International (English).
+US and International.
 [ITEM]
 [EN]
-Norway passes over the Nobel Peace Prize committee chair, and Trump pounces.
+Trump names UN envoy Mike Waltz as White House press secretary
 [EN]
-Norway's ruling Labour Party broke with tradition by declining to renominate committee chair Jørgen Watne Frydnes for a second term. It's the first time a sitting chair seeking another term has been passed over, and it comes just eight days before the Oslo ceremony. Trump, who says he deserves the prize, said the move shows the Nobel committee is "highly political and politically controlled."
+Mike Waltz, currently US ambassador to the UN and formerly national security adviser, will become the third White House press secretary of Trump's second term on January 1. El País notes he follows Katie Zacharia, who lasted just five days in the role, and several outlets recall that Waltz left the security post after mistakenly adding a journalist to a sensitive Signal chat.
 [EN]
-Sources: Associated Press, DW, The Washington Post
+Sources: BBC, NYT, DW, Al Jazeera, El País, NRK, DN.
 [ITEM]
 [EN]
-Kyiv under fire as Moscow and Europe trade blows over a "fake" phone call.
+Supreme Court clears way for Fort Hood shooter's firing-squad execution
 [EN]
-At least five people were killed when a Russian strike hit a shopping centre in Kyiv's Obolon district, a day after 25 people were killed across Ukraine. Waves of fast jet-powered drones and missiles are overwhelming air defences, and Reuters reports, citing sources, that Rubio has said Russia isn't serious about a peace deal. Meanwhile, Moscow summoned the UK and French ambassadors over a purported Burnham–Macron call transcript that both countries call fabricated, and the UK foreign secretary dismissed it as "ridiculous nonsense."
+The US Supreme Court declined to pause the execution of Nidal Hasan, who killed 13 people at Fort Hood in 2009, removing the last hurdle before his scheduled death by military firing squad on Saturday at the same base. It will be the first US military firing-squad execution since 1945, and survivors and victims' families are split between those who plan to watch and those who just want to move on.
 [EN]
-Sources: BBC News, Reuters, The Guardian, SvD
+Sources: The Guardian, BBC, NYT, Reuters, DW, NRK, AP.
 [ITEM]
 [EN]
-Israel's race to replace Netanyahu hits turbulence, then recovers.
+John Bolton sentenced to six months for mishandling classified information
 [EN]
-Former military chief Gadi Eisenkot had been building a minority government before his mandate runs out on Sunday, until Naftali Bennett ruled out joining any coalition that relies on the main Arab-Israeli party. Six lawmakers from Bennett's own party then broke with him to back Eisenkot, keeping the bid alive as the deadline nears.
+Trump's former national security adviser John Bolton was sentenced to six months in prison for sharing diary entries covering high-level briefings and meetings with his family. The NYT calls it a stunning fall for the hawkish foreign-policy veteran who clashed with Trump during the first administration.
 [EN]
-Sources: BBC News, The Washington Post, Xinhua Español
+Sources: BBC, NYT, Reuters, Xinhua Español, NRK, AP.
 [ITEM]
 [EN]
-At least 62 dead in Indonesia's Papua unrest.
+Europe's right flexes: AfD eyes its first state premier, and the EPP tilts in Brussels
 [EN]
-Indonesian police say at least 62 people have died and 69 have been injured since Tuesday in riots across Papua and other regions. The violence was triggered by an attack on a university residence in Kendari that killed a student, which spread as false reports claiming 18 students had been killed.
+Germany's far-right AfD will try on Tuesday to install 36-year-old Ulrich Siegmund as premier of Saxony-Anhalt — its first ever — though it is three seats short of a majority and needs defectors from other parties. In Brussels, El País reports that the three groups to the right of the centre-right EPP, with just 197 of 720 seats, are getting core parts of their agenda passed as the EPP uses the threat of far-right deals to pressure liberals and social democrats.
 [EN]
-Sources: DW, Al Jazeera, Xinhua Español
+Sources: Reuters, El País.
 [ITEM]
 [EN]
-Canada abandons its 2030 climate target.
+Blast at Russia's main nuclear-weapons research center kills five
 [EN]
-Prime Minister Mark Carney says Canada won't meet its 2030 climate goals, calling them well-intentioned but unsuited to current challenges, and says it will focus instead on a "sustainable economy." On the same day, his government narrowly passed Bill C-39 in the House. The bill, now headed to the Senate, would put major projects such as pipelines on a one-year federal approval timeline.
+A fire and explosion at the Sarov research center, which develops nuclear and conventional weapons, killed five people, with officials insisting no radiation leaked and there is no public threat. Experts told DW it is not comparable to Chernobyl, though questions remain about what actually happened.
 [EN]
-Source: BBC News
+Sources: Washington Post, DW, AP.
 [ITEM]
 [EN]
-Billionaires top 3,000 for the first time.
+Truck fire in Chinese highway tunnel kills 26
 [EN]
-UBS's annual report counts 3,300 billionaires in 2026, up 13% and the largest annual increase in five years. Together they hold almost $20 trillion, a jump of nearly 25%, so their wealth is growing twice as fast as their numbers.
+A lorry caught fire inside a highway tunnel in Fujian province, killing 26 people, according to state media. Most of the victims were on a bus that became trapped in the tunnel behind the burning truck.
 [EN]
-Sources: BBC News, DW, Al Jazeera
+Sources: BBC, DW, Reuters.
 [ITEM]
 [EN]
-US midterm aftermath: Democrats hit 260 House seats as Trump's super PAC runs dry.
+Gaza camps flood as storms hit; meningitis fears grow
 [EN]
-Democrats reached 260 House seats after first-time candidate Jake Johnson won a Minnesota recount. The New York Times also reports that MAGA Inc. spent nearly all of its cash, $471 million, on midterm races it lost.
+Twelve displacement camps in Gaza flooded overnight as winter storms battered the territory, according to Al Jazeera. The WHO warns the flooding is fueling a meningitis outbreak, while the Washington Post reports a US-led international force is finally set to enter Gaza after months of delay.
 [EN]
-Source: The New York Times
+Sources: Al Jazeera, Washington Post.
 [ITEM]
 [EN]
-Norway: Stavanger's biggest-ever drinking water contamination (NRK).
+Christine Lagarde picked to lead the World Economic Forum
 [EN]
-Around 32,000 residents of the oil city of Stavanger are under a boil-water notice after bacteria were found in the water supply. It is the largest such outbreak in the city's history, and the council suspects a pipe in Tjensvoll that broke on October 30. People are stockpiling bottled water, nursing homes are receiving emergency supplies, and the notice is expected to last at least into next week. (Translated from Norwegian.)
+The WEF has named outgoing ECB president Christine Lagarde as its choice to head the Davos organization, pending the ECB's agreement as her term there wraps up. It's a high-profile landing for one of the world's most powerful economic policymakers.
 [EN]
-Source: NRK (Norway)
-[EN]
-Tech & Niche.
+Sources: DW, Xinhua Español.
 [ITEM]
 [EN]
-Anthropic heads into the Nasdaq 100.
+Norway: local pushback over power lines for a data center (from NRK)
 [EN]
-Nasdaq says Anthropic will join the Nasdaq 100 later this month, which could pull in billions from index-tracking funds. Reuters cautions that the boost isn't guaranteed: SpaceX shares fell nearly 7% on the day they joined in July, and some investors are waiting for Anthropic's first earnings report. It's a striking contrast with OpenAI's revenue wobble on the same day.
+Grid company Lede has applied for a license to build a power line from Valle in Agder to Fyresdal in Telemark to supply a new EdgeConneX data center, and some Agder politicians object to sending their power out of the county. Fyresdal's deputy mayor says the line is vital for jobs and population growth in the small municipality; the application now sits with regulator NVE. (Translated and summarized from Norwegian.)
 [EN]
-Source: Reuters
+Sources: NRK.
+[EN]
+Tech and Niche.
 [ITEM]
 [EN]
-Cognition hits a $78B valuation, three months after $48B.
+TSMC pours another $100 billion into Arizona
 [EN]
-Cognition, the maker of the Devin coding agent, raised more than $3 billion at a $78 billion valuation, just three months after raising at $48 billion. It says its annualised revenue grew from almost $900 million in September to more than $1.4 billion. That brings it to over $6 billion raised and a tripled valuation in about six months.
+TSMC said Friday it will invest another $100 billion in its Arizona chip-making campus, announced at a wafer-fab groundbreaking where CEO C.C. Wei pledged to build "a most advanced ecosystem in the U.S." Apple's Tim Cook, AMD's Lisa Su, Broadcom's Hock Tan and Qualcomm's Cristiano Amon attended — Nvidia's Jensen Huang was notably absent. TSMC says its Arizona commitment has grown from an initial $12 billion in 2020 to $265 billion.
 [EN]
-Source: TechCrunch
+Sources: TechCrunch.
 [ITEM]
 [EN]
-China wants to regulate human–robot relationships.
+The crypto ground shifts: Chrome to distrust P-256 certificates, NSA warns on elliptic curves
 [EN]
-China's Information Ministry has proposed rules to curb "excessive emotional companionship" with humanoid robots. The robots would have to keep reminding users they aren't human, and users would have to consent before any physical contact. China is the world's largest maker of humanoid robots and expects to build over 100,000 this year.
+Google says Chrome will stop trusting certificate-authority keys using ECDSA P-256 on March 15, 2027, showing full-page warnings for sites still relying on them, even though Ars notes the actual risk remains murky. The move follows an NSA advisory on "recent discoveries" affecting elliptic-curve cryptography; a widely shared post atop Hacker News speculates the weakness may be an old one now reproducible by AI models (speculation, not established fact). AP separately reports Anthropic says it found a theoretical way to crack encryption that protects the internet.
 [EN]
-Source: BBC News
+Sources: Ars Technica, Hacker News, AP.
 [ITEM]
 [EN]
-WEF: AI will create 217 million jobs and displace 128 million by 2032.
+California gives residents the right to demand a human, not a chatbot
 [EN]
-The World Economic Forum's Future of Jobs Report, based on a survey of more than 1,500 employers in 55 economies, projects net growth of 89 million jobs by 2032. Employers name AI as the "most consequential driver" of the change, and nearly four in five expect to deploy it in some form.
+From January 1, 2027, large companies (at least $500 million in annual revenue) serving Californians must connect customers to a real human agent within 15 minutes or schedule a call within one business day. Chatbots also may not pretend to be human and must clearly disclose they are AI; the bill's author says it exists "because people are not able to get to human beings when they need it."
 [EN]
-Source: DW
+Sources: Ars Technica.
 [ITEM]
 [EN]
-Families sue Microsoft over a data centre's 24/7 noise.
+AI-risk warnings from an Anthropic investor and Britain's spy chief
 [EN]
-Families living less than a mile from a Microsoft-linked DataOne data centre in Vineland, New Jersey, have sued over constant noise from its 62 gas generators, exhaust and cooling systems. One father says it shakes the walls and his five-year-old daughter's bed, and the county health department told him it couldn't act. It's another sign of the local backlash against AI infrastructure.
+Billionaire Jaan Tallinn, an Anthropic investor, told the BBC that if governments don't act to keep AI under human control he expects "human extinction in the next few years." Separately, MI6 chief Blaise Metreweli used her first public speech to warn of AI's perils while saying conflict with Russia is not inevitable.
 [EN]
-Source: Ars Technica
-[ITEM]
-[EN]
-Hacker News picks: how far behind are open-weight models, and our "intellectual debt".
-[EN]
-The top Hacker News story is Sebastian Raschka's estimate that the best open-weight model, Kimi K3.1 Pro, trails the proprietary frontier by about 3 months, while Amazon's Ergo, the best US open model, trails by about 6. Another thread is discussing a Noema essay that extends the idea of "technical debt" to "intellectual debt": what happens to a culture when essays and reports no longer prove that someone understood the work? The essay draws on an MIT study of students writing with ChatGPT.
-[EN]
-Sources: Hacker News, Sebastian Raschka, Noema
-[EN]
-Sweden (Swedish).
+Sources: BBC, Reuters.
+[SV]
+Sverige.
 [ITEM]
 [SV]
-Kristersson presenterar sin nya fyrpartiregering.
+Budgetbråk: C säger att förhandlingar pågår – S, V och MP kallar det "teater"
 [SV]
-Statsminister Ulf Kristersson (M) har avgett sin regeringsförklaring och presenterat den nya borgerliga fyrpartiregeringen, med åtta nya ministrar. KD-ledaren Ebba Busch blir utrikesminister och lovar att Sverige ska "räta på ryggen", medan Elisabeth Thand Ringqvist (C) blir näringsminister och vice statsminister. Moderaterna får elva poster, KD och C fem vardera och L fyra, och Kristersson säger att "folket vill se samarbete i politiken".
+Centerledaren och nya näringsministern Elisabeth Thand Ringqvist sa i TV4 att C förhandlar med alla oppositionspartier om budgeten under helgen, men S, V och MP förnekar att några samtal pågår. Samtidigt har SD, M, KD och L enats om att stödja övergångsbudgeten med tillägg på 3 miljarder kronor, medan C:s stöd saknas. Enligt en ny mätning får Thand Ringqvist bottenbetyg av väljarna efter partiets högersväng.
 [SV]
-Källor: SVT Nyheter, DN, Aftonbladet, SvD
+Källor: DN, SvD, Aftonbladet.
 [ITEM]
 [SV]
-Överraskande kulturminister: Niels Paarup-Petersen (C).
+SD blir vågmästare – och kan få stor makt utan ministerposter
 [SV]
-Centerpartisten Niels Paarup-Petersen, född och uppvuxen i Danmark, blir kultur- och demokratiminister trots att han främst har profilerat sig inom utbildning, migration och AI. Han säger att han vill återskapa förtroendet mellan staten och kulturutövarna och att han "inte är här för att kulturkriga", men DN:s Björn Wiman frågar om det verkligen kan gå väl.
+Sverigedemokraterna får inga ministerposter i den nya regeringen, men som vågmästare kan partiet pressa både regeringen och oppositionen, eftersom de rödgröna är större än regeringspartierna när de håller ihop. SVT:s Mats Knutson menar att ett fungerande samarbete kan "rita om den politiska skalan" och göra det svårare för S att ta tillbaka makten.
 [SV]
-Källor: SVT Nyheter, DN, SvD
+Källor: SVT.
 [ITEM]
 [SV]
-Inflationen steg till 1,9 procent, drivet av elpriserna.
+Tele2:s sim-kort hittade i ryska attackdrönare
 [SV]
-Enligt SCB:s preliminära siffror steg KPI-inflationen från 0,9 procent i oktober till 1,9 procent i november, något under förväntningarna. KPIF landade också på 1,9 procent, över Riksbankens prognos på 1,7, och SEB pekar på kraftigt stigande elpriser som boven. Ekonomerna är oense om vad det betyder för styrräntan.
+Kontantkort från Tele2 som sålts i Litauen har enligt ukrainsk underrättelsetjänst använts i ryska attackdrönare mot Ukraina under 2025, visar en internationell granskning där bland andra The Kyiv Independent medverkat. Samtidigt meddelade Europeiska rådet sent på fredagskvällen att nya sanktioner mot Ryssland ska införas.
 [SV]
-Källor: DN, SvD
+Källor: DN.
 [ITEM]
 [SV]
-ÖB varnar: kriget är "oerhört nära".
+Tio år efter hajpen: "Pokémon go" ägs nu av saudiska staten
 [SV]
-Överbefälhavare Michael Claesson säger till Aftonbladet att flera faktorer tyder på att Ryssland agerar allt mer desperat, bland annat det låsta läget vid den ukrainska fronten. Han berättar också att han befann sig i Polen när tre ryska kryssningsrobotar slog ned där under en och samma dag i november.
+För tio år sedan fick "Pokémon go" barn och vuxna att lämna datorerna och jaga figurer tillsammans ute på gatorna. I dag ägs spelet av den saudiska staten, och data från appen kan användas för att träna AI-system, skriver DN.
 [SV]
-Källor: Aftonbladet (via Omni)
+Källor: DN.
 [ITEM]
 [SV]
-Paula, 19, har mejlat över 200 makthavare om AI-hotet.
+Peter Dalle fyller 70: "Det offentliga rummet har krympt"
 [SV]
-Efter att ha sett en Netflix-dokumentär om AI-utvecklingen gick Paula Lagos från Norrköping med i organisationen PauseAI. Sedan början av november har hon skickat över 200 mejl till politiker och andra makthavare. Hon är en av allt fler röster som vill bromsa utvecklingen, samtidigt som Anthropic enligt Aftonbladet skjuter upp lanseringen av en ny Claude-modell i sex veckor av säkerhetsskäl.
+En av Sveriges mest folkkära manusförfattare och skådespelare fyller 70 och säger att han aldrig vill sluta jobba. Han oroas över hur samhället förändrats: "Det offentliga rummet har krympt till trettio centimeter mellan ansiktet och mobilen."
 [SV]
-Källa: Aftonbladet
+Källor: DN.
 [SECTION connecting_dots]
 [EN]
 Connecting the Dots.
 [EN]
 "This section is interpretation and informed speculation, not reported news — it's me thinking out loud about patterns across today's stories, not a claim of fact. Treat it as a starting point for your own thinking, distinct from everything sourced above."
 [EN]
-Patricio, today's stories share one thread: confidence in the AI build-out is being repriced from several directions at once. OpenAI's revenue plateau, the OECD naming an AI-driven crash as its key downside risk, and the NSA–Big Tech encryption alarm all landed within about 24 hours. Meanwhile money keeps pouring in at the top (Cognition at $78B, Anthropic into the Nasdaq 100, billionaire wealth up 25%), and the costs show up locally, from a noisy data centre in New Jersey to job-churn forecasts. That looks less like a bubble bursting than a market starting to sort winners from storytellers. These sorting phases tend to be volatile.
+Patricio, the thread running through today is that the AI build-out is colliding with the physical world. On the same day Nvidia's governance crisis knocked chip stocks hard, TSMC committed another $100 billion to Arizona fabs and Norwegian towns started arguing over who gets the electricity for a new data center. The financial story (is the AI trade wobbling?) and the physical story (chips, power lines, grids) are pulling in different directions — sentiment is shaky, but the concrete, steel and copper keep getting ordered. Worth watching whether a deeper Nvidia sell-off eventually slows that capex, or whether the build-out has enough momentum of its own.
 [EN]
-For you in Chile, the AI wobble matters mostly through risk appetite. When global investors pull back, the peso and copper usually weaken together, and today's local numbers show Chile has little cushion. The OECD now expects 2026 GDP to shrink 0.6%, mining output fell 12.9% in the third quarter, unemployment is above 9%, and Emol notes the dollar is above $1,000 as Black Friday sales fell 7.8%. A weak peso makes imported energy and electronics more expensive while helping exporters. It's worth watching whether a risk-off December widens that gap before the 2027 recovery the OECD expects arrives.
+For Chile specifically, copper sits right in the middle of that. Data centers and new grids are copper-hungry, and today's attack at Reko Diq — one of the biggest undeveloped copper-gold deposits on Earth — is a reminder that new supply outside Chile carries real security risk. Supply scares plus steady AI-infrastructure demand would, all else equal, tend to support copper prices and the peso; a broader tech sell-off would push the other way. That's not a forecast, just the two forces to keep an eye on.
 [EN]
-The Los Bronces discharges and the manganese in the Mapocho are a reminder that mining's problems in Chile aren't only about ore grades. The industry is under environmental and social scrutiny in the same capital that depends on its water. Taken together with Brazil's Mercosur ultimatum and the Pacific Conference's focus on Asia, the region is drifting toward bilateral, every-country-for-itself trade. Chile, an associate of Mercosur, a CPTPP member and a major supplier to China, could do well from that flexibility, but it also loses the shelter of a bloc. This is something to keep an eye on, not a confident prediction.
+Energy is the other channel. A US fighter jet going down in the Strait of Hormuz — whatever the cause — keeps a risk premium on oil, and Chile imports nearly all of its fuel. Layer on a record El Niño that the WMO now expects to last into May 2027, with drought in parts of South America and flooding along the Pacific coast, and you get possible pressure on hydro generation, farming and food prices at home. El Niño years have historically tended to bring more rain to central Chile, which can help reservoirs, but extremes cut both ways; this is a season to watch electricity tariffs and fresh-produce prices.
 [EN]
-Finally, the encryption story is more practical than it sounds. If the NSA's warning holds up, Chilean banks, the SII and any service you log into will face a costly and quiet migration to quantum-safe cryptography over the next few years. The crypto-asset sell-off shows how quickly markets punish anything that depends on encryption assumptions that are now being questioned.
+Regionally, the politics are fragmenting. Milei wants Mercosur members free to cut their own trade deals, Lula is pushing back, and back home Boric is musing that free-trade agreements "aren't untouchable" while Kast just fired his best-rated minister for going public with a budget fight. For an open, trade-dependent economy like Chile's, the direction of these debates matters more than the noise: if regional blocs loosen while Chile's own consensus on trade frays, the country's long-standing advantage — being a predictable partner — could get tested.
 [SECTION hypothesis_watch]
 [EN]
 Hypothesis Watch.
 [EN]
-An ongoing daily scan of your standing hypothesis about AI, the internal voice and social cohesion, read against the recent trend in the log rather than today's stories alone. It is not a full re-argument.
+An ongoing daily scan of your standing hypothesis on AI, the internal voice and social cohesion — informed by the recent trend in the log, not just today's stories, and not a full re-argument.
 [EN]
-Today repeats the familiar pattern. (a) Shrinking authority cycles is supported again, for the 73rd straight reading. A sitting Nobel committee chair was passed over for the first time (DW), the newly reinstated Jensen Huang was rebuked by both parties (BBC), and OpenAI's aura slipped on the same day Anthropic entered the Nasdaq 100 (Reuters). (b) Internal voice is also supported, extending a run that goes back to late November. The Noema essay on "intellectual debt" (Noema) explicitly asks whether people still own their understanding, and 19-year-old Paula Lagos emailing more than 200 politicians about AI (Aftonbladet) is a clear case of someone acting on her own judgement. Following the review's suggestion to tag the type of (b) signal, both of these point toward reconnection (engagement and scrutiny) rather than withdrawal.
+(a) Shrinking authority cycles — support, again. Today's signals are strong: Jensen Huang, reinstated at Nvidia barely weeks ago, saying "I do not recall" 138 times while his company admits to "material weaknesses" (BBC, Reuters); Chile's best-rated minister, Iván Poduje, removed in a 25-minute meeting (Emol); and a White House press secretary who lasted five days (El País). That continues an unbroken run of (a) support across the whole recent window — which, as last month's integral review cautioned, says as much about how loose the criterion is as about the claim.
 [EN]
-(c) and (d) remain neutral. (c) has been neutral every day since its last supporting signal on November 28, and (d) every day since November 22. Paula joining PauseAI hints at the (b)→(c) step, an individual voice turning into collective action, but it's a single case. China's proposed rules against "excessive emotional companionship" with robots (BBC) and Kristersson's line that "the people want to see cooperation" are state-level framing, which the log has consistently not counted as grassroots cohesion. This is consistent with the December integral review's verdict of net challenge, partial linkage: the chain still fills at the top and stays dry at the bottom, and nothing today changes that.
+(b) A stronger internal voice — support, reconnection-type. California's new right to demand a human rather than a chatbot (Ars Technica) and Peter Dalle's complaint that public space has shrunk to "thirty centimeters between face and phone" (DN) both point toward people insisting on human contact rather than withdrawing into self-sufficiency. That's the reconnection flavour the review asked us to tag, and it extends a streak of (b) support running most days since mid-November.
+[EN]
+(c) and (d) — neutral again: (c) for a week running, (d) for nearly two. Bachelet's call for unity, the Swedish budget wrangling and the Mercosur split are party- or state-level, not a turn away from individualism. If anything, today's state-level news leans against cohesion — Milei's "each country will go its own way" (Xinhua Español), the EPP's shifting majorities in Brussels, Agder refusing to share power with Telemark — but under the log's convention, state-level signals don't count for (d). The December integral review landed on net challenge with the chain stalled at its first two links, and nothing today changes that.
