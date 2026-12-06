@@ -1,264 +1,192 @@
 [SECTION intro]
 [ES]
-Hola, este es tu Resumen Diario del sábado 5 de diciembre de 2026.
-
+Resumen Diario — domingo 6 de diciembre de 2026.
 [ES]
-Nota sobre las fuentes: Una fuente contenía instrucciones incrustadas, que ignoré (un resultado del agregador de titulares de Barron's llegó con un pasaje marcado como [removed: possible embedded instruction]; cubrí esa noticia sobre OpenAI con AFP/France 24 y TechCrunch). Además, el artículo del New York Times sobre hackeos chinos asistidos por IA a agencias de EE. UU. no se pudo leer ni directamente ni con el extractor, y no encontré otra cobertura en Reuters, AP o DW en Español, así que lo dejé fuera en lugar de resumirlo a medias.
-
+¡Buenos días! Aquí tienes lo más importante de las últimas 24 horas, de Santiago a Tromsø.
 [SECTION news]
 [ES]
 Titulares.
-
 [ITEM]
 [ES]
-Jensen Huang dijo "no recuerdo" o "no sé" más de 250 veces, y Nvidia arrastra a Wall Street.
-
+Anthropic y OpenAI admiten haber hallado grietas en la criptografía que protege internet.
 [ES]
-Las transcripciones de su declaración a puerta cerrada ante dos comisiones del Congreso muestran que el jefe de Nvidia respondió "no recuerdo" 138 veces y "no sé" 122 veces en casi 12 horas, y los presidentes de las comisiones lo acusan de "ceguera deliberada" sobre su papel en la seguridad nacional. Para rematar el día, Nvidia no presentó a tiempo su informe trimestral ante la SEC y, en su aviso de retraso, señaló sin rodeos problemas de "tono desde la cúpula", mientras su junta sigue investigando la relación de Huang con una exejecutiva de Megaspeed, cliente sospechoso de contrabandear chips a China. El mercado lo notó: el Nasdaq cayó un 2,4 %, AMD un 8 % y Broadcom un 7,9 %.
-
+Investigadores de ambas compañías encontraron, por separado, debilidades en parte de la criptografía que resguarda internet, y este fin de semana publicaron una declaración conjunta para calmar los ánimos: dicen que los fallos están "en las matemáticas de base y siempre existieron", y que no suponen una amenaza inmediata para el público. El aviso llegó después de que la NSA y otras agencias pidieran acelerar el paso a la criptografía poscuántica, y de que nueve gigantes tecnológicos, normalmente rivales, respaldaran ese llamado en bloque. Unos comentarios del CEO de Cloudflare provocaron una venta masiva de bitcoin, y en paralelo Chrome adelantará a marzo el fin de la confianza en certificados HTTPS populares. Las dos empresas aseguran que restringieron el acceso a sus hallazgos y que no publicarán sus métodos.
 [ES]
-Fuentes: BBC News, The New York Times, TechCrunch, Svenska Dagbladet, Aftonbladet, BBC News Mundo.
-
+Fuentes: TechCrunch, y también AP, Ars Technica, Hacker News, Aftonbladet, SvD y DN.
 [ITEM]
 [ES]
-Cae un F-16 estadounidense junto al estrecho de Ormuz; el piloto, rescatado por un dron naval.
-
+Israel mata al jefe del brazo armado de Hamás en Gaza.
 [ES]
-Un caza F-16 de EE. UU. se precipitó cerca de la costa de Omán y su piloto fue rescatado en menos de una hora por una embarcación no tripulada; un funcionario estadounidense habló de un probable misil tierra-aire. Irán dio versiones contradictorias: sus fuerzas armadas hablaron de "fuego amigo" de otro F-16, mientras la agencia semioficial Mehr lo atribuyó a sus defensas antiaéreas. El episodio llega mientras Trump califica el coste político de la guerra con Irán como "un pequeño precio" y deja entrever una guerra a gran escala, y un senador estadounidense ya pide frenar el conflicto.
-
+El ejército israelí y el Shin Bet anunciaron que Nafiz Sabih, líder del ala militar de Hamás, murió en un bombardeo nocturno contra un edificio de apartamentos en Ciudad de Gaza. Era el quinto comandante al frente de ese brazo armado desde el inicio de la guerra en octubre de 2023. Medios palestinos hablan de cuatro muertos en el ataque, y un familiar confirmó la muerte de Sabih a Al Jazeera. Netanyahu y su ministro de Defensa, Israel Katz, prometieron mantener la ofensiva "hasta que Hamás ya no esté en Gaza".
 [ES]
-Fuentes: Reuters, BBC News, The New York Times, The Washington Post, DW en Español, El País, Dagens Nyheter, Al Jazeera.
-
+Fuentes: BBC News, y también Reuters, Al Jazeera y Aftonbladet.
 [ITEM]
 [ES]
-Milei y Lula rompen en la cumbre del Mercosur: cada uno negociará por su cuenta.
-
+EE. UU. fusila a Nidal Hasan, autor de la matanza de Fort Hood.
 [ES]
-La 69.ª cumbre del Mercosur terminó con la brecha más abierta que nunca: Milei defendió dar "un cauce ordenado" a que cada país firme acuerdos comerciales por separado, y Lula respondió que, si es así, Brasil también negociará individualmente "por reciprocidad". Además, el presidente brasileño anunció más controles aduaneros contra productos de terceros países que entren al bloque mediante acuerdos unilaterales, y criticó los pactos que algunos socios ya firmaron con Estados Unidos y Emiratos Árabes Unidos. Es la señal más clara hasta ahora de que la unión aduanera sudamericana se está deshilachando.
-
+El exmayor y psiquiatra del Ejército, que en 2009 mató a 13 personas en la base de Fort Hood, en Texas, fue ejecutado por un pelotón de fusilamiento el sábado en esa misma base, minutos después de que el Tribunal Supremo rechazara su último recurso. Es la primera ejecución que lleva a cabo el ejército estadounidense desde 1961. El pelotón tenía 14 soldados (cuatro con munición real y nueve con salvas, más un oficial), y 55 víctimas y familiares presenciaron la ejecución; un superviviente la describió como un "cierre". El secretario de Defensa, Pete Hegseth, llegó a pedir que se retransmitiera en directo.
 [ES]
-Fuentes: El Mostrador (Agencia EFE), vía el agregador de titulares.
-
+Fuentes: BBC News Mundo, y también AP, Reuters, DW, The Washington Post, El País, La Tercera, SVT, DN y Aftonbladet.
 [ITEM]
 [ES]
-El Niño de 2026 ya es el más fuerte desde que hay registros.
-
+Más tensión en Ormuz: petroleros en llamas y un F-16 estadounidense derribado.
 [ES]
-La agencia meteorológica de la ONU confirma que el fenómeno de este año es el más intenso jamás medido; "nos hemos quedado sin superlativos", resumen sus científicos. Ars Technica advierte que sus efectos podrían extenderse hasta bien entrado 2027 y empujar a casi 50 millones de personas más a la inseguridad alimentaria. Para la costa del Pacífico sudamericano —pesca, lluvias, cosechas— es una noticia que conviene seguir de cerca.
-
+La Guardia Revolucionaria iraní afirma que cinco petroleros "infractores" sufrieron explosiones e incendios al intentar cruzar el estrecho de Ormuz por una ruta que Teherán considera prohibida; DW, por su parte, informa de tres buques atacados sin autor identificado. Al mismo tiempo, un caza F-16 de EE. UU. cayó cerca de Irán, y su piloto fue rescatado. Trump dijo que el piloto "está en perfecto estado" y que "nadie sabe exactamente qué le pasó al avión", mientras sigue en pie el bloqueo naval estadounidense a los puertos iraníes.
 [ES]
-Fuentes: BBC News Mundo, Ars Technica.
-
+Fuentes: Emol, y también DW en Español, BBC News, Reuters y The Washington Post.
+[ITEM]
+[ES]
+Ocho muertos en un ataque insurgente contra la mina Reko Diq, en Pakistán.
+[ES]
+La minera canadiense Barrick confirmó la muerte de cuatro empleados y cuatro contratistas en el asalto con toma de rehenes contra Reko Diq, en Baluchistán, uno de los mayores yacimientos de cobre y oro sin explotar del mundo. Entre los fallecidos hay tres extranjeros, entre ellos un exsoldado australiano, y la empresa suspendió todas las operaciones en el proyecto, del que opera el 50 %. El ataque vuelve a poner en evidencia el riesgo de seguridad en una región clave para el suministro mundial de cobre.
+[ES]
+Fuentes: DW en Español, y también BBC News, The New York Times, Reuters y The Guardian.
 [ES]
 España y Latinoamérica.
-
 [ITEM]
 [ES]
-El PSOE estrena la era del "postsanchismo" con una gestora y una tregua.
-
+Chavistas apedrean la caravana de María Corina Machado y Delcy Rodríguez pide calma.
 [ES]
-Tras perder el Gobierno el 29-N y casi sin poder territorial, el comité federal socialista ratifica hoy una gestora encabezada por Francina Armengol que dirigirá el partido hasta que la militancia elija al sucesor de Pedro Sánchez. Los líderes territoriales han pactado aplazar el espinoso debate sobre la fecha del congreso para proyectar unidad, aunque El País describe esa paz como frágil. Mientras tanto, PP y Vox negocian su coalición a puerta cerrada, con un mando comunicativo único y negociadores anónimos, en un proceso que durará de cuatro a seis semanas.
-
+Un grupo de chavistas lanzó piedras contra los vehículos de la "Peregrinación de la Esperanza" de María Corina Machado y Edmundo González, en el oeste de Venezuela, y hubo escaramuzas en la misa por la patrona del país que cerraba el recorrido. No se reportaron heridos, pero es la primera amenaza de seguridad conocida contra ambos desde que volvieron del exilio. La presidenta encargada, Delcy Rodríguez, pidió "de lado y lado" que cesen el odio y la violencia política: "Vamos a otra política".
 [ES]
-Fuentes: El País, BBC News Mundo.
-
+Fuentes: Emol, y también El País y Al Jazeera.
 [ITEM]
 [ES]
-Malvinas: el Reino Unido amplía la exploración petrolera tras el revés argentino en el Tribunal del Mar.
-
+El PSOE arranca el postsanchismo con una imagen de unidad.
 [ES]
-Menos de una semana después de que el Tribunal Internacional del Derecho del Mar rechazara por 18 votos contra 3 las medidas cautelares pedidas por Argentina, un consorcio de capitales israelíes, británicos y canadienses anunció avances para explorar las cuencas norte y sur del archipiélago. Sea Lion dejará así de ser el único yacimiento en explotación, y las licencias ya no las otorgará el gobierno isleño sino directamente el Reino Unido. Es un golpe diplomático y económico para Buenos Aires en pleno distanciamiento con Brasil.
-
+Los socialistas celebraron un comité federal de unidad, el primero tras perder el Gobierno y quedarse sin Pedro Sánchez, en el que Francina Armengol destacó por encima de los barones territoriales. Los líderes cumplieron su pacto de no abrir todavía el debate sobre la fecha del congreso que elegirá al sucesor, que se decidirá en otro comité en las próximas semanas. Nadie duda de que la batalla por la Secretaría General será dura; la gran incógnita es cuánto durará esta tregua.
 [ES]
-Fuentes: La Nación (Argentina), vía el agregador de titulares.
-
+Fuentes: El País.
 [ITEM]
 [ES]
-Chile: el dólar sube a $1.034 arrastrado por el desplome tecnológico.
-
+El choque entre Vox y la patronal complica el pacto de gobierno con el PP.
 [ES]
-El billete verde cerró el viernes con un alza de $6,7, en una jornada marcada por la caída de las acciones ligadas a la inteligencia artificial y por un dato de empleo débil en EE. UU., que perdió 6.000 puestos en noviembre frente a los 90.000 esperados. Aun así, en la semana terminó prácticamente plano, con una leve baja de $1,7. En el frente político, el presidente de la Cámara, Jorge Alessandri, plantea que la baja aprobación del presidente Kast, en torno al 20 %, abre una ventana para reagrupar al oficialismo en una coalición.
-
+El presidente de la CEOE, Antonio Garamendi, afirmó que a España "le falta gente" y que no puede prescindir de la mano de obra extranjera, unas palabras que Vox interpretó como un ataque directo. El partido de Santiago Abascal prepara un "Plan de Retorno Voluntario", con incentivos y medidas de presión, para la llamada "remigración" de inmigrantes. El PP, por su parte, marca límites en la negociación: violencia machista, ayudas por arraigo y estabilidad del Gobierno.
 [ES]
-Fuentes: Emol, La Tercera.
-
+Fuentes: El País, y también La Tercera.
 [ITEM]
 [ES]
-Venezuela: vuelve Edmundo González y se disputa el nuevo Tribunal Supremo.
-
+Kast destituye al ministro de Vivienda, Iván Poduje.
 [ES]
-El excandidato opositor, que demostró haber ganado las presidenciales de 2024, regresó al país tras dos años de exilio en España: "Finalmente vuelvo a casa", dijo, reconociendo los cambios ocurridos tras la captura de Nicolás Maduro en enero. Al mismo tiempo, más de mil candidatos —entre ellos jueces de la era chavista y sus críticos— compiten por plazas en el nuevo Tribunal Supremo, un proceso caótico que el Washington Post describe como la prueba de fuego del camino hacia elecciones negociado con EE. UU.
-
+El presidente chileno José Antonio Kast pidió la renuncia a Iván Poduje después de que este criticara públicamente, en El Mercurio, al director de Presupuestos. Es el cuarto ministro que sale en casi nueve meses de Gobierno, y los expertos consultados ven una señal de "disciplina por sobre el talento" que podría salirle cara al Ejecutivo. Natalia Aguilar, ingeniera civil, asume de forma interina el Ministerio de Vivienda.
 [ES]
-Fuentes: BBC News Mundo, The Washington Post.
-
+Fuentes: Emol, y también La Tercera.
 [ITEM]
 [ES]
-Una avioneta lanza panfletos sobre La Habana pidiendo elecciones libres.
-
+Derrame en Los Bronces: el Gobierno descarta racionar el agua en Santiago.
 [ES]
-Un piloto canadiense, acompañado de su perro, sobrevoló la capital cubana en un hidroavión ultraligero y arrojó octavillas que pedían elecciones libres y libertad de expresión, para luego aterrizar de emergencia en Florida. El presidente Miguel Díaz-Canel lo calificó de "clara provocación contrarrevolucionaria", mientras Trump aseguró que Cuba "pronto será libre" y que La Habana "llama todo el tiempo".
-
+Un incidente en la faena Los Bronces, de Anglo American, afectó al río Mapocho, y el gobernador de Santiago, Claudio Orrego, pidió al Gobierno central intervenir con urgencia y advirtió que no se puede descartar un racionamiento. La Delegación Presidencial asegura que el agua que llega a los hogares es de buena calidad y que el suministro funciona con normalidad. La Superintendencia del Medio Ambiente ordenó detener el vertido antes del domingo, y hay investigaciones abiertas para determinar responsabilidades.
 [ES]
-Fuentes: BBC News Mundo, AP News, The Washington Post, The Guardian, SVT Nyheter, Aftonbladet.
-
+Fuentes: La Tercera, y también Emol.
 [ES]
 Mundo.
-
 [ITEM]
 [ES]
-Mike Waltz será el nuevo portavoz de la Casa Blanca.
-
+La jefa del MI6: más de 600.000 soldados rusos muertos y conflictos que se fusionan.
 [ES]
-Trump nombró al actual embajador ante la ONU como secretario de prensa a partir del 1 de enero; será el tercero en lo que va del segundo mandato, tras el paso fugaz de Katie Zacharia, que duró apenas cinco días. Waltz ya fue asesor de seguridad nacional, cargo que dejó después de añadir por error a un periodista a un chat de Signal donde se discutía un ataque contra los hutíes.
-
+Blaise Metreweli, directora del servicio de inteligencia exterior británico, afirmó en el Foro de Doha que Rusia acumula 1,6 millones de bajas en Ucrania, entre ellas más de 600.000 muertos, y que pierde unos 50.000 efectivos al mes entre muertos y heridos. Advirtió además que los conflictos globales se están entrelazando, lo que los hace más difíciles de cerrar, y señaló a Rusia e Irán como las amenazas más agudas, con una creciente "guerra cognitiva". También alertó de los "riesgos catastróficos" de la IA. Por su parte, el jefe de la CIA cree que Moscú no se planteará un acuerdo antes de la primavera.
 [ES]
-Fuentes: BBC News, The New York Times, The Guardian, Al Jazeera, DW en Español, El País, Dagens Nyheter, NRK.
-
+Fuentes: DW en Español, y también The New York Times, The Washington Post, AP y Reuters.
 [ITEM]
 [ES]
-John Bolton, condenado a seis meses de prisión.
-
+Jensen Huang "no recuerda" 138 veces: el caso Nvidia sacude Washington.
 [ES]
-El exasesor de seguridad nacional de Trump, hoy uno de sus críticos, fue sentenciado por retener información clasificada: envió a su esposa e hija, por cuentas no gubernamentales, reflexiones tipo diario con material de alto secreto, y esas cuentas fueron luego hackeadas por actores vinculados a Irán. Bolton, de 78 años, se había declarado culpable en junio y expresó ante el tribunal un "profundo arrepentimiento"; la pena se suma a una multa de 2,25 millones de dólares.
-
+La transcripción de la declaración a puerta cerrada del CEO de Nvidia ante la Comisión de Asuntos Exteriores de la Cámara muestra que respondió "no recuerdo" 138 veces y "no lo sé" 122, lo que el presidente republicano de la comisión, Brian Mast, calificó de "ceguera voluntaria". El País habla ya de un "Watergate en ciernes" para Trump: el escándalo afecta a la seguridad nacional, divide al Partido Republicano y alcanza a la Casa Blanca por su influencia en la restitución de Huang. La propia Nvidia, en un documento ante la SEC, apuntó a un problema de "tono desde la cúpula".
 [ES]
-Fuentes: BBC News, The New York Times, NRK.
-
+Fuentes: TechCrunch, y también El País, BBC News Mundo y The New York Times.
 [ITEM]
 [ES]
-Explosión mortal en el principal centro de armas nucleares de Rusia.
-
+China prueba por primera vez un arma disparada desde un satélite.
 [ES]
-Cinco personas murieron en una explosión en el centro de investigación de Sarov, donde Rusia desarrolla armas nucleares y convencionales. Las autoridades aseguran que no hubo fuga de radiación ni amenaza para la población, aunque no han dado detalles sobre la causa.
-
+Según una exclusiva de Reuters, China intentó a finales de octubre interceptar un misil lanzado desde tierra con un proyectil disparado desde un satélite en órbita, a cientos de kilómetros de altura. El almirante estadounidense Samuel Paparo dijo que la prueba "levanta el velo" sobre la guerra espacial y se mostró sorprendido por el descaro de Pekín. Según un alto funcionario citado por Ars Technica, China habría hecho algo que Estados Unidos todavía no ha hecho.
 [ES]
-Fuentes: AP News, BBC News, The Washington Post.
-
+Fuentes: Reuters, y también Ars Technica.
 [ITEM]
 [ES]
-Parlamento Europeo: los conservadores pactan con la ultraderecha y rompen el cordón sanitario.
-
+La sonda china Tianwen-2 toma muestras de un asteroide cercano a la Tierra.
 [ES]
-El País analiza cómo el Partido Popular Europeo se ha apoyado en los grupos de extrema derecha para imponer partes clave de su agenda, pese a que estos suman solo 197 de los 720 escaños. El símbolo fue el reglamento de retorno aprobado en junio —que permite centros de deportación en terceros países, incluso para familias con menores—, aprobado por 418 votos entre gritos de "send them back". Para el eurodiputado socialista Javi López, aquella votación "certificó el fin del cordón sanitario en Bruselas".
-
+La sonda, lanzada en mayo de 2025, realizó su primera toma de muestras de un asteroide cercano a la Tierra tras recorrer más de 1.000 millones de kilómetros. Después de recoger el material, reanudó su vuelo. Es otro hito para el programa espacial chino, en una semana en la que la carrera por el espacio también tuvo cara militar.
 [ES]
-Fuentes: El País, Al Jazeera (opinión).
-
-[ITEM]
-[ES]
-Pakistán: insurgentes atacan la gran mina de cobre de Reko Diq.
-
-[ES]
-Separatistas baluchis atacaron el proyecto minero de Reko Diq, operado por una empresa canadiense, con al menos cinco muertos y unos veinte rehenes de varias nacionalidades, según los primeros reportes. Es uno de los mayores yacimientos de cobre y oro del mundo, clave para la estrategia económica de Pakistán.
-
-[ES]
-Fuentes: DW en Español, Al Jazeera, SVT Nyheter.
-
+Fuentes: Xinhua Español, y también DW en Español.
 [ES]
 Tecnología y Nicho.
-
 [ITEM]
 [ES]
-OpenAI aprieta el cinturón antes de su salida a bolsa.
-
+YouTube dejará de pagar por la música hecha íntegramente con IA.
 [ES]
-Según Bloomberg, el presidente de OpenAI, Greg Brockman, pidió a la plantilla priorizar proyectos que generen ingresos a corto plazo —resultados en unos seis meses— por encima del crecimiento de usuarios, de cara a una OPV prevista para el año próximo. Llega dos semanas después de que Anthropic se le adelantara con una salida a bolsa récord, y en paralelo se informa de unos ingresos anualizados cercanos a 50.000 millones de dólares. Además, Apollo Research, uno de los evaluadores independientes de seguridad elegidos por OpenAI, denunció que la empresa le está limitando el acceso a "una parte del entrenamiento de un modelo"; OpenAI lo niega.
-
-[ES]
-Fuentes: France 24 (AFP), TechCrunch.
-
-[ITEM]
-[ES]
-TSMC suma otros 100.000 millones de dólares a su complejo de Arizona.
-
-[ES]
-El fabricante taiwanés anunció la inversión durante la ceremonia de la quinta planta del campus, que ya acumula 265.000 millones desde la apuesta inicial de 12.000 millones en 2020. En el escenario estaban Tim Cook (Apple), Lisa Su (AMD), Hock Tan (Broadcom) y Cristiano Amon (Qualcomm); la ausencia más comentada fue la de Jensen Huang.
-
+YouTube excluirá las canciones "totalmente IA" del reparto de los ingresos por suscripción: "ese dinero debe beneficiar a quienes hacen la música", dijo la compañía. No las retirará de la plataforma ni ha dicho nada sobre los ingresos por publicidad, pero lanzará una herramienta para que los artistas detecten imitaciones de su voz hechas con IA y pidan retirarlas. La medida sigue la línea de Tidal, que el mes pasado prohibió ese tipo de pistas.
 [ES]
 Fuentes: TechCrunch.
-
 [ITEM]
 [ES]
-Chrome dejará de confiar en certificados P-256 en marzo, y Hacker News sospecha de la NSA.
-
+Artesanos cierran sus tiendas en Etsy en plena Navidad por su nueva política de IA.
 [ES]
-Google anunció que su navegador dejará de aceptar claves de autoridades de certificación basadas en ECDSA P-256 a partir del 15 de marzo de 2027, cuando un 27,5 % de los nuevos certificados TLS de noviembre aún dependían de ellas; recomienda migrar ya a algoritmos de la suite CNSA 1.0 e intercambio híbrido ML-KEM. El cambio sigue a un aviso de la NSA sobre "descubrimientos recientes" que afectan a la criptografía de curva elíptica, y el texto más votado del día en Hacker News especula con que la IA habría redescubierto una debilidad que la agencia conocía desde 2015. Es una hipótesis, no un hecho confirmado, pero explica la prisa.
-
+Artistas y pequeños fabricantes están cerrando sus tiendas en Etsy, aunque eso les haga perder las ventas navideñas, después de que la plataforma cambiara sus condiciones. Lo que más indigna es una nueva cláusula que da a Etsy y a terceros licencia para usar su contenido para "desarrollar y entrenar" modelos de IA. Temen que eso facilite las copias de su trabajo, y algunos lo describen como "una puñalada por la espalda".
 [ES]
-Fuentes: Ars Technica, Hacker News.
-
+Fuentes: The Guardian.
 [ITEM]
 [ES]
-California garantiza por ley hablar con un humano en atención al cliente.
-
+La rebelión contra los centros de datos llega a los pueblos de Escocia.
 [ES]
-Desde el 1 de enero de 2027, las empresas con más de 500 millones de dólares de ingresos anuales deberán ofrecer a sus clientes en California un agente humano en un plazo de 15 minutos o agendar una llamada. Los chatbots tampoco podrán hacerse pasar por personas y deberán declarar de forma visible que son artificiales; su autor, el asambleísta Rick Chavez Zbur, dice que fue "probablemente la ley más popular" de su legislatura.
-
+En Auchtertool, un pueblo de 635 habitantes en Fife, el proyecto de un centro de datos ha generado miedo, pero también una resistencia vecinal organizada. El columnista John Harris sostiene en The Guardian que es solo el comienzo: a medida que se multiplican estos "leviatanes" que devoran electricidad, crece la indignación local. El tema conecta con Suecia, donde el operador de la red eléctrica acaba de frenar las nuevas conexiones para grandes centros de datos (más abajo).
 [ES]
-Fuentes: Ars Technica.
-
+Fuentes: The Guardian.
+[ITEM]
+[ES]
+Gaia publica su gran mapa de dos mil millones de estrellas.
+[ES]
+La misión Gaia de la Agencia Espacial Europea liberó su cuarta entrega de datos, la primera principal, con la mitad de las observaciones reunidas en 11 años. El mapa revela miles de posibles exoplanetas nuevos y el mayor número de agujeros negros "dormidos" jamás detectado junto a otras estrellas. Fue una de las historias más comentadas del día en Hacker News.
+[ES]
+Fuentes: Hacker News.
 [ES]
 Suecia y Noruega.
-
 [ITEM]
 [ES]
-El nuevo Gobierno de Kristersson reparte sus carteras y deja a SD como árbitro.
-
+El nuevo Gobierno sueco amarra su presupuesto.
 [ES]
-El primer ministro Ulf Kristersson presentó sus 25 ministros: 11 para los Moderados, 5 para los Democristianos, 5 para el Partido de Centro y 4 para los Liberales. Los Demócratas de Suecia no tienen ministerios, pero, como el bloque rojiverde unido es más grande que el Gobierno, sus votos pueden decidir qué se aprueba en el Riksdag; el comentarista de SVT Mats Knutson advierte que, si esa colaboración funciona, podría "redibujar la escala política" de cara a 2030.
-
+La ministra de Finanzas, Elisabeth Svantesson (M), anunció el sábado por la noche que el Partido de Centro está de acuerdo con los demás partidos del Gobierno sobre el presupuesto, que el Riksdag votará el miércoles. Los antiguos partidos del pacto de Tidö (SD, M, KD y L) ya habían acordado respaldar el presupuesto de transición con algunos ajustes. Así parece despejarse, "al menos esta vez", el riesgo de tener que gobernar con el presupuesto rojiverde, aunque no está claro cómo reaccionará SD si hubo cambios.
 [ES]
-Fuentes: SVT Nyheter, Dagens Nyheter.
-
+Fuentes: Aftonbladet, y también DN.
 [ITEM]
 [ES]
-Pelea por el presupuesto: "Esto es teatro", responden los socialdemócratas.
-
+Freno de emergencia a los centros de datos: DN pide a Kristersson que haga de la IA su prioridad.
 [ES]
-La nueva ministra de Industria y viceprimera ministra, Elisabeth Thand Ringqvist (Centro), aseguró en TV4 que su partido negocia el presupuesto este fin de semana con todos, incluidos S, V y MP; los socialdemócratas lo niegan de plano y lo llaman "teatro". Mientras tanto, los antiguos partidos del pacto de Tidö (SD, M, KD y L) ya acordaron apoyar el presupuesto de transición con añadidos por 3.000 millones de coronas. Y el giro a la derecha le pasa factura a Thand Ringqvist: en el sondeo de Novus su confianza cae del 18 % al 10 %, la más baja de todos los líderes.
-
+El operador de la red eléctrica, Svenska kraftnät, suspendió durante siete meses los nuevos permisos de conexión para grandes consumidores, de 50 megavatios o más, que no aporten su propia producción; es el consumo punta de una ciudad mediana como Ystad en invierno. En un editorial, Peter Wolodarski, director de DN, pide al recién formado Gobierno de Ulf Kristersson que convierta la IA en un tema central, sumando al freno eléctrico la alerta sobre el cifrado. Su advertencia: que Suecia no se convierta en una "colonia digital".
 [ES]
-Fuentes: Dagens Nyheter, Aftonbladet.
-
+Fuentes: DN.
 [ITEM]
 [ES]
-Noruega: choque local por la electricidad para un centro de datos.
-
+Sin coches eléctricos, Noruega emitiría un 7,5 % más.
 [ES]
-La empresa Lede ha pedido permiso para tender una línea eléctrica desde Valle, en Agder, hasta Fyresdal, en Telemark, para asegurar suministro al nuevo centro de datos de EdgeConneX. En Fyresdal lo ven como empleo y crecimiento para un pueblo pequeño, pero políticos de Agder, como la dirigente del Partido de Centro Kristin Ljosland, rechazan que "su" energía salga de la provincia; la solicitud está ahora en manos del regulador NVE.
-
+Según la oficina estadística noruega, SSB, las emisiones totales del país en 2025 habrían sido un 7,5 % más altas si todos los coches siguieran funcionando con gasolina y diésel. Solo en el tráfico rodado se habrían emitido 10,7 millones de toneladas, un 51 % más de lo real. Noruega, líder mundial de la electrificación, ya vende casi exclusivamente coches sin emisiones.
+[ES]
+Fuentes: Aftonbladet.
+[ITEM]
+[ES]
+Tromsø vive su día de diciembre más lluvioso en 91 años.
+[ES]
+Entre el viernes y el sábado cayeron 41,5 milímetros de lluvia en Tromsø, la segunda cifra más alta para un día de diciembre desde que hay registros; para encontrar algo parecido hay que remontarse a 1935. La lluvia y el deshielo inundaron viviendas y abrieron grandes baches en las calles, en medio de un aviso naranja por un "río atmosférico" en el norte de Noruega. "Es muy inusual para esta época del año", dijo la meteoróloga de guardia.
 [ES]
 Fuentes: NRK.
-
 [SECTION connecting_dots]
 [ES]
 Conectando los Puntos.
-
 [ES]
-"Esta sección es interpretación y especulación informada, no noticias reportadas: son reflexiones en voz alta sobre patrones en las historias de hoy, no una afirmación de hechos. Tómala como punto de partida para tu propio pensamiento, distinta de todo lo anterior, que sí cita fuentes."
-
+Esta sección es interpretación y especulación informada, no noticias reportadas: son reflexiones en voz alta sobre patrones en las historias de hoy, no una afirmación de hechos. Tómala como punto de partida para tu propio pensamiento, distinta de todo lo anterior, que sí cita fuentes.
 [ES]
-El hilo más grueso de hoy es la fragilidad del boom de la IA. Nvidia, la empresa que simboliza esa ola, admite problemas de "tono desde la cúpula" y no logra presentar sus cuentas a tiempo; OpenAI pide a su gente que priorice ingresos inmediatos antes de salir a bolsa; y aun así TSMC redobla su apuesta en Arizona. Es el patrón típico de un ciclo de inversión que sigue avanzando en lo físico —fábricas, energía— mientras el relato financiero empieza a crujir. No es una predicción segura de una corrección, pero vale la pena vigilar si la caída del Nasdaq de ayer es un tropiezo o el comienzo de algo más largo.
-
+Hay un hilo que recorre el día: la infraestructura que dábamos por sentada empieza a crujir. El cifrado que protege tus cuentas bancarias resulta tener grietas matemáticas "de siempre", la red eléctrica sueca pone un freno de emergencia a los centros de datos y un pueblo escocés se levanta contra uno de ellos. La IA ya no es solo software: consume electricidad, tierra y confianza. Vale la pena vigilar si 2027 será el año en que la conversación sobre la IA pasa de "qué puede hacer" a "quién paga la factura".
 [ES]
-Para ti, en el mundo hispanohablante, esto no es ajeno. El peso chileno se movió ayer precisamente por esa caída tecnológica, y el cobre —del que dependen Chile y Perú— es materia prima central de los centros de datos y de las redes eléctricas que la IA necesita. Si el apetito inversor por la IA se enfría, la demanda de cobre podría notarlo; si sigue, los choques como el de Agder en Noruega —pueblos que no quieren ceder "su" electricidad a un centro de datos— probablemente se repetirán en Latinoamérica y España, donde ya hay tensiones por agua y energía alrededor de estos proyectos.
-
+Para ti, en América Latina o en España, eso tiene una cara muy concreta. Chile, México, Brasil y Uruguay compiten por atraer centros de datos, y lo que ocurre en Fife o en Svenska kraftnät es un adelanto de los debates sobre agua y electricidad que vendrán. Y la migración a la criptografía poscuántica no es un problema solo de Silicon Valley: bancos, sistemas de pago y gobiernos de la región tendrán que hacerla también, con presupuestos más ajustados. No es una predicción segura, pero quien empiece antes probablemente pagará menos.
 [ES]
-El segundo patrón es geopolítico y energético. El derribo del F-16 junto a Ormuz recuerda que por ese estrecho pasa una parte enorme del petróleo mundial, y que una escalada con Irán se traduciría casi de inmediato en combustible más caro para importadores netos como Chile, buena parte de Centroamérica o España. Al mismo tiempo, el Reino Unido amplía la exploración petrolera en Malvinas, lo que mezcla energía con una disputa de soberanía muy sensible para Argentina.
-
+El cobre es el otro hilo. El ataque en Reko Diq paraliza uno de los grandes yacimientos futuros del mundo justo cuando la demanda crece por los centros de datos y la electrificación, como la que muestra Noruega con sus coches eléctricos. En teoría, eso favorece los precios del cobre chileno y peruano, pero el derrame de Los Bronces recuerda que la licencia social de la minería también se pone a prueba en casa. Súmale Ormuz: cada petrolero en llamas encarece el crudo y el flete, una mala noticia para los importadores de energía de Centroamérica y el Cono Sur y una ganancia relativa para exportadores como Brasil o Guyana.
 [ES]
-Y el tercer patrón es la fragmentación. El Mercosur se resquebraja con cada socio buscando su propio acuerdo; en Bruselas, los conservadores gobiernan con apoyos de ultraderecha; en España, PP y Vox cierran su pacto a puerta cerrada; y en Suecia un Gobierno en minoría depende de un partido que no está en él. Cuando los bloques se vuelven más transaccionales, los países medianos —como la mayoría de los latinoamericanos— tienen más margen para negociar, pero también menos red de protección si llega un shock, sea un El Niño récord, una subida del petróleo o un frenazo tecnológico.
-
+Por último, la política. En España, la paradoja entre una patronal que dice que "falta gente" y un socio de gobierno que habla de "remigración" afecta directamente a millones de latinoamericanos que viven y trabajan allí. En Venezuela, las piedras contra la caravana de Machado y el llamado a la calma de Delcy Rodríguez muestran lo frágil que es la transición. Ambos frentes merecen seguimiento: el tono que se imponga en las próximas semanas dirá mucho sobre la convivencia en los dos lados del Atlántico.
 [SECTION hypothesis_watch]
 [ES]
 Vigilancia de la Hipótesis.
-
 [ES]
-Seguimiento continuo de la hipótesis de fondo: un barrido diario de las noticias de hoy, leído a la luz de la tendencia reciente del registro, no una nueva argumentación completa.
-
+Seguimiento diario y continuo de la hipótesis de fondo: un repaso rápido de las historias de hoy, leído a la luz de la tendencia reciente del registro, no un nuevo debate completo.
 [ES]
-Para (a), el acortamiento de los ciclos de autoridad, hoy hay apoyo claro y continúa una racha que ya cubre prácticamente todo el registro reciente: Jensen Huang, que hace semanas era el gran referente de la IA, aparece repitiendo "no recuerdo" más de 250 veces y su propia empresa culpa a la cúpula (BBC News, TechCrunch), mientras OpenAI, líder indiscutido hace poco, se aprieta el cinturón tras ver a Anthropic adelantarse en bolsa (France 24). Para (b), la señal es de nuevo neutral: la ley californiana que garantiza hablar con un humano (Ars Technica) expresa un deseo real de no delegar todo en la máquina, pero es una respuesta institucional, no personas fortaleciendo su propio criterio; es el mismo patrón "neutral por vía institucional" que el registro viene marcando.
-
+Hoy, (a) —ciclos de autoridad cada vez más cortos— vuelve a recibir apoyo claro: Jensen Huang, que hace semanas era el gran ícono de la industria, "no recuerda" 138 veces ante el Congreso, y su caso ya se compara con un Watergate (TechCrunch, El País). El PSOE estrena el postsanchismo apenas una semana después de la caída de Sánchez (El País). Con esto, (a) mantiene la racha de apoyo casi ininterrumpida que muestra el registro de los dos últimos meses. Para (b), la voz interior, hay una señal modesta pero poco habitual: los artesanos que cierran sus tiendas de Etsy en plena Navidad por convicción propia, asumiendo el coste (The Guardian). En cambio, la respuesta de YouTube a la música hecha con IA es institucional, no individual, así que (b) sigue oscilando como en el resto del registro, con apoyos dispersos y mayoría de días neutrales.
 [ES]
-Para (c), otro desafío, en línea con la racha ininterrumpida del registro: el Mercosur se fragmenta en acuerdos de cada uno por su lado (El Mostrador), el Parlamento Europeo se mueve por bloques (El País) y el Gobierno sueco depende de SD desde fuera (SVT Nyheter). Lo novedoso está en (d): por primera vez en semanas no encuentro una señal clara de colaboración humana creciente —lo más cercano, el choque de Agder por la electricidad, es más bien localismo (NRK)—, así que hoy queda en neutral y se corta la larga racha de apoyos. Un solo día no cambia la foto, pero encaja con la revisión integral de diciembre, que volvió a dejar a la cadena en net challenge con tendencia a la refutación en (c) y señaló que (d) avanzaba en paralelo, sin conexión con los eslabones previos; nada de hoy mueve ese veredicto.
+(c) sigue en desafío, como en 54 de las 59 entradas del registro, que no tiene ni una sola señal de apoyo para este eslabón: el plan de "remigración" de Vox (El País) y las piedras contra la caravana de Machado (Emol) muestran identidades que se endurecen, no que se disuelven. (d) recupera el apoyo tras el corte de ayer: nueve gigantes tecnológicos rivales se alinean juntos en la transición criptográfica (TechCrunch) y los vecinos de Fife se organizan contra un centro de datos (The Guardian). La revisión integral de este mes concluyó net challenge, porque la cadena no se propaga de (a) hacia (c), y nada de lo de hoy cambia ese veredicto: el eslabón (c) sigue roto.
