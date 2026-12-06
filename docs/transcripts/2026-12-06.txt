@@ -1,0 +1,152 @@
+[EN]
+Daily News Brief, Sunday, December 6, 2026.
+[EN]
+Good morning, Patricio! Here's your Sunday brief.
+[EN]
+Sources note: My page reader refused outright to open BBC News, Reuters, AP News, DW, El País, The New York Times, the Herald-Tribune, Ars Technica,   and  today, and only returned a years-old cached copy of The Washington Post. Because that refusal comes from the tool itself rather than from a bot wall on the site, I didn't route those sites through the extract proxy. Instead I covered the same ground through Al Jazeera, Xinhua Español, The Guardian, TechCrunch, Emol, La Tercera, SVT, NRK (read via the extract proxy) and the headlines proxy, which also surfaced Spanish coverage from 20minutos and Swedish items from DN and GP.
+[EN]
+Top Stories.
+[EN]
+Five tankers ablaze in the Strait of Hormuz as regional powers huddle in Doha.
+[EN]
+Iran says five oil tankers exploded and caught fire in the eastern Strait of Hormuz while doing ship-to-ship crude transfers, and so far the Revolutionary Guards haven't said what caused the blasts. That came a day after a US F-16 went down near Hormuz. Its pilot ejected off Oman and was rescued, but accounts of what brought it down conflict: a missile, friendly fire, or (as Iran claims) another US jet. Meanwhile, foreign ministers from Saudi Arabia, Iran, Türkiye, Qatar, Egypt and Pakistan met on the sidelines of the Doha Forum and called for a stronger diplomatic push. Iran's Abbas Araghchi said mistrust is the main obstacle to a settlement with Washington.
+[EN]
+Sources: Al Jazeera, Times of India, NRK (Norway).
+[EN]
+OpenAI and Anthropic: the AI-found crypto weaknesses "aren't an immediate threat".
+[EN]
+In a rare joint statement, OpenAI and Anthropic said their researchers separately found weaknesses in some of the cryptography that protects the internet. They argue the flaws live in mathematics that has always been there, and that the findings pose no immediate danger to the public. Both companies have restricted access to the results, tightened security around their most capable models, and are withholding their methods. The statement follows NSA guidance urging a faster upgrade to post-quantum cryptography, which Amazon, Google, Microsoft and Cloudflare have backed. It was the top story on Hacker News, where OpenSSH's new support for a composite post-quantum (ML-DSA-87 + ECDSA P-384) signature scheme was also trending.
+[EN]
+Sources: TechCrunch, Hacker News.
+[EN]
+Chile: Los Bronces spill hits the Mapocho, raising water worries in Santiago.
+[EN]
+An operational incident at Anglo American's Los Bronces mine sent material into the Mapocho river on Saturday. Regional authorities ruled out drinking-water rationing and said supply and quality remain normal, while the environmental regulator (SMA) ordered urgent measures to stop the discharge. Santiago governor Claudio Orrego, citing Aguas Andinas, said manganese in the river is 11 times the level allowed for producing drinking water. He warned that rationing can't be ruled out if a heatwave coincides with year-end demand.
+[EN]
+Sources: La Tercera, Emol, El Mostrador.
+[EN]
+Deadly attack on Pakistan's Reko Diq copper-gold mine.
+[EN]
+Baloch Liberation Front fighters stormed a camp at Barrick's $9bn Reko Diq copper-gold project in Balochistan and took dozens of people hostage. Pakistan says its forces ended the siege, but eight hostages were killed: three foreign employees, among them Australian former soldier Shane Hudson, who headed the mine's security, and five Pakistani civilians. The attack deepens doubts about one of the world's largest undeveloped copper projects, which Barrick had already slowed over security concerns.
+[EN]
+Sources: Al Jazeera, The Guardian, NRK (Norway).
+[ES]
+España y América Latina.
+[ES]
+El PSOE arranca su gestora con Francina Armengol al frente.
+[ES]
+Barones y dirigentes socialistas cerraron filas este sábado en torno a la presidenta del Congreso, Francina Armengol, para que encabece una gestora de consenso de 22 miembros tras la dimisión de Pedro Sánchez. Por ahora han decidido aparcar el debate sobre la fecha del congreso que elegirá al nuevo liderazgo. En paralelo, el foco está en Santiago Abascal, cuyo partido Vox podría tener la llave del próximo gobierno español.
+[ES]
+Fuentes: 20minutos, La Tercera.
+[ES]
+Kast destituye a Poduje: "disciplina por sobre el talento".
+[ES]
+El presidente José Antonio Kast removió al ministro de Vivienda, Iván Poduje, tras sus críticas públicas al director de Presupuestos por la ejecución de la inversión de su cartera. Es el cuarto ministro que sale en casi nueve meses de gobierno, y los analistas advierten que puede salir caro, porque Poduje era el ministro mejor evaluado. La subsecretaria Natalia Aguilar asume de forma interina, y el ministro Alvarado habló de la necesidad de un "cambio de dirección" en Vivienda.
+[ES]
+Fuentes: Emol, La Tercera.
+[ES]
+Atacan con piedras la caravana de María Corina Machado en Venezuela.
+[ES]
+Grupos afines al chavismo atacaron con piedras y palos la caravana de la líder opositora y Nobel de la Paz cuando se dirigía a una peregrinación a la basílica de la Virgen de Coromoto, en Guanare. Machado salió ilesa y no hubo heridos, aunque algunos vehículos de prensa resultaron dañados. Machado regresó al país en octubre y exige elecciones presidenciales en julio de 2027.
+[ES]
+Fuentes: Emol, SVT.
+[ES]
+Mercosur, dividido en Montevideo sobre la flexibilización comercial.
+[ES]
+En la 69ª Cumbre del Mercosur, Javier Milei asumió la presidencia pro tempore y propuso que cada socio pueda negociar acuerdos por separado y revisar el Arancel Externo Común: "Cuando coincidan las prioridades, iremos juntos. Cuando no, cada país seguirá su camino". Lula rechazó que los socios negocien por su cuenta con terceros como Estados Unidos o Emiratos Árabes Unidos. Uruguay defendió más flexibilidad sin perder la integración.
+[ES]
+Fuente: Xinhua Español.
+[EN]
+US and International.
+[EN]
+Israel's coalition deadline hits tonight.
+[EN]
+Gadi Eisenkot's mandate to form a government expires at midnight on Sunday, and he reportedly plans to skip the two-week extension. After the October 27 election left no bloc with 61 seats, he is still about 13 seats short and is courting the ultra-Orthodox UTJ and the Arab-led Ra'am. Failing that, he has floated a "national emergency government" that could pass on abstentions, with ultra-Orthodox military conscription as the key sticking point.
+[EN]
+Source: Al Jazeera.
+[EN]
+US Army executes Fort Hood gunman by firing squad.
+[EN]
+The US military executed former Army psychiatrist Nidal Hasan by firing squad at Fort Hood on Saturday, 17 years after he killed 13 people there. It was the first military firing-squad execution since 1945 and the first US military execution since 1961. A planned livestream was dropped after bipartisan criticism and UN warnings, and the Supreme Court rejected his last appeals.
+[EN]
+Sources: Al Jazeera, Emol, La Tercera, SVT, DN.
+[EN]
+Mike Waltz named White House press secretary.
+[EN]
+Trump has named Mike Waltz, currently the US ambassador to the UN, as his new White House press secretary, the latest in a fast-turning line of spokespeople. Waltz is a former Green Beret, three-term Florida congressman and Fox News commentator. He lasted about four months as national security adviser before the Signal group-chat scandal moved him to the UN.
+[EN]
+Sources: Al Jazeera, NRK (Norway).
+[EN]
+15,000 gather at Bondi to mark a year since the terror attack.
+[EN]
+About 15,000 people gathered at Bondi Beach Park on Sunday evening for "We Are One – From Darkness to Light", honouring the victims of last year's terror attack, with thousands more outside the park. Prime Minister Anthony Albanese told the crowd, "you do not stand alone."
+[EN]
+Source: The Guardian.
+[EN]
+Tech and Niche.
+[EN]
+Jensen Huang "does not recall", 138 times.
+[EN]
+The newly released transcript of Nvidia CEO Jensen Huang's closed-door testimony to the House Foreign Affairs Committee shows him saying "I do not recall" 138 times and "I don't know" 122 times. Chairman Brian Mast accused him of "willful blindness" over questions about his security clearance, Nvidia's screening of Megaspeed and his relationship with Alice Huang. Senators from both parties then attacked his credibility at a Banking Committee hearing, and a new Nvidia SEC filing faults its own executives as the probe continues.
+[EN]
+Source: TechCrunch.
+[EN]
+YouTube cuts "fully AI" tracks out of subscription payouts.
+[EN]
+YouTube won't remove AI-generated music, but it will exclude what it calls "fully AI" tracks from subscription revenue payouts (ad revenue isn't mentioned). It is also launching a tool that lets artists find AI songs that imitate their voice and request their removal, and it says it will keep prioritising "high quality music made by humans" in recommendations.
+[EN]
+Source: TechCrunch.
+[EN]
+Etsy sellers shut shops at Christmas over AI-training policy.
+[EN]
+Artists and makers are closing their Etsy shops in the middle of the key Christmas season after the marketplace changed its terms to say their content could be used to train AI models. Sellers call it a "stab in the back" and fear the change will make their work easier to copy.
+[EN]
+Source: The Guardian.
+[EN]
+Gaia's two-billion-star map finds 23 new dormant black holes.
+[EN]
+ESA's Gaia Data Release 4 covers 1.5 trillion observations of 2.8 billion stars and other objects. It reports 23 newly found dormant stellar-mass black holes, including the closest known, about 650 light-years away, plus several thousand candidate exoplanets. The data is free in ESA's archive, and the next release isn't expected before the end of 2030.
+[EN]
+Sources: ESA, Hacker News.
+[SV]
+Sverige.
+[SV]
+Regeringen överens om budget – efter en dag av motstridiga besked.
+[SV]
+Regeringspartierna M, KD och L har kommit överens om en budget, ett dygn efter att den nya regeringen tillträdde. Budgeten bygger på övergångsbudgeten och innehåller bland annat elstöd till hushållen, sänkt skatt på jordbruksdiesel och pengar till stängningshotade museer. Centerledaren Elisabeth Thand Ringqvist säger att C röstar för. Det är dock oklart om det är samma budget som SD gick med på i fredags, och S, V, MP och SD förnekar att de förhandlat med regeringen.
+[SV]
+Källor: SVT, GP, DN.
+[SV]
+De nya vågmästarna: så mycket makt får SD.
+[SV]
+Sverigedemokraterna får inga ministerposter men kan bli vågmästare, eftersom de rödgröna tillsammans är större än regeringspartierna. Enligt SVT:s Mats Knutson kan SD få ett rejält inflytande om partiet "spelar sina kort rätt". Fungerar samarbetet väl kan det bli betydligt svårare för S att återta makten.
+[SV]
+Källa: SVT.
+[SV]
+Elpriset rusar till högsta nivån sedan 2022.
+[SV]
+Elpriset i södra Sverige, särskilt i elområde 4, steg i fredags till ett snitt på cirka 5,40 kronor per kilowattimme, med toppar på över åtta kronor. Det är den dyraste dagen sedan augusti 2022, medan Norrland stundtals hade minuspriser. Orsakerna är vindstilla väder i Tyskland, höga gaspriser i spåren av Irankriget och att bara 55 procent av den nordiska kärnkraften är i drift.
+[SV]
+Källa: SVT.
+[EN]
+Connecting the Dots.
+[EN]
+This section is interpretation and informed speculation, not reported news — it's me thinking out loud about patterns across today's stories, not a claim of fact. Treat it as a starting point for your own thinking, distinct from everything sourced above.
+[EN]
+Patricio, the thread that runs through today is copper and how fragile it is to get out of the ground. In a single 24 hours, the world's most-watched greenfield copper project (Reko Diq) was hit by a deadly militant attack, and Anglo American's Los Bronces, right on Santiago's doorstep, spilled into the Mapocho. Supply shocks elsewhere tend to firm up copper prices, which usually helps the peso and Chile's fiscal accounts. But Los Bronces is a reminder that Chile's own supply carries social-licence risk, and water is where that risk is sharpest. If Orrego's heatwave scenario plays out, worth watching is whether the spill turns into a regulatory fight over mining near the capital's watershed.
+[EN]
+The second thread is energy. Five tankers burning in Hormuz, an F-16 lost in murky circumstances, and Sweden paying its highest power prices since 2022, partly because of Iran-war gas prices, all point the same way. Chile imports almost all its oil and much of its gas, so a sustained Hormuz premium would reach you through fuel, transport and electricity bills, and possibly through slower rate cuts if inflation stays sticky. The Doha six-power meeting is a faint hopeful sign, but not one I'd lean on yet.
+[EN]
+Third, regional politics is fragmenting in parallel. Milei is openly pushing a Mercosur where "each country goes its own way", Lula is resisting, Spain's PSOE is being run by a caretaker committee, and Kast has now lost a fourth minister, his best-rated one. For Chile, an associate of Mercosur that is used to bilateral deals, a looser bloc could actually suit its style. The domestic side matters more, though: a government that prizes discipline over its most popular ministers may find reforms harder to sell.
+[EN]
+Finally, on technology, the OpenAI–Anthropic statement on crypto weaknesses is quietly the biggest long-run story here. If the math under RSA and elliptic curves is softer than assumed, every bank, the CMF and every Chilean fintech faces a forced, expensive migration to post-quantum schemes, and OpenSSH is already moving. This isn't panic territory, and it's not a confident prediction, but it's worth asking your own bank or employer what their timeline is.
+[EN]
+Hypothesis Watch.
+[EN]
+An ongoing daily scan of your standing hypothesis on AI, internal voice and social cohesion, read against the recent trend in the log. It is not a full re-argument.
+[EN]
+(a) Shrinking authority cycles: support. Today's signals come from Spain, where the PSOE is now run by Francina Armengol's caretaker committee after eight years of Sánchez, according to 20minutos. In Washington, Mike Waltz is the latest in a fast-cycling line of spokespeople, per Al Jazeera, and Huang's credibility keeps eroding, per TechCrunch. That keeps (a)'s unbroken run going across the whole log. As the December integral review warned, though, the (a) criterion is loose enough that this streak says as much about the yardstick as about the world.
+[EN]
+(b) Stronger internal voice: support, withdrawal-type. Etsy makers closing their shops at Christmas rather than accept AI training, reported by The Guardian, and YouTube giving artists a tool to claim their own voice back, reported by TechCrunch, are clear acts of individual judgment. Following the review's suggestion to tag direction, these point toward withdrawal (exit, protection) rather than reconnection, unlike the reconnection-type signals of the past four days. That's roughly the 13th straight day of support for (b).
+[EN]
+(c) and (d): neutral, again. The Etsy exodus is many individuals acting in parallel, not an organised collective turn, and Boric's call to rebuild a progressive project is party-based. For (d), the Doha six-power meeting is state-level diplomacy, and Mercosur's "each country its own way" cuts against cohesion. The 15,000-strong Bondi commemoration, reported by The Guardian, is a genuine moment of grassroots togetherness, but it's a one-off memorial, not a trend. That makes about the eighth straight neutral day for (c) and about two weeks without support for (d). Nothing today moves last month's integral verdict of net challenge with only partial linkage: the pipe is still full at the top and dry at the bottom.
