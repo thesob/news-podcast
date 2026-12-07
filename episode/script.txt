@@ -1,175 +1,180 @@
 [SECTION intro]
 [EN]
-Daily News Brief, Sunday, December 6, 2026.
+Daily News Brief — Monday, December 7, 2026.
 [EN]
-Good morning, Patricio! Here's your Sunday brief.
+Good morning, Patricio! Here's what's moving the world today.
 [EN]
-Sources note: My page reader refused outright to open BBC News, Reuters, AP News, DW, El País, The New York Times, the Herald-Tribune, Ars Technica, https://www.google.com/url?q=http://dn.se&source=gmail&ust=1796638666042000&sa=E, https://www.google.com/url?q=http://aftonbladet.se&source=gmail&ust=1796638666042000&sa=E and https://www.google.com/url?q=http://svd.se&source=gmail&ust=1796638666042000&sa=E today, and only returned a years-old cached copy of The Washington Post. Because that refusal comes from the tool itself rather than from a bot wall on the site, I didn't route those sites through the extract proxy. Instead I covered the same ground through Al Jazeera, Xinhua Español, The Guardian, TechCrunch, Emol, La Tercera, SVT, NRK (read via the extract proxy) and the headlines proxy, which also surfaced Spanish coverage from 20minutos and Swedish items from DN and GP.
+Sources note: My fetch tool wasn't permitted to read the sites of AP News, Reuters, DW, El País, The New York Times, Ars Technica, the Herald-Tribune, DN, Aftonbladet and SvD today, or the Guardian's and BBC's article pages. I didn't route around those blocks through the extraction proxy. The Washington Post only returned an outdated cached page. I covered the gaps with the Guardian's feed via the headlines proxy, BBC News RSS, Al Jazeera, Xinhua Español, SVT, La Tercera, Emol and TechCrunch. El País's Spain coverage was replaced by La Tercera's reporting on Madrid, and DN/Aftonbladet/SvD by SVT.
 [SECTION news]
 [EN]
 Top Stories.
 [ITEM]
 [EN]
-Five tankers ablaze in the Strait of Hormuz as regional powers huddle in Doha.
+Netanyahu's era nears its end as Eisenkot announces an "emergency" minority government
 [EN]
-Iran says five oil tankers exploded and caught fire in the eastern Strait of Hormuz while doing ship-to-ship crude transfers, and so far the Revolutionary Guards haven't said what caused the blasts. That came a day after a US F-16 went down near Hormuz. Its pilot ejected off Oman and was rescued, but accounts of what brought it down conflict: a missile, friendly fire, or (as Iran claims) another US jet. Meanwhile, foreign ministers from Saudi Arabia, Iran, Türkiye, Qatar, Egypt and Pakistan met on the sidelines of the Doha Forum and called for a stronger diplomatic push. Iran's Abbas Araghchi said mistrust is the main obstacle to a settlement with Washington.
+Former army chief Gadi Eisenkot told Israel's president on Sunday, hours before his deadline, that he has assembled enough support to form a government. That would end Benjamin Netanyahu's long run in power. For now, though, it's a minority coalition: Eisenkot has around 46 confirmed votes, short of the 61 needed in the 120-seat Knesset, with tentative deals between his Yashar party, Yesh Atid, Yisrael Beiteinu and the Democrats. The ultra-Orthodox UTJ could be kingmakers. A confidence vote must be held by next Sunday. Netanyahu stays on as caretaker and is rallying protests, and his defence minister Israel Katz claims the rush was meant to head off a joint Israeli-US strike on Iran.
 [EN]
-Sources: Al Jazeera, Times of India, NRK (Norway).
+Sources: Al Jazeera, BBC News, SVT, Xinhua Español, DW Español, The Guardian, Emol.
 [ITEM]
 [EN]
-OpenAI and Anthropic: the AI-found crypto weaknesses "aren't an immediate threat".
+Hormuz flares again: a friendly-fire F-16 loss and a wave of tanker fires
 [EN]
-In a rare joint statement, OpenAI and Anthropic said their researchers separately found weaknesses in some of the cryptography that protects the internet. They argue the flaws live in mathematics that has always been there, and that the findings pose no immediate danger to the public. Both companies have restricted access to the results, tightened security around their most capable models, and are withholding their methods. The statement follows NSA guidance urging a faster upgrade to post-quantum cryptography, which Amazon, Google, Microsoft and Cloudflare have backed. It was the top story on Hacker News, where OpenSSH's new support for a composite post-quantum (ML-DSA-87 + ECDSA P-384) signature scheme was also trending.
+US Central Command says the F-16 that went down near the Strait of Hormuz on Friday was most likely hit by "incorrect targeting by another US aircraft." The pilot spent about an hour in the water before an autonomous drone boat rescued him. Meanwhile, Iran's Revolutionary Guard says at least five tankers caught fire or exploded in the strait after "multiple infractions", and claims daily transits have collapsed from around 130 ships. Al Jazeera counts 17 tankers struck since November 1, with war-risk insurance jumping from about 0.25% to 6–10% of hull value. That's a big deal for oil and especially for Qatari LNG, which has no bypass route.
 [EN]
-Sources: TechCrunch, Hacker News.
+Sources: Al Jazeera, BBC News, Xinhua Español, BioBioChile.
 [ITEM]
 [EN]
-Chile: Los Bronces spill hits the Mapocho, raising water worries in Santiago.
+Deadly attack halts Barrick's giant Reko Diq copper-gold mine in Pakistan
 [EN]
-An operational incident at Anglo American's Los Bronces mine sent material into the Mapocho river on Saturday. Regional authorities ruled out drinking-water rationing and said supply and quality remain normal, while the environmental regulator (SMA) ordered urgent measures to stop the discharge. Santiago governor Claudio Orrego, citing Aguas Andinas, said manganese in the river is 11 times the level allowed for producing drinking water. He warned that rationing can't be ruled out if a heatwave coincides with year-end demand.
+Attackers used what Pakistan calls a huge car bomb against the Reko Diq project in Balochistan, one of the world's largest undeveloped copper and gold deposits. Seven civilians and a soldier were killed, and Barrick says it is suspending all operations at the site. Islamabad blames India's intelligence agency, and New Delhi calls the claim "baseless". This matters well beyond South Asia: Reko Diq was meant to be a major new source of copper supply later this decade.
 [EN]
-Sources: La Tercera, Emol, El Mostrador.
+Sources: Al Jazeera, BBC News.
 [ITEM]
 [EN]
-Deadly attack on Pakistan's Reko Diq copper-gold mine.
+Chuck Schumer won't seek re-election in 2028
 [EN]
-Baloch Liberation Front fighters stormed a camp at Barrick's $9bn Reko Diq copper-gold project in Balochistan and took dozens of people hostage. Pakistan says its forces ended the siege, but eight hostages were killed: three foreign employees, among them Australian former soldier Shane Hudson, who headed the mine's security, and five Pakistani civilians. The attack deepens doubts about one of the world's largest undeveloped copper projects, which Barrick had already slowed over security concerns.
+The incoming Senate majority leader, who first won office in 1974, says "this is where I pass the baton." At a news conference he reflected on "the journey of a lifetime" in politics. In the same breath, he said an Eisenkot government would be a chance for the US to "readjust" its relationship with Israel. The announcement opens a long succession race inside the Democratic Party just as it takes back the Senate.
 [EN]
-Sources: Al Jazeera, The Guardian, NRK (Norway).
+Sources: BBC News, CNN, The Guardian.
 [ES]
 España y América Latina.
 [ITEM]
 [ES]
-El PSOE arranca su gestora con Francina Armengol al frente.
+Feijóo quiere cerrar un pacto con Vox antes del 23 de diciembre
 [ES]
-Barones y dirigentes socialistas cerraron filas este sábado en torno a la presidenta del Congreso, Francina Armengol, para que encabece una gestora de consenso de 22 miembros tras la dimisión de Pedro Sánchez. Por ahora han decidido aparcar el debate sobre la fecha del congreso que elegirá al nuevo liderazgo. En paralelo, el foco está en Santiago Abascal, cuyo partido Vox podría tener la llave del próximo gobierno español.
+En el aniversario de la Constitución, Alberto Núñez Feijóo y Pedro Sánchez, ahora en funciones, tuvieron su primer encuentro desde las elecciones del 29 de noviembre. El líder del PP apuesta por una coalición de gobierno con Vox y admite que la investidura será después del 6 de enero. Vox ya anunció su voto a favor, aunque describe las negociaciones como difíciles. Mientras tanto, Sánchez reivindicó su legado y pidió una "transición ejemplar", con Francina Armengol al frente de la gestora del PSOE.
 [ES]
-Fuentes: 20minutos, La Tercera.
+Fuente: La Tercera.
 [ITEM]
 [ES]
-Kast destituye a Poduje: "disciplina por sobre el talento".
+Los 25 minutos que sellaron la salida de Poduje
 [ES]
-El presidente José Antonio Kast removió al ministro de Vivienda, Iván Poduje, tras sus críticas públicas al director de Presupuestos por la ejecución de la inversión de su cartera. Es el cuarto ministro que sale en casi nueve meses de gobierno, y los analistas advierten que puede salir caro, porque Poduje era el ministro mejor evaluado. La subsecretaria Natalia Aguilar asume de forma interina, y el ministro Alvarado habló de la necesidad de un "cambio de dirección" en Vivienda.
+El presidente José Antonio Kast le pidió la renuncia al ministro de Vivienda, Iván Poduje, el viernes, tras una reunión de 25 minutos en La Moneda y después de 269 días en el cargo. El detonante fue una entrevista en El Mercurio en la que Poduje cuestionó las cifras de ejecución presupuestaria de la Dipres. La subsecretaria Natalia Aguilar asume como subrogante, mientras sectores afines al gobierno, como el PNL, critican la falta de transparencia. El próximo ministro heredará dos reconstrucciones y la meta de 400 mil viviendas.
+[ES]
+Fuentes: La Tercera, Emol.
+[ITEM]
+[ES]
+La aprobación de Kast cae al 22% y el ánimo económico se desploma
+[ES]
+La encuesta Criteria sitúa la aprobación del Presidente en 22%, cuatro puntos menos que la semana anterior, con un 70% de desaprobación. Un 75% cree que el país está peor que hace seis meses, y la Cadem da al país una nota de 3,0, con la percepción de inseguridad ocho puntos más alta que en octubre. Además, el índice económico de la Unab cayó de 20,7 a 11,3 puntos en noviembre, su peor nivel desde enero de 2025. El economista Gonzalo Valdés lo atribuye al alza del petróleo y advierte del riesgo de estanflación, con un desempleo cercano al 10%.
 [ES]
 Fuentes: Emol, La Tercera.
 [ITEM]
 [ES]
-Atacan con piedras la caravana de María Corina Machado en Venezuela.
+Ecuador detiene a un exmayor de Carabineros buscado por crímenes de 1973
 [ES]
-Grupos afines al chavismo atacaron con piedras y palos la caravana de la líder opositora y Nobel de la Paz cuando se dirigía a una peregrinación a la basílica de la Virgen de Coromoto, en Guanare. Machado salió ilesa y no hubo heridos, aunque algunos vehículos de prensa resultaron dañados. Machado regresó al país en octubre y exige elecciones presidenciales en julio de 2027.
+Las autoridades ecuatorianas arrestaron al mayor (r) de Carabineros Carlos Gastón Manterola Miranda, buscado por Interpol por dos homicidios cometidos el 18 de septiembre de 1973. En julio, la Corte de Apelaciones de Santiago confirmó su condena a 15 años por homicidio calificado. Sigue detenido en Ecuador mientras avanza el proceso de extradición a Chile.
 [ES]
-Fuentes: Emol, SVT.
+Fuente: Al Jazeera.
 [ITEM]
 [ES]
-Mercosur, dividido en Montevideo sobre la flexibilización comercial.
+Cae de nuevo Sito Miñanco, con seis toneladas de cocaína en juego
 [ES]
-En la 69ª Cumbre del Mercosur, Javier Milei asumió la presidencia pro tempore y propuso que cada socio pueda negociar acuerdos por separado y revisar el Arancel Externo Común: "Cuando coincidan las prioridades, iremos juntos. Cuando no, cada país seguirá su camino". Lula rechazó que los socios negocien por su cuenta con terceros como Estados Unidos o Emiratos Árabes Unidos. Uruguay defendió más flexibilidad sin perder la integración.
+El histórico narcotraficante gallego José Ramón Prado Bugallo, "Sito Miñanco", fue detenido en un astillero de A Guarda cuando, según la policía, se disponía a recoger un alijo. La macrooperación contra el crimen organizado en Cambados y A Guarda deja una decena de detenidos y seis toneladas de cocaína incautadas.
 [ES]
-Fuente: Xinhua Español.
+Fuente: La Voz de Galicia (vía proxy de titulares).
 [EN]
-US and International.
+US & International.
 [ITEM]
 [EN]
-Israel's coalition deadline hits tonight.
+Norway's budget goes down to the wire, and Støre's government with it
 [EN]
-Gadi Eisenkot's mandate to form a government expires at midnight on Sunday, and he reportedly plans to skip the two-week extension. After the October 27 election left no bloc with 61 seats, he is still about 13 seats short and is courting the ultra-Orthodox UTJ and the Arab-led Ra'am. Failing that, he has floated a "national emergency government" that could pass on abstentions, with ultra-Orthodox military conscription as the key sticking point.
+Norway's Labour government has a 2027 budget deal with the Centre Party, SV and Rødt, but the Greens (MDG) refuse to sign over climate policy, which leaves it without a majority. MDG leader Ingrid Liland met Prime Minister Jonas Gahr Støre at his residence on Saturday and said her party will vote no unless better climate measures are on the table. The Storting is due to vote on Monday. Analysts say a short postponement is most likely, but Støre could make it a confidence question. The Progress Party's Sylvi Listhaug says she's "ready to take over" if it all collapses.
 [EN]
-Source: Al Jazeera.
+Source: NRK (Norway), translated from Norwegian.
 [ITEM]
 [EN]
-US Army executes Fort Hood gunman by firing squad.
+Zelensky in Britain: Russia wants to "destroy" your financial markets
 [EN]
-The US military executed former Army psychiatrist Nidal Hasan by firing squad at Fort Hood on Saturday, 17 years after he killed 13 people there. It was the first military firing-squad execution since 1945 and the first US military execution since 1961. A planned livestream was dropped after bipartisan criticism and UN warnings, and the Supreme Court rejected his last appeals.
+On a UK visit, Volodymyr Zelensky warned that Russia will step up hybrid attacks, including attacks on Britain's financial markets. He urged London to support releasing frozen Russian assets for Ukraine, saying Moscow would be "nervous 100 per cent" if that happened. He also said Ukraine will keep targeting Russian military ships in neutral waters.
 [EN]
-Sources: Al Jazeera, Emol, La Tercera, SVT, DN.
+Sources: The Guardian, BBC News.
 [ITEM]
 [EN]
-Mike Waltz named White House press secretary.
+Spring in December: El Niño warmth grips the eastern US
 [EN]
-Trump has named Mike Waltz, currently the US ambassador to the UN, as his new White House press secretary, the latest in a fast-turning line of spokespeople. Waltz is a former Green Beret, three-term Florida congressman and Fox News commentator. He lasted about four months as national security adviser before the Signal group-chat scandal moved him to the UN.
-[EN]
-Sources: Al Jazeera, NRK (Norway).
-[ITEM]
-[EN]
-15,000 gather at Bondi to mark a year since the terror attack.
-[EN]
-About 15,000 people gathered at Bondi Beach Park on Sunday evening for "We Are One – From Darkness to Light", honouring the victims of last year's terror attack, with thousands more outside the park. Prime Minister Anthony Albanese told the crowd, "you do not stand alone."
-[EN]
-Source: The Guardian.
-[EN]
-Tech and Niche.
-[ITEM]
-[EN]
-Jensen Huang "does not recall", 138 times.
-[EN]
-The newly released transcript of Nvidia CEO Jensen Huang's closed-door testimony to the House Foreign Affairs Committee shows him saying "I do not recall" 138 times and "I don't know" 122 times. Chairman Brian Mast accused him of "willful blindness" over questions about his security clearance, Nvidia's screening of Megaspeed and his relationship with Alice Huang. Senators from both parties then attacked his credibility at a Banking Committee hearing, and a new Nvidia SEC filing faults its own executives as the probe continues.
-[EN]
-Source: TechCrunch.
-[ITEM]
-[EN]
-YouTube cuts "fully AI" tracks out of subscription payouts.
-[EN]
-YouTube won't remove AI-generated music, but it will exclude what it calls "fully AI" tracks from subscription revenue payouts (ad revenue isn't mentioned). It is also launching a tool that lets artists find AI songs that imitate their voice and request their removal, and it says it will keep prioritising "high quality music made by humans" in recommendations.
-[EN]
-Source: TechCrunch.
-[ITEM]
-[EN]
-Etsy sellers shut shops at Christmas over AI-training policy.
-[EN]
-Artists and makers are closing their Etsy shops in the middle of the key Christmas season after the marketplace changed its terms to say their content could be used to train AI models. Sellers call it a "stab in the back" and fear the change will make their work easier to copy.
+Much of the central and eastern US is running 10–15°C above normal, with New York and Chicago in the mid-to-high teens and the South approaching 30°C. Warm, humid Gulf air has also triggered powerful thunderstorms. The strong El Niño has fuelled one of the most active Pacific hurricane seasons on record, with 25 named storms.
 [EN]
 Source: The Guardian.
 [ITEM]
 [EN]
-Gaia's two-billion-star map finds 23 new dormant black holes.
+Australia weighs deep cuts to its world-leading home battery subsidy
 [EN]
-ESA's Gaia Data Release 4 covers 1.5 trillion observations of 2.8 billion stars and other objects. It reports 23 newly found dormant stellar-mass black holes, including the closest known, about 650 light-years away, plus several thousand candidate exoplanets. The data is free in ESA's archive, and the next release isn't expected before the end of 2030.
+Canberra's Cheaper Home Batteries program, which has made Australia a global leader in residential storage, could face cuts in Friday's mid-year budget update. Treasurer Jim Chalmers has flagged "quite substantial" savings. Industry modelling says up to 430,000 households could miss out on lower power bills if the A$7.2bn scheme is scrapped.
 [EN]
-Sources: ESA, Hacker News.
+Source: The Guardian.
+[EN]
+Tech & Niche.
+[ITEM]
+[EN]
+An anonymous 4.5-million-line Lean proof of resolution of singularities
+[EN]
+Mathematicians at the Institute for Advanced Study have posted Lean code sent by an anonymous person. It claims a full proof of resolution of singularities and semistable reduction in positive and mixed characteristic, a famously hard problem in algebraic geometry. The code took several days to compile, and the accompanying expository PDFs were generated entirely by an LLM reading the code. The hosts say plainly that they don't guarantee those write-ups are correct. It's the top story on Hacker News, and a striking example of a result being judged by machine verification rather than by who wrote it.
+[EN]
+Sources: Hacker News, IAS.
+[ITEM]
+[EN]
+Bitcoin slides to a two-year low on AI encryption fears
+[EN]
+Bitcoin fell to a two-year low after the NSA urged organisations to update their encryption, following weaknesses that OpenAI and Anthropic say their models found and disclosed. Both companies have since said the flaws aren't an immediate threat, but markets reacted to the idea that "unbreakable" cryptography is now up for review. Nvidia and broader US tech shares also slid on wider AI worries.
+[EN]
+Sources: BBC News, TechCrunch.
+[ITEM]
+[EN]
+YouTube stops paying subscription royalties on "fully AI" music
+[EN]
+YouTube will exclude fully AI-generated tracks from subscription revenue payouts, though it won't remove them from the platform. It's also launching a tool that lets artists find songs using an AI simulation of their voice and request takedowns. The company says it will keep favouring "high quality music made by humans" in recommendations, following Tidal's AI-music ban last month.
+[EN]
+Source: TechCrunch.
+[ITEM]
+[EN]
+Bloomsbury pockets £7.2m from Anthropic's authors' settlement
+[EN]
+Harry Potter publisher Bloomsbury told the City it has received its first payment, £7.2m, from the Bartz et al v Anthropic class-action settlement. That case accused Anthropic of training on pirated copies of authors' books. Anthropic agreed to pay at least $1.5bn plus interest to resolve it, and the money is now flowing to rights holders.
+[EN]
+Source: The Guardian.
 [SV]
 Sverige.
 [ITEM]
 [SV]
-Regeringen överens om budget – efter en dag av motstridiga besked.
+Tung S-förening kräver att Andersson avgår
 [SV]
-Regeringspartierna M, KD och L har kommit överens om en budget, ett dygn efter att den nya regeringen tillträdde. Budgeten bygger på övergångsbudgeten och innehåller bland annat elstöd till hushållen, sänkt skatt på jordbruksdiesel och pengar till stängningshotade museer. Centerledaren Elisabeth Thand Ringqvist säger att C röstar för. Det är dock oklart om det är samma budget som SD gick med på i fredags, och S, V, MP och SD förnekar att de förhandlat med regeringen.
+Reformisterna, Sveriges största socialdemokratiska förening, vill att Magdalena Andersson och hela partiledningen byts ut och kräver en extra partikongress nästa år. Ordföranden Annie Ross menar att S haft fel valstrategi, anpassat sig för mycket till högerpartierna och pratat för mycket om SD. Bakgrunden är det svaga valresultatet och de misslyckade regeringsförhandlingarna.
 [SV]
-Källor: SVT, GP, DN.
+Källor: SVT, GP, DN (via rubrikproxyn).
 [ITEM]
 [SV]
-De nya vågmästarna: så mycket makt får SD.
+Förvirring kring vilken budget som ligger på bordet
 [SV]
-Sverigedemokraterna får inga ministerposter men kan bli vågmästare, eftersom de rödgröna tillsammans är större än regeringspartierna. Enligt SVT:s Mats Knutson kan SD få ett rejält inflytande om partiet "spelar sina kort rätt". Fungerar samarbetet väl kan det bli betydligt svårare för S att återta makten.
+Finansminister Elisabeth Svantesson (M) säger att regeringen är överens, men det är oklart om förslaget är detsamma som det SD, KD och L enades om i fredags. SD uppger att inga ytterligare förhandlingar skett under helgen, medan S, V och MP dementerar att de förhandlat med C. Centerpartiets Demervall vill samtidigt att alla i partiet röstar ja inför onsdagens omröstning.
 [SV]
 Källa: SVT.
 [ITEM]
 [SV]
-Elpriset rusar till högsta nivån sedan 2022.
+Ekonomipristagaren: AI-boomen kan göra dina bolån dyrare
 [SV]
-Elpriset i södra Sverige, särskilt i elområde 4, steg i fredags till ett snitt på cirka 5,40 kronor per kilowattimme, med toppar på över åtta kronor. Det är den dyraste dagen sedan augusti 2022, medan Norrland stundtals hade minuspriser. Orsakerna är vindstilla väder i Tyskland, höga gaspriser i spåren av Irankriget och att bara 55 procent av den nordiska kärnkraften är i drift.
+Michael Woodford, en av årets ekonomipristagare, menar att de massiva, delvis lånefinansierade AI-investeringarna driver upp den så kallade naturliga räntan. Eftersom räntor hänger ihop globalt kan Riksbanken inte hålla svensk ränta långt under omvärldens utan att kronan försvagas, och då blir bolånen dyrare. Han tror att effekten kan bli långvarig men betonar att framtiden är osäker.
 [SV]
 Källa: SVT.
 [SECTION connecting_dots]
 [EN]
 Connecting the Dots.
 [EN]
-This section is interpretation and informed speculation, not reported news — it's me thinking out loud about patterns across today's stories, not a claim of fact. Treat it as a starting point for your own thinking, distinct from everything sourced above.
+"This section is interpretation and informed speculation, not reported news — it's me thinking out loud about patterns across today's stories, not a claim of fact. Treat it as a starting point for your own thinking, distinct from everything sourced above."
 [EN]
-Patricio, the thread that runs through today is copper and how fragile it is to get out of the ground. In a single 24 hours, the world's most-watched greenfield copper project (Reko Diq) was hit by a deadly militant attack, and Anglo American's Los Bronces, right on Santiago's doorstep, spilled into the Mapocho. Supply shocks elsewhere tend to firm up copper prices, which usually helps the peso and Chile's fiscal accounts. But Los Bronces is a reminder that Chile's own supply carries social-licence risk, and water is where that risk is sharpest. If Orrego's heatwave scenario plays out, worth watching is whether the spill turns into a regulatory fight over mining near the capital's watershed.
+Patricio, the clearest thread today runs through the Gulf. Hormuz is again a live war zone, with tankers burning, insurance premiums up roughly thirty-fold and a US jet lost to friendly fire. Israel's government is also changing hands, and the outgoing defence minister openly ties the timing to a possible strike on Iran. If an Eisenkot government does lower the odds of a new Israeli-US attack, that could ease oil prices by spring. But a vacuum, with Netanyahu as caretaker for another week, is the kind of window in which escalation becomes more likely, not less. Worth watching this week, not a confident call either way.
 [EN]
-The second thread is energy. Five tankers burning in Hormuz, an F-16 lost in murky circumstances, and Sweden paying its highest power prices since 2022, partly because of Iran-war gas prices, all point the same way. Chile imports almost all its oil and much of its gas, so a sustained Hormuz premium would reach you through fuel, transport and electricity bills, and possibly through slower rate cuts if inflation stays sticky. The Doha six-power meeting is a faint hopeful sign, but not one I'd lean on yet.
+For Chile, the fuel channel is already showing up at home. The Unab barometer blames oil for the sharpest drop in economic sentiment in almost two years, and its author is using the word "stagflation", with unemployment near 10% and Kast's approval at 22%. Copper is the offsetting force. An attack that shuts Barrick's Reko Diq, one of the few big new copper projects in the global pipeline, tightens the medium-term supply story, which in principle supports copper prices and the peso. The irony is that the same instability that props up your main export also makes your fuel and imports dearer. Those effects don't cancel out neatly for households.
 [EN]
-Third, regional politics is fragmenting in parallel. Milei is openly pushing a Mercosur where "each country goes its own way", Lula is resisting, Spain's PSOE is being run by a caretaker committee, and Kast has now lost a fourth minister, his best-rated one. For Chile, an associate of Mercosur that is used to bilateral deals, a looser bloc could actually suit its style. The domestic side matters more, though: a government that prizes discipline over its most popular ministers may find reforms harder to sell.
+There's also a quieter money thread. Woodford's argument that the AI capex boom raises the "natural" interest rate everywhere applies to the Banco Central de Chile as much as to the Riksbank. That fits Trump's pressure on the Fed for a big cut in a week when it decides on rates. If borrowing for data centres keeps global rates high, small open economies like Chile and Sweden have less room to cut without weakening their currencies. That's one reason mortgage relief may come slower than hoped.
 [EN]
-Finally, on technology, the OpenAI–Anthropic statement on crypto weaknesses is quietly the biggest long-run story here. If the math under RSA and elliptic curves is softer than assumed, every bank, the CMF and every Chilean fintech faces a forced, expensive migration to post-quantum schemes, and OpenSSH is already moving. This isn't panic territory, and it's not a confident prediction, but it's worth asking your own bank or employer what their timeline is.
+Finally, politics. In one week, Sánchez is gone from the PSOE leadership and Feijóo is courting Vox. Netanyahu is on his way out, and Schumer is passing the baton. Andersson faces an internal revolt, Støre risks his job over a budget, and in Chile a minister was dismissed after 269 days. Read together, that looks like a world where incumbents are being worn down quickly by stretched economies and energy shocks, rather than a single ideological swing. For you in Chile, the practical takeaway is that with Kast's numbers this low, the government's room for big reforms, like the Banco Central succession or housing targets, is probably narrowing.
 [SECTION hypothesis_watch]
 [EN]
 Hypothesis Watch.
 [EN]
-An ongoing daily scan of your standing hypothesis on AI, internal voice and social cohesion, read against the recent trend in the log. It is not a full re-argument.
+An ongoing daily scan of your standing hypothesis about AI, inner voice and social cohesion, read against the recent trend in the log rather than today's stories alone. This is not a full re-argument.
 [EN]
-(a) Shrinking authority cycles: support. Today's signals come from Spain, where the PSOE is now run by Francina Armengol's caretaker committee after eight years of Sánchez, according to 20minutos. In Washington, Mike Waltz is the latest in a fast-cycling line of spokespeople, per Al Jazeera, and Huang's credibility keeps eroding, per TechCrunch. That keeps (a)'s unbroken run going across the whole log. As the December integral review warned, though, the (a) criterion is loose enough that this streak says as much about the yardstick as about the world.
+(a) Shrinking authority cycles: supporting again, and this keeps an unbroken run going for (a) across the whole recent log. Netanyahu's long tenure is ending (Al Jazeera), Schumer is retiring (BBC), Andersson faces a grassroots call to go (SVT), and Poduje lasted 269 days (La Tercera). The most on-theme item is the anonymous Lean proof posted at IAS (IAS). There, authority shifts away from the author's reputation and toward machine verification. That makes it a sharp version of (a), but it doesn't obviously strengthen anyone's internal voice.
 [EN]
-(b) Stronger internal voice: support, withdrawal-type. Etsy makers closing their shops at Christmas rather than accept AI training, reported by The Guardian, and YouTube giving artists a tool to claim their own voice back, reported by TechCrunch, are clear acts of individual judgment. Following the review's suggestion to tag direction, these point toward withdrawal (exit, protection) rather than reconnection, unlike the reconnection-type signals of the past four days. That's roughly the 13th straight day of support for (b).
-[EN]
-(c) and (d): neutral, again. The Etsy exodus is many individuals acting in parallel, not an organised collective turn, and Boric's call to rebuild a progressive project is party-based. For (d), the Doha six-power meeting is state-level diplomacy, and Mercosur's "each country its own way" cuts against cohesion. The 15,000-strong Bondi commemoration, reported by The Guardian, is a genuine moment of grassroots togetherness, but it's a one-off memorial, not a trend. That makes about the eighth straight neutral day for (c) and about two weeks without support for (d). Nothing today moves last month's integral verdict of net challenge with only partial linkage: the pipe is still full at the top and dry at the bottom.
+(b)–(d): Today is weaker than the recent streak for (b), which has read "support" almost every day. YouTube favouring "music made by humans" (TechCrunch) is a platform policy, not individuals finding their voice. So I'm marking (b) neutral, which breaks the streak. (c) stays neutral as it has for most of the log: Reformisterna's revolt is collective, but it's party-based. (d) is neutral too. Eisenkot's cross-bloc coalition is a cohesion-flavoured signal, but it's offset by Hormuz escalation and the Pakistan–India blame over Reko Diq. Nothing today moves this month's integral verdict of net challenge, partial linkage. If anything, the stalled lower links look the same as ever.
