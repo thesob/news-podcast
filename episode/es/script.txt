@@ -1,192 +1,208 @@
 [SECTION intro]
 [ES]
-Resumen Diario — domingo 6 de diciembre de 2026.
+Resumen Diario, lunes 7 de diciembre de 2026.
 [ES]
-¡Buenos días! Aquí tienes lo más importante de las últimas 24 horas, de Santiago a Tromsø.
+Nota de fuentes: AP News no fue accesible hoy (bloqueado en lectura directa y sin artículo concreto que pasar por la extracción); sus temas quedaron cubiertos por Reuters, BBC News y DW en Español. El artículo de The New York Times sobre Jensen Huang estaba tras muro de pago; esa historia se cubrió con El País, BBC News y The Guardian. Emol no ofreció titulares legibles; la actualidad chilena se cubrió con La Tercera. Dos piezas de SvD y NRK no se pudieron leer ni directamente ni con la extracción; Noruega se cubrió con Aftonbladet, SvD y el titular de NRK. Una fuente contenía instrucciones incrustadas, que ignoré.
 [SECTION news]
 [ES]
 Titulares.
 [ITEM]
 [ES]
-Anthropic y OpenAI admiten haber hallado grietas en la criptografía que protege internet.
+Eisenkot anuncia un «gobierno de emergencia» para desplazar a Netanyahu.
 [ES]
-Investigadores de ambas compañías encontraron, por separado, debilidades en parte de la criptografía que resguarda internet, y este fin de semana publicaron una declaración conjunta para calmar los ánimos: dicen que los fallos están "en las matemáticas de base y siempre existieron", y que no suponen una amenaza inmediata para el público. El aviso llegó después de que la NSA y otras agencias pidieran acelerar el paso a la criptografía poscuántica, y de que nueve gigantes tecnológicos, normalmente rivales, respaldaran ese llamado en bloque. Unos comentarios del CEO de Cloudflare provocaron una venta masiva de bitcoin, y en paralelo Chrome adelantará a marzo el fin de la confianza en certificados HTTPS populares. Las dos empresas aseguran que restringieron el acceso a sus hallazgos y que no publicarán sus métodos.
+El exjefe del Ejército israelí Gadi Eisenkot, líder del partido centrista Yashar, comunicó al presidente Isaac Herzog, horas antes de que venciera el plazo, que tiene listo un Ejecutivo en minoría para reemplazar a Benjamín Netanyahu. Lo sostiene, entre otros, el apoyo de los dos partidos de mayoría árabe, que lograron un récord de 19 escaños en octubre, y Eisenkot asegura que su mano sigue «tendida» a todas las facciones, incluido el Likud. Tiene hasta el 13 de diciembre para ganar el voto de confianza en la Knéset, mientras Netanyahu lo acusa de apoyarse en «enemigos del Estado». Analistas citados por Al Jazeera advierten de que, para los palestinos, el cambio promete poco más que una «ocupación gestionada».
 [ES]
-Fuentes: TechCrunch, y también AP, Ars Technica, Hacker News, Aftonbladet, SvD y DN.
+Fuentes: BBC News, El País, The New York Times, The Washington Post, DW en Español, BBC News Mundo, Xinhua Español, Al Jazeera, SVT Nyheter, NRK.
 [ITEM]
 [ES]
-Israel mata al jefe del brazo armado de Hamás en Gaza.
+El Golfo se calienta: un F-16 derribado por «fuego amigo», un buque atacado y misiles hutíes sobre Riad.
 [ES]
-El ejército israelí y el Shin Bet anunciaron que Nafiz Sabih, líder del ala militar de Hamás, murió en un bombardeo nocturno contra un edificio de apartamentos en Ciudad de Gaza. Era el quinto comandante al frente de ese brazo armado desde el inicio de la guerra en octubre de 2023. Medios palestinos hablan de cuatro muertos en el ataque, y un familiar confirmó la muerte de Sabih a Al Jazeera. Netanyahu y su ministro de Defensa, Israel Katz, prometieron mantener la ofensiva "hasta que Hamás ya no esté en Gaza".
+El Comando Central de EE.UU. reconoció que el caza F-16 caído el viernes cerca del estrecho de Ormuz fue alcanzado por error por otra aeronave estadounidense, en medio de «varios ataques de drones y misiles» de Irán; el piloto fue rescatado por una lancha no tripulada y está bien. Además, Washington dijo haber «inutilizado» un buque de gas licuado en el golfo de Omán, y los hutíes de Yemen atacaron el domingo la emblemática torre Al Faisaliah, en Riad, sin heridos según la coalición saudí. Es el retrato de un conflicto de baja intensidad que ya se libra a diario sobre la principal ruta energética del mundo.
 [ES]
-Fuentes: BBC News, y también Reuters, Al Jazeera y Aftonbladet.
+Fuentes: DW en Español, BBC News, Al Jazeera, NRK, The Washington Post.
 [ITEM]
 [ES]
-EE. UU. fusila a Nidal Hasan, autor de la matanza de Fort Hood.
+La NSA estudia poner límites a la investigación criptográfica con IA.
 [ES]
-El exmayor y psiquiatra del Ejército, que en 2009 mató a 13 personas en la base de Fort Hood, en Texas, fue ejecutado por un pelotón de fusilamiento el sábado en esa misma base, minutos después de que el Tribunal Supremo rechazara su último recurso. Es la primera ejecución que lleva a cabo el ejército estadounidense desde 1961. El pelotón tenía 14 soldados (cuatro con munición real y nueve con salvas, más un oficial), y 55 víctimas y familiares presenciaron la ejecución; un superviviente la describió como un "cierre". El secretario de Defensa, Pete Hegseth, llegó a pedir que se retransmitiera en directo.
+Según una exclusiva de Reuters, la Agencia de Seguridad Nacional de EE.UU. sopesa exigir habilitaciones de seguridad a quienes hagan trabajo criptográfico sensible en empresas de IA, limitar la capacidad de los usuarios comerciales para buscar fallos en algoritmos de cifrado y reservarse un «primer vistazo» a cualquier hallazgo relevante. Google habría paralizado esa línea de investigación en noviembre y Anthropic estaría en pausa desde octubre. El contexto: OpenAI y Anthropic confirmaron que fueron sus modelos aún no publicados los que detectaron las debilidades detrás de la alerta de la NSA de la semana pasada, aunque insisten en que no suponen una amenaza inmediata.
 [ES]
-Fuentes: BBC News Mundo, y también AP, Reuters, DW, The Washington Post, El País, La Tercera, SVT, DN y Aftonbladet.
+Fuentes: Reuters, BBC News, TechCrunch, Hacker News.
 [ITEM]
 [ES]
-Más tensión en Ormuz: petroleros en llamas y un F-16 estadounidense derribado.
+Wall Street abre 23 horas al día y Nvidia sigue bajo la lupa.
 [ES]
-La Guardia Revolucionaria iraní afirma que cinco petroleros "infractores" sufrieron explosiones e incendios al intentar cruzar el estrecho de Ormuz por una ruta que Teherán considera prohibida; DW, por su parte, informa de tres buques atacados sin autor identificado. Al mismo tiempo, un caza F-16 de EE. UU. cayó cerca de Irán, y su piloto fue rescatado. Trump dijo que el piloto "está en perfecto estado" y que "nadie sabe exactamente qué le pasó al avión", mientras sigue en pie el bloqueo naval estadounidense a los puertos iraníes.
+Desde este lunes, cinco bolsas estadounidenses, incluido el Nasdaq, permiten negociar acciones casi sin pausa cinco días a la semana, lo que facilita operar desde Tokio, Shanghái, Seúl o Hong Kong en horario local. La Bolsa de Nueva York promete más liquidez y menos volatilidad, pero analistas como Dan Ives temen justo lo contrario en las horas de poco movimiento. La primera protagonista ha sido Nvidia: según The Guardian, sus acciones caían un 1,3% en la nueva franja, mientras se desinfla el rebote por la restitución de Jensen Huang y pesa que la empresa no haya presentado su informe trimestral. En El País, Lluís Bassets ya habla de un «Watergate en ciernes» para Trump por haber presionado para reinstalar a Huang.
 [ES]
-Fuentes: Emol, y también DW en Español, BBC News, Reuters y The Washington Post.
+Fuentes: BBC News, The Guardian, El País, The New York Times.
 [ITEM]
 [ES]
-Ocho muertos en un ataque insurgente contra la mina Reko Diq, en Pakistán.
+Récord histórico en la venta de armas.
 [ES]
-La minera canadiense Barrick confirmó la muerte de cuatro empleados y cuatro contratistas en el asalto con toma de rehenes contra Reko Diq, en Baluchistán, uno de los mayores yacimientos de cobre y oro sin explotar del mundo. Entre los fallecidos hay tres extranjeros, entre ellos un exsoldado australiano, y la empresa suspendió todas las operaciones en el proyecto, del que opera el 50 %. El ataque vuelve a poner en evidencia el riesgo de seguridad en una región clave para el suministro mundial de cobre.
+Las 100 mayores empresas armamentísticas del mundo ingresaron 766.000 millones de dólares en 2025, la cifra más alta desde que el instituto SIPRI empezó a medirla en 1989, con subidas en 85 de ellas. Las 27 europeas de la lista crecieron un 13%, hasta 182.000 millones, impulsadas por la guerra en Ucrania y el rearme del continente. Es un dato que encaja, por desgracia, con buena parte de los titulares de hoy.
 [ES]
-Fuentes: DW en Español, y también BBC News, The New York Times, Reuters y The Guardian.
+Fuentes: DW en Español, El País.
 [ES]
 España y Latinoamérica.
 [ITEM]
 [ES]
-Chavistas apedrean la caravana de María Corina Machado y Delcy Rodríguez pide calma.
+Feijóo presiona a Vox para gobernar en coalición.
 [ES]
-Un grupo de chavistas lanzó piedras contra los vehículos de la "Peregrinación de la Esperanza" de María Corina Machado y Edmundo González, en el oeste de Venezuela, y hubo escaramuzas en la misa por la patrona del país que cerraba el recorrido. No se reportaron heridos, pero es la primera amenaza de seguridad conocida contra ambos desde que volvieron del exilio. La presidenta encargada, Delcy Rodríguez, pidió "de lado y lado" que cesen el odio y la violencia política: "Vamos a otra política".
+En la recepción del Día de la Constitución, Alberto Núñez Feijóo dijo que su fórmula «prioritaria» para el próximo Gobierno de derechas es una coalición con ministros de Vox: «Una coalición bien acordada da estabilidad a la nación». El partido de Santiago Abascal sigue sin desvelar si quiere entrar en el Ejecutivo y dice que primero busca un acuerdo programático. Mientras tanto, el PSOE inicia su reconstrucción tras perder el poder, y una pieza de El País documenta un «viraje silencioso» de la opinión pública hacia posiciones de derecha.
 [ES]
-Fuentes: Emol, y también El País y Al Jazeera.
+Fuentes: El País, DW en Español.
 [ITEM]
 [ES]
-El PSOE arranca el postsanchismo con una imagen de unidad.
+Chile: crece la presión por un cambio de gabinete de Kast.
 [ES]
-Los socialistas celebraron un comité federal de unidad, el primero tras perder el Gobierno y quedarse sin Pedro Sánchez, en el que Francina Armengol destacó por encima de los barones territoriales. Los líderes cumplieron su pacto de no abrir todavía el debate sobre la fecha del congreso que elegirá al sucesor, que se decidirá en otro comité en las próximas semanas. Nadie duda de que la batalla por la Secretaría General será dura; la gran incógnita es cuánto durará esta tregua.
+La salida de Iván Poduje del Ministerio de Vivienda reactivó en el oficialismo el pedido de un ajuste ministerial mayor; el presidente de la Cámara, Jorge Alessandri, no descarta cambios en diciembre o enero, y parte de la UDI apunta al ministro de Justicia, Fernando Rabat, por los decretos que rebajaron condenas a pederastas. Al mismo tiempo, con la aprobación del Gobierno en su peor momento y malas cifras económicas, La Moneda explora formar una coalición de partidos, una idea que encuentra resistencia en el Partido Republicano.
+[ES]
+Fuentes: La Tercera.
+[ITEM]
+[ES]
+Milei y Lula, cada uno por su lado en el Mercosur.
+[ES]
+Días después de la cumbre de Montevideo, donde asumió la presidencia pro tempore del bloque, Javier Milei acusó en X a Lula de querer «imponer su política proteccionista» y prometió «más libertad para que cada país negocie con el mundo». Lula respondió que Brasil también negociará acuerdos por su cuenta y que endurecerá los controles aduaneros para frenar productos de terceros países que entren por acuerdos unilaterales de sus socios.
+[ES]
+Fuentes: BioBioChile.
+[ITEM]
+[ES]
+¿Una latinoamericana al frente de la ONU? Pulso a contrarreloj.
+[ES]
+António Guterres deja el cargo el 1 de enero y aún no hay sucesor. La costarricense Rebeca Grynspan encabezó nueve de las diez votaciones informales del Consejo de Seguridad y cumple el criterio de rotación regional, pero según El País, Washington y Moscú la vetan, mientras EE.UU. impulsa a la emiratí Lana Nusseibeh, cuestionada por el apoyo de su país a los paramilitares de Sudán. Si no hay consenso, la ONU podría empezar 2027 sin liderazgo.
 [ES]
 Fuentes: El País.
 [ITEM]
 [ES]
-El choque entre Vox y la patronal complica el pacto de gobierno con el PP.
+HRW: Emiratos entrenó a contratistas colombianos para la guerra de Sudán.
 [ES]
-El presidente de la CEOE, Antonio Garamendi, afirmó que a España "le falta gente" y que no puede prescindir de la mano de obra extranjera, unas palabras que Vox interpretó como un ataque directo. El partido de Santiago Abascal prepara un "Plan de Retorno Voluntario", con incentivos y medidas de presión, para la llamada "remigración" de inmigrantes. El PP, por su parte, marca límites en la negociación: violencia machista, ayudas por arraigo y estabilidad del Gobierno.
+Un informe de Human Rights Watch sostiene que los Emiratos Árabes Unidos formaron en sus bases de Ghiyathi y al-Wathba a contratistas militares colombianos para combatir junto a las Fuerzas de Apoyo Rápido, acusadas de crímenes de guerra en Sudán. La investigación se basa en entrevistas con contratistas y exoficiales de ese grupo; Abu Dabi niega desde hace tiempo cualquier implicación en el conflicto.
 [ES]
-Fuentes: El País, y también La Tercera.
+Fuentes: Al Jazeera.
 [ITEM]
 [ES]
-Kast destituye al ministro de Vivienda, Iván Poduje.
+De Shanghái a Santiago: China Eastern prepara otra ruta ultralarga.
 [ES]
-El presidente chileno José Antonio Kast pidió la renuncia a Iván Poduje después de que este criticara públicamente, en El Mercurio, al director de Presupuestos. Es el cuarto ministro que sale en casi nueve meses de Gobierno, y los expertos consultados ven una señal de "disciplina por sobre el talento" que podría salirle cara al Ejecutivo. Natalia Aguilar, ingeniera civil, asume de forma interina el Ministerio de Vivienda.
+Un año después de inaugurar la ruta Shanghái-Auckland-Buenos Aires, la más larga del mundo, con casi 400 vuelos, más de 100.000 pasajeros y cerca de 3.000 toneladas de carga, China Eastern prepara una conexión Shanghái-Auckland-Santiago de Chile. Forma parte de un «corredor sur» que la aerolínea y el aeropuerto de Auckland presentaron el 4 de diciembre para unir China, Nueva Zelanda y Sudamérica.
 [ES]
-Fuentes: Emol, y también La Tercera.
-[ITEM]
-[ES]
-Derrame en Los Bronces: el Gobierno descarta racionar el agua en Santiago.
-[ES]
-Un incidente en la faena Los Bronces, de Anglo American, afectó al río Mapocho, y el gobernador de Santiago, Claudio Orrego, pidió al Gobierno central intervenir con urgencia y advirtió que no se puede descartar un racionamiento. La Delegación Presidencial asegura que el agua que llega a los hogares es de buena calidad y que el suministro funciona con normalidad. La Superintendencia del Medio Ambiente ordenó detener el vertido antes del domingo, y hay investigaciones abiertas para determinar responsabilidades.
-[ES]
-Fuentes: La Tercera, y también Emol.
+Fuentes: Xinhua Español.
 [ES]
 Mundo.
 [ITEM]
 [ES]
-La jefa del MI6: más de 600.000 soldados rusos muertos y conflictos que se fusionan.
+Zelenski advierte al Reino Unido: «Rusia os odia».
 [ES]
-Blaise Metreweli, directora del servicio de inteligencia exterior británico, afirmó en el Foro de Doha que Rusia acumula 1,6 millones de bajas en Ucrania, entre ellas más de 600.000 muertos, y que pierde unos 50.000 efectivos al mes entre muertos y heridos. Advirtió además que los conflictos globales se están entrelazando, lo que los hace más difíciles de cerrar, y señaló a Rusia e Irán como las amenazas más agudas, con una creciente "guerra cognitiva". También alertó de los "riesgos catastróficos" de la IA. Por su parte, el jefe de la CIA cree que Moscú no se planteará un acuerdo antes de la primavera.
+De visita en el Reino Unido para una cumbre sobre Crimea, Volodímir Zelenski advirtió que Rusia intentará «destruir» el sistema financiero británico con ataques híbridos y pidió liberar los activos rusos congelados para financiar la defensa de Ucrania. Sus palabras llegan después de que la jefa del MI6, Blaise Metreweli, acusara a Moscú de sabotajes, asesinatos y ciberataques en toda Europa y de librar una «guerra cognitiva».
 [ES]
-Fuentes: DW en Español, y también The New York Times, The Washington Post, AP y Reuters.
+Fuentes: BBC News, The Washington Post.
 [ITEM]
 [ES]
-Jensen Huang "no recuerda" 138 veces: el caso Nvidia sacude Washington.
+Le Pen y Meloni, juntas en Roma: «el renacimiento de Europa».
 [ES]
-La transcripción de la declaración a puerta cerrada del CEO de Nvidia ante la Comisión de Asuntos Exteriores de la Cámara muestra que respondió "no recuerdo" 138 veces y "no lo sé" 122, lo que el presidente republicano de la comisión, Brian Mast, calificó de "ceguera voluntaria". El País habla ya de un "Watergate en ciernes" para Trump: el escándalo afecta a la seguridad nacional, divide al Partido Republicano y alcanza a la Casa Blanca por su influencia en la restitución de Huang. La propia Nvidia, en un documento ante la SEC, apuntó a un problema de "tono desde la cúpula".
+Marine Le Pen fue una de las estrellas de Atreju, el festival político de Giorgia Meloni, en el Circo Máximo de Roma, donde la primera ministra italiana la aplaudió desde primera fila tras una reunión privada. Le Pen, que encabeza los sondeos para las presidenciales francesas de abril, afirmó que Francia, Italia y España podrían reformar juntas la Unión Europea.
 [ES]
-Fuentes: TechCrunch, y también El País, BBC News Mundo y The New York Times.
+Fuentes: BBC News, DW en Español.
 [ITEM]
 [ES]
-China prueba por primera vez un arma disparada desde un satélite.
+Chuck Schumer no buscará la reelección en 2028.
 [ES]
-Según una exclusiva de Reuters, China intentó a finales de octubre interceptar un misil lanzado desde tierra con un proyectil disparado desde un satélite en órbita, a cientos de kilómetros de altura. El almirante estadounidense Samuel Paparo dijo que la prueba "levanta el velo" sobre la guerra espacial y se mostró sorprendido por el descaro de Pekín. Según un alto funcionario citado por Ars Technica, China habría hecho algo que Estados Unidos todavía no ha hecho.
+El veterano senador demócrata anunció que su «viaje de toda una vida» en el servicio público llega a su fin, aunque pasará sus dos últimos años como líder de la nueva mayoría demócrata del Senado. Su retirada abre la carrera por su escaño en Nueva York y, según The New York Times, plantea un dilema a Alexandria Ocasio-Cortez: ¿Senado o presidencia?
 [ES]
-Fuentes: Reuters, y también Ars Technica.
+Fuentes: BBC News, The New York Times.
 [ITEM]
 [ES]
-La sonda china Tianwen-2 toma muestras de un asteroide cercano a la Tierra.
+Líbano teme el vacío que dejarán los cascos azules.
 [ES]
-La sonda, lanzada en mayo de 2025, realizó su primera toma de muestras de un asteroide cercano a la Tierra tras recorrer más de 1.000 millones de kilómetros. Después de recoger el material, reanudó su vuelo. Es otro hito para el programa espacial chino, en una semana en la que la carrera por el espacio también tuvo cara militar.
+La misión de la ONU en el sur del Líbano (Unifil), presente desde 1978 con unos 10.000 soldados, cesará sus operaciones a fin de mes bajo presión de Israel y de Estados Unidos en el Consejo de Seguridad. Líbano y Francia buscan que siga operativa durante su desmantelamiento, porque su salida dejaría sin supervisión internacional una franja de unos 700 kilómetros cuadrados ocupada por Israel. «Abrirá la puerta al caos», resumen los vecinos a El País.
 [ES]
-Fuentes: Xinhua Español, y también DW en Español.
+Fuentes: El País.
+[ITEM]
+[ES]
+Se reanuda la búsqueda del MH370.
+[ES]
+La empresa Ocean Infinity retomó el domingo la búsqueda del Boeing 777 de Malaysia Airlines desaparecido en 2014 con 239 personas a bordo, en una zona de 15.000 kilómetros cuadrados del sur del océano Índico. Bajo un acuerdo de «sin hallazgo no hay pago», cobrará 70 millones de dólares si encuentra los restos, y tiene plazo hasta el 30 de junio de 2027. Las familias dicen mantener la esperanza de obtener por fin respuestas.
+[ES]
+Fuentes: BBC News, DW en Español.
 [ES]
 Tecnología y Nicho.
 [ITEM]
 [ES]
-YouTube dejará de pagar por la música hecha íntegramente con IA.
+Una demostración anónima de 4,5 millones de líneas sacude a los matemáticos.
 [ES]
-YouTube excluirá las canciones "totalmente IA" del reparto de los ingresos por suscripción: "ese dinero debe beneficiar a quienes hacen la música", dijo la compañía. No las retirará de la plataforma ni ha dicho nada sobre los ingresos por publicidad, pero lanzará una herramienta para que los artistas detecten imitaciones de su voz hechas con IA y pidan retirarlas. La medida sigue la línea de Tidal, que el mes pasado prohibió ese tipo de pistas.
+El Instituto de Estudios Avanzados de Princeton publicó el código Lean, enviado por alguien que prefiere seguir en el anonimato, de una demostración de la resolución de singularidades y la reducción semiestable en característica positiva y mixta, uno de los grandes problemas abiertos de la geometría algebraica. El código, de unos 4,5 millones de líneas, tardó varios días en compilar, y las exposiciones en PDF que lo acompañan fueron generadas íntegramente por un modelo de lenguaje. Fue de lo más comentado del día en Hacker News.
+[ES]
+Fuentes: Hacker News, IAS.
+[ITEM]
+[ES]
+Tencent quiere que los modelos abiertos también hagan matemáticas de frontera.
+[ES]
+Tencent Hy publicó un banco de 140 problemas matemáticos abiertos para evaluar modelos, en el que GPT-6.1 Sol lidera con holgura, pero su modelo abierto Hy4 resolvió en una de ocho tentativas un problema de tomografía geométrica abierto desde 1961, y en las otras siete admitió no poder hacerlo. Su argumento: los modelos cerrados ya resuelven grandes problemas, pero nadie puede inspeccionar cómo razonan, y la investigación matemática necesita apertura.
+[ES]
+Fuentes: Hacker News, Tencent Hy.
+[ITEM]
+[ES]
+YouTube dejará de pagar por la música «totalmente IA».
+[ES]
+YouTube anunció que excluirá las canciones generadas íntegramente por IA del reparto de ingresos por suscripción, porque ese dinero «debe beneficiar a quienes hacen la música». También lanzará una herramienta para que los artistas detecten imitaciones de su voz y pidan retirarlas, y dará prioridad a la «música de calidad hecha por humanos» en sus recomendaciones, en la línea de lo que hizo Tidal el mes pasado.
 [ES]
 Fuentes: TechCrunch.
 [ITEM]
 [ES]
-Artesanos cierran sus tiendas en Etsy en plena Navidad por su nueva política de IA.
+China prueba la primera arma usada desde el espacio.
 [ES]
-Artistas y pequeños fabricantes están cerrando sus tiendas en Etsy, aunque eso les haga perder las ventas navideñas, después de que la plataforma cambiara sus condiciones. Lo que más indigna es una nueva cláusula que da a Etsy y a terceros licencia para usar su contenido para "desarrollar y entrenar" modelos de IA. Temen que eso facilite las copias de su trabajo, y algunos lo describen como "una puñalada por la espalda".
+El almirante Samuel Paparo, jefe del Comando del Pacífico de EE.UU., confirmó que China realizó una prueba de defensa antimisiles con un arma desplegada en el espacio, algo que, según dijo, Estados Unidos no ha hecho. Paparo se declaró sorprendido no tanto por la capacidad como por el «descaro» de emplearla, lo que según Ars Technica abre una nueva fase en la carrera militar en órbita.
 [ES]
-Fuentes: The Guardian.
+Fuentes: Ars Technica.
 [ITEM]
 [ES]
-La rebelión contra los centros de datos llega a los pueblos de Escocia.
+La encíclica del papa León sobre la IA llega en formato libro.
 [ES]
-En Auchtertool, un pueblo de 635 habitantes en Fife, el proyecto de un centro de datos ha generado miedo, pero también una resistencia vecinal organizada. El columnista John Harris sostiene en The Guardian que es solo el comienzo: a medida que se multiplican estos "leviatanes" que devoran electricidad, crece la indignación local. El tema conecta con Suecia, donde el operador de la red eléctrica acaba de frenar las nuevas conexiones para grandes centros de datos (más abajo).
+The Guardian reseña «Magnifica Humanitas», la encíclica que León XIV publicó en mayo y que ahora sale como libro, y la califica de mensaje urgente «que todos deberían escuchar». Lejos de pintar la IA como ángel o demonio, el papa la trata como una herramienta de enorme potencial que debe usarse con cautela, y plantea preguntas terrenales sobre propiedad, gobernanza, desigualdad y regulación, como una secuela de la «Rerum Novarum» de 1891 sobre la Revolución Industrial.
 [ES]
 Fuentes: The Guardian.
-[ITEM]
-[ES]
-Gaia publica su gran mapa de dos mil millones de estrellas.
-[ES]
-La misión Gaia de la Agencia Espacial Europea liberó su cuarta entrega de datos, la primera principal, con la mitad de las observaciones reunidas en 11 años. El mapa revela miles de posibles exoplanetas nuevos y el mayor número de agujeros negros "dormidos" jamás detectado junto a otras estrellas. Fue una de las historias más comentadas del día en Hacker News.
-[ES]
-Fuentes: Hacker News.
 [ES]
 Suecia y Noruega.
 [ITEM]
 [ES]
-El nuevo Gobierno sueco amarra su presupuesto.
+Suecia: los Moderados aseguran mayoría para el presupuesto, y un centrista dimite por no negociar con SD.
 [ES]
-La ministra de Finanzas, Elisabeth Svantesson (M), anunció el sábado por la noche que el Partido de Centro está de acuerdo con los demás partidos del Gobierno sobre el presupuesto, que el Riksdag votará el miércoles. Los antiguos partidos del pacto de Tidö (SD, M, KD y L) ya habían acordado respaldar el presupuesto de transición con algunos ajustes. Así parece despejarse, "al menos esta vez", el riesgo de tener que gobernar con el presupuesto rojiverde, aunque no está claro cómo reaccionará SD si hubo cambios.
+Los Moderados dicen tener apoyo mayoritario para un presupuesto de transición, una prórroga del de este año con unos 3.000 millones de coronas extra, sobre todo 2.000 millones en ayudas a la electricidad de los hogares y 700 millones en rebaja fiscal al gasóleo agrícola. En paralelo, el centrista Martin Ådahl deja sus cargos de portavoz económico y de miembro de la comisión de Finanzas: «No puedo, en mi papel, cooperar ni negociar con SD», explicó. Ådahl, crítico con el giro de su partido hacia la derecha, seguirá en el Riksdag y en el partido.
 [ES]
-Fuentes: Aftonbladet, y también DN.
+Fuentes: Aftonbladet, SvD, Dagens Nyheter.
 [ITEM]
 [ES]
-Freno de emergencia a los centros de datos: DN pide a Kristersson que haga de la IA su prioridad.
+La mayor asociación socialdemócrata pide la salida de Magdalena Andersson.
 [ES]
-El operador de la red eléctrica, Svenska kraftnät, suspendió durante siete meses los nuevos permisos de conexión para grandes consumidores, de 50 megavatios o más, que no aporten su propia producción; es el consumo punta de una ciudad mediana como Ystad en invierno. En un editorial, Peter Wolodarski, director de DN, pide al recién formado Gobierno de Ulf Kristersson que convierta la IA en un tema central, sumando al freno eléctrico la alerta sobre el cifrado. Su advertencia: que Suecia no se convierta en una "colonia digital".
+Reformisterna, descrita por SVT como la mayor asociación socialdemócrata del país, exige que la líder Magdalena Andersson y toda la dirección pongan sus cargos a disposición, y pide un congreso extraordinario en 2027. Su presidenta, Annie Ross, sostiene que el partido se ha adaptado a la derecha, ha seguido a las encuestas en lugar de liderarlas y ha dedicado demasiado tiempo a advertir contra los Demócratas de Suecia en vez de defender propuestas propias.
 [ES]
-Fuentes: DN.
+Fuentes: SVT Nyheter.
 [ITEM]
 [ES]
-Sin coches eléctricos, Noruega emitiría un 7,5 % más.
+Noruega evita la crisis presupuestaria in extremis.
 [ES]
-Según la oficina estadística noruega, SSB, las emisiones totales del país en 2025 habrían sido un 7,5 % más altas si todos los coches siguieran funcionando con gasolina y diésel. Solo en el tráfico rodado se habrían emitido 10,7 millones de toneladas, un 51 % más de lo real. Noruega, líder mundial de la electrificación, ya vende casi exclusivamente coches sin emisiones.
+El primer ministro Jonas Gahr Støre anunció que los partidos rojiverdes alcanzaron un acuerdo de presupuesto tras largas negociaciones, en las que los Verdes (MDG) se resistían por considerar que no era suficiente para el clima. El gran punto de choque fue el petróleo y el gas en la zona del borde del hielo del mar de Barents, donde los Verdes y el Partido del Centro estaban muy alejados; los democristianos (KrF) ya habían dicho que era «impensable» echarle una mano a Støre.
 [ES]
-Fuentes: Aftonbladet.
-[ITEM]
-[ES]
-Tromsø vive su día de diciembre más lluvioso en 91 años.
-[ES]
-Entre el viernes y el sábado cayeron 41,5 milímetros de lluvia en Tromsø, la segunda cifra más alta para un día de diciembre desde que hay registros; para encontrar algo parecido hay que remontarse a 1935. La lluvia y el deshielo inundaron viviendas y abrieron grandes baches en las calles, en medio de un aviso naranja por un "río atmosférico" en el norte de Noruega. "Es muy inusual para esta época del año", dijo la meteoróloga de guardia.
-[ES]
-Fuentes: NRK.
+Fuentes: Aftonbladet, SvD, NRK.
 [SECTION connecting_dots]
 [ES]
 Conectando los Puntos.
 [ES]
 Esta sección es interpretación y especulación informada, no noticias reportadas: son reflexiones en voz alta sobre patrones en las historias de hoy, no una afirmación de hechos. Tómala como punto de partida para tu propio pensamiento, distinta de todo lo anterior, que sí cita fuentes.
 [ES]
-Hay un hilo que recorre el día: la infraestructura que dábamos por sentada empieza a crujir. El cifrado que protege tus cuentas bancarias resulta tener grietas matemáticas "de siempre", la red eléctrica sueca pone un freno de emergencia a los centros de datos y un pueblo escocés se levanta contra uno de ellos. La IA ya no es solo software: consume electricidad, tierra y confianza. Vale la pena vigilar si 2027 será el año en que la conversación sobre la IA pasa de "qué puede hacer" a "quién paga la factura".
+Si juntas el F-16 derribado por error cerca de Ormuz, el buque de gas atacado en el golfo de Omán, los misiles hutíes sobre Riad y el récord de 766.000 millones en venta de armas, el dibujo es el de una economía de guerra que ya no es excepción sino rutina. Para ti, en España o en Latinoamérica, la vía de contagio más directa es la energía: cada incidente en el estrecho por donde pasa buena parte del crudo y del gas del mundo empuja las primas de riesgo y, con ellas, el precio de los combustibles y de la electricidad. Los países importadores netos, como España, Chile o buena parte de Centroamérica, lo notan en la inflación; los exportadores de petróleo de la región podrían ganar algo de margen fiscal, pero no es una predicción segura.
 [ES]
-Para ti, en América Latina o en España, eso tiene una cara muy concreta. Chile, México, Brasil y Uruguay compiten por atraer centros de datos, y lo que ocurre en Fife o en Svenska kraftnät es un adelanto de los debates sobre agua y electricidad que vendrán. Y la migración a la criptografía poscuántica no es un problema solo de Silicon Valley: bancos, sistemas de pago y gobiernos de la región tendrán que hacerla también, con presupuestos más ajustados. No es una predicción segura, pero quien empiece antes probablemente pagará menos.
+El segundo hilo es la tecnología como asunto de seguridad nacional. La NSA estudia exigir habilitaciones para investigar criptografía con IA, Nvidia sigue en el centro de un escándalo de espionaje que ya se compara con el Watergate y China prueba armas en órbita. Al mismo tiempo, una demostración matemática colosal llega de forma anónima y Tencent reclama modelos abiertos que se puedan inspeccionar. Vale la pena vigilar si esto acaba en un mundo de IA en bloques, con reglas de acceso distintas según el país; para América Latina, que importa casi toda su tecnología, eso podría significar depender aún más de qué bloque le abra la puerta.
 [ES]
-El cobre es el otro hilo. El ataque en Reko Diq paraliza uno de los grandes yacimientos futuros del mundo justo cuando la demanda crece por los centros de datos y la electrificación, como la que muestra Noruega con sus coches eléctricos. En teoría, eso favorece los precios del cobre chileno y peruano, pero el derrame de Los Bronces recuerda que la licencia social de la minería también se pone a prueba en casa. Súmale Ormuz: cada petrolero en llamas encarece el crudo y el flete, una mala noticia para los importadores de energía de Centroamérica y el Cono Sur y una ganancia relativa para exportadores como Brasil o Guyana.
+El tercer hilo es político: en Europa, la derecha se reorganiza (Feijóo pidiendo una coalición con Vox, Le Pen y Meloni hablando de «renacimiento europeo»), mientras en Suecia y Noruega los gobiernos sobreviven a base de presupuestos de mínimos y sus partidos se fracturan por dentro. En Sudamérica, el Mercosur se fragmenta entre Milei y Lula y en Chile el Gobierno de Kast busca socios. El patrón común parece ser la dificultad para construir mayorías estables, y eso tiende a traducirse en volatilidad de las monedas y en acuerdos comerciales más bilaterales que regionales.
 [ES]
-Por último, la política. En España, la paradoja entre una patronal que dice que "falta gente" y un socio de gobierno que habla de "remigración" afecta directamente a millones de latinoamericanos que viven y trabajan allí. En Venezuela, las piedras contra la caravana de Machado y el llamado a la calma de Delcy Rodríguez muestran lo frágil que es la transición. Ambos frentes merecen seguimiento: el tono que se imponga en las próximas semanas dirá mucho sobre la convivencia en los dos lados del Atlántico.
+Y hay un contrapunto interesante: mientras Washington y Moscú bloquean a una costarricense para dirigir la ONU, China abre rutas aéreas directas hacia Buenos Aires y Santiago. La región aparece a la vez como espectadora de la gran rivalidad y como pieza que todos cortejan. Con Wall Street abierto ya 23 horas al día, cualquier sacudida en ese tablero llegará a los mercados latinoamericanos más rápido que antes, para bien o para mal.
 [SECTION hypothesis_watch]
 [ES]
 Vigilancia de la Hipótesis.
 [ES]
-Seguimiento diario y continuo de la hipótesis de fondo: un repaso rápido de las historias de hoy, leído a la luz de la tendencia reciente del registro, no un nuevo debate completo.
+Vigilancia continua de la hipótesis de fondo: un barrido diario de las noticias de hoy, leído a la luz de la tendencia reciente del registro, no una nueva argumentación completa.
 [ES]
-Hoy, (a) —ciclos de autoridad cada vez más cortos— vuelve a recibir apoyo claro: Jensen Huang, que hace semanas era el gran ícono de la industria, "no recuerda" 138 veces ante el Congreso, y su caso ya se compara con un Watergate (TechCrunch, El País). El PSOE estrena el postsanchismo apenas una semana después de la caída de Sánchez (El País). Con esto, (a) mantiene la racha de apoyo casi ininterrumpida que muestra el registro de los dos últimos meses. Para (b), la voz interior, hay una señal modesta pero poco habitual: los artesanos que cierran sus tiendas de Etsy en plena Navidad por convicción propia, asumiendo el coste (The Guardian). En cambio, la respuesta de YouTube a la música hecha con IA es institucional, no individual, así que (b) sigue oscilando como en el resto del registro, con apoyos dispersos y mayoría de días neutrales.
+Hoy (a), el acortamiento de los ciclos de liderazgo, vuelve a tener señal de apoyo: Nvidia sigue tambaleándose tras la restitución de Jensen Huang, Chuck Schumer anuncia su retirada, una base socialdemócrata sueca pide la cabeza de Magdalena Andersson y una demostración matemática de primer nivel llega firmada por nadie y explicada por una IA (IAS, Tencent Hy). Es la misma dirección que en 57 de las últimas 60 entradas del registro, así que hoy no es noticia sino continuidad.
 [ES]
-(c) sigue en desafío, como en 54 de las 59 entradas del registro, que no tiene ni una sola señal de apoyo para este eslabón: el plan de "remigración" de Vox (El País) y las piedras contra la caravana de Machado (Emol) muestran identidades que se endurecen, no que se disuelven. (d) recupera el apoyo tras el corte de ayer: nueve gigantes tecnológicos rivales se alinean juntos en la transición criptográfica (TechCrunch) y los vecinos de Fife se organizan contra un centro de datos (The Guardian). La revisión integral de este mes concluyó net challenge, porque la cadena no se propaga de (a) hacia (c), y nada de lo de hoy cambia ese veredicto: el eslabón (c) sigue roto.
+Para (b), la voz interior, hay una señal de apoyo de las que escasean: el centrista sueco Martin Ådahl deja sus cargos porque no puede, «en su papel», negociar con SD, una decisión individual por convicción frente a la línea de su partido (Dagens Nyheter). Con el apoyo de ayer (artesanos de Etsy), son dos días seguidos de apoyo, algo poco frecuente en un eslabón que en las últimas 60 entradas suma 42 neutrales, 10 apoyos y 8 desafíos. Ojo, en cambio, con YouTube y la encíclica del papa León: protegen lo humano, pero desde instituciones, no desde individuos (TechCrunch, The Guardian).
+[ES]
+En (c) nada se mueve: Feijóo empuja una coalición con Vox, Le Pen y Meloni se abrazan en Roma y Milei y Lula optan por negociar «cada uno por su lado» (El País, BBC News, BioBioChile); son 55 desafíos y 5 neutrales en dos meses, sin un solo apoyo. Para (d) hay una señal de apoyo moderada: Eisenkot arma un gobierno con el respaldo inédito de los partidos árabes y Noruega cierra un presupuesto de compromiso (BBC News, Aftonbladet), pero conviene no exagerarla en un día dominado por la guerra en el Golfo. La revisión integral de diciembre dio un veredicto de net challenge con tendencia a la refutación en (c), y nada de lo de hoy cambia ese diagnóstico: la novedad de (b) sigue sin propagarse hacia (c).
