@@ -1,0 +1,156 @@
+[EN]
+Daily News Brief — Monday, December 7, 2026.
+[EN]
+Good morning, Patricio! Here's what's moving the world today.
+[EN]
+Sources note: My fetch tool wasn't permitted to read the sites of AP News, Reuters, DW, El País, The New York Times, Ars Technica, the Herald-Tribune, DN, Aftonbladet and SvD today, or the Guardian's and BBC's article pages. I didn't route around those blocks through the extraction proxy. The Washington Post only returned an outdated cached page. I covered the gaps with the Guardian's feed via the headlines proxy, BBC News RSS, Al Jazeera, Xinhua Español, SVT, La Tercera, Emol and TechCrunch. El País's Spain coverage was replaced by La Tercera's reporting on Madrid, and DN/Aftonbladet/SvD by SVT.
+[EN]
+Top Stories.
+[EN]
+Netanyahu's era nears its end as Eisenkot announces an "emergency" minority government
+[EN]
+Former army chief Gadi Eisenkot told Israel's president on Sunday, hours before his deadline, that he has assembled enough support to form a government. That would end Benjamin Netanyahu's long run in power. For now, though, it's a minority coalition: Eisenkot has around 46 confirmed votes, short of the 61 needed in the 120-seat Knesset, with tentative deals between his Yashar party, Yesh Atid, Yisrael Beiteinu and the Democrats. The ultra-Orthodox UTJ could be kingmakers. A confidence vote must be held by next Sunday. Netanyahu stays on as caretaker and is rallying protests, and his defence minister Israel Katz claims the rush was meant to head off a joint Israeli-US strike on Iran.
+[EN]
+Sources: Al Jazeera, BBC News, SVT, Xinhua Español, DW Español, The Guardian, Emol.
+[EN]
+Hormuz flares again: a friendly-fire F-16 loss and a wave of tanker fires
+[EN]
+US Central Command says the F-16 that went down near the Strait of Hormuz on Friday was most likely hit by "incorrect targeting by another US aircraft." The pilot spent about an hour in the water before an autonomous drone boat rescued him. Meanwhile, Iran's Revolutionary Guard says at least five tankers caught fire or exploded in the strait after "multiple infractions", and claims daily transits have collapsed from around 130 ships. Al Jazeera counts 17 tankers struck since November 1, with war-risk insurance jumping from about 0.25% to 6–10% of hull value. That's a big deal for oil and especially for Qatari LNG, which has no bypass route.
+[EN]
+Sources: Al Jazeera, BBC News, Xinhua Español, BioBioChile.
+[EN]
+Deadly attack halts Barrick's giant Reko Diq copper-gold mine in Pakistan
+[EN]
+Attackers used what Pakistan calls a huge car bomb against the Reko Diq project in Balochistan, one of the world's largest undeveloped copper and gold deposits. Seven civilians and a soldier were killed, and Barrick says it is suspending all operations at the site. Islamabad blames India's intelligence agency, and New Delhi calls the claim "baseless". This matters well beyond South Asia: Reko Diq was meant to be a major new source of copper supply later this decade.
+[EN]
+Sources: Al Jazeera, BBC News.
+[EN]
+Chuck Schumer won't seek re-election in 2028
+[EN]
+The incoming Senate majority leader, who first won office in 1974, says "this is where I pass the baton." At a news conference he reflected on "the journey of a lifetime" in politics. In the same breath, he said an Eisenkot government would be a chance for the US to "readjust" its relationship with Israel. The announcement opens a long succession race inside the Democratic Party just as it takes back the Senate.
+[EN]
+Sources: BBC News, CNN, The Guardian.
+[ES]
+España y América Latina.
+[ES]
+Feijóo quiere cerrar un pacto con Vox antes del 23 de diciembre
+[ES]
+En el aniversario de la Constitución, Alberto Núñez Feijóo y Pedro Sánchez, ahora en funciones, tuvieron su primer encuentro desde las elecciones del 29 de noviembre. El líder del PP apuesta por una coalición de gobierno con Vox y admite que la investidura será después del 6 de enero. Vox ya anunció su voto a favor, aunque describe las negociaciones como difíciles. Mientras tanto, Sánchez reivindicó su legado y pidió una "transición ejemplar", con Francina Armengol al frente de la gestora del PSOE.
+[ES]
+Fuente: La Tercera.
+[ES]
+Los 25 minutos que sellaron la salida de Poduje
+[ES]
+El presidente José Antonio Kast le pidió la renuncia al ministro de Vivienda, Iván Poduje, el viernes, tras una reunión de 25 minutos en La Moneda y después de 269 días en el cargo. El detonante fue una entrevista en El Mercurio en la que Poduje cuestionó las cifras de ejecución presupuestaria de la Dipres. La subsecretaria Natalia Aguilar asume como subrogante, mientras sectores afines al gobierno, como el PNL, critican la falta de transparencia. El próximo ministro heredará dos reconstrucciones y la meta de 400 mil viviendas.
+[ES]
+Fuentes: La Tercera, Emol.
+[ES]
+La aprobación de Kast cae al 22% y el ánimo económico se desploma
+[ES]
+La encuesta Criteria sitúa la aprobación del Presidente en 22%, cuatro puntos menos que la semana anterior, con un 70% de desaprobación. Un 75% cree que el país está peor que hace seis meses, y la Cadem da al país una nota de 3,0, con la percepción de inseguridad ocho puntos más alta que en octubre. Además, el índice económico de la Unab cayó de 20,7 a 11,3 puntos en noviembre, su peor nivel desde enero de 2025. El economista Gonzalo Valdés lo atribuye al alza del petróleo y advierte del riesgo de estanflación, con un desempleo cercano al 10%.
+[ES]
+Fuentes: Emol, La Tercera.
+[ES]
+Ecuador detiene a un exmayor de Carabineros buscado por crímenes de 1973
+[ES]
+Las autoridades ecuatorianas arrestaron al mayor (r) de Carabineros Carlos Gastón Manterola Miranda, buscado por Interpol por dos homicidios cometidos el 18 de septiembre de 1973. En julio, la Corte de Apelaciones de Santiago confirmó su condena a 15 años por homicidio calificado. Sigue detenido en Ecuador mientras avanza el proceso de extradición a Chile.
+[ES]
+Fuente: Al Jazeera.
+[ES]
+Cae de nuevo Sito Miñanco, con seis toneladas de cocaína en juego
+[ES]
+El histórico narcotraficante gallego José Ramón Prado Bugallo, "Sito Miñanco", fue detenido en un astillero de A Guarda cuando, según la policía, se disponía a recoger un alijo. La macrooperación contra el crimen organizado en Cambados y A Guarda deja una decena de detenidos y seis toneladas de cocaína incautadas.
+[ES]
+Fuente: La Voz de Galicia (vía proxy de titulares).
+[EN]
+US & International.
+[EN]
+Norway's budget goes down to the wire, and Støre's government with it
+[EN]
+Norway's Labour government has a 2027 budget deal with the Centre Party, SV and Rødt, but the Greens (MDG) refuse to sign over climate policy, which leaves it without a majority. MDG leader Ingrid Liland met Prime Minister Jonas Gahr Støre at his residence on Saturday and said her party will vote no unless better climate measures are on the table. The Storting is due to vote on Monday. Analysts say a short postponement is most likely, but Støre could make it a confidence question. The Progress Party's Sylvi Listhaug says she's "ready to take over" if it all collapses.
+[EN]
+Source: NRK (Norway), translated from Norwegian.
+[EN]
+Zelensky in Britain: Russia wants to "destroy" your financial markets
+[EN]
+On a UK visit, Volodymyr Zelensky warned that Russia will step up hybrid attacks, including attacks on Britain's financial markets. He urged London to support releasing frozen Russian assets for Ukraine, saying Moscow would be "nervous 100 per cent" if that happened. He also said Ukraine will keep targeting Russian military ships in neutral waters.
+[EN]
+Sources: The Guardian, BBC News.
+[EN]
+Spring in December: El Niño warmth grips the eastern US
+[EN]
+Much of the central and eastern US is running 10–15°C above normal, with New York and Chicago in the mid-to-high teens and the South approaching 30°C. Warm, humid Gulf air has also triggered powerful thunderstorms. The strong El Niño has fuelled one of the most active Pacific hurricane seasons on record, with 25 named storms.
+[EN]
+Source: The Guardian.
+[EN]
+Australia weighs deep cuts to its world-leading home battery subsidy
+[EN]
+Canberra's Cheaper Home Batteries program, which has made Australia a global leader in residential storage, could face cuts in Friday's mid-year budget update. Treasurer Jim Chalmers has flagged "quite substantial" savings. Industry modelling says up to 430,000 households could miss out on lower power bills if the A$7.2bn scheme is scrapped.
+[EN]
+Source: The Guardian.
+[EN]
+Tech & Niche.
+[EN]
+An anonymous 4.5-million-line Lean proof of resolution of singularities
+[EN]
+Mathematicians at the Institute for Advanced Study have posted Lean code sent by an anonymous person. It claims a full proof of resolution of singularities and semistable reduction in positive and mixed characteristic, a famously hard problem in algebraic geometry. The code took several days to compile, and the accompanying expository PDFs were generated entirely by an LLM reading the code. The hosts say plainly that they don't guarantee those write-ups are correct. It's the top story on Hacker News, and a striking example of a result being judged by machine verification rather than by who wrote it.
+[EN]
+Sources: Hacker News, IAS.
+[EN]
+Bitcoin slides to a two-year low on AI encryption fears
+[EN]
+Bitcoin fell to a two-year low after the NSA urged organisations to update their encryption, following weaknesses that OpenAI and Anthropic say their models found and disclosed. Both companies have since said the flaws aren't an immediate threat, but markets reacted to the idea that "unbreakable" cryptography is now up for review. Nvidia and broader US tech shares also slid on wider AI worries.
+[EN]
+Sources: BBC News, TechCrunch.
+[EN]
+YouTube stops paying subscription royalties on "fully AI" music
+[EN]
+YouTube will exclude fully AI-generated tracks from subscription revenue payouts, though it won't remove them from the platform. It's also launching a tool that lets artists find songs using an AI simulation of their voice and request takedowns. The company says it will keep favouring "high quality music made by humans" in recommendations, following Tidal's AI-music ban last month.
+[EN]
+Source: TechCrunch.
+[EN]
+Bloomsbury pockets £7.2m from Anthropic's authors' settlement
+[EN]
+Harry Potter publisher Bloomsbury told the City it has received its first payment, £7.2m, from the Bartz et al v Anthropic class-action settlement. That case accused Anthropic of training on pirated copies of authors' books. Anthropic agreed to pay at least $1.5bn plus interest to resolve it, and the money is now flowing to rights holders.
+[EN]
+Source: The Guardian.
+[SV]
+Sverige.
+[SV]
+Tung S-förening kräver att Andersson avgår
+[SV]
+Reformisterna, Sveriges största socialdemokratiska förening, vill att Magdalena Andersson och hela partiledningen byts ut och kräver en extra partikongress nästa år. Ordföranden Annie Ross menar att S haft fel valstrategi, anpassat sig för mycket till högerpartierna och pratat för mycket om SD. Bakgrunden är det svaga valresultatet och de misslyckade regeringsförhandlingarna.
+[SV]
+Källor: SVT, GP, DN (via rubrikproxyn).
+[SV]
+Förvirring kring vilken budget som ligger på bordet
+[SV]
+Finansminister Elisabeth Svantesson (M) säger att regeringen är överens, men det är oklart om förslaget är detsamma som det SD, KD och L enades om i fredags. SD uppger att inga ytterligare förhandlingar skett under helgen, medan S, V och MP dementerar att de förhandlat med C. Centerpartiets Demervall vill samtidigt att alla i partiet röstar ja inför onsdagens omröstning.
+[SV]
+Källa: SVT.
+[SV]
+Ekonomipristagaren: AI-boomen kan göra dina bolån dyrare
+[SV]
+Michael Woodford, en av årets ekonomipristagare, menar att de massiva, delvis lånefinansierade AI-investeringarna driver upp den så kallade naturliga räntan. Eftersom räntor hänger ihop globalt kan Riksbanken inte hålla svensk ränta långt under omvärldens utan att kronan försvagas, och då blir bolånen dyrare. Han tror att effekten kan bli långvarig men betonar att framtiden är osäker.
+[SV]
+Källa: SVT.
+[EN]
+Connecting the Dots.
+[EN]
+"This section is interpretation and informed speculation, not reported news — it's me thinking out loud about patterns across today's stories, not a claim of fact. Treat it as a starting point for your own thinking, distinct from everything sourced above."
+[EN]
+Patricio, the clearest thread today runs through the Gulf. Hormuz is again a live war zone, with tankers burning, insurance premiums up roughly thirty-fold and a US jet lost to friendly fire. Israel's government is also changing hands, and the outgoing defence minister openly ties the timing to a possible strike on Iran. If an Eisenkot government does lower the odds of a new Israeli-US attack, that could ease oil prices by spring. But a vacuum, with Netanyahu as caretaker for another week, is the kind of window in which escalation becomes more likely, not less. Worth watching this week, not a confident call either way.
+[EN]
+For Chile, the fuel channel is already showing up at home. The Unab barometer blames oil for the sharpest drop in economic sentiment in almost two years, and its author is using the word "stagflation", with unemployment near 10% and Kast's approval at 22%. Copper is the offsetting force. An attack that shuts Barrick's Reko Diq, one of the few big new copper projects in the global pipeline, tightens the medium-term supply story, which in principle supports copper prices and the peso. The irony is that the same instability that props up your main export also makes your fuel and imports dearer. Those effects don't cancel out neatly for households.
+[EN]
+There's also a quieter money thread. Woodford's argument that the AI capex boom raises the "natural" interest rate everywhere applies to the Banco Central de Chile as much as to the Riksbank. That fits Trump's pressure on the Fed for a big cut in a week when it decides on rates. If borrowing for data centres keeps global rates high, small open economies like Chile and Sweden have less room to cut without weakening their currencies. That's one reason mortgage relief may come slower than hoped.
+[EN]
+Finally, politics. In one week, Sánchez is gone from the PSOE leadership and Feijóo is courting Vox. Netanyahu is on his way out, and Schumer is passing the baton. Andersson faces an internal revolt, Støre risks his job over a budget, and in Chile a minister was dismissed after 269 days. Read together, that looks like a world where incumbents are being worn down quickly by stretched economies and energy shocks, rather than a single ideological swing. For you in Chile, the practical takeaway is that with Kast's numbers this low, the government's room for big reforms, like the Banco Central succession or housing targets, is probably narrowing.
+[EN]
+Hypothesis Watch.
+[EN]
+An ongoing daily scan of your standing hypothesis about AI, inner voice and social cohesion, read against the recent trend in the log rather than today's stories alone. This is not a full re-argument.
+[EN]
+(a) Shrinking authority cycles: supporting again, and this keeps an unbroken run going for (a) across the whole recent log. Netanyahu's long tenure is ending (Al Jazeera), Schumer is retiring (BBC), Andersson faces a grassroots call to go (SVT), and Poduje lasted 269 days (La Tercera). The most on-theme item is the anonymous Lean proof posted at IAS (IAS). There, authority shifts away from the author's reputation and toward machine verification. That makes it a sharp version of (a), but it doesn't obviously strengthen anyone's internal voice.
+[EN]
+(b)–(d): Today is weaker than the recent streak for (b), which has read "support" almost every day. YouTube favouring "music made by humans" (TechCrunch) is a platform policy, not individuals finding their voice. So I'm marking (b) neutral, which breaks the streak. (c) stays neutral as it has for most of the log: Reformisterna's revolt is collective, but it's party-based. (d) is neutral too. Eisenkot's cross-bloc coalition is a cohesion-flavoured signal, but it's offset by Hormuz escalation and the Pakistan–India blame over Reko Diq. Nothing today moves this month's integral verdict of net challenge, partial linkage. If anything, the stalled lower links look the same as ever.
