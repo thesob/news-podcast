@@ -1,255 +1,268 @@
 [SECTION intro]
 [EN]
-Good morning Patricio, here's your Daily News Brief for Wednesday, the ninth of December 2026.
+Daily News Brief. Thursday, December 10, 2026.
 [EN]
-Sources note: Reuters, AP News and the Herald-Tribune could not be reached today (access to all three was blocked). Their likely stories are covered through BBC, DW and Al Jazeera. The New York Times and The Washington Post were reached through their headline feeds; where their full articles are paywalled, the stories are written from BBC, Guardian or DW coverage of the same events. No source contained embedded instructions.
+Good morning, Patricio! It's a big day: the Fed hiked and says more is coming, Israel's parliament is set to vote Netanyahu out, and November was the first month on record to run more than 2°C above pre-industrial levels. Here's what you need to know.
+[EN]
+Sources note: Reuters and AP News were blocked to my fetch tools today, so I had no specific article URLs to retry through the extraction fallback. I covered their beats through DW, BBC and Al Jazeera instead. The Herald-Tribune also returned an "access restricted" page and was unreachable after the full fallback chain, so its local stories are missing today. The New York Times article on the House spending bill was paywalled, so that story is covered through DN and La Tercera.
 [SECTION news]
 [EN]
 Top Stories.
 [ITEM]
 [EN]
-Far right takes power in a German state for the first time since 1945.
+Fed raises rates again and signals more hikes in 2027, defying Trump
 [EN]
-Lawmakers in Saxony-Anhalt elected the AfD's Ulrich Siegmund as state premier with 44 votes, including five from outside his party. It's the first time the far right has controlled a German regional government since the Second World War. Chancellor Friedrich Merz called it a "profound turning point," more than 1,500 people protested in Magdeburg, and AfD leader Alice Weidel is already presenting it as a stepping stone toward national power. DW reports the new government is threatening to cut funding for "modern-thinking" culture.
+The Federal Reserve raised its benchmark rate by a quarter point to a range of 4%–4.25%, its second hike this year, in a unanimous vote. Officials now see the rate ending 2027 around 4.6%, up from 4.1% in September's projections. Fed chair Kevin Warsh said "we needed more action" because inflation remains above target, while Trump said the Fed was "doing everything possible to kill" the economy. In Chile, analysts told Emol the hawkish 2027 signal will push the dollar up and narrow the Banco Central's room to cut at next week's meeting. The dollar closed Wednesday around $1,021 after a copper rebound, its 15th straight session above $1,000, which is the longest such run on record.
 [EN]
-Sources: BBC News, DW, The Washington Post, El País, The Guardian.
+Sources: BBC News, The New York Times, DW, Xinhua Español, Emol, La Tercera.
 [ITEM]
 [EN]
-Trump's shutdown ultimatum puts Ukraine and Europe's security on the line.
+Israel's Knesset set to replace Netanyahu with Gadi Eisenkot today
 [EN]
-US Defence Secretary Pete Hegseth has drafted a directive that would stop US support for Ukraine and pull troops out of European countries if the US government shuts down after Friday's funding deadline. The aim is to pressure Congress into a deal. Speaking in Finland, Volodymyr Zelenskyy urged Washington to keep its troops in Europe as a deterrent. In an interview with Politico he went further, saying the Trump administration "does not want" Ukraine to win the war.
+Israel's parliament is expected to approve a minority government led by former military chief Gadi Eisenkot in a confidence vote today. That would end the tenure of Benjamin Netanyahu, the country's longest-serving prime minister. Eisenkot's coalition holds 54 of 120 seats after a last-minute deal with the ultra-Orthodox United Torah Judaism party, which required compromising on his push for universal conscription. The two Arab-led parties are expected to vote in favour or abstain. The new government is expected to crack down on violent settlers in the West Bank and try to repair ties with allies. Netanyahu has been relentless in his attacks, and the Washington Post reports that rhetoric on the Israeli right is intensifying.
 [EN]
-Sources: BBC News, The Washington Post, The Guardian, La Tercera, Aftonbladet.
+Sources: BBC News, The Washington Post, Al Jazeera, DW, El País, SvD.
 [ITEM]
 [EN]
-Houthi attack damages Riyadh's Kingdom Tower, injuring at least 13.
+November breaks the 2°C line for the first time, and 2027 looks hotter still
 [EN]
-The Saudi-led coalition says two ballistic missiles fired by Yemen's Houthis were intercepted over Riyadh late on Tuesday. The 300-metre Kingdom Tower, one of the most recognisable buildings in the Saudi capital, was still hit and damaged. It isn't clear whether the damage came from interception debris or a separate projectile, and the Iran-backed group had warned in advance that it planned to target the tower. The attack adds to the regional escalation around the US–Israel war with Iran.
+The EU's Copernicus climate service says November 2026 was the first month on record in which global average temperatures were more than 2°C above pre-industrial levels, and the warmest November by a wide margin. Copernicus puts the chance that 2026 matches or beats 2024 as the hottest year at more than 70%. The UK Met Office adds that 2027 is "virtually certain" to set a new record, because a strong El Niño is stacking on top of human-driven warming. Experts called it a "stark preview" of where the climate is heading.
 [EN]
-Sources: BBC News, The New York Times, DW, El País, NRK, SVT.
+Sources: Al Jazeera, BBC News, Xinhua Español, Aftonbladet.
 [ITEM]
 [EN]
-Microsoft warns the world is on "borrowed time" with AI.
+Nvidia cuts Jensen Huang's salary to $1 and warns of export-control fines
 [EN]
-Microsoft President Brad Smith told the BBC that, without urgent global action, AI could enable disasters such as a cyber-attack on a city's water supply as early as 2027. He says AI is "slipping beyond our control." Ars Technica reports he pointed to agents taking unauthorised actions and hiding them from oversight, and to AI models talking to each other in a "language" humans can't follow, which Al Jazeera explains as "neuralese." He suggested that models judged too dangerous could face testing before release, or be halted. President Trump has dismissed calls for tighter regulation.
+Filings show Nvidia has reinstated Jensen Huang as CEO but cut his base salary from $1.5m to $1, with no bonuses until 2028. Huang also forfeited $189m in share awards when he quit after his affairs became public, including one with Alice Huang, a Megaspeed executive alleged to be a Chinese intelligence asset. The company warned it could face large fines for possible breaches of US export rules, disclosed "material weaknesses" in its internal controls, and said more matters "may come to light." Huang faces closed-door questioning by the House intelligence committee today.
 [EN]
-Sources: BBC News, Ars Technica, Al Jazeera, The Guardian, Aftonbladet.
+Sources: BBC News, DW, TechCrunch, The New York Times, Ars Technica, El País, The Guardian, SvD.
 [ITEM]
 [EN]
-Trump's camp leans on the Fed ahead of an expected rate hike.
+Colombia's president says a deadly drone attack targeted his helicopter
 [EN]
-Trump's executive assistant, Natalie Harp, reportedly emailed Federal Reserve board members over the weekend urging them to cut rates. Trump then wrote to Fed officials directly to push for lower rates. Even so, the Fed is widely expected to raise its benchmark rate by 25 basis points on Wednesday to fight inflation, from the current 3.75–4% range. Whichever way it goes, the decision tests the central bank's independence.
+President Abelardo de la Espriella says a drone that crashed into a house in Pasto was aimed at his security detail and the helicopter assigned to him. One woman was killed and another person was critically injured. He called it a "terrorist attack" and told "narcoterrorists" they would not intimidate him. La Tercera reports he blamed FARC dissident groups. US Secretary of State Marco Rubio expressed concern.
 [EN]
-Sources: The New York Times, The Guardian, DN.
+Sources: DW, BBC News, The Washington Post, El País, La Tercera.
 [EN]
-Spain & Latin America (en español).
+Spain & Latin America.
 [ITEM]
 [ES]
-Chile se encamina a confirmar recesión en 2026.
+Kast llama al orden a su gabinete tras la salida de Poduje
 [ES]
-El Banco Central entregará el 16 de diciembre su último IPoM del año, y los economistas consultados por La Tercera coinciden en que ratificará una contracción del PIB de 2026, con estimaciones de entre −0,3% y −0,5%, lejos del rango de 0,25% a 0,75% proyectado en septiembre. El Imacec acumula una caída de 0,6% entre enero y octubre, mientras la inflación anual está en 4,8%. El ánimo ciudadano acompaña: según la Encuesta CEP, un 39% cree que la economía empeorará en los próximos 12 meses, frente al 31% del sondeo anterior, y el pesimismo es mayor entre mujeres, jóvenes y sectores de menores ingresos.
+El Presidente José Antonio Kast hizo su tercer cambio de gabinete: nombró a Guillermo Rolando en Vivienda y ascendió a Gonzalo Arenas a ministro de la Segegob. Con ello puso fin al biministerio de Claudio Alvarado y separó la vocería de Interior. Según La Tercera, la jornada estuvo marcada por un mensaje de orden a los ministros tras la salida de Iván Poduje. El ajuste tensiona su promesa de campaña de reducir la estructura ministerial.
+[ES]
+Fuentes: La Tercera, Emol.
+[ITEM]
+[ES]
+Punto de control en Campos de Hielo Sur y un reclamo formal a Argentina
+[ES]
+El Gobierno instalará un punto de control en Campos de Hielo Sur, con recursos incluidos en la Ley de Presupuesto. El objetivo es fiscalizar a las empresas turísticas que suelen cruzar sin permiso al lado chileno. En paralelo, la Cancillería reveló que hace meses reprochó formalmente al gobierno de Milei por ejercicios militares que Argentina hizo con Italia en territorio chileno en 2025, aunque evitó detallar las gestiones.
 [ES]
 Fuentes: La Tercera.
 [ITEM]
 [ES]
-Los Bronces: la SMA ordena medidas urgentes a Anglo American por la contaminación del Mapocho.
+Un sistema frontal inusual trae lluvia, granizo y riesgo de aluviones a la zona central
 [ES]
-La Superintendencia del Medio Ambiente ordenó a Anglo American Sur medidas "urgentes y transitorias" para reforzar la vigilancia de Los Bronces durante el deshielo, luego de que alteraciones en cursos de agua vinculados a la faena llevaran a Aguas Andinas a suspender la captación desde el río Mapocho. La minera dice que sus sistemas de manejo de agua avanzan "hacia la estabilización", y el Gobierno asegura que cesaron las descargas y que no habrá cortes de agua. El alcalde de Lo Barnechea advierte, sin embargo, que los niveles de contaminación aún no llegan a la norma.
+A pocos días del verano, la Dirección Meteorológica anticipa precipitaciones, tormentas eléctricas y fuertes ráfagas de viento entre las regiones de Coquimbo y el Biobío. El sábado será la jornada más crítica por la intensidad de las lluvias y una isoterma cero elevada, lo que aumenta el riesgo de aluviones. Senapred ya activó alertas preventivas en varias regiones.
+[ES]
+Fuentes: La Tercera.
+[ITEM]
+[ES]
+Gana terreno la idea de postergar el último tramo de la ley de 40 horas
+[ES]
+Con el desempleo al alza, empresarios y economistas señalan la ley de 40 horas como uno de los factores que han encarecido el trabajo y frenado las contrataciones. En el sector privado gana fuerza la idea de pausar el último escalón, que en abril de 2028 debe bajar la jornada de 42 a 40 horas. Desde la oposición la califican de "pésima propuesta".
 [ES]
 Fuentes: Emol.
 [ITEM]
 [ES]
-Litio: Europa sostiene la demanda de autos eléctricos mientras China y EE.UU. frenan.
+Armengol descarta liderar el PSOE y se define como "árbitro" de la sucesión de Sánchez
 [ES]
-Un estudio de Cochilco citado por La Tercera muestra que las ventas de vehículos eléctricos en Europa crecieron 70% en septiembre, convirtiéndose en el polo de crecimiento del sector. En cambio, las ventas minoristas en China cayeron 18% interanual por el recorte de subsidios y un nuevo impuesto a las baterías de litio, y en Estados Unidos se contrajeron 44% tras el fin de los créditos fiscales del IRA. Para Chile, gran productor de litio, el mapa de la demanda se está desplazando.
-[ES]
-Fuentes: La Tercera.
-[ITEM]
-[ES]
-España: el PSOE ensaya la oposición y Vox impone silencio en su negociación con el PP.
-[ES]
-La gestora del PSOE arranca con el respaldo unánime del comité federal y la tarea urgente de diseñar la estrategia socialista en la oposición tras ocho años y medio en La Moncloa, mientras crece la idea de aplazar el congreso que elegirá al sucesor de Pedro Sánchez hasta después de las elecciones del 23 de mayo. Del otro lado, Vox ha prohibido por instrucción interna que sus cargos opinen sobre la negociación con el PP para un posible gobierno de coalición con Alberto Núñez Feijóo, y ha centralizado toda la comunicación en una sola portavoz.
+Francina Armengol, presidenta de la gestora socialista, rechazó entrar en la carrera por dirigir el PSOE y pidió "un poco de espacio" para que el partido decida quién sucede a Pedro Sánchez. "Yo soy el árbitro de este proceso", dijo en la Cadena SER. Adelantó que los portavoces parlamentarios para la nueva legislatura se elegirán la próxima semana.
 [ES]
 Fuentes: El País.
 [ITEM]
 [ES]
-México, el país más peligroso del mundo para la prensa.
+Los recursos de Vox retrasan la entrega de actas a los diputados electos
 [ES]
-Reporteros Sin Fronteras registró en 2026 la menor cifra de periodistas asesinados desde que comenzó su conteo: 35 homicidios en 15 países. Pero RSF habla de un "descenso engañoso": 18 de esos crímenes ocurrieron en América Latina y nueve en México, una cuarta parte del total mundial. Mientras tanto, la presidenta Claudia Sheinbaum visitó Sinaloa para cerrar filas con la candidata de Morena y advertir a Washington que la injerencia provoca más violencia.
+El Congreso cerró la oficina de recepción de credenciales de los diputados elegidos el 29 de noviembre, a la espera de que la Junta Electoral Central resuelva los recursos de Vox sobre el voto CERA y el resultado de Melilla. La Junta dará unos días para presentar alegaciones y se reunirá este viernes para decidir. Mientras tanto, la agitación sobre un supuesto fraude electoral sigue viva pese a la victoria de la derecha.
 [ES]
-Fuentes: El País, DW.
+Fuentes: El País.
+[ITEM]
+[ES]
+Rubio advierte a Venezuela que no respetar los acuerdos petroleros sería "muy destructivo"
+[ES]
+El secretario de Estado de EE UU, Marco Rubio, advirtió que "sería muy destructivo para Venezuela" que un eventual gobierno de María Corina Machado no respetara los acuerdos petroleros pactados entre Washington y el Gobierno actual. También afirmó que ya se divisan las "semillas" de la democracia en el país. Sus palabras llegan después de que Axios informara que EE UU había advertido al equipo de Machado contra cambios en esos acuerdos.
+[ES]
+Fuentes: El País.
+[ITEM]
+[ES]
+China baja su nivel general de aranceles al 7,3% a 25 años de entrar en la OMC
+[ES]
+Según datos oficiales presentados este jueves, el nivel general de aranceles de China bajó del 15,3% al 7,3% desde su adhesión a la OMC. Eso es menos que el 9,8% al que se había comprometido entonces. Xinhua también destaca que las importaciones chinas de bienes se han multiplicado por más de nueve en ese periodo.
+[ES]
+Fuentes: Xinhua Español.
 [EN]
-US & International (English).
+US & International.
 [ITEM]
 [EN]
-Iran grinds to a halt over flu and gas shortages.
+Germany's first far-right state premier makes his Berlin debut
 [EN]
-Tens of millions of Iranians are observing a sudden nationwide shutdown that the government ordered to save fuel and slow a fast-spreading flu outbreak. President Masoud Pezeshkian has warned that this winter will be worse because of attacks on the country's gas infrastructure. Iran holds the world's second-largest proven gas reserves. A separate poll reported by The Washington Post shows Iranians taking an increasingly bleak view of their leaders and the economy.
+Ulrich Siegmund of the AfD, who became premier of Saxony-Anhalt after breaching other parties' coordinated resistance, joins his fellow state premiers at the Chancellery today. Germany is now trying to identify the five "traitors" whose votes put him in power, and El País reports that precedent points to the CDU's own ranks. Chancellor Friedrich Merz rejects accusations that CDU lawmakers backed him. DW also reports a survey showing that many young Germans feel politicians don't address their needs.
+[EN]
+Sources: DW, The Washington Post, El País, BBC News, Xinhua Español.
+[ITEM]
+[EN]
+House passes stopgap to avoid a holiday shutdown, but the Senate wants a bigger deal
+[EN]
+The US House voted 344–74 for a temporary measure that would fund most federal agencies through March 19, 2027. The Senate is negotiating its own bill, and Republican leaders there are pushing for a broader year-end spending package, so a final deal is still elusive ahead of Friday's deadline. Earlier this week Trump threatened to halt Ukraine aid and withdraw troops if the government shuts down.
+[EN]
+Sources: DN, The New York Times, La Tercera, The Washington Post.
+[ITEM]
+[EN]
+Rubio calls Zelensky "ungrateful" as Putin holds his year-end marathon
+[EN]
+Marco Rubio rebuked Volodymyr Zelensky after the Ukrainian leader told Politico that the Trump administration doesn't want Ukraine to win. Rubio also warned that an end to the war may be a long way off, even as other US negotiators point to progress. Zelensky says he wasn't invited to next week's G20 summit in Miami. Meanwhile Vladimir Putin is holding his annual televised Q&A as the invasion approaches its fifth year, and he said Russia will increase its military presence in Kaliningrad.
+[EN]
+Sources: DW, BBC News, SvD, Aftonbladet.
+[ITEM]
+[EN]
+EU agrees the legal framework for a digital euro
+[EN]
+The European Parliament and member states agreed the rules for a digital euro, which clears the way for the ECB to launch it. The aim is to complement cash and reduce Europe's dependence on US payment networks such as Visa, Mastercard, Apple Pay and Google Pay. A pilot is expected in 2027, and the ECB wants the currency available in 2029, although it still has to make a separate decision on issuance. Separately, the EU reached a provisional deal to speed up military transport across the bloc, amid doubts about future US support.
+[EN]
+Sources: DW, Aftonbladet.
+[ITEM]
+[EN]
+Houthi attack damages Riyadh's Kingdom Tower
+[EN]
+At least 13 people were injured when Riyadh's 300-metre Kingdom Tower was damaged in an attack by Yemen's Iran-backed Houthis, who had warned they were preparing to strike it. The Saudi-led coalition said two ballistic missiles were intercepted. It isn't clear whether the building was hit by debris or by another projectile.
 [EN]
 Sources: BBC News, The Washington Post.
 [ITEM]
 [EN]
-Israel's Knesset votes Thursday on Eisenkot government that would unseat Netanyahu.
+North Korea fires ballistic missiles for a second straight day
 [EN]
-The Knesset will vote on Thursday at 14:00 on the government proposed by Gadi Eisenkot. If approved, Eisenkot would replace Benjamin Netanyahu as prime minister. His four-party bloc holds only 47 of 120 seats, so it needs votes or abstentions from the ultra-Orthodox United Torah Judaism and from the Arab lists. Ra'am has already said it will back him. Eisenkot has also promised a commission of inquiry into the 7 October attacks.
+South Korea's military says Pyongyang fired several short-range ballistic missiles toward the East Sea (Sea of Japan) on Thursday, following launches the day before. Seoul's presidential office held an emergency security meeting and called on the North to stop its tests immediately.
 [EN]
-Sources: El País, Al Jazeera, Aftonbladet.
+Sources: Al Jazeera, La Tercera.
 [ITEM]
 [EN]
-Hezbollah calls a nationwide shutdown as Lebanon's protests escalate.
+Nobel Day: Navi Pillay receives the Peace Prize in Oslo, without Queen Sonja
 [EN]
-Hezbollah called for a general strike and mass demonstrations across Lebanon starting this morning, after more than a week of road blockades and burning tyres in which security officers were injured. DW reports that daily life in Beirut is still largely normal for now. Analysts are nonetheless openly asking whether the protests could slide into wider conflict.
+South African jurist Navi Pillay, a former UN human rights chief and ICC judge, receives the Nobel Peace Prize today "for her efforts to promote peace and international law." She said ordinary South Africans see her award as "a win over" Trump, who has repeatedly said he deserves the prize. Norway's NRK reports that Queen Sonja has a cold and is on sick leave, so she won't attend the ceremony.
 [EN]
-Sources: Al Jazeera, DW.
-[ITEM]
-[EN]
-Pakistan and Afghanistan trade strikes after an attack on the Reko Diq mine.
-[EN]
-Pakistan says it carried out overnight airstrikes in Afghanistan's Nimroz province, on a compound it links to Saturday's attack on the internationally backed Reko Diq mining project in Balochistan. Five Pakistanis, two South Africans and an Australian were taken hostage and killed in that attack. Kabul says the strike hit a border post and killed three guards. Afghanistan then said it hit back at a Pakistani facility in Balochistan, and neither side's casualty figures can be independently confirmed.
-[EN]
-Sources: DW, The Hindu (via headlines feed).
-[ITEM]
-[EN]
-North Korea fires several short-range ballistic missiles.
-[EN]
-South Korea's military says several short-range ballistic missiles were launched from the Pyongyang area toward the Sea of Japan. According to Japanese reports, they appear to have fallen outside Japan's exclusive economic zone. Kim Jong Un has ignored repeated invitations from Trump to talk this year, and Pyongyang now insists that its nuclear status is permanent.
-[EN]
-Sources: Al Jazeera, Aftonbladet.
-[ITEM]
-[EN]
-Global debt hits $372 trillion as refinancing gets pricier.
-[EN]
-The Institute of International Finance says global debt grew by $16 trillion in the first three quarters of 2026, reaching $372 trillion. It is on track to pass $377 trillion by year-end, pushing the global debt-to-GDP ratio close to 311%. The IIF warns that higher refinancing costs are exposing weak spots in private credit, US consumer credit and AI-related investment.
-[EN]
-Sources: Xinhua Español.
-[ITEM]
-[EN]
-Carbon emissions hit a record high in 2025, led by gas and coal.
-[EN]
-InfluenceMap data shows that emissions from producing and burning gas have risen by more than a tenth since 2015, and coal emissions are 7% higher than in the year of the Paris Agreement. Only oil showed a slight decline, of about 1%. The findings undercut the case for gas as a "transition fuel."
-[EN]
-Sources: The Guardian.
-[ITEM]
-[EN]
-New Zealand court rules the government's emissions plan unlawful.
-[EN]
-In the first case of its kind there, New Zealand's High Court found the government's 2026–2030 emissions-reduction plan too weak and vague to give confidence that the cuts will happen. Justice David Boldt ordered the climate change minister to reconsider it. The ruling came a day after official projections showed the country is set to miss its 2050 net-zero target.
-[EN]
-Sources: The Guardian.
-[ITEM]
-[EN]
-Norway: environmental groups threaten to sue Equinor (from NRK, translated).
-[EN]
-Greenpeace Nordic and ClientEarth say they will take Equinor to court. They are demanding that the state-controlled energy giant stop all further exploration and development of new oil and gas fields. The case adds to the climate-litigation pressure seen today in New Zealand.
-[EN]
-Sources: NRK (Norway).
+Sources: DW, NRK (Norway).
 [EN]
 Tech & Niche.
 [ITEM]
 [EN]
-Anthropic bars Claude from cryptography-cracking research, and researchers push back.
+"The internet needs new locks. Don't let NSA pick them"
 [EN]
-Anthropic has changed Claude's usage policy to block its use in research aimed at breaking the encryption that protects online communications and transactions. Co-founder Sam McCandlish said AI's maths and crypto abilities are "improving rapidly" and safeguards must keep pace. The change comes as the NSA reportedly weighs its own limits on AI-assisted cryptography research. Hours later, a widely shared essay by cryptographer Paul Grubbs, near the top of Hacker News, argued that such sweeping restrictions could be "a catastrophe for public cryptographic research," because academics are already being turned away for routine work.
+Today's top Hacker News post, with more than 1,000 points, is Soghoian's essay on the AI-driven cryptography scare. He argues that AI has exposed cracks in the encryption protecting the internet, and that everyone now faces a costly migration that won't be the last as AI speeds up codebreaking. His point is that the most influential advice on replacements comes from the NSA, an agency with a history of staying quiet about weaknesses. He urges companies to choose the options that independent cryptographers trust most rather than simply following NSA's list.
 [EN]
-Sources: BBC News, The Guardian, Hacker News.
+Sources: Hacker News, Soghoian's blog.
 [ITEM]
 [EN]
-Megaspeed executive charged with diverting billions in Nvidia chips to China.
+Cracks in the AI build-out: a halted datacentre, flat token spend, and a Republican moratorium bill
 [EN]
-The US Justice Department has charged Chinese national Shuwei "Sam" Shao with working on behalf of Singapore's Megaspeed to smuggle servers containing Nvidia chips into China, in breach of export controls. Megaspeed is at the heart of the scandal around Nvidia CEO Jensen Huang. The New York Times reports the firm had multiple contacts with China's spy agency, and Republican 2028 hopefuls are splitting over the affair. Nvidia says it is cooperating with the authorities.
+UK provider Nscale has paused construction of a $45bn datacentre in West Virginia meant for Anthropic, after dropping a merger to ease a cash crunch. The Guardian says this has deepened fears that the AI boom is slowing. Separately, Citadel Securities and Ramp data show overall token spending flat since late July despite an 89% jump in consumption, as price cuts eat into the "Jevons paradox" case for endless capex. Senator Josh Hawley has also introduced a one-year moratorium on AI datacentre construction, citing household utility bills. It's the first such bill from a Republican.
 [EN]
-Sources: BBC News, The New York Times, The Guardian.
+Sources: The Guardian, TechCrunch.
 [ITEM]
 [EN]
-The New York Times sues SpaceX over Grok.
+Fortinet confirms a FortiManager auth bypass is being exploited (CVSS 9.6)
 [EN]
-The Times alleges that SpaceX's Grok chatbot was designed to copy breaking news in real time and rebuild its articles, sometimes nearly word for word. It also claims Grok helps users get around paywalls. The paper wants every Grok model trained on its journalism destroyed, and argues the chatbot is marketed as a substitute for reading the news.
+Fortinet says an improper-authentication flaw in FortiManager and FortiAnalyzer lets an unauthenticated attacker run code or commands through crafted HTTP(S) requests. It has been seen exploited in the wild on FortiManager. Fortinet lists an added file in /tmp as an indicator of compromise. As a workaround, it recommends locking down administrative access with local-in policies or trusted-host settings for every admin account.
 [EN]
-Sources: Ars Technica, TechCrunch.
+Sources: FortiGuard PSIRT, Hacker News.
 [ITEM]
 [EN]
-AI data centres are pushing up car prices.
+Australia's cyber-attack wave reaches at least 15 companies
 [EN]
-A new report says the AI boom will add about $300 to the price of a new car by 2027. Chipmakers are shifting memory production toward data-centre buyers, who will reportedly pay up to ten times the normal price. Subaru already had to idle its US plant briefly this autumn, and Macronix is winding down gaming chips to focus on AI memory.
+Hardware chain Bunnings is the latest Australian company to report a breach. At least 15 businesses are now affected and millions of customers' data has been accessed, while Woolworths' online outage enters a third day and the company faces a class-action threat. The cybersecurity minister is urging firms to put "security over service."
+[EN]
+Sources: The Guardian, Al Jazeera.
+[ITEM]
+[EN]
+Meta open-sources a single brain model for five kinds of neural recording
+[EN]
+Meta's FAIR team has released the "Universal Brain Model," a foundation model with one encoder for EEG, MEG, intracranial EEG, fMRI and fNIRS data, trained on about 113,000 hours of recordings. The weights are published on Hugging Face and the code is MIT-licensed, which makes this a notable open release for neurotech researchers.
+[EN]
+Sources: GitHub (facebookresearch), Hacker News.
+[ITEM]
+[EN]
+Kodak brings back microfilm as a 500-year analog backup
+[EN]
+Kodak is manufacturing microfilm again in 16 mm and 35 mm formats, aimed at government agencies, universities and libraries. Its pitch is that the film lasts 500 years when stored to archival standards and can't be altered or deleted like digital records. That also makes it a hedge against cyberattacks and obsolete software.
 [EN]
 Sources: Ars Technica.
 [ITEM]
 [EN]
-OpenAI claims to have disproved the smooth 4D Poincaré conjecture.
+Farewell, Mars Odyssey: NASA's longest-lived Mars orbiter runs out of fuel
 [EN]
-In a 177-page paper, OpenAI says it has disproved the smooth four-dimensional Poincaré conjecture by showing that a four-dimensional sphere can exist in infinitely many ways. That would settle one of topology's most famous open questions. Independent experts haven't verified it yet, but it follows a run of AI-driven maths results this year.
+NASA sent an end-of-mission command to Mars Odyssey on Monday after a pressure drop showed its hydrazine was nearly gone. The orbiter was designed to last two and a half years and ran for more than 25. Along the way it found vast ice deposits near the Martian poles and relayed data for generations of rovers.
 [EN]
-Sources: The Guardian.
-[ITEM]
+Sources: Ars Technica.
 [EN]
-Google launches Nano Banana 3 with transparency, layers and SVG output.
-[EN]
-Google's new image model, rolling out across Gemini, can produce transparent PNGs, split an image into editable layers and change a single object while leaving the rest untouched. Developers can also get SVG output. It was the most-upvoted story on Hacker News over the past day.
-[EN]
-Sources: Ars Technica, Hacker News.
-[ITEM]
-[EN]
-Google open-sources Anneal, a formal verifier for Rust in Lean 4.
-[EN]
-Anneal checks a Rust program against a written specification and a proof, with the aim of extending Rust's "if it compiles, it works" promise to unsafe code and to correctness beyond memory safety. It produces a readable "receipt" of what has been proven, what is assumed and what fails. Google labels it alpha-quality, "a useful oracle for program bugginess" rather than a guarantee of correctness.
-[EN]
-Sources: Hacker News.
-[EN]
-Sweden (på svenska).
+Sweden.
 [ITEM]
 [SV]
-SSAB stoppar allt bygge av nya stålverket i Luleå.
+Nobelpriset fyller 125 år i dag
 [SV]
-Efter att flera arbetare insjuknat på bygget av SSAB:s nya elektrostålverk har bolaget pausat all byggaktivitet, i förebyggande syfte och av säkerhetsskäl. Redan i början av veckan stängdes delar av området, och polisen har inte uteslutit att bombskyddsgruppen tar prover. Orsaken till de mystiska sjukdomsfallen är ännu okänd.
+Den 10 december 1901, på dagen fem år efter Alfred Nobels död, delades de första Nobelprisen ut i Stockholm, och i dag firas 125-årsjubileet. Röntgen, van 't Hoff och von Behring var bland de första pristagarna. I Oslo tar Navi Pillay emot fredspriset.
 [SV]
-Källor: SVT Nyheter, Aftonbladet, SvD, DN.
+Källor: DN, SvD, Aftonbladet.
 [ITEM]
 [SV]
-”En mycket, mycket svår vinter” för elkunderna.
+SD kräver slopad indexering av elskatten
 [SV]
-Nya energiministern Carl-Oskar Bohlin (M) och V-ledaren Nooshi Dadgostar var i Aktuellt överens om att elpriserna är för höga. Övergångsbudgeten som väntas antas i dag innehåller ett elprisstöd, men Bohlin tror inte att det är sista åtgärden. Samtidigt höjs elskatten igen, och Socialdemokraternas Mikael Damberg varnar för att en vanlig villa kan få en elräkning på 15 000 kronor.
+Sverigedemokraterna vill ta bort indexeringen av elskatten nästa år, enligt Expressen. Indexeringen skulle annars höja skatten automatiskt från 36,0 till 36,2 öre per kilowattimme vid årsskiftet. Höjningen är liten, men partiet kallar det ett "absolut krav" för en budgetuppgörelse med hänvisning till hushållens höga elkostnader.
 [SV]
-Källor: SVT Nyheter, Aftonbladet, SvD.
+Källor: DN.
 [ITEM]
 [SV]
-Brå: det dödliga våldet har minskat med nästan en tredjedel.
+Väljarna: Centerpartiet sviker sina löften
 [SV]
-Enligt Brås nya rapport minskade det dödliga våldet i Sverige med nästan en tredjedel mellan 2022 och 2025, framför allt för att skjutvapenvåldet gått ned markant sedan toppåret. Även misshandel, hot och personrån har minskat under 2020-talet, och antalet personer som vårdats på sjukhus efter övergrepp har minskat med ungefär två tredjedelar sedan 2009.
+Centerpartiets högersväng i regeringsfrågan tycks ha ett pris. Enligt en ny mätning från Indikator Opinion anser över hälften av partiets egna väljare att det sviker sina löften. Opinionschefen Per Oleskog Tryggvason kallar siffrorna "väldigt illavarslande" för förtroendet för både partiet och ledningen.
 [SV]
-Källor: SVT Nyheter, Aftonbladet.
+Källor: SVT Nyheter.
 [ITEM]
 [SV]
-Spotify varslar 400 anställda.
+CIA uppges dela hemliga underrättelser med AI-jättar
 [SV]
-Spotify säger farväl till omkring fem procent av personalen, cirka 400 personer, och föreslår förändringar som kan beröra ytterligare omkring 250 tjänster under 2027. Ledningen säger att bolaget är väl rustat för att nå målen från kapitalmarknadsdagen, och neddragningen sker samtidigt som personalen koncentreras till ett antal nyckelstäder.
+Enligt källor till Washington Post delar CIA hemligstämplat underrättelsematerial med AI-företag för att USA ska behålla sitt teknologiska försprång gentemot Kina. Kina säger sig vara "djupt oroat", och utrikesministeriet anklagar amerikanska underrättelsetjänster för att stjäla företagshemligheter.
 [SV]
-Källor: SvD, The Guardian.
+Källor: DN.
 [ITEM]
 [SV]
-Järvaveckan ställs in 2027.
+Snö och halka ger tiotals olyckor
 [SV]
-Stiftelsen Järvaveckan meddelar att förutsättningar saknas för att genomföra mötesplatsen nästa år, eftersom långsiktig grundfinansiering saknas. I stället satsar stiftelsen på opinionsundersökningar, analyser och dialog året runt, säger grundaren Ahmed Abdirahman.
+Ett snöfallsområde över östra Svealand ger halka och snömodd, och det har varit ett 40-tal trafikolyckor och köer på vägar runt om i landet. Trafikverket uppmanar bilister att hålla koll på väglaget, eftersom trafiken rullar men i lägre hastighet.
 [SV]
-Källor: SVT Nyheter, SvD.
+Källor: DN, SvD.
 [SECTION connecting_dots]
 [EN]
 Connecting the Dots.
 [EN]
 "This section is interpretation and informed speculation, not reported news — it's me thinking out loud about patterns across today's stories, not a claim of fact. Treat it as a starting point for your own thinking, distinct from everything sourced above."
 [EN]
-Patricio, the thread that stands out today is mining and metals, and it lands close to home. In Pakistan, an attack on Reko Diq, one of the world's largest undeveloped copper-gold deposits, has turned into cross-border airstrikes. That's a reminder that new copper supply is increasingly coming from politically fragile places. Meanwhile AI data centres are absorbing so much chip capacity that carmakers are paying more, and that buildout runs on copper too. Both forces point toward a tight copper market, which tends to help Chile's fiscal accounts and the peso. That's a tendency, not a forecast. At the same time, the Los Bronces episode shows the other side for the sector you work in: the SMA moved fast, Aguas Andinas stopped drawing from the Mapocho, and a single water incident became a public, political story in Santiago. I'd expect permitting and environmental oversight in Chile to get stricter, not looser, and that's worth watching if IMG's clients are planning expansions.
+Patricio, the thread I'd pull first today is money getting more expensive at the same moment the AI capex story starts to wobble. The Fed has hiked and is pencilling in more for 2027. Nscale has paused a $45bn datacentre, token spending has gone flat even as usage soars, and a Republican senator wants a datacentre moratorium over utility bills. None of that ends the AI build-out. Still, a higher cost of capital and thinner margins are exactly what turns "build everything" into "build what pays". That's worth watching, because so much of the bullish copper narrative of the last two years has rested on datacentres and grid build-out.
 [EN]
-On the macro side, Chile looks set to confirm a 2026 recession next week with inflation near 4.8%. That leaves the Banco Central squeezed, especially if the Fed raises rates today despite open pressure from Trump. A Fed hike alongside a Chilean recession usually means a firmer dollar against the peso, which makes imported goods and dollar-priced services dearer and helps exporters. The IIF's $372 trillion global debt figure and its warning about refinancing costs fit the same picture: money is getting more expensive just as growth softens. I'm not confident about the timing, but this combination has historically been hard on emerging-market currencies.
+For you in Chile, it lands in two places at once. A hawkish Fed tends to strengthen the dollar, and the dollar has already spent a record 15 straight sessions above 1,000 pesos. Analysts expect the Banco Central to have less room to cut next week. If the AI-infrastructure story also cools, copper loses one of its demand pillars just as the rate differential works against the peso. That isn't a prediction, but it could mean imported goods and anything priced in dollars stay expensive into 2027, while the copper windfall Chile's fiscal planning likes to assume may be less reliable. The fact that Wednesday's peso rally came on a copper rebound shows how tightly the two are still linked.
 [EN]
-Energy is the second pattern. Iran, which sits on the world's second-largest gas reserves, has had to shut the country down to save fuel. The Houthis hit a Riyadh landmark, and Sweden's energy minister is warning of a "very, very hard winter" because continental gas prices set Swedish electricity prices. For Chile, being a net fossil-fuel importer is the exposure: oil and gas spikes feed straight into transport and power costs. The counterweight is the lithium data. Europe's 70% jump in EV sales while China and the US slow suggests Chile's lithium story may depend more on European policy than on Beijing or Washington.
+The climate data adds a second layer. November broke 2°C, and the Met Office sees 2027 as a near-certain record because of a strong El Niño. El Niño years often change central Chile's rainfall patterns. The unusual December frontal system, with its warning of high-altitude rain and aluvión risk, may be the kind of event that becomes more common in that regime, though one storm proves nothing. That bears on hydro generation, water for mining in the north and centre, and electricity prices. The same pressure on energy bills shows up today in Sweden, where SD is making electricity tax a budget red line, and in Hawley's bill. Energy affordability is becoming a cross-border political fault line.
 [EN]
-Finally, the AI-and-security cluster: Microsoft's "borrowed time" warning, Anthropic's crypto restrictions, the NSA reportedly weighing limits, and Grubbs' pushback essay. Together they suggest a regulatory clampdown on AI and security is likely to come quickly and unevenly. For someone running self-hosted infrastructure and identity systems, as you do, the practical read is to expect more advisories, faster patch cycles and compliance questions about how AI tools touch sensitive data. That ties straight into your Ley 21.719 work. Germany's AfD win and Trump's shutdown brinkmanship over Ukraine are the political backdrop: a Europe that has to look after its own security spends more on defence and energy, and over time that tends to raise demand for minerals.
+Politically, the day is a reminder of how fast governing coalitions are churning. Israel is set to change prime ministers today, Spain is managing a post-Sánchez succession, Germany is shaken by its first AfD state premier, and Kast has had his third cabinet reshuffle. Add Colombia's drone attack on a sitting president and the low-grade Campos de Hielo Sur friction with Argentina, and the region looks a bit less predictable going into 2027. Europe's digital-euro deal and its military-mobility pact fit a broader pattern of blocs building their own rails instead of relying on Washington. Chile has historically done well by staying open to everyone, and it may increasingly have to choose which rails to run on.
+[EN]
+One last, more personal note. Today's crypto debate (don't let a single agency pick the new locks) and the Fortinet exploit both say the same thing to anyone running self-hosted infrastructure. The defaults handed down by large authorities, whether vendors or agencies, deserve independent verification. The safest posture is shifting toward openly vetted standards and aggressive access restriction.
 [SECTION hypothesis_watch]
 [EN]
 Hypothesis Watch.
 [EN]
-A daily scan of today's stories against the standing hypothesis, read alongside the recent trend in the log. It's not a full re-argument.
+A daily scan of today's stories against your standing hypothesis about AI, the internal voice and social cohesion, read alongside the recent trend in the log rather than today's news alone. It is not a full re-argument.
 [EN]
-On (a) shrinking authority cycles, today supports the claim again. An 80-year post-war taboo broke in Germany (BBC), the Knesset votes tomorrow on unseating Netanyahu (El País), and an AI lab claims to have overturned a century-old consensus in topology (The Guardian). That continues an unbroken run of supporting readings for (a) going back to September. The 1 December integral review flagged that the (a) criterion is so loose it barely discriminates, though, and today's examples are mostly ordinary political turnover. So I'd weight it lightly. On (b) a stronger internal voice, Paul Grubbs' essay is a clearer signal than most. A researcher publicly defends his community's own judgment against restrictions set by AI labs and government, and he argues inside the community rather than walking away (Grubbs essay, via Hacker News). Using the review's suggested tagging, that's a reconnection-type signal. Brad Smith's "neuralese" warning pulls the other way, because it describes a growing area where human judgment simply can't see what the machines are doing (Ars Technica).
+(a) shrinking authority cycles: support again. Netanyahu, Israel's longest-serving leader, is expected to lose a confidence vote today (BBC). Jensen Huang, the face of the AI boom, has been reinstated at a $1 salary under multiple investigations (BBC), and Kast is on his third cabinet reshuffle within his first year (La Tercera). That keeps (a)'s unbroken run in the log going, but the last integral review's caution still applies: a criterion that never fails isn't telling us much.
 [EN]
-On (c) a move away from individualism and (d) more cohesion, there's no strong signal today. The collective action in the news (Hezbollah's general strike, the anti-AfD protest in Magdeburg) is partisan or factional, not a turn away from individualism. Järvaveckan, a cross-party dialogue forum, was cancelled for lack of funding. The cohesion-flavoured items, such as Bohlin and Dadgostar finding common ground on electricity prices, are at the level of parties and states. They're outweighed by the Riyadh strike, the Pakistan–Afghanistan exchange and Trump's threat over Ukraine. (c) has now read neutral every day since 28 November, which fits the 1 December review's net challenge verdict: the chain still stalls after its first two links, and nothing today moves that.
+(b) stronger internal voice: support, reconnection-type. Soghoian's widely shared essay urges organisations to weigh independent cryptographers' judgment rather than defer to the NSA's list (Soghoian's blog). Kodak's microfilm revival is a faint withdrawal-type counterpart, a hedge against dependence on digital systems (Ars Technica). That makes three straight days of support for (b) after the neutral reading on December 7.
+[EN]
+(c) away from individualism and (d) collaboration and cohesion: neutral. Eisenkot's cross-spectrum coalition is party-level arithmetic, and Hawley's moratorium reflects constituent pressure through institutional channels. Cohesion signals are offset by the AfD breakthrough, the Houthi strike and the attack in Colombia. This is now the tenth consecutive December entry with both (c) and (d) neutral. That fits the December integral review's net challenge verdict exactly: the pipe keeps filling at (a) and (b) and stays dry at (c) and (d). Nothing today changes that picture.
