@@ -299,9 +299,17 @@ agent prompt is public and the agent has no secret store.
   month, once at least ~a month of history exists.
 - Re-running a date overwrites that day's mp3/transcript; the feed de-dupes the
   item by its URL id.
-- **No retry / alerting** if the daily agent silently fails, the email never
-  arrives, or Actions fails. The 5-minute Apps Script poll is the only
-  self-healing loop, and only for a commit failure — not a missing email.
+- **Retries:** the 5-minute Apps Script poll retries a failed commit;
+  text-to-speech calls, the bucket upload, `pip`/`apt-get` and the episode
+  `git push` retry on transient errors. The build job times out after 45 min.
+- **Daily health check** ([`check-published.yml`](../.github/workflows/check-published.yml)
+  → [`scripts/check_published.sh`](../scripts/check_published.sh), 11:30 UTC):
+  checks that every edition's *live* feed lists today's episode and that its
+  audio URL plays. If the repo feed has it but the live one doesn't (a failed
+  Pages deploy), it requests a new Pages build and waits up to 20 min.
+  Anything still missing fails the job, and GitHub emails the owner. It can't
+  tell *why* an email never arrived; it only reports that the episode is
+  missing from the repo too.
 
 ---
 
@@ -338,8 +346,8 @@ agent prompt is public and the agent has no secret store.
   localized.
 - **Triggering:** email-as-a-queue via Apps Script polling could be replaced with
   a direct commit, a `repository_dispatch`, or an API call.
-- **Observability:** none today — a "did today's episode publish?" health check
-  is greenfield.
+- **Observability:** the daily health check above, plus GitHub's failure
+  emails. No dashboard or history beyond the Actions run list.
 - **Multi-edition (in progress):** stages 3–5 are edition-aware. `EDITION` env
   (default `en`) selects `episode/[<id>/]script.txt` → `docs/[<id>/]feed.xml`;
   optional `editions/<id>/profile.json` sets title, description, language,

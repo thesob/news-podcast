@@ -21,6 +21,9 @@ concurrency:
 jobs:
   build:
     runs-on: ubuntu-latest
+    # A normal build takes ~12 min (both editions ~20). GitHub's default is 6 h,
+    # which would let a hung TTS call hold the concurrency group all day.
+    timeout-minutes: 45
     steps:
       - name: Checkout repo
         uses: actions/checkout@v4
@@ -57,7 +60,9 @@ jobs:
           cache-dependency-path: scripts/requirements.txt
 
       - name: Install ffmpeg
-        run: sudo apt-get update && sudo apt-get install -y ffmpeg
+        run: |
+          sudo apt-get -o Acquire::Retries=3 update
+          sudo apt-get -o Acquire::Retries=3 install -y ffmpeg
 
       - name: Install Python dependencies
         run: pip install --retries 5 --timeout 60 -r scripts/requirements.txt
@@ -97,8 +102,17 @@ jobs:
           [ "$EDITIONS" = "en" ] || suffix=" [$EDITIONS]"
           git commit -m "Add episode $(date -u +%Y-%m-%d)$suffix" || echo "Nothing to commit"
 
+          pushed=false
           for i in 1 2 3 4 5; do
-            git pull --rebase --autostash origin "$GITHUB_REF_NAME" && git push && break
+            if git pull --rebase --autostash origin "$GITHUB_REF_NAME" && git push; then
+              pushed=true; break
+            fi
             echo "Push rejected (attempt $i), retrying after rebase..."
             sleep $((RANDOM % 5 + 1))
           done
+          # Without this the step would pass even when every attempt failed:
+          # audio in the bucket, but the feed never published.
+          if [ "$pushed" != true ]; then
+            echo "::error::Could not push the episode commit after 5 attempts."
+            exit 1
+          fi

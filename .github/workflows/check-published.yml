@@ -1,0 +1,31 @@
+name: Check today's episode is live
+
+# The builds run at ~09:20 (es) and ~10:20 UTC (en) and take ~12 min, followed
+# by the Pages deploy. By 11:30 both should be live. If not, the job asks for a
+# new Pages build when that's the cause, and otherwise fails, which makes GitHub
+# email the owner.
+on:
+  schedule:
+    - cron: "30 11 * * *"
+  workflow_dispatch:
+    inputs:
+      date:
+        description: "Episode date to check (YYYY-MM-DD, default today UTC)"
+        required: false
+
+permissions:
+  contents: read
+  pages: write
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - name: Check every edition's live feed and audio
+        env:
+          PODCAST_BASE_URL: ${{ vars.PODCAST_BASE_URL }}
+          GH_TOKEN: ${{ github.token }}
+          DATE_INPUT: ${{ inputs.date }}
+        run: bash scripts/check_published.sh $DATE_INPUT

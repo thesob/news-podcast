@@ -686,13 +686,21 @@ def upload_episode(mp3_path: Path, episode_date: str):
     if not AUDIO_BUCKET:
         return None
     from google.cloud import storage  # imported lazily: only CI needs it
+    from google.cloud.storage.retry import DEFAULT_RETRY
 
     key = f"{EDITION_URL_PREFIX.lstrip('/')}/episodes/{episode_date}.mp3".lstrip("/")
     blob = storage.Client().bucket(AUDIO_BUCKET).blob(key)
     # Short cache: a same-day re-run overwrites the object.
     blob.cache_control = "public, max-age=3600"
-    blob.upload_from_filename(str(mp3_path), content_type="audio/mpeg")
-    blob.reload()
+    # The library only retries uploads it can prove idempotent (generation
+    # preconditions). Re-uploading the same file to the same key is idempotent
+    # here, so opt in: a transient 5xx / connection reset must not throw away
+    # an episode whose TTS has already been paid for.
+    blob.upload_from_filename(
+        str(mp3_path), content_type="audio/mpeg",
+        retry=DEFAULT_RETRY.with_deadline(600), timeout=300,
+    )
+    blob.reload(retry=DEFAULT_RETRY)
     if blob.size != mp3_path.stat().st_size:
         raise RuntimeError(f"Upload size mismatch for gs://{AUDIO_BUCKET}/{key}")
     print(f"Uploaded gs://{AUDIO_BUCKET}/{key} ({blob.size} bytes)")
