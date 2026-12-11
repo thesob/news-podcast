@@ -221,7 +221,7 @@ Tech and Niche.
 "NemesIIS": critical Windows flaw under mass exploitation within hours of the patch
 
 [EN]
-A 9.8-severity bug in IIS  (CVE-2026-142748), found by Searchlight Security using OpenAI models, is being exploited by dozens of separate attackers to break into cloud infrastructure, steal credentials and plant cryptominers. Attackers were using an agentic AI attack framework within hours of Tuesday's patch, and a second wave followed once public proof-of-concept code appeared. The UK's NCSC has told businesses to patch now.
+A 9.8-severity bug in IIS ASP.NET (CVE-2026-142748), found by Searchlight Security using OpenAI models, is being exploited by dozens of separate attackers to break into cloud infrastructure, steal credentials and plant cryptominers. Attackers were using an agentic AI attack framework within hours of Tuesday's patch, and a second wave followed once public proof-of-concept code appeared. The UK's NCSC has told businesses to patch now.
 
 [EN]
 Sources: Ars Technica, BBC News.

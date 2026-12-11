@@ -173,7 +173,7 @@ Fuente: TechCrunch.
 NemesIIS: una falla crítica de Windows, explotada en masa con ayuda de IA.
 
 [ES]
-Microsoft parchó el martes una vulnerabilidad de gravedad 9,8 en  sobre IIS, y en pocas horas ya había atacantes que usaban un marco ofensivo de IA agéntica para automatizar cadenas de ataque. Tras publicarse código de prueba, decenas de grupos han comprometido miles de organizaciones. Los expertos consideran comprometido cualquier servidor que no se parcheara el día 8. Al mismo tiempo, el nuevo jefe de innovación del Ministerio de Defensa británico advierte que un ciberataque con IA podría paralizar el país en "siete minutos", y Australia anuncia nuevas leyes ante una ola de ataques.
+Microsoft parchó el martes una vulnerabilidad de gravedad 9,8 en ASP.NET sobre IIS, y en pocas horas ya había atacantes que usaban un marco ofensivo de IA agéntica para automatizar cadenas de ataque. Tras publicarse código de prueba, decenas de grupos han comprometido miles de organizaciones. Los expertos consideran comprometido cualquier servidor que no se parcheara el día 8. Al mismo tiempo, el nuevo jefe de innovación del Ministerio de Defensa británico advierte que un ciberataque con IA podría paralizar el país en "siete minutos", y Australia anuncia nuevas leyes ante una ola de ataques.
 
 [ES]
 Fuentes: Ars Technica; también Al Jazeera, DW en Español.
