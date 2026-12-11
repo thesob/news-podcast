@@ -169,20 +169,41 @@ function withTimeout(ms) {
 // Guardian/GNews normally answer in well under a second. Cap each attempt so a
 // hung vendor can't stall /headlines (Promise.allSettled still returns
 // whatever the other vendor gave), and retry once after a short pause on a
-// network error, timeout or 5xx. 4xx (bad key, 429 quota) is not retried:
-// it won't get better in 500 ms and would only burn free-tier quota.
+// network error, timeout or 5xx. A 429 is retried once too, after ~1 s (or the
+// vendor's Retry-After if that's short): GNews' free plan rate-limits back-to-back
+// requests, which the daily agent makes when it fetches several languages in a
+// row. A long Retry-After means the daily quota is gone, so that isn't retried,
+// and neither is any other 4xx (bad key, bad request): those won't get better.
 const HEADLINES_TIMEOUT_MS = 8 * 1000;
 const HEADLINES_RETRY_DELAY_MS = 500;
+const RATE_LIMIT_RETRY_DELAY_MS = 1100;
+const RATE_LIMIT_MAX_WAIT_MS = 5 * 1000;
+
+// ms to wait before retrying a 429, or null when it isn't worth retrying.
+function rateLimitDelay(resp) {
+  const header = resp.headers.get('retry-after');
+  if (header === null) return RATE_LIMIT_RETRY_DELAY_MS;
+  const secs = Number(header);
+  if (!Number.isFinite(secs)) return null; // HTTP-date form: assume a long wait
+  const ms = Math.max(secs * 1000, RATE_LIMIT_RETRY_DELAY_MS);
+  return ms <= RATE_LIMIT_MAX_WAIT_MS ? ms : null;
+}
 
 async function fetchUpstreamJson(url, label) {
   let lastError;
   for (let attempt = 1; attempt <= 2; attempt++) {
+    let delay = HEADLINES_RETRY_DELAY_MS;
     const { signal, cancel } = withTimeout(HEADLINES_TIMEOUT_MS);
     try {
       const resp = await fetch(url, { signal });
       if (resp.ok) return await resp.json();
       lastError = new Error(`${label} upstream error: ${resp.status}`);
-      if (resp.status < 500) throw lastError;
+      if (resp.status === 429) {
+        delay = rateLimitDelay(resp);
+        if (delay === null) throw lastError;
+      } else if (resp.status < 500) {
+        throw lastError;
+      }
     } catch (err) {
       if (err === lastError) throw err; // non-retryable HTTP status
       lastError = err.name === 'AbortError'
@@ -191,7 +212,7 @@ async function fetchUpstreamJson(url, label) {
     } finally {
       cancel();
     }
-    if (attempt === 1) await new Promise((r) => setTimeout(r, HEADLINES_RETRY_DELAY_MS));
+    if (attempt === 1) await new Promise((r) => setTimeout(r, delay));
   }
   throw lastError;
 }

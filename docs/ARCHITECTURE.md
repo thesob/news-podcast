@@ -303,7 +303,9 @@ agent prompt is public and the agent has no secret store.
   text-to-speech calls, the bucket upload, `pip`/`apt-get` and the episode
   `git push` retry on transient errors. The build job times out after 45 min.
   The proxy caps each Guardian/GNews call at 8 s and retries once on a
-  timeout/network error/5xx (never on 4xx such as GNews' 429). The Apps Script
+  timeout/network error/5xx, and once after ~1 s on a 429 (GNews' free plan
+  rate-limits back-to-back requests) unless `Retry-After` asks for > 5 s.
+  Other 4xx are not retried. The Apps Script
   takes a script lock, so overlapping 5-minute polls skip instead of racing.
 - **Daily health check** ([`check-published.yml`](../.github/workflows/check-published.yml)
   → [`scripts/check_published.sh`](../scripts/check_published.sh), 11:30 UTC):

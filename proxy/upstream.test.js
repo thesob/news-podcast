@@ -45,15 +45,56 @@ test('retries a 5xx once and returns both vendors', async () => {
   assert.deepStrictEqual(r.body.errors, []);
 });
 
-test('does not retry a 4xx such as 429 quota', async () => {
-  const r = await callHeadlines('no-retry-429', {
-    gnews: () => json(429, {}),
+const rateLimited = (retryAfter) => new Response('{}', {
+  status: 429, headers: retryAfter === undefined ? {} : { 'Retry-After': retryAfter },
+});
+
+test('retries a 429 once after ~1 s and recovers', async () => {
+  const started = Date.now();
+  const r = await callHeadlines('retry-429', {
+    gnews: (n) => (n === 1 ? rateLimited() : json(200, gnewsOk)),
+    guardian: () => json(200, guardianOk),
+  });
+  const ms = Date.now() - started;
+  assert.strictEqual(r.status, 200);
+  assert.strictEqual(r.calls.gnews, 2);
+  assert.strictEqual(r.body.count, 2);
+  assert.deepStrictEqual(r.body.errors, []);
+  assert.ok(ms >= 1000 && ms < 2000, `took ${ms}ms`);
+});
+
+test('honours a short Retry-After, gives up after the second 429', async () => {
+  const started = Date.now();
+  const r = await callHeadlines('retry-429-twice', {
+    gnews: () => rateLimited('2'),
+    guardian: () => json(200, guardianOk),
+  });
+  const ms = Date.now() - started;
+  assert.strictEqual(r.calls.gnews, 2);
+  assert.deepStrictEqual(r.body.errors, ['gnews upstream error: 429']);
+  assert.strictEqual(r.body.count, 1);
+  assert.ok(ms >= 2000 && ms < 3000, `took ${ms}ms`);
+});
+
+test('does not retry a 429 with a long Retry-After (quota exhausted)', async () => {
+  for (const [q, header] of [['long-429', '3600'], ['date-429', 'Fri, 12 Dec 2026 00:00:00 GMT']]) {
+    const r = await callHeadlines(q, {
+      gnews: () => rateLimited(header),
+      guardian: () => json(200, guardianOk),
+    });
+    assert.strictEqual(r.calls.gnews, 1, header);
+    assert.deepStrictEqual(r.body.errors, ['gnews upstream error: 429']);
+  }
+});
+
+test('does not retry other 4xx such as a bad key', async () => {
+  const r = await callHeadlines('no-retry-401', {
+    gnews: () => json(401, {}),
     guardian: () => json(200, guardianOk),
   });
   assert.strictEqual(r.status, 200);
   assert.strictEqual(r.calls.gnews, 1);
-  assert.deepStrictEqual(r.body.errors, ['gnews upstream error: 429']);
-  assert.strictEqual(r.body.count, 1);
+  assert.deepStrictEqual(r.body.errors, ['gnews upstream error: 401']);
 });
 
 test('a hung vendor times out (twice) and the other vendor is still returned', async () => {
