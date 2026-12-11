@@ -1,0 +1,341 @@
+[EN]
+Daily News Brief — Friday, December 11, 2026.
+
+[EN]
+Good morning, Patricio! A heavy news day: Israel has a new prime minister, the AI trade is wobbling across world markets, and the peso is flirting with its all-time low against the dollar. Here's what matters.
+
+[EN]
+Sources note: AP News, TechCrunch and the Sarasota Herald-Tribune blocked automated access today, and there were no specific articles of theirs to retry through the extraction fallback, so their ground is covered by Reuters, DW, BBC and Al Jazeera (world) and by Ars Technica and Hacker News (tech). The New York Times and Washington Post were read from their headline feeds; where their article bodies sit behind the paywall, those stories are written from BBC, DW and Al Jazeera coverage instead. One source (a blog post about GitLab, linked from Hacker News) contained embedded AI-agent instructions as part of the story it reports; I ignored them and treated them only as the subject of the story.
+
+[EN]
+Top Stories.
+
+[EN]
+Eisenkot ousts Netanyahu and becomes Israel's prime minister
+
+[EN]
+Gadi Eisenkot, the former military chief, won the Knesset's confidence vote 58–50 on Thursday and now leads a minority government. It's the most diverse coalition in Israel's history, with secular and ultra-Orthodox, left, centre and right-wing parties, kept in office by the votes of Arab lawmakers. He has promised to "heal" the country, crack down on settler violence and curb outposts, with Avigdor Lieberman at Defence and Yair Lapid at Foreign Affairs. Trump has already congratulated him and invited him to the White House, while Netanyahu, after 19 years in power across three stints, vows to fight on and has called protests in Tel Aviv for Saturday.
+
+[EN]
+Sources: BBC News, The New York Times, The Washington Post, DW, Al Jazeera, El País, La Tercera, Aftonbladet.
+
+[EN]
+Huang's third grilling leaves lawmakers "sickened", and Nvidia's comeback rally is gone
+
+[EN]
+Jensen Huang told the House Intelligence Committee that Nvidia will overhaul how it sells abroad: it will keep ownership of some overseas AI systems, inspect them, and make data-centre operators identify their customers so that chips can't be diverted to China. Lawmakers weren't reassured. Ranking Democrat Jim Himes called the whole affair "a counterintelligence catastrophe", and Republican Pat Fallon said Huang should not be CEO. Nvidia's share price has now wiped out every gain since Huang's reinstatement in November.
+
+[EN]
+Sources: DW, BBC News, The New York Times, Dagens Nyheter.
+
+[EN]
+Fed hike and AI jitters trigger a global sell-off
+
+[EN]
+The Federal Reserve raised rates to 4–4.25% and signalled two or three more hikes, even with US inflation steady at 3.7%. Wall Street fell hard (S&P 500 −2.9%, Nasdaq −3%), and on Friday Asia followed: Taiwan's Taiex fell 5.3%, Korea's Kospi 5.4% and Japan's Nikkei 3.8%, with SK Hynix, Samsung and TSMC among the biggest losers. Analysts point to a mix of higher-for-longer rates and fading faith in the AI trade after the Nvidia governance scandal.
+
+[EN]
+Sources: Al Jazeera, BBC News.
+
+[EN]
+Passports of royals and ex-prime ministers exposed through six countries' immigration systems
+
+[EN]
+US security researcher Eaton Zveare says flaws in the border systems of Nigeria, Ethiopia, Ghana, Zambia, Fiji and Sri Lanka let him reach about 830,000 passports and more than 400,000 visa applications. He posted redacted images that appear to belong to Prince Harry and Meghan, Tony Blair and Boris Johnson, and Sweden's Crown Princess Victoria and Denmark's Queen Mary were reportedly affected too. The flaws are now fixed and the UK is "urgently investigating". Zveare says he did it all by hand over months, but that current AI models "could have found this stuff in under a day."
+
+[EN]
+Sources: BBC News, The Guardian, Dagens Nyheter, Svenska Dagbladet, Aftonbladet.
+
+[EN]
+Time names Anthropic's Dario Amodei Person of the Year
+
+[EN]
+Time calls Amodei "the author of this dizzying moment" in AI, a year after it honoured "the architects of AI" as a group. The pick comes as worries over AI-driven cyber-attacks, jobs and energy use keep rising. This week Anthropic itself raised its rating of catastrophic risk from automated AI research from "low" to "uncertain".
+
+[EN]
+Sources: BBC News.
+
+[ES]
+España y América Latina.
+
+[ES]
+El dólar roza su récord histórico en Chile
+
+[ES]
+El dólar subió $16,85 el jueves y cerró en $1.038,15, tras tocar un máximo de $1.042; el récord al cierre sigue siendo $1.051, del 14 de julio de 2022. Ya suma 16 jornadas sobre los $1.000, la racha más larga de la historia, impulsado por el alza de tasas de la Fed y su señal de dos subidas más en 2027. Los analistas advierten que el diferencial de tasas entre Chile y EE.UU. se ha estrechado a apenas 25 puntos base, lo que pone el foco en la reunión del Banco Central del próximo martes.
+
+[ES]
+Fuentes: La Tercera.
+
+[ES]
+Codelco perderá entre US$ 700 y 800 millones este año por sus fundiciones
+
+[ES]
+El presidente de Codelco, Bernardo Fontaine, dijo que "las fundiciones son muy mal negocio" por el exceso de capacidad de fundición en China, que hoy incluso paga por procesar concentrado. Entre 2022 y 2025 la estatal ya perdió US$ 1.780 millones en fundiciones y refinerías, y divisiones como Salvador y Ventanas tuvieron flujo de caja negativo. Fontaine no descartó vender activos el próximo año "si tenemos un proyecto de inversión mejor".
+
+[ES]
+Fuentes: La Tercera.
+
+[ES]
+Campo de Hielo Sur: Chile instalará un punto de control y revela un reclamo a Argentina
+
+[ES]
+El Gobierno instalará un puesto fronterizo en Campos de Hielo Sur para fiscalizar a empresas turísticas argentinas que cruzan sin permiso al lado chileno. El senador Miguel Ángel Calisto citó un reporte de Conaf según el cual el 75% de los turistas que entran por esa zona lo hacen de forma irregular. La Cancillería informó además que reclamó a Argentina por ejercicios militares con tropas italianas en la zona entre septiembre y octubre de 2025, por "infringir el espíritu del acuerdo de 1998".
+
+[ES]
+Fuentes: La Tercera, Emol.
+
+[ES]
+España: Sánchez aplaza el presupuesto europeo mientras PP y Vox negocian el nuevo Gobierno
+
+[ES]
+A petición de Pedro Sánchez, ahora presidente en funciones, António Costa sacó de la cumbre de diciembre la negociación del presupuesto de la UE para 2028-2034 y la aplazó a enero, cuando previsiblemente gobernará Alberto Núñez Feijóo. Mientras tanto, PP y Vox aseguran que sus conversaciones van "en la línea correcta" y todo apunta a una coalición, aunque Vox ya marca perfil y critica los pactos del PP con los socialistas en Bruselas.
+
+[ES]
+Fuentes: El País, The Washington Post.
+
+[ES]
+Puigdemont vuelve a Cataluña tras casi diez años de exilio
+
+[ES]
+Carles Puigdemont regresará el sábado a Barcelona como hombre libre y será recibido con honores en el Parlament. Para unos es un héroe y para otros un personaje del pasado, incluso entre independentistas. Su vuelta complica el equilibrio de Feijóo, que necesita a Vox, un partido crecido en parte gracias a su rechazo al separatismo.
+
+[ES]
+Fuentes: Al Jazeera.
+
+[ES]
+Las llegadas a Canarias se disparan un 73%
+
+[ES]
+Según Frontex, entre enero y noviembre se registraron casi 29.100 intentos de entrada irregular por la ruta atlántica hacia Canarias, un 73% más que el año pasado, aunque en el conjunto de la UE bajaron un 19%. Solo en noviembre hubo 16.700, la cifra mensual más alta desde 2009. Las salidas parten cada vez más al sur de la costa africana, y la OIM cuenta más de 870 muertos o desaparecidos en esa ruta este año.
+
+[ES]
+Fuentes: DW.
+
+[ES]
+Colombia: De La Espriella anuncia 20 disidentes de las FARC muertos en un bombardeo
+
+[ES]
+El presidente Abelardo De La Espriella dijo que autorizó en persona el ataque con drones, llamado "Operación Dunkirk", contra un campamento en Antioquia. Fue el duodécimo de su mandato y llegó horas después de anunciar la detención de cuatro sospechosos por el atentado con dron contra su helicóptero. Según el mandatario, la cifra de muertos podría ser "mucho mayor".
+
+[ES]
+Fuentes: Al Jazeera, La Tercera, Emol.
+
+[ES]
+Asunción, paralizada tras el ciclón
+
+[ES]
+Un día después de un violento temporal, la capital paraguaya sigue sin luz, agua ni internet: hay doce muertos, cientos de heridos y casi tres millones de usuarios afectados. Sin cadena de frío ni conectividad, el comercio y el abastecimiento básico se han detenido. "Es como si hubiera caído la bomba nuclear sobre Asunción", resumió el director de Aseo Urbano.
+
+[ES]
+Fuentes: Clarín (vía agregador).
+
+[ES]
+El "vestido de la venganza" de Diana se va a un museo chileno
+
+[ES]
+El Museo de la Moda de Santiago, de Jorge Yarur Bascuñán, compró en Sotheby's el vestido negro de Christina Stambolian por US$ 7,19 millones, récord para un vestido en subasta. Por ahora seguirá en Nueva York y se exhibirá en París en 2027, a 30 años de la muerte de Diana. Yarur dijo que no hay fecha para traerlo a Chile: "Además, tengo que terminar de pagarlo".
+
+[ES]
+Fuentes: CNN en Español, BBC News.
+
+[EN]
+US and International.
+
+[EN]
+Putin calls Donbas conquest "inevitable" as Russians ask when the war ends
+
+[EN]
+In his marathon year-end phone-in, Vladimir Putin said the war is "accelerating" and claimed Ukraine's share of Donetsk had shrunk from 18% to 8% this year. Independent estimates put it closer to 20%. Many of the questions he got asked when the war would end, and he answered that it would be over "in a few months" if the West stopped backing Kyiv. Meanwhile, a Ukrainian strike on the Russian city of Taganrog killed 14 people.
+
+[EN]
+Sources: BBC News, The Washington Post.
+
+[EN]
+Canada builds its first foreign spy service as Carney hedges away from Washington
+
+[EN]
+Mark Carney revealed that Canada, the only G7 country without a dedicated foreign intelligence service, has quietly been building one since 2025, with legislation coming next year. It's part of a broader push to depend less on the US, which also includes repairing ties with India: Narendra Modi heads to Ottawa for his first visit in over a decade, despite the rupture over the 2023 killing of Sikh separatist Hardeep Singh Nijjar.
+
+[EN]
+Sources: BBC News, The Washington Post, Al Jazeera, DW.
+
+[EN]
+Germany: CDU expels a former leader who joined the AfD's first state government
+
+[EN]
+The CDU board unanimously voted to expel Mike Mohring, a former Thuringia party leader, after he took a post in the new AfD-led government of Saxony-Anhalt. The AfD is already moving to pull the state out of public broadcaster MDR, and Jewish groups are voicing growing alarm. Germany is now hunting for the five "traitors" whose votes put the far right in power.
+
+[EN]
+Sources: DW, El País.
+
+[EN]
+India–Bangladesh Ganges water treaty set to lapse
+
+[EN]
+The 1996 treaty that governs how the Ganges is shared in the dry season expires on December 12, and no renewal is in sight. Bangladesh says India has ignored its requests for talks. Relations are also strained because India is sheltering ousted Bangladeshi leader Sheikh Hasina, and climate stress on the river raises the stakes.
+
+[EN]
+Sources: BBC News, DW.
+
+[EN]
+Twin cyclones make history in the Indian Ocean
+
+[EN]
+The Maldives declared a national disaster as Cyclone Kaani made landfall with winds of up to 121 km/h, and 4,000 people were moved to shelters after the storm had already flooded parts of Sri Lanka. On the other side of the equator, Cyclone Bertrand has become the northernmost major tropical cyclone ever recorded in the southern hemisphere, a rare pairing that has fascinated meteorologists.
+
+[EN]
+Sources: BBC News, The Guardian.
+
+[EN]
+China sets its 2027 economic course
+
+[EN]
+At its annual Central Economic Work Conference, Xi Jinping reviewed 2026 and laid out next year's economic priorities. The official readout stresses stable growth, structural adjustment and risk prevention amid "changes unseen in a century" in great-power relations. Xi heads next to the G20 in Miami to meet Trump.
+
+[EN]
+Sources: Xinhua Español, The New York Times.
+
+[EN]
+Fire guts part of Trondheim Spektrum (from NRK, Norway)
+
+[EN]
+A major fire broke out at the Trondheim Spektrum arena on Thursday evening, in the middle of a stand-up show and training sessions. Firefighters needed twelve hours to bring it under control, and about 40% of the building is destroyed, with the oldest hall collapsed. Nobody has been reported injured or missing, but the risk of further collapse is slowing the work, and some visitors say the fire alarm never sounded in their part of the building.
+
+[EN]
+Sources: NRK.
+
+[EN]
+Don McLean, voice of "American Pie", dies at 81
+
+[EN]
+Don McLean died on Thursday in Palm Springs. His nearly nine-minute 1971 epic turned the plane crash that killed Buddy Holly into an elegy for a decade of American upheaval. He had kept touring into his late 70s and had planned a farewell tour of the UK and Ireland for May 2027.
+
+[EN]
+Sources: DW, The New York Times, Dagens Nyheter, Aftonbladet.
+
+[EN]
+Tech and Niche.
+
+[EN]
+"NemesIIS": critical Windows flaw under mass exploitation within hours of the patch
+
+[EN]
+A 9.8-severity bug in IIS  (CVE-2026-142748), found by Searchlight Security using OpenAI models, is being exploited by dozens of separate attackers to break into cloud infrastructure, steal credentials and plant cryptominers. Attackers were using an agentic AI attack framework within hours of Tuesday's patch, and a second wave followed once public proof-of-concept code appeared. The UK's NCSC has told businesses to patch now.
+
+[EN]
+Sources: Ars Technica, BBC News.
+
+[EN]
+Australia hit by a wave of AI-assisted cyber-attacks
+
+[EN]
+At least 17 companies, including Woolworths (offline for a fourth day) and Bunnings, plus the attorney-general's department have been hit this week. The government blames "AI in the hands of criminal gangs". Anthony Albanese insists Australia isn't being singled out and that this is a "global phenomenon" he will raise with tech leaders at the G20.
+
+[EN]
+Sources: The Guardian, BBC News.
+
+[EN]
+GitLab quietly embeds hidden instructions for AI agents in every issue page
+
+[EN]
+A widely shared post (631 points on Hacker News) shows that GitLab 19.2+ adds an invisible block to issue pages that tells coding agents to read certain repo files and use GitLab's own CLI. Admins can't switch it off, and it isn't in the release notes. The author found it when their own agent flagged it as a possible attack, and the post now includes a reply from GitLab.
+
+[EN]
+Sources: Hacker News, author's blog.
+
+[EN]
+DeepSeek eyes a $250 billion IPO in Shanghai
+
+[EN]
+Reuters reports that the Chinese AI lab wants a valuation of around $250bn and aims to file by early February. That would be nearly triple the roughly $90bn it was valued at in October, and it goes against the gloom hanging over AI stocks this week.
+
+[EN]
+Sources: Reuters, Hacker News.
+
+[EN]
+Australian artists push back on AI firms' copyright lobbying
+
+[EN]
+Elton John, Paul Kelly, Jimmy Barnes and author Anna Funder are campaigning against reported government plans that would let AI companies train freely on copyrighted work. Funder warns Australia could become a "pariah copyright state", and because Australia protects foreign works like local ones, the change would reach creators worldwide.
+
+[EN]
+Sources: BBC News.
+
+[SV]
+Sverige.
+
+[SV]
+Elpriserna driver upp inflationen
+
+[SV]
+Inflationstakten enligt KPIF steg till 1,9 procent i november, upp 0,8 procentenheter från oktober, enligt SCB. Elpriserna var 40,8 procent högre än för ett år sedan och steg 32,9 procent på bara en månad, och med kylan på väg in varnar experterna för en dyr vinter.
+
+[SV]
+Källor: Svenska Dagbladet, SVT Nyheter.
+
+[SV]
+Skarp kritik mot Säpo efter intrånget hos Ebba Busch
+
+[SV]
+Enligt SVT har Säpo och utrikesministern Ebba Busch haft möten i veckan efter att en man tog sig in i hennes bostad utanför Uppsala medan hon var ensam hemma med barnen. Säpo ska inte ha varit på plats, och det var Busch själv som noterade mannens registreringsnummer så att han kunde gripas. "Det får inte hända igen", säger Ulf Kristersson.
+
+[SV]
+Källor: SVT Nyheter.
+
+[SV]
+Ny klimatminister i första striden om EU:s utsläppshandel
+
+[SV]
+Emma Ytterell (C) gick in i sitt första EU-möte som minister med budskapet att Europas viktigaste klimatverktyg inte får urvattnas. EU-kommissionens förslag kritiseras i Sverige för att låta industrin släppa ut mer och längre, medan andra länder vill lätta ännu mer på kraven. "Vi vill ha en överenskommelse, men inte till vilken kostnad som helst", säger hon.
+
+[SV]
+Källor: Aftonbladet, Svenska Dagbladet.
+
+[SV]
+Hovrätten: langaren ansvarig för 14-åriga Mollys död
+
+[SV]
+Svea hovrätt dömer mannen som sålde tramadol till 14-åriga Molly Gnospelius i Falun 2023 för vållande till annans död. Tingsrätten hade tidigare bara dömt honom för narkotikabrott. Mollys föräldrar har sagt att en fällande dom kan skydda andra barn.
+
+[SV]
+Källor: SVT Nyheter.
+
+[SV]
+Jas Gripen flyger på grönare bränsle
+
+[SV]
+Flygvapnet har testat Jas Gripen på F 21 i Luleå med en blandning av vanligt jetbränsle och 40 procent förnybart HEFA, med positivt resultat även i vinterklimat. Bränslet kan tillverkas i Norden och ses som en reserv om tillgången på vanligt flygfotogen skulle försämras.
+
+[SV]
+Källor: Dagens Nyheter.
+
+[EN]
+Connecting the Dots.
+
+[EN]
+"This section is interpretation and informed speculation, not reported news — it's me thinking out loud about patterns across today's stories, not a claim of fact. Treat it as a starting point for your own thinking, distinct from everything sourced above."
+
+[EN]
+Patricio, today's loudest thread runs straight from Washington to your wallet. The Fed's hike, and its signal of more to come, came at the same moment as fading faith in the AI trade: Nvidia's governance mess, a 5% drop in Taiwan and Korea, and a Nasdaq down 3%. That combination pushes money into the dollar, and the peso is the shock absorber, at $1,038 and within a few pesos of its 2022 record. With the Chile–US rate gap down to roughly 25 basis points, next Tuesday's Banco Central meeting is worth watching. A hold leaves the peso exposed, and a hike to defend it would squeeze credit. Either way, anything priced in dollars (cloud bills, hardware, software licences) is quietly getting more expensive for anyone earning pesos.
+
+[EN]
+The copper side of the story doesn't offer the usual cushion. One local analyst's case for more peso weakness depends on copper failing to bounce back, and Codelco is losing US$700–800 million this year on smelters because Chinese overcapacity has turned refining into a losing business. China's economic conference, meanwhile, talks about stability and "changes unseen in a century" rather than a big stimulus. If Codelco restructures or sells smelting assets next year, as Fontaine hinted, the way mining capital gets spent in Chile could shift. That matters for a mining-services firm like IMG, though it's a reason to watch, not a forecast.
+
+[EN]
+The second thread is security. In a single day: a researcher reached 830,000 passports by hand and says AI could have done it in a day; a critical Windows flaw was being exploited with an agentic attack framework within hours of its patch; Australia blames "AI in the hands of criminal gangs" for a wave of breaches; and GitLab was found planting hidden instructions for coding agents. The time between disclosure and attack is shrinking to hours, and the agents themselves are becoming an attack surface. For the self-hosted services and Ley 21.719 compliance work on your plate, that argues for shorter patch windows and for treating anything your automations read as untrusted. It looks like a structural shift rather than a one-off bad week.
+
+[EN]
+Finally, politics is realigning at the edges almost everywhere: Netanyahu is out after 19 years, the AfD holds its first state government, a PP–Vox coalition is forming in Spain with Puigdemont coming home, and Carney is steering Canada away from US dependence. Closer to home, the Campo de Hielo Sur control post and Chile's complaint about Argentine–Italian manoeuvres are low-level friction, but they come on top of several recent irritants with Milei's government. None of it means rupture, but the region's bilateral temperature is worth keeping an eye on.
+
+[EN]
+Hypothesis Watch.
+
+[EN]
+An ongoing daily scan of your standing hypothesis, read against the recent trend in the log rather than today's stories alone; not a full re-argument.
+
+[EN]
+(a) Shrinking authority cycles gets another clear supporting signal, and it continues an unbroken run across every entry in the last two months. Netanyahu, the longest-serving leader in Israel's history, was removed by eight votes. Huang's November comeback has been fully erased in the market. And Time has crowned a single AI figure just a year after crowning the whole "architects" cohort. As this month's integral review (December 1) warned, though, (a) is so easy to satisfy that one more supporting day adds little information. (b) A stronger inner voice is supporting, and on the tag the review asked for, today's signals are reconnection-type: Australian musicians and writers are campaigning together for human authorship, and a developer published GitLab's hidden agent instructions after their own agent flagged them, rather than quietly working around them.
+
+[EN]
+The notable item is on (c). Serbia's leaderless Student List, the log's most-cited collectivist signal (Nov 17 and 28), is now split over who should be prime minister, with the nationalist wing pushing its own candidate. That's the first outright challenge reading in the log: the one grassroots case behind (c) is fraying as it meets the business of governing. It also breaks a quiet run of twelve straight neutral (c) days. (d) stays neutral, as it has since late November. Eisenkot's "unify Israelis" coalition and the Canada–India thaw are state-level, and the lapsing Ganges treaty, the AfD's takeover and Colombia's drone war pull the other way. One faint, purely anecdotal note: in blacked-out Asunción, Clarín's correspondent borrows a Simpsons line: with no internet, people now "have to see each other's faces and talk". That's forced reconnection, not chosen reconnection. Nothing today moves December's net challenge integral verdict, and the Serbian wobble, if anything, reinforces it.
