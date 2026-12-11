@@ -166,14 +166,27 @@ function editionLabel_(ed) {
 }
 
 function pushDailyScriptToGithub() {
-  CONFIG.EDITIONS.forEach(function (ed) {
-    // One edition failing (bad search, API hiccup) must not block the others.
-    try {
-      processEdition_(ed);
-    } catch (e) {
-      Logger.log('Edition ' + ed.id + ' failed: ' + e);
-    }
-  });
+  // A slow GitHub call can make one run outlast the 5-minute trigger interval.
+  // Without a lock the next run would process the same email at the same time
+  // (racing on file SHAs, double fan-out sends). If a run is already going,
+  // just skip: the next poll picks up whatever is left.
+  const lock = LockService.getScriptLock();
+  if (!lock.tryLock(0)) {
+    Logger.log('Previous run still in progress — skipping this poll.');
+    return;
+  }
+  try {
+    CONFIG.EDITIONS.forEach(function (ed) {
+      // One edition failing (bad search, API hiccup) must not block the others.
+      try {
+        processEdition_(ed);
+      } catch (e) {
+        Logger.log('Edition ' + ed.id + ' failed: ' + e);
+      }
+    });
+  } finally {
+    lock.releaseLock();
+  }
 }
 
 function processEdition_(ed) {

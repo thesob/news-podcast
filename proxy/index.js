@@ -166,6 +166,36 @@ function withTimeout(ms) {
   return { signal: controller.signal, cancel: () => clearTimeout(id) };
 }
 
+// Guardian/GNews normally answer in well under a second. Cap each attempt so a
+// hung vendor can't stall /headlines (Promise.allSettled still returns
+// whatever the other vendor gave), and retry once after a short pause on a
+// network error, timeout or 5xx. 4xx (bad key, 429 quota) is not retried:
+// it won't get better in 500 ms and would only burn free-tier quota.
+const HEADLINES_TIMEOUT_MS = 8 * 1000;
+const HEADLINES_RETRY_DELAY_MS = 500;
+
+async function fetchUpstreamJson(url, label) {
+  let lastError;
+  for (let attempt = 1; attempt <= 2; attempt++) {
+    const { signal, cancel } = withTimeout(HEADLINES_TIMEOUT_MS);
+    try {
+      const resp = await fetch(url, { signal });
+      if (resp.ok) return await resp.json();
+      lastError = new Error(`${label} upstream error: ${resp.status}`);
+      if (resp.status < 500) throw lastError;
+    } catch (err) {
+      if (err === lastError) throw err; // non-retryable HTTP status
+      lastError = err.name === 'AbortError'
+        ? new Error(`${label} upstream timeout`)
+        : new Error(`${label} upstream unreachable`); // no URL: it holds the API key
+    } finally {
+      cancel();
+    }
+    if (attempt === 1) await new Promise((r) => setTimeout(r, HEADLINES_RETRY_DELAY_MS));
+  }
+  throw lastError;
+}
+
 async function fetchGuardian(topic, q, count) {
   const params = new URLSearchParams({
     'api-key': GUARDIAN_API_KEY,
@@ -179,9 +209,8 @@ async function fetchGuardian(topic, q, count) {
   if (topic) params.set('section', topic);
   if (q) params.set('q', q);
 
-  const resp = await fetch(`https://content.guardianapis.com/search?${params}`);
-  if (!resp.ok) throw new Error(`guardian upstream error: ${resp.status}`);
-  const data = await resp.json();
+  const data = await fetchUpstreamJson(
+    `https://content.guardianapis.com/search?${params}`, 'guardian');
   return (data.response?.results || []).map((r) => ({
     source: 'guardian',
     title: r.webTitle,
@@ -198,9 +227,8 @@ async function fetchGNews(lang, topic, q, count) {
   if (q) params.set('q', q);
 
   const endpoint = q ? 'search' : 'top-headlines';
-  const resp = await fetch(`https://gnews.io/api/v4/${endpoint}?${params}`);
-  if (!resp.ok) throw new Error(`gnews upstream error: ${resp.status}`);
-  const data = await resp.json();
+  const data = await fetchUpstreamJson(
+    `https://gnews.io/api/v4/${endpoint}?${params}`, 'gnews');
   return (data.articles || []).map((a) => ({
     source: 'gnews',
     title: a.title,
