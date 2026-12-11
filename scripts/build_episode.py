@@ -51,6 +51,7 @@ import re
 import sys
 import time
 import unicodedata
+import urllib.parse
 from dataclasses import dataclass
 from datetime import datetime, timezone
 from pathlib import Path
@@ -111,6 +112,19 @@ FEED_PATH = EDITION_DIR / "feed.xml"
 # adds just enough of the newer namespace for one element.
 PODCAST_NS = "https://podcastindex.org/namespace/1.0"
 EPISODE_DATE_RE = re.compile(r"/episodes/(\d{4}-\d{2}-\d{2})\.mp3$")
+
+# Audio hosting. GitHub Pages caps the published site at 1 GB, so MP3s live in
+# a public Google Cloud Storage bucket; Pages keeps only feeds + transcripts.
+# Object keys mirror the old Pages paths (episodes/<date>.mp3,
+# es/episodes/<date>.mp3) so EPISODE_DATE_RE still matches. An episode's
+# <guid> keeps its original Pages-style URL — only the enclosure moves — so
+# podcast apps see the same episodes, not duplicates. Unset AUDIO_BUCKET
+# (local / MOCK_TTS runs) → no upload, enclosure falls back to Pages.
+AUDIO_BUCKET = os.environ.get("AUDIO_BUCKET", "").strip()
+AUDIO_BASE_URL = (
+    os.environ.get("AUDIO_BASE_URL", "").strip().rstrip("/")
+    or (f"https://storage.googleapis.com/{AUDIO_BUCKET}" if AUDIO_BUCKET else "")
+)
 
 
 class TranscriptExtension(BaseExtension):
@@ -232,8 +246,10 @@ ASSET_PEAK_FALLBACK_DBFS = -2.0  # jingle/beds/stinger when LUFS can't be measur
 PLING_TARGET_PEAK_DBFS = -8.0    # mid of the -6..-10 dBFS guide in the assets README
 
 OUTPUT_FRAME_RATE = 44100
-OUTPUT_CHANNELS = 2
-OUTPUT_BITRATE = "128k"
+# Spoken-word standard: mono 64 kbps is half the size of 128 kbps stereo with
+# no audible loss for voice (the music beds just lose their stereo width).
+OUTPUT_CHANNELS = 1
+OUTPUT_BITRATE = "64k"
 
 # Explicit section marker, e.g. a line reading "[SECTION connecting_dots]".
 SECTION_RE = re.compile(r"^\[SECTION\s+([a-z_]+)\]\s*$", re.I)
@@ -250,6 +266,26 @@ SOURCES_LINE_RE = re.compile(r"^(sources?|fuentes?|k[aä]llor|quellen)\s*:", re.
 
 # Safety net: a voice-over must never read a URL out loud.
 URL_RE = re.compile(r"https?://\S+")
+
+# Gmail's plain-text part sometimes autolinks dotted words ("ASP.NET",
+# "Node.js") into a redirect: https://www.google.com/url?q=http://ASP.NET&sa=...
+# URL_RE would then cut the word out of the sentence entirely.
+GMAIL_REDIRECT_RE = re.compile(r"https?://www\.google\.[a-z.]+/url\?q=([^&\s]+)[^\s]*", re.I)
+BARE_AUTOLINK_RE = re.compile(r"^https?://([^/?#\s]+)/?$", re.I)
+
+
+def unwrap_gmail_links(text):
+    """Turn Gmail redirect wrappers back into the text the agent wrote.
+
+    A redirect around a bare host (Gmail's autolink of a word) becomes just that
+    word; a redirect around a real URL becomes the URL, which URL_RE strips later.
+    """
+    def repl(m):
+        target = urllib.parse.unquote(m.group(1))
+        bare = BARE_AUTOLINK_RE.match(target)
+        return bare.group(1) if bare else target
+
+    return GMAIL_REDIRECT_RE.sub(repl, text)
 
 # Heuristic fallback: normalized spoken heading -> section id. Used only when
 # the script carries no explicit [SECTION ...] markers for that boundary.
@@ -643,7 +679,28 @@ def build_audio(segments) -> AudioSegment:
     return final
 
 
-def update_feed(mp3_path: Path, episode_date: str, duration_seconds: int):
+def upload_episode(mp3_path: Path, episode_date: str):
+    """Upload the MP3 to the audio bucket; return its public URL, or None when
+    no bucket is configured. Raises on failure, so the feed is never pointed at
+    audio that isn't there."""
+    if not AUDIO_BUCKET:
+        return None
+    from google.cloud import storage  # imported lazily: only CI needs it
+
+    key = f"{EDITION_URL_PREFIX.lstrip('/')}/episodes/{episode_date}.mp3".lstrip("/")
+    blob = storage.Client().bucket(AUDIO_BUCKET).blob(key)
+    # Short cache: a same-day re-run overwrites the object.
+    blob.cache_control = "public, max-age=3600"
+    blob.upload_from_filename(str(mp3_path), content_type="audio/mpeg")
+    blob.reload()
+    if blob.size != mp3_path.stat().st_size:
+        raise RuntimeError(f"Upload size mismatch for gs://{AUDIO_BUCKET}/{key}")
+    print(f"Uploaded gs://{AUDIO_BUCKET}/{key} ({blob.size} bytes)")
+    return f"{AUDIO_BASE_URL}/{key}"
+
+
+def update_feed(mp3_path: Path, episode_date: str, duration_seconds: int,
+                enclosure_url: str = None):
     site_url = os.environ["PODCAST_BASE_URL"].rstrip("/")
     base_url = site_url + EDITION_URL_PREFIX  # this edition's feed/episode root
     # Profile wins over the env var so one workflow-wide PODCAST_TITLE can't
@@ -695,7 +752,7 @@ def update_feed(mp3_path: Path, episode_date: str, duration_seconds: int):
     fe = fg.add_entry()
     fe.id(new_entry_id)
     fe.title(f"{title} — {episode_date}")
-    fe.enclosure(new_entry_id, str(mp3_path.stat().st_size), "audio/mpeg")
+    fe.enclosure(enclosure_url or new_entry_id, str(mp3_path.stat().st_size), "audio/mpeg")
     fe.pubDate(today_dt)
     fe.podcast.itunes_duration(str(duration_seconds))
     if (TRANSCRIPTS_DIR / f"{episode_date}.txt").exists():
@@ -795,7 +852,7 @@ def main():
         print(f"No script found at {SCRIPT_PATH}", file=sys.stderr)
         sys.exit(1)
 
-    text = SCRIPT_PATH.read_text(encoding="utf-8")
+    text = unwrap_gmail_links(SCRIPT_PATH.read_text(encoding="utf-8"))
     validate_script_text(text)
     segments = parse_segments(text)
     warn_if_accents_stripped(segments)
@@ -814,7 +871,8 @@ def main():
     (TRANSCRIPTS_DIR / f"{episode_date}.txt").write_text(transcript, encoding="utf-8")
 
     duration_seconds = int(len(audio) / 1000)
-    update_feed(mp3_path, episode_date, duration_seconds)
+    enclosure_url = upload_episode(mp3_path, episode_date)
+    update_feed(mp3_path, episode_date, duration_seconds, enclosure_url)
     print(f"Built episode {mp3_path} ({duration_seconds}s) and updated feed.xml")
 
 

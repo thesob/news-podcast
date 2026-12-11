@@ -61,7 +61,7 @@ flowchart TD
 ```
 
 Each day leaves **two commits on `main`**: `Daily script <date>` (script in) and
-`Add episode <date>` (mp3 + transcript + feed out).
+`Add episode <date>` (transcript + feed out; the mp3 goes to the GCS audio bucket).
 
 ---
 
@@ -220,21 +220,26 @@ in region `southamerica-west1`.
     without markers — the first paragraph after a subheading or a `Sources:` line
     (never before subheadings, body or sources paragraphs). Any URL left in the
     script is stripped before TTS;
-  - output normalized to 44.1 kHz / stereo / 128 kbps.
+  - output normalized to 44.1 kHz / mono / 64 kbps (spoken-word standard;
+    was stereo 128 kbps until 2026-12-11).
   - **Current state:** no audio assets are committed and CI does not fetch any,
     so builds today produce **voice-only** episodes. The layering code is in
     place and dormant until `assets/audio/*.mp3` files exist at build time. All
     mixing constants (`BED_GAIN_DB`, `INTRO_JINGLE_LEAD_MS`, …) sit at the top of
     the script; the asset contract is in
     [`assets/audio/README.md`](../assets/audio/README.md).
-- **Outputs:** `docs/episodes/<date>.mp3`, `docs/transcripts/<date>.txt` (raw
-  script; `[SECTION …]` lines stripped, language tags kept).
+- **Outputs:** `docs/episodes/<date>.mp3` (local only, gitignored — uploaded by
+  `upload_episode` to `gs://$AUDIO_BUCKET/[<id>/]episodes/<date>.mp3`, size-checked,
+  before the feed is touched; a failed upload fails the build),
+  `docs/transcripts/<date>.txt` (raw script; `[SECTION …]` lines stripped,
+  language tags kept).
 - **`update_feed`:** rebuilds `docs/feed.xml` with `feedgen`. Sets
   channel-level `<itunes:image>`/`<image>` (pointing at `docs/cover.jpg`,
   1400×1400 RGB JPEG), `<itunes:author>`/`<author>`, `<itunes:owner>`
   (name+email, used by Spotify/Apple to verify feed ownership),
   `<itunes:category>` ("News"), and `<itunes:explicit>` ("no"). Adds today's
-  `<item>` (enclosure with byte length from `stat().st_size`, `pubDate`,
+  `<item>` (`<guid>` = the original Pages-style mp3 URL, kept stable so apps
+  never see duplicates; enclosure = the bucket URL, with byte length from `stat().st_size`, `pubDate`,
   `itunes:duration` = `len(audio)/1000`, Podcasting 2.0 `<podcast:transcript>`
   via a small custom feedgen extension), then re-parses the previous feed with
   `feedparser` and re-appends **every prior episode** (unbounded history), sorted
@@ -242,9 +247,17 @@ in region `southamerica-west1`.
 
 ### Stage 6 — Hosting & delivery to the phone
 - **GitHub Pages** serves `/docs` from `main` → stable feed URL
-  `https://thesob.github.io/news-podcast/feed.xml`. `docs/.nojekyll` present. MP3s
-  and transcripts are committed into the repo and served by the same Pages site —
-  no S3/CDN. Repo must stay public for free Pages.
+  `https://thesob.github.io/news-podcast/feed.xml`. `docs/.nojekyll` present. Feeds
+  and transcripts are committed and served by Pages. Repo must stay public for
+  free Pages.
+- **Audio** lives in the public Google Cloud Storage bucket
+  `news-podcast-49637-audio` (`southamerica-west1`, `allUsers` objectViewer;
+  the TTS service account has objectUser on it), set via the `AUDIO_BUCKET`
+  Actions variable. Moved there on 2026-12-11 because the MP3s pushed the
+  Pages site to ~3 GB, over Pages' 1 GB limit, and deploys started timing out.
+  Old episodes' enclosures were rewritten once with
+  [`scripts/migrate_audio_urls.py`](../scripts/migrate_audio_urls.py); their
+  MP3s remain in git history only.
 - **Overcast** subscribes to that URL (Apple Podcasts avoided — unreliable with
   these feeds). Overcast's backend polls on its own schedule; pull-to-refresh
   forces a re-fetch. CarPlay picks the show up from Overcast.
@@ -302,7 +315,8 @@ agent prompt is public and the agent has no secret store.
   path for offline testing (`audioop-lts` backport used locally; CI stays on
   3.11).
 - Chirp3-HD voices are billed outside the generous Standard free tier.
-- Feed + audio history is unbounded by design; repo grows every day.
+- Feed + audio history is unbounded by design; audio grows in the bucket
+  (~0.8 GB/month at 64 kbps mono), the repo only by transcripts.
 - The whole "every morning" guarantee lives outside the repo (Cowork scheduler +
   Apps Script poll).
 

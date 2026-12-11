@@ -75,6 +75,10 @@ jobs:
           PODCAST_TITLE: ${{ vars.PODCAST_TITLE }}
           PODCAST_AUTHOR: ${{ vars.PODCAST_AUTHOR }}
           PODCAST_EMAIL: ${{ vars.PODCAST_EMAIL }}
+          # MP3s go to this public GCS bucket (Pages has a 1 GB site limit);
+          # the commit below only carries feed + transcript. Unset → old
+          # behaviour (MP3 enclosure on Pages).
+          AUDIO_BUCKET: ${{ vars.AUDIO_BUCKET }}
         run: |
           for ed in $EDITIONS; do
             echo "=== Building edition: $ed ==="

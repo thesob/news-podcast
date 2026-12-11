@@ -17,11 +17,14 @@ End to end, a day looks like this:
    which runs [`scripts/build_episode.py`](scripts/build_episode.py) to:
    - Read the language-tagged script.
    - Convert each tagged paragraph to speech in the right voice (Google Cloud TTS).
-   - Stitch the audio into one MP3.
+   - Stitch the audio into one MP3 (64 kbps mono) and upload it to a public
+     Google Cloud Storage bucket.
    - Save the raw script as a transcript file too.
-   - Publish everything under `docs/` and update `docs/feed.xml` (a real podcast RSS feed),
+   - Publish the transcript under `docs/` and update `docs/feed.xml` (a real podcast RSS feed),
      then commit and push that back to the repo.
 4. GitHub Pages serves `docs/` publicly, so the feed is a stable URL you can subscribe to.
+   The MP3s themselves are served from the bucket: Pages caps a published site at
+   1 GB, which a few months of daily episodes would exceed.
 
 The Cowork task is scheduled to run daily and send that email. Everything after that is automatic.
 
@@ -62,6 +65,14 @@ prompt in step 8 (not into this repo).
 1. In the repo: **Settings → Pages**.
 2. Source: **Deploy from a branch**. Branch: `main`, folder: `/docs`.
 3. Save. GitHub will give you a URL like `https://<your-username>.github.io/<repo-name>/`.
+4. Create a public Google Cloud Storage bucket for the audio, in the same Google
+   Cloud project as step 1, and let the TTS service account write to it:
+   ```
+   gcloud storage buckets create gs://<bucket> --location=<region> --uniform-bucket-level-access
+   gcloud storage buckets add-iam-policy-binding gs://<bucket> --member=allUsers --role=roles/storage.objectViewer
+   gcloud storage buckets add-iam-policy-binding gs://<bucket> \
+     --member=serviceAccount:<service-account-email> --role=roles/storage.objectUser
+   ```
 
 ### 5. Add secrets and variables
 In the repo: **Settings → Secrets and variables → Actions**.
@@ -70,6 +81,9 @@ In the repo: **Settings → Secrets and variables → Actions**.
   - `GOOGLE_SERVICE_ACCOUNT_JSON` — paste the *entire contents* of the JSON key file from step 1.
 - Under **Variables**, add:
   - `PODCAST_BASE_URL` — e.g. `https://yourusername.github.io/your-repo`
+  - `AUDIO_BUCKET` — the bucket name from step 4 (without `gs://`). Unset, the
+    MP3 is committed to `docs/` and served by Pages as before — fine for a test,
+    but the site will outgrow Pages' 1 GB limit within months.
   - `PODCAST_TITLE` — e.g. `My Daily News Brief`
   - `PODCAST_AUTHOR` — e.g. `Jane Doe` (optional; defaults to `Patricio Sobrado`)
   - `PODCAST_EMAIL` — owner contact email shown to podcast platforms, e.g. for
@@ -151,5 +165,12 @@ for (`docs/cover.jpg`, plus `PODCAST_AUTHOR`/`PODCAST_EMAIL` from step 5).
   depending on the quality/cost tradeoff you want. Google's exact voice names
   occasionally change; if synthesis fails with a "voice not found" error, check
   the current list at https://cloud.google.com/text-to-speech/docs/voices.
+- Audio format: `OUTPUT_CHANNELS` / `OUTPUT_BITRATE` at the top of
+  `scripts/build_episode.py` (mono, 64 kbps — about 13 MB for a 27-minute episode).
+- Episodes are identified in the feed by their original Pages-style MP3 URL (the
+  `<guid>`), while the `<enclosure>` points at the bucket. Keep the `<guid>`s as they
+  are if the audio ever moves again, or podcast apps will show every episode twice;
+  [`scripts/migrate_audio_urls.py`](scripts/migrate_audio_urls.py) rewrites only
+  enclosures.
 - The feed keeps every past episode by default. If you'd rather only keep the last N days,
   that's a small change to `update_feed()` in `scripts/build_episode.py` — ask if you want that added.

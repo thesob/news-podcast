@@ -20,3 +20,8 @@ proxy/deploy-flags.local.yaml
 # OS / editor
 .DS_Store
 Thumbs.db
+
+# Episode MP3s are hosted in Google Cloud Storage, not on GitHub Pages (1 GB
+# site limit). build_episode.py still writes them here locally before upload.
+docs/episodes/*.mp3
+docs/*/episodes/*.mp3
