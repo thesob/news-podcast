@@ -307,14 +307,22 @@ agent prompt is public and the agent has no secret store.
   rate-limits back-to-back requests) unless `Retry-After` asks for > 5 s.
   Other 4xx are not retried. The Apps Script
   takes a script lock, so overlapping 5-minute polls skip instead of racing.
-- **Daily health check** ([`check-published.yml`](../.github/workflows/check-published.yml)
-  → [`scripts/check_published.sh`](../scripts/check_published.sh), 11:30 UTC):
-  checks that every edition's *live* feed lists today's episode and that its
-  audio URL plays. If the repo feed has it but the live one doesn't (a failed
-  Pages deploy), it requests a new Pages build and waits up to 20 min.
-  Anything still missing fails the job, and GitHub emails the owner. It can't
-  tell *why* an email never arrived; it only reports that the episode is
-  missing from the repo too.
+- **Live checks**, both running [`scripts/check_published.sh`](../scripts/check_published.sh),
+  which confirms an edition's *live* feed lists today's episode and its audio
+  URL plays:
+  - **right after each build** ([`verify-episode.yml`](../.github/workflows/verify-episode.yml),
+    triggered when "Build podcast episode" succeeds): checks only the edition(s)
+    that build made. It waits up to 20 min for the Pages deploy of the new
+    commit, stopping early if GitHub reports that deploy as `errored`. A
+    separate workflow, so the wait doesn't hold the build's concurrency group.
+  - **daily at 11:15 UTC** ([`check-published.yml`](../.github/workflows/check-published.yml)):
+    the safety net for "no build happened at all" (no email, Apps Script stuck).
+
+  In both, an episode that's in the repo feed but not live (a failed Pages
+  deploy) makes it request a new Pages build and wait up to 20 min. Missing
+  from the repo, broken audio, or still not live → the job fails and GitHub
+  emails the owner. It can't tell *why* an email never arrived; it only
+  reports that the episode is missing from the repo too.
 
 ---
 

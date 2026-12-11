@@ -1,12 +1,15 @@
 name: Check today's episode is live
 
-# The builds run at ~09:20 (es) and ~10:20 UTC (en) and take ~12 min, followed
-# by the Pages deploy. By 11:30 both should be live. If not, the job asks for a
-# new Pages build when that's the cause, and otherwise fails, which makes GitHub
-# email the owner.
+# Daily safety net. verify-episode.yml already checks each edition right after
+# its build; this timer is what notices when no build happened at all (no
+# email, Apps Script stuck, build never triggered). The builds run at ~09:20
+# (es) and ~10:20 UTC (en), and the English one is normally live by ~10:45.
+# 11:15 leaves room for a late email. If something is missing, the job asks for
+# a new Pages build when that's the cause, and otherwise fails, which makes
+# GitHub email the owner.
 on:
   schedule:
-    - cron: "30 11 * * *"
+    - cron: "15 11 * * *"
   workflow_dispatch:
     inputs:
       date:

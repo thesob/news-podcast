@@ -1,0 +1,57 @@
+name: Verify episode went live
+
+# Runs right after each successful "Build podcast episode": waits for the Pages
+# deploy of the new commit and checks the built edition(s) are live, with
+# playable audio. If the deploy failed (as on 2026-12-10/11) it requests a new
+# Pages build and waits again; if it still isn't live, the job fails and GitHub
+# emails the owner. A *failed* build needs no check here: it already emails.
+#
+# A separate workflow rather than a step in build-podcast.yml, so the ~10 min
+# wait doesn't hold that workflow's concurrency group and delay the next
+# edition's build. The daily timer in check-published.yml stays as the safety
+# net for the case where no build happens at all.
+on:
+  workflow_run:
+    workflows: ["Build podcast episode"]
+    types: [completed]
+  workflow_dispatch:   # manual check of every edition (no build needed)
+
+permissions:
+  contents: read
+  pages: write
+
+jobs:
+  verify:
+    if: github.event_name == 'workflow_dispatch' || github.event.workflow_run.conclusion == 'success'
+    runs-on: ubuntu-latest
+    timeout-minutes: 50
+    steps:
+      - uses: actions/checkout@v4   # main, now including the "Add episode" commit
+
+      # Same rule as the build: episode/script.txt is en, episode/<id>/script.txt
+      # is <id>. A manual (workflow_dispatch) build has no such commit, so check
+      # every edition.
+      - name: Which editions did the build make?
+        id: editions
+        env:
+          GH_TOKEN: ${{ github.token }}
+          SHA: ${{ github.event.workflow_run.head_sha }}
+          EVENT: ${{ github.event.workflow_run.event }}
+        run: |
+          editions=""
+          if [ "$EVENT" = push ]; then
+            editions=$(gh api "repos/$GITHUB_REPOSITORY/commits/$SHA" --jq '.files[].filename' \
+              | sed -nE -e 's#^episode/script\.txt$#en#p' \
+                        -e 's#^episode/([a-z0-9-]+)/script\.txt$#\1#p' | sort -u | xargs) || editions=""
+          fi
+          echo "Checking editions: ${editions:-all}"
+          echo "list=$editions" >> "$GITHUB_OUTPUT"
+
+      - name: Wait for the deploy and check the episode is live
+        env:
+          PODCAST_BASE_URL: ${{ vars.PODCAST_BASE_URL }}
+          GH_TOKEN: ${{ github.token }}
+          EDITIONS: ${{ steps.editions.outputs.list }}
+          DEPLOY_WAIT_SECONDS: "1200"
+          WAIT_SECONDS: "1200"
+        run: bash scripts/check_published.sh
