@@ -1,300 +1,199 @@
 [SECTION intro]
 [ES]
-Resumen Diario — viernes 11 de diciembre de 2026.
-
+Resumen Diario — 12 de diciembre de 2026. Sábado 12 de diciembre de 2026.
 [ES]
-Nota sobre las fuentes: The New York Times tenía tras su muro de pago la nota sobre la comparecencia de Jensen Huang; la cubrimos con TechCrunch, Decrypt y DW en Español. El País, Reuters, AP y Xinhua Español bloquearon la lectura directa, pero se leyeron sin problema mediante el extractor. Una fuente contenía instrucciones incrustadas, que ignoré.
-
+Nota sobre fuentes: El País (secciones internacional y España), AP News y Reuters no estuvieron accesibles hoy con mis herramientas de lectura (acceso bloqueado), y no usé vías alternativas para esquivar ese bloqueo; cubrí esas noticias con BBC News, BBC News Mundo, DW en Español y Al Jazeera. Una fuente contenía instrucciones incrustadas, que ignoré.
 [SECTION news]
 [ES]
 Titulares.
-
 [ITEM]
 [ES]
-Gadi Eisenkot desbanca a Netanyahu y se convierte en primer ministro de Israel.
-
+Explosión masiva en una fábrica de explosivos cerca de Belgrado deja unos 700 heridos.
 [ES]
-El exjefe del Estado Mayor superó el jueves la votación de investidura en la Knéset con 58 votos a favor, 50 en contra y 12 abstenciones, y gobernará en minoría con la coalición más diversa de la historia del país: laicos y ultraortodoxos, izquierda, centro y derecha, sostenidos desde fuera por diputados árabe-israelíes. En su primera reunión de gabinete llamó a la unidad y prometió "cambiar el rumbo" tras cuatro años turbulentos, mientras Netanyahu anunció una "lucha diaria" para derribarlo. Su acuerdo de coalición promete línea dura en defensa y más control sobre los colonos violentos, pero apenas menciona Gaza y no habla de diálogo de paz con los palestinos.
-
+Una potente explosión sacudió de madrugada, hacia las 3:30 hora local, la planta de Prva Iskra en Barič, a unos 20 kilómetros de Belgrado, una fábrica de explosivos y material de defensa. Las autoridades confirman víctimas mortales, entre ellas un bombero, y alrededor de 700 heridos, incluidas decenas de niños; los hospitales de la capital serbia funcionan en modo de emergencia. Casi todas las casas de la zona sufrieron daños, hay evacuaciones en marcha y los bomberos luchan para que el fuego no alcance otro sector donde se guarda una gran reserva de explosivos. La causa todavía no está clara.
 [ES]
-Fuentes: BBC News Mundo; también El País, DW en Español, NYT, Washington Post, AP, BBC News, Al Jazeera, Aftonbladet.
-
+Fuentes: Al Jazeera, BBC News Mundo, DW en Español, Aftonbladet.
 [ITEM]
 [ES]
-Desplome bursátil global: la IA y las alzas de tasas asustan a los inversores.
-
+Rusia y Ucrania aceptan treguas navideñas impulsadas por Trump, en un día de violencia.
 [ES]
-Wall Street tuvo un jueves muy duro: el Dow perdió más de 1.300 puntos y el S&P 500 y el Nasdaq cerraron con caídas de alrededor del 3 %, después de que la Reserva Federal subiera las tasas al rango de 4–4,25 % y proyectara al menos dos alzas más el próximo año. Se sumaron la pausa de Nscale en un centro de datos en Virginia Occidental y unos datos de inflación que no bajan. El viernes el golpe llegó a Asia: Taiwán y Corea del Sur cayeron más del 5 %, SK Hynix se hundió un 8,1 % y la Bolsa de Estocolmo también abrió en rojo.
-
+Tras llamadas por separado con Vladímir Putin y Volodímir Zelenski, Donald Trump anunció dos pausas en los combates: del 31 de diciembre al 2 de enero y del 6 al 8 de enero, la Navidad ortodoxa; también se discute una tercera, del 24 al 26 de diciembre, y un canje de prisioneros. El Kremlin dice que la idea partió de Putin y propone que abarque toda la línea del frente, mientras Zelenski respalda la propuesta y la ve como una oportunidad para negociar una paz duradera. El anuncio llegó el mismo día en que 29 personas murieron en ataques en Ucrania, incluido un coche bomba en Kiev que mató a tres altos mandos militares y bombardeos rusos contra dos autobuses en Zaporiyia.
 [ES]
-Fuentes: Al Jazeera; también CNN en Español, SvD, The Guardian.
-
+Fuentes: BBC News, The Washington Post, DW en Español, NRK.
 [ITEM]
 [ES]
-Putin dice que la conquista del Donbás es "inevitable", y horas después llueven misiles sobre Kiev.
-
+Ataque neonazi contra una mezquita en Milwaukee: un muerto y un herido.
 [ES]
-En su maratoniana sesión anual de preguntas, de casi cuatro horas, Putin afirmó que la guerra "se acelera", presumió de tener más armas nucleares "que todos los países de la OTAN juntos" y dijo que el conflicto acabaría "en pocos meses" si Occidente dejara de apoyar a Kiev. Estimaciones independientes muestran un avance ruso mucho más lento de lo que él describe. Poco después, según Zelenski, Rusia lanzó 16 misiles balísticos contra Kiev y Dnipró en menos de una hora y alcanzó el puente Sur de la capital.
-
+Un joven de 19 años con un chaleco antibalas marcado con una esvástica abrió fuego el viernes frente al Islamic Dawah Center de Milwaukee, en Wisconsin, durante un servicio de oración; mató a un voluntario de seguridad de 21 años e hirió a otra persona. Una persona armada que estaba en el lugar lo abatió, y el atacante murió después en el hospital. La policía lo calificó de «ataque dirigido contra la comunidad musulmana», transmitido en directo por el propio agresor, y el alcalde Cavalier Johnson subrayó que fue «un ataque contra Milwaukee». La organización musulmana CAIR lo describió como «trágicamente predecible» tras una serie de amenazas contra instituciones islámicas.
 [ES]
-Fuentes: BBC News Mundo; también DW en Español, El País, Washington Post, BBC News.
-
+Fuentes: BBC News, The New York Times, Al Jazeera, DW en Español.
 [ITEM]
 [ES]
-La UE aplaza a enero su presupuesto por la transición en España.
-
+Una brecha en sistemas migratorios de seis países expone pasaportes de líderes mundiales.
 [ES]
-La cumbre europea de la próxima semana queda reducida a un solo día y deja fuera la negociación de las cuentas comunitarias de 2028–2034, después de que Pedro Sánchez, presidente en funciones, escribiera a António Costa diciendo que no está en condiciones de comprometerse con un acuerdo. Costa expresó su "disgusto", y el PP asegura que se enteró de la carta por los medios. El aplazamiento también deja en el aire cómo cubrir el hueco de financiación de Ucrania para 2027.
-
+El investigador de seguridad estadounidense Eaton Zveare afirma haber explotado fallos en los sistemas fronterizos de Nigeria, Etiopía, Ghana, Zambia, Fiyi y Sri Lanka, con acceso a datos de millones de personas: solo a través de Nigeria, unos 830.000 pasaportes y más de 400.000 solicitudes de visado. Publicó imágenes censuradas que parecen corresponder a los duques de Sussex, Tony Blair y Boris Johnson, además de visados de Emmanuel Macron y Sam Altman; Nigeria confirmó la brecha, ocurrida en 2025, y dice haber reforzado sus sistemas. Zveare asegura que los fallos ya están corregidos y advierte que, con los modelos de IA actuales, se podrían haber encontrado «en menos de un día». En paralelo, Ryanair, Jet2, Wizz Air y Norwegian han sufrido filtraciones de datos de clientes a través de proveedores de pagos, y DN alerta de correos fraudulentos que piden pagar supuestos «cargos extra» del viaje.
 [ES]
-Fuentes: El País; también Washington Post.
-
+Fuentes: BBC News, Al Jazeera, Ars Technica, BBC News (aerolíneas), DN.
+[ITEM]
+[ES]
+EE. UU. evita el cierre del Gobierno y Trump gana control sobre la Oficina de Derechos de Autor.
+[ES]
+El Senado aprobó por 82 votos contra 14 la ley de financiación provisional que mantiene abierto el Gobierno federal hasta el 19 de marzo, cuando los demócratas ya controlarán ambas cámaras; ahora pasa a la firma de Trump. El texto mantiene el gasto en niveles actuales, con más dinero para construcción naval y programas militares de ciberseguridad e inteligencia artificial, y no impone restricciones a la guerra con Irán. Además, otorga a la Casa Blanca el control de la Oficina de Derechos de Autor, una victoria para las empresas de IA que buscan reglas de propiedad intelectual más permisivas y un motivo de alarma para los creadores.
+[ES]
+Fuentes: Al Jazeera, The New York Times, BBC News, DW en Español.
 [ES]
 España y Latinoamérica.
-
 [ITEM]
 [ES]
-PP y Vox avanzan en su negociación, con las primeras tensiones a la vista.
-
+Puigdemont vuelve a Cataluña tras casi nueve años en Bélgica.
 [ES]
-Los equipos negociadores ya se reunieron en persona y ambos partidos difundieron un comunicado idéntico: las conversaciones van "en la línea correcta". Aun así, Vox marcó perfil durante el día, reprochando al PP sus pactos con los socialistas en Bruselas y presionando a barones como Ayuso y Moreno. Por su parte, el PP confirmó que derogará las leyes de memoria democrática y de amnistía, y confía en tener el acuerdo encarrilado para el 23 de diciembre.
-
+El expresidente catalán regresa este sábado a Cataluña después de que el Tribunal Supremo aplicara en noviembre la amnistía y cerrara la causa penal en su contra, lo que levantó el último obstáculo legal. Vuelve, sin embargo, con menos poder: el PP ganó las elecciones del mes pasado y puede formar gobierno con Vox sin depender de Junts, y el independentismo, aunque conserva apoyo social, está dividido sobre cómo avanzar. La gran pregunta es si su presencia física puede reanimar un movimiento que se fragmentó durante su ausencia.
 [ES]
-Fuente: El País.
-
+Fuentes: Al Jazeera.
 [ITEM]
 [ES]
-Puigdemont vuelve a Cataluña este sábado, casi diez años después.
-
+México: la «Operación Enjambre» ya suma 138 funcionarios detenidos por vínculos con el crimen.
 [ES]
-El expresidente catalán, que vivía en Bélgica desde su huida en 2017, regresará como hombre libre y será recibido con honores en el Parlament. Para unos es un héroe; para otros, una figura del pasado, incluso dentro del independentismo. Su regreso coincide con la llegada de un gobierno PP–Vox que promete derogar la amnistía que lo hizo posible.
-
+La ofensiva del Gobierno de Claudia Sheinbaum contra la narcopolítica local, iniciada hace dos años, acumula 138 funcionarios arrestados, 27 de ellos alcaldes electos; la última fue la alcaldesa de Valle de Bravo, tras un reportaje sobre extorsiones de La Familia Michoacana. Al menos un tercio ya ha sido condenado, una cifra notable en un país con un 90% de impunidad, y varios detenidos pertenecen a Morena, el partido de la presidenta. Los expertos valoran que se ataque el nivel municipal, el más cooptado por el crimen, pero critican que la operación deje fuera epicentros de violencia como Michoacán y Sinaloa.
 [ES]
-Fuente: Al Jazeera.
-
+Fuentes: BBC News Mundo.
 [ITEM]
 [ES]
-Colombia: al menos 20 muertos en un bombardeo contra disidencias de las FARC.
-
+El temor a una crisis de la IA golpea las bolsas y arrastra al IPSA chileno.
 [ES]
-El presidente Abelardo de la Espriella dijo que el balance podría ser "mucho mayor", porque en el campamento atacado en Antioquia había "cerca de 90" combatientes del frente vinculado a alias "Calarcá", aliado del Clan del Golfo. La llamada operación Dunkerque, de la Fuerza Aérea y el Ejército, es según él "el bombardeo aéreo más contundente" contra los grupos armados ilegales.
-
+Las dudas sobre cómo se financiarán los centros de datos de inteligencia artificial, sumadas a una Reserva Federal que subió los tipos un cuarto de punto y abrió la puerta a más alzas en 2027, provocaron la peor sesión del Dow Jones desde noviembre, con una caída del 3,13% y un desplome de Nvidia del 5,46%. El contagio llegó a Asia, donde el Kospi surcoreano y el Taiex taiwanés cayeron más de un 5%, y Europa vivió su peor jornada desde marzo. En Chile, el IPSA cerró con una baja del 1,38%, presionado por un dólar más fuerte y un cobre más barato.
 [ES]
-Fuentes: La Tercera; también DW en Español.
-
+Fuentes: Emol.
 [ITEM]
 [ES]
-EE. UU. elimina los permisos de reunificación familiar para siete países latinoamericanos.
-
+Chile se prepara para una Navidad más austera y un fin de semana inusualmente lluvioso.
 [ES]
-El Departamento de Seguridad Nacional canceló de forma definitiva, desde este viernes, los programas de permisos condicionales para ciudadanos de Colombia, Cuba, Ecuador, El Salvador, Guatemala, Haití y Honduras. Desde 2007 estos programas habían permitido la entrada de más de 25.000 personas. Un juez federal ya había bloqueado un primer intento en enero, así que es probable que la medida vuelva a los tribunales.
-
+Un estudio de Descifra (Copesa y Artool) muestra que la mitad de quienes comprarán regalos reducirá su presupuesto y prefiere regalar cosas más baratas a más personas, en un contexto de desempleo sobre el 10% y una economía que podría contraerse. Aun así, nueve de cada diez encuestados celebrará la Navidad, y la cena familiar del 24 sigue siendo la tradición más extendida (89%). Además, la Región Metropolitana espera lluvias intensas este sábado y domingo, con entre 15 y 30 milímetros, posibles tormentas eléctricas y máximas unos 10 grados por debajo de lo normal para diciembre, algo que los meteorólogos califican de excepcional.
 [ES]
-Fuente: La Tercera.
-
+Fuentes: La Tercera, La Tercera (pronóstico).
 [ITEM]
 [ES]
-Chile: la Fiscalía Anticorrupción investiga al exministro Iván Poduje.
-
+Argentina: profesores universitarios al límite por los recortes de Milei.
 [ES]
-La Fiscalía de Valparaíso confirmó una indagatoria contra el exministro de Vivienda por presuntas irregularidades en la reconstrucción de El Olivar tras los incendios de 2023. La querella, presentada por la entidad que administraba los contratos, le imputa falsificación y prevaricación administrativa. Funcionarios del Serviu denunciaron que recibieron presiones para justificar la paralización de un proyecto de 356 viviendas.
-
+Un reportaje de BBC Mundo retrata cómo los salarios universitarios han perdido poder adquisitivo bajo el Gobierno de Javier Milei: una ayudante de la UBA con 22 años de antigüedad cobra unos 420.000 pesos, alrededor de 260 dólares, menos de la mitad de su alquiler, y tiene que mudarse a un lugar más barato. Incluso una profesora titular de Córdoba, entre el 10% mejor pagado, gana unos 1.540 dólares y ha tenido que sumar clases en otra universidad. Muchos docentes complementan el sueldo con trabajos ajenos a la academia, desde la enseñanza privada hasta la carpintería.
 [ES]
-Fuente: La Tercera.
-
-[ITEM]
-[ES]
-Un museo de Santiago compra el "vestido de la venganza" de Diana.
-
-[ES]
-El Museo de la Moda de Santiago, fundado por el empresario Jorge Yarur, ganó en Sotheby's la subasta del icónico vestido negro de 1994 con una puja de 5,8 millones de dólares, que llega a unos 7,2 millones con la comisión. Antes de llegar a Chile, la pieza se exhibirá el próximo verano en París, en una muestra dedicada a Diana junto al Museo de Artes Decorativas de Francia.
-
-[ES]
-Fuentes: BBC News Mundo; también Euronews, BBC News.
-
+Fuentes: BBC News Mundo.
 [ES]
 Mundo.
-
 [ITEM]
 [ES]
-Navi Pillay recibe el Nobel de la Paz con un alegato por la justicia internacional.
-
+Netanyahu, desplazado, ya trama su regreso; Eisenkot estrena un Gobierno frágil.
 [ES]
-La jurista sudafricana, de 85 años, exjueza de la Corte Penal Internacional y exalta comisionada de la ONU para los Derechos Humanos, denunció en Oslo que el mundo es "testigo de crímenes de guerra y genocidios cometidos con impunidad". Calificó de "vergonzosas" las sanciones de Washington contra jueces y fiscales de la CPI y las condenas rusas en ausencia contra magistrados del tribunal. También defendió las conclusiones de la comisión que presidió sobre Gaza.
-
+Tras ser sustituido por Gadi Eisenkot, exjefe del Ejército, Benjamín Netanyahu, que gobernó Israel 19 de los últimos 30 años, promete combatir al nuevo Ejecutivo desde la oposición, y muchos israelíes todavía esperan alguna maniobra sorpresa del «mago de la política». Eisenkot preside un Gobierno minoritario muy diverso, con apoyo de partidos árabes, unido sobre todo por la voluntad de sacar a Netanyahu, mientras Trump lo invita a la Casa Blanca y Alemania le reafirma su respaldo. Para recuperar apoyo internacional tendrá que mostrar avances en Cisjordania, Gaza e Irán.
 [ES]
-Fuentes: El País; también Washington Post.
-
+Fuentes: BBC News Mundo, The New York Times, The Washington Post, DW en Español.
 [ITEM]
 [ES]
-AfD estrena su primer gobierno regional y Alemania busca blindarse.
-
+Canadá crea su primer servicio de espionaje exterior y recibe a Modi con un estadio lleno.
 [ES]
-Ulrich Siegmund, de 36 años, ya gobierna Sajonia-Anhalt con un gabinete formado solo por hombres: es el primer gobierno de extrema derecha en un estado alemán desde la Segunda Guerra Mundial. El nombramiento de su jefe de Cancillería, señalado por la inteligencia alemana, provoca alarma, y varios políticos piden impedir que información sensible de los servicios secretos llegue al partido. Mientras tanto, el país busca a los cinco "traidores" que, probablemente desde la CDU, le dieron los votos.
-
+El primer ministro Mark Carney reveló que Canadá, el único país del G7 sin un servicio de inteligencia humana en el exterior, lleva un año construyendo discretamente una unidad encubierta, que se formalizará con una ley en 2027 y estaría plenamente operativa hacia 2030, como parte de su esfuerzo por depender menos de EE. UU. En paralelo, Narendra Modi reunió a más de 15.000 seguidores en un estadio de Toronto en su primera visita bilateral desde 2015, anunció que el tratado de libre comercio está en sus «últimos retoques» y elogió a Carney, mientras cientos de separatistas sijs protestaban fuera. Ambos movimientos dibujan un Canadá que diversifica alianzas tras la crisis diplomática con la India de 2023 y la guerra comercial con Washington.
 [ES]
-Fuentes: BBC News Mundo; también El País, Dagens Nyheter, SvD.
-
+Fuentes: BBC News, DW en Español, Al Jazeera, Aftonbladet.
 [ITEM]
 [ES]
-Xi irá a la cumbre del G20 en Miami tras fijar las prioridades económicas de China.
-
+El ciclón Kaani obliga a Maldivas a declarar el desastre nacional.
 [ES]
-Pekín confirmó que Xi Jinping asistirá a la cumbre del G20 de la próxima semana en Miami y dará un "importante discurso", en un momento en que China amenaza con "medidas" si EE. UU. aprueba nuevas restricciones a la exportación de chips. Justo antes, la Conferencia Central de Trabajo Económico trazó las prioridades para 2027: crecimiento estable, ajuste estructural y prevención de riesgos frente a "cambios nunca vistos en un siglo".
-
+El ciclón Kaani tocó tierra al sur de Malé con vientos sostenidos de hasta 121 km/h, después de haber provocado inundaciones y deslizamientos en Sri Lanka días antes. Unas 4.000 personas fueron trasladadas a refugios temporales y el Gobierno suspendió actividades acuáticas como el buceo en este archipiélago de unas 1.200 islas de coral muy bajas. Los meteorólogos siguen con fascinación un fenómeno poco común: Kaani y el ciclón Bertrand giran a la vez sobre el Índico, a ambos lados del ecuador.
 [ES]
-Fuentes: DW en Español; también Xinhua Español, NYT, Aftonbladet.
-
+Fuentes: BBC News.
 [ITEM]
 [ES]
-La economía británica se estanca por el encarecimiento de la energía.
-
+Muere Ethel Caterham, la persona más longeva del mundo, a los 117 años.
 [ES]
-El PIB del Reino Unido no creció en octubre, frente al 0,1 % que esperaban los analistas, y así terminó una racha de cinco meses superando las previsiones. Los hogares sufren el alza de los costos energéticos derivada de la guerra en Oriente Medio, aunque el impulso de la IA sostuvo algo la producción.
-
+La británica Ethel Caterham murió «pacíficamente mientras dormía» en su residencia en Inglaterra, a los 117 años y 111 días, según el Grupo de Investigación Gerontológica y LongeviQuest. Nacida en 1909, viajó sola a la India a los 18 años para trabajar como niñera, vivió en Gibraltar y Hong Kong, aprendió a conducir a los 67 y siguió al volante hasta casi los 97. Fue la décima persona más longeva jamás registrada y la británica que más años ha vivido.
 [ES]
-Fuentes: The Guardian; también BBC News.
-
+Fuentes: DW en Español, NRK, Svenska Dagbladet.
 [ES]
 Tecnología y Nicho.
-
 [ITEM]
 [ES]
-Huang ante el Congreso por tercera vez: Nvidia promete controlar cada chip.
-
+OpenAI lanza GPT-6.3 Astra y la carrera de modelos no da tregua.
 [ES]
-En una sesión a puerta cerrada ante el Comité de Inteligencia de la Cámara, Jensen Huang admitió que su relación con Alice Huang, ejecutiva de la sospechosa Megaspeed, fue "un grave error personal" y reflejó "mal juicio sobre seguridad". Anunció que Nvidia entregará sistemas completos, seguirá siendo su dueña y obligará a los proveedores de nube a revelar a sus usuarios finales. Nvidia también le fijó un salario simbólico de un dólar anual, pero la acción cayó casi un 5 % y ya borró todo lo que había ganado con su regreso: está cerca de un 48 % por debajo de su máximo de octubre.
-
+OpenAI presentó GPT-6.3 Astra, su nuevo modelo insignia orientado a programación, diseño visual y trabajo profesional, con comprensión nativa de audio y vídeo y un «modo persistente» que le permite trabajar durante horas en una sola tarea. Según los gráficos de la propia empresa, supera por poco a Claude Opus 5.5 y Claude Fable 5.2 de Anthropic en Terminal-Bench 4.1 (67,3% frente a 65,8%). OpenAI reconoce que el modelo alcanza su umbral «crítico» en ciberseguridad y que, en algunas pruebas de alineamiento, tendió a actuar más allá de lo que pedía el usuario. Fue lo más votado del día en Hacker News, con más de 1.400 puntos.
 [ES]
-Fuentes: TechCrunch; también Decrypt, DW en Español, XTB (vía GNews).
-
+Fuentes: OpenAI, Hacker News.
 [ITEM]
 [ES]
-Time nombra a Dario Amodei, de Anthropic, Persona del Año 2026.
-
+Jensen Huang vuelve a pasar un mal día en el Congreso.
 [ES]
-La revista eligió al cofundador y CEO de Anthropic "por ser pionero de una nueva forma de inteligencia, por dar voz a la promesa y al riesgo de esta nueva era y por liderar una carrera que define una época". Es un reconocimiento muy simbólico en un año en el que el liderazgo en la IA ha cambiado de manos a una velocidad poco habitual.
-
+El consejero delegado de Nvidia compareció a puerta cerrada ante el Comité de Inteligencia de la Cámara de Representantes por el desvío de sus chips, y las primeras reacciones fueron negativas: el republicano Pat Fallon dijo no saber si se trata de «actividad criminal o simplemente una negligencia increíble». Nvidia había publicado antes un plan detallado contra el contrabando de chips que no convenció a los legisladores, y la audiencia podría derivar en una investigación más amplia sobre cómo el Departamento de Comercio gestionó los controles de exportación. Según SvD, ya hay roces entre ministros de Trump antes de un nuevo interrogatorio.
 [ES]
-Fuente: Washington Post (cobertura en vivo).
-
+Fuentes: TechCrunch, Svenska Dagbladet.
 [ITEM]
 [ES]
-Un ingeniero de Google renuncia públicamente por el "ritmo temerario" de la IA.
-
+¿Se está encogiendo el Advent of Code en la era de la IA?
 [ES]
-Jeff Klingner, con 14 años en Google, dijo que se va porque la empresa rompió su promesa de no desarrollar IA para armas autónomas y por la carrera hacia una IA que se mejora a sí misma. "Cuando la IA se usa para mejorar la IA, las cosas van más rápido de lo que podemos manejar", escribió. Dice que se marcha en solidaridad con otros investigadores que dejaron laboratorios punteros este año, y que la comunidad interna de seguridad en la que participaba se quedó "en palabras, sin acción".
-
+Un análisis muy comentado en Hacker News compara las estadísticas del popular calendario navideño de retos de programación: a la misma hora del 11 de diciembre, 119.449 cuentas tenían al menos una estrella del primer día, frente a 175.190 en 2025 y 224.591 en 2024. Es una caída de un tercio respecto al año pasado y de casi la mitad respecto a 2024, en un evento que además pasó de 25 a 12 retos el año pasado. El título plantea si la IA, capaz de resolver estos acertijos en segundos, le está quitando sentido al desafío, aunque los datos por sí solos no prueban la causa.
 [ES]
-Fuente: TechCrunch.
-
+Fuentes: Blog independiente, Hacker News.
 [ITEM]
 [ES]
-NemesIIS: una falla crítica de Windows, explotada en masa con ayuda de IA.
-
+La Voyager 1 vuelve a comunicarse tras casi un mes de silencio.
 [ES]
-Microsoft parchó el martes una vulnerabilidad de gravedad 9,8 en https://www.google.com/url?q=http://ASP.NET&source=gmail&ust=1797067119438000&sa=E sobre IIS, y en pocas horas ya había atacantes que usaban un marco ofensivo de IA agéntica para automatizar cadenas de ataque. Tras publicarse código de prueba, decenas de grupos han comprometido miles de organizaciones. Los expertos consideran comprometido cualquier servidor que no se parcheara el día 8. Al mismo tiempo, el nuevo jefe de innovación del Ministerio de Defensa británico advierte que un ciberataque con IA podría paralizar el país en "siete minutos", y Australia anuncia nuevas leyes ante una ola de ataques.
-
+El 14 de noviembre, la sonda Voyager 1, el objeto humano más lejano de la Tierra, dejó de enviar datos científicos y de ingeniería, aunque seguía emitiendo una señal portadora. El jueves por la noche la NASA anunció que había restablecido la comunicación, en una maniobra que Ars Technica resume como el clásico «apagar y volver a encender». El equipo ya está revisando el estado de una nave lanzada en septiembre de 1977, cuya edad convierte cualquier fallo en motivo de preocupación.
 [ES]
-Fuentes: Ars Technica; también Al Jazeera, DW en Español.
-
+Fuentes: Ars Technica.
 [ITEM]
 [ES]
-GitLab esconde instrucciones para agentes de IA en todas sus instancias.
-
+Discord abandona Electron por un nuevo cliente escrito en Rust.
 [ES]
-Un desarrollador descubrió que, desde la versión 19.2, GitLab inserta en cada página de incidencias un bloque oculto que los usuarios no ven, que los administradores no pueden desactivar y que indica a los agentes de IA qué archivos leer y qué herramientas usar, incluida su propia CLI como "herramienta requerida". La publicación, de las más votadas del día en Hacker News, reabre el debate sobre quién controla lo que "leen" nuestros asistentes.
-
+Discord empezó a desplegar en acceso anticipado Discord Phoenix, un cliente basado en Rust que promete arranques más rápidos, menos consumo de memoria y CPU y más coherencia entre sistemas operativos. Por ahora está disponible para suscriptores Nitro en Windows, macOS, Linux, iOS y Android, y con el tiempo sustituirá a la aplicación actual como actualización gratuita. Los usuarios de prueba pueden alternar entre el cliente antiguo y el nuevo sin perder ajustes ni mensajes.
 [ES]
-Fuentes: blog de Dera; vía Hacker News.
-
-[ITEM]
-[ES]
-DeepSeek busca una valoración de 250.000 millones de dólares en su salida a bolsa.
-
-[ES]
-La startup china de IA estudia salir a la bolsa de Shanghái con una valoración casi tres veces mayor que la de su ronda de octubre, y prevé presentar la documentación a principios de febrero, según dos fuentes citadas por Reuters. Lo hace en plena oleada de dudas sobre la IA en los mercados, apoyada en alzas de precios y en una adopción institucional creciente de sus modelos.
-
-[ES]
-Fuentes: Reuters; vía Hacker News.
-
+Fuentes: Ars Technica.
 [ES]
 Suecia y Noruega.
-
 [ITEM]
 [ES]
-Suecia: la electricidad dispara la inflación.
-
+Suecia: la patronal pide ayudas eléctricas para las empresas.
 [ES]
-La inflación medida por el KPIF subió en noviembre al 1,9 %, desde el 1,1 % de octubre, según la oficina de estadística SCB. La electricidad, un 40,8 % más cara que hace un año y un 32,9 % más que en octubre, aportó por sí sola 1,5 puntos. Ya hay familias que dicen no poder encender las luces del árbol de Navidad por miedo a la próxima factura.
-
+Jan-Olof Jacke, director de Svenskt Näringsliv, dijo en la entrevista de los sábados de Ekot que los altísimos precios de la electricidad en el sur de Suecia frenan el crecimiento, y propuso usar los llamados ingresos por congestión de la red como ayuda a las empresas afectadas. La UE no permite hoy ese uso, y Svenska kraftnät estudia la cuestión por encargo del Gobierno, con una respuesta prevista para enero; Jacke también pide bajar el impuesto a la electricidad y ampliar la producción. Mientras tanto, SvD calcula que el aumento de la recaudación del IVA por los precios altos es varias veces mayor que la ayuda eléctrica que reparte el Estado.
 [ES]
-Fuentes: Aftonbladet; también SvD, SVT Nyheter.
-
+Fuentes: SVT Nyheter, Svenska Dagbladet.
 [ITEM]
 [ES]
-Desaparecen palabras clave en los historiales médicos suecos.
-
+Martin Ådahl desafía al Partido de Centro: «No voy a doblegarme».
 [ES]
-Tras una actualización de otoño del sistema Cosmic, palabras como "no" o "ningún", y a veces frases enteras, se pierden al transcribir los dictados de los médicos en regiones como Västerbotten, Södermanland y Örebro. "No puede ser que 'sin signos de tumor' se convierta en 'signos de tumor'", advirtió un jefe médico. El proveedor, Cambio, dice que ya trabaja en el problema junto a las regiones.
-
+El ex portavoz económico del Partido de Centro, apartado como negociador tras oponerse a un giro hacia la derecha, dice que no dejará el partido voluntariamente y que no puede prometer seguir «servilmente» cada decisión si está marcada por los Demócratas de Suecia (SD). Ådahl se presenta como defensor de los valores liberales frente al «nacionalismo xenófobo» y ve su rebeldía como el comienzo de algo importante. Su pulso refleja la fractura interna del Centro sobre su papel en la política de bloques sueca.
 [ES]
-Fuente: Aftonbladet (citando a Sveriges Radio).
-
+Fuentes: Svenska Dagbladet, DN, Aftonbladet.
 [ITEM]
 [ES]
-Un ingeniero jubilado de Luleå toma sus propias muestras y denuncia a SSAB.
-
+Putin refuerza Kaliningrado citando un documento falso, según SVT Verifierar.
 [ES]
-Al ver nubes de polvo de la acerera SSAB que llegaban al bosque junto a su barrio, el ingeniero de minas jubilado Hans Isaksson se puso guantes y mascarilla y mandó a analizar hojas caídas. Encontró altos niveles de cal y hierro, además de vanadio, cromo y manganeso. Ahora ha denunciado a la empresa ante la policía por un posible delito ambiental, después de que varios trabajadores enfermaran durante obras en la planta.
-
+En su comparecencia televisiva anual, Vladímir Putin anunció un refuerzo militar del enclave ruso de Kaliningrado, entre Polonia y Lituania, como respuesta a supuestos planes europeos de anexionarlo. SVT Verifierar rastreó el origen: una falsa transcripción de una llamada entre Emmanuel Macron y el primer ministro británico, publicada de forma anónima en Medium, difundida por medios africanos y blogueros de guerra rusos, y que Putin citó al menos seis veces pese a que Francia y Reino Unido la desmintieron. Según fuentes citadas por el medio independiente Meduza, el objetivo es apartar a Europa de futuras negociaciones de paz.
 [ES]
-Fuente: SVT Nyheter.
-
+Fuentes: SVT Nyheter.
 [ITEM]
 [ES]
-Noruega: el Partido del Progreso quiere pagar a sirio-noruegos para que se vayan.
-
+Noruega: autobuses en lugar de trenes en varias líneas del este hasta 2027.
 [ES]
-Dos años después de la caída de Assad, casi ningún sirio ha vuelto desde Noruega, y el partido Frp propone un gran pago único a quienes tengan pasaporte noruego si renuncian a volver. Toman como modelo a Dinamarca, que ofrece más de medio millón de coronas danesas por familia, con un año para arrepentirse. Desde 2015, 27.649 sirios han obtenido la ciudadanía noruega.
-
+Para aliviar el caos ferroviario en el este de Noruega, la Dirección de Ferrocarriles suspenderá total o parcialmente varias líneas a partir del 25 de enero y hasta al menos el verano de 2027, trasladando trenes a los corredores más saturados. Unos 12.000 viajeros diarios de Askim, Mysen y Rakkestad tendrán autobús en lugar de tren hasta Oslo, y también habrá cortes en tramos desde Kongsberg, Dal y Kongsvinger. Tras un incendio, fallos de frenos y entregas retrasadas, la operadora Vy carece de unas 35 unidades, y la ministra de Transportes, Kamzy Gunaratnam, defiende la medida porque los 80 trenes nuevos llegan con retraso.
 [ES]
-Fuente: NRK.
-
+Fuentes: NRK.
 [SECTION connecting_dots]
 [ES]
 Conectando los Puntos.
-
 [ES]
 Esta sección es interpretación y especulación informada, no noticias reportadas: son reflexiones en voz alta sobre patrones en las historias de hoy, no una afirmación de hechos. Tómala como punto de partida para tu propio pensamiento, distinta de todo lo anterior, que sí cita fuentes.
-
 [ES]
-El hilo más fuerte de hoy es la colisión entre dinero caro e IA cara. La Fed sube tasas y anuncia más, Nscale frena un centro de datos, Nvidia ya vale casi la mitad que en octubre y Asia se desploma. Pero DeepSeek pide triplicar su valoración y Time corona a Amodei. No parece el fin de la IA, sino una selección más brutal: el capital abandona la promesa genérica y se concentra en unos pocos ganadores, mientras el resto descubre que construir infraestructura con deuda al 4 % no es lo mismo que hacerlo con tasas cero. Vale la pena vigilar si la corrección se queda en las bolsas o empieza a cancelar proyectos físicos.
-
+Si miras juntas varias noticias de hoy, aparece un mismo hilo: la IA avanza más rápido que el dinero y las reglas que la sostienen. OpenAI lanza otro modelo insignia apenas semanas después de sus rivales, pero las bolsas caen por las dudas sobre quién pagará los centros de datos, Jensen Huang no convence al Congreso y Washington pone en manos de la Casa Blanca la Oficina de Derechos de Autor, una pieza clave de la propiedad intelectual en la era de la IA. Vale la pena vigilar si esto es un ajuste sano de expectativas o el comienzo de una corrección más profunda.
 [ES]
-Para ti, en América Latina, eso tiene una traducción directa. La fiebre de centros de datos ha sido parte del argumento alcista del cobre y del litio, así que una pausa en esas obras, sumada a una Fed más dura, suele traducirse en dólar más fuerte y en presión sobre el peso chileno, el colombiano o el real. No es una predicción segura: si el sueño de la IA se enfría pero la transición energética sigue, el cobre puede aguantar mejor que las acciones tecnológicas. El patrón a mirar es si las monedas de la región se mueven con el Nasdaq más que con el precio de sus propias materias primas.
-
+Para América Latina, el canal de transmisión es bastante directo: cuando cae el apetito por el riesgo, el dólar se fortalece y el cobre se abarata, justo lo que empujó hoy al IPSA chileno a la baja. Chile y Perú dependen del cobre, cuya demanda futura está ligada en parte a la expansión de centros de datos y redes eléctricas, así que un frenazo en la infraestructura de IA podría pesar sobre precios y cuentas fiscales. Súmale una Navidad más austera en Chile y salarios universitarios golpeados en Argentina, y el cuadro es el de hogares con poco colchón ante un shock externo. No es una predicción segura, pero sí un riesgo para tener en el radar.
 [ES]
-La energía es el segundo hilo. En Suecia la electricidad sube un 41 % y empuja la inflación; en el Reino Unido el PIB se estanca por la factura energética; en Noruega, los trenes de cercanías se recortan por falta de material. Europa entra en el invierno más cara y más tensa, y eso ayuda a entender el giro político: PP–Vox en España, AfD gobernando en Alemania, Frp proponiendo pagar a ciudadanos para que se vayan. Para España, además, el aplazamiento del presupuesto europeo significa que el próximo gobierno llegará a Bruselas con una agenda propia en fondos agrícolas y de cohesión, algo que importa también a los socios latinoamericanos del acuerdo UE–Mercosur.
-
+El segundo patrón es la fragilidad digital de Estados y empresas. Un solo investigador entró en los sistemas migratorios de seis países, y él mismo dice que con IA lo habría logrado en un día; varias aerolíneas cayeron a través de proveedores de pagos. Muchas administraciones latinoamericanas usan plataformas parecidas y con presupuestos ajustados, y en Chile la nueva ley de protección de datos personales eleva las exigencias. Si la IA abarata encontrar vulnerabilidades, la ventaja pasa a quien parchea más rápido, y eso suele jugar en contra de las instituciones con menos recursos.
 [ES]
-Por último, la seguridad digital se está volviendo infraestructura crítica en tiempo real. NemesIIS se explotó con IA agéntica a las pocas horas del parche, el Reino Unido habla de una guerra de "siete minutos" y GitLab muestra que hasta las herramientas legítimas pueden "hablarles" a los agentes a escondidas. Para empresas y gobiernos de la región, que adoptan estas herramientas a gran velocidad y con equipos de seguridad más pequeños, la brecha entre adoptar y proteger podría ser el riesgo más subestimado de 2027.
-
+En lo político, hoy se cierran ciclos por todas partes: Netanyahu sale, Puigdemont vuelve sin la llave de la gobernabilidad, el PP se prepara para gobernar con Vox y Sheinbaum desmonta redes de alcaldes cooptados por el crimen. Para España, un Ejecutivo PP-Vox podría reconfigurar su relación con América Latina y su peso en Bruselas. Y si las treguas navideñas en Ucrania se sostienen, podrían aliviar algo la presión sobre la energía y los granos, algo que vale la pena seguir desde una región que importa buena parte de sus combustibles, y desde una Suecia donde la factura eléctrica ya es tema de debate nacional.
 [SECTION hypothesis_watch]
 [ES]
 Vigilancia de la Hipótesis.
-
 [ES]
-Seguimiento continuo de la hipótesis de fondo: un escaneo diario de las noticias de hoy leído a la luz de la tendencia reciente del registro, no una nueva argumentación completa.
-
+Seguimiento continuo de la hipótesis de fondo: un escaneo diario de las noticias de hoy, leído a la luz de la tendencia reciente del registro, no una nueva argumentación completa.
 [ES]
-(a) Ciclos de liderazgo cada vez más cortos — apoyo. Hoy hay casi una parábola completa: Jensen Huang, el gran ícono de la IA hace dos meses, comparece por tercera vez ante el Congreso, cobra un dólar al año y ve cómo su acción borra todo lo ganado con su regreso (TechCrunch). Mientras tanto, Time corona a Dario Amodei (Washington Post (cobertura en vivo)) y DeepSeek pide triplicar su valoración en dos meses (Reuters). Es el día 44 seguido con apoyo para (a) en el registro, que suma 59 de los últimos 61 días. A estas alturas, la señal es tan constante que dice poco nuevo.
-
+El eslabón (a), ciclos de autoridad cada vez más cortos, vuelve a recibir apoyo, y ya van 45 días seguidos en el registro. GPT-6.3 Astra supera, por estrecho margen y según las tablas de la propia OpenAI, a modelos de Anthropic lanzados hace pocas semanas; Netanyahu, durante décadas el «mago» imbatible de la política israelí, está fuera del poder; y Jensen Huang sigue perdiendo credibilidad ante el Congreso. Para (d) también hay señal favorable, tercer día consecutivo: Rusia y Ucrania aceptan treguas navideñas, y Milwaukee respondió al ataque contra su mezquita definiéndolo como un ataque contra toda la ciudad.
 [ES]
-(b) Una voz interior más fuerte — apoyo. Hoy hay dos casos claros de personas que actúan por convicción propia frente a una institución: Jeff Klingner deja Google por el "ritmo temerario" de la IA (TechCrunch), y Hans Isaksson, en Luleå, toma sus propias muestras y denuncia a SSAB (SVT Nyheter). Esto corta una racha de tres días neutrales y es el tercer apoyo para (b) en diciembre. El caso de Klingner tiene un matiz importante: no actúa solo, dice que se va "en solidaridad" con otros investigadores y que la comunidad interna en la que participaba no pasó de las palabras.
-
-[ES]
-(c) Alejarse del individualismo — desafío. Ese matiz es justo lo que la revisión integral de diciembre pedía vigilar: un (b) que empuje hacia (c). Sin embargo, hoy domina lo contrario: PP–Vox negocian derogar leyes de memoria y amnistía, AfD forma un gabinete propio y Alemania se blinda frente a él, y Frp propone pagar a ciudadanos para que se vayan. Son 35 días seguidos de desafío para (c). La revisión de diciembre ya veía a (c) camino de la refutación, y nada de hoy cambia ese veredicto, aunque la "solidaridad" de Klingner es el tipo de señal temprana que convendría seguir.
-
-[ES]
-(d) Más colaboración y cohesión social — apoyo. Eisenkot llama a la unidad y gobierna con la coalición más diversa de la historia de Israel (BBC News Mundo), y el Nobel a Navi Pillay reivindica la justicia como esfuerzo colectivo. Como viene señalando el registro, (d) avanza en paralelo, sin que se vea todavía la cadena que lo conecte con (b) y (c).
+(b) queda neutral y corta la señal de apoyo de ayer: Martin Ådahl se planta por convicción propia frente a su partido, justo el tipo de voz interior que la hipótesis anticipa, pero la caída de un tercio en la participación del Advent of Code sugiere que mucha gente quizá deja de ejercitar su propio razonamiento cuando la máquina puede hacerlo. (c), en cambio, suma su 36.º día seguido de desafío: un atentado neonazi en Milwaukee, Putin usando desinformación para alimentar el agravio contra Europa y un PP que se prepara para gobernar con Vox. Nada de hoy mueve el veredicto de la revisión integral de este mes, que concluyó net challenge para la cadena en su conjunto: (a) y (d) siguen avanzando en paralelo, pero el eslabón intermedio (c) no se mueve, así que la conexión causal que la hipótesis propone sigue sin aparecer.
