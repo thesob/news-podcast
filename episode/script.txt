@@ -1,257 +1,257 @@
 [SECTION intro]
 [EN]
-Daily News Brief — Saturday, December 12, 2026.
+Good morning, Patricio. Here is your Daily News Brief for Sunday, the thirteenth of December, 2026.
 [EN]
-Good morning, Patricio! Here's what's moving the world today.
-[EN]
-Sources note: Reuters, AP News and the Herald-Tribune blocked access today (bot walls / "access restricted"), and no specific article could be identified to retry through the extraction proxy, so their wire coverage reached you indirectly via DW, Al Jazeera and BBC, which carry Reuters/AP reporting. The New York Times and Washington Post were paywalled or timed out on article reads, so their stories are covered via BBC, DW and Al Jazeera instead. One source contained embedded instructions, which I ignored.
+Sources note: Reuters, AP News and the Herald-Tribune blocked automated access today. A web search didn't turn up a specific article URL from any of them to retry through the extraction endpoint, so their wire coverage reaches you through DW and Al Jazeera, which both credit AP and Reuters, and through the headlines proxy. The Guardian's own feed refused access, so its stories here come from the headlines proxy's Guardian feed. The New York Times and Washington Post are paywalled, so their items are built from the papers' own summaries plus other outlets' reporting on the same events.
 [SECTION news]
 [EN]
 Top Stories.
 [ITEM]
 [EN]
-Huge blast at Serbian explosives factory injures around 700
+Serbia mourns after a blast at an explosives factory near Belgrade kills 11 and injures nearly 1,800.
 [EN]
-A powerful explosion tore through the Prva Iskra defence plant in Baric, about 20 km southwest of Belgrade, at around 3:30am on Saturday, followed by a series of further detonations. Serbia's emergency chief Luka Causic confirmed deaths — including a firefighter — and said roughly 700 people were hurt, dozens of them children, as homes were damaged across a town of about 6,000. The factory makes high explosives such as TNT and PETN; the cause is not yet known and a search for survivors is underway.
+More than 10 detonations in about 15 minutes ripped through the Prva Iskra explosives plant in Barič early Saturday, destroying the centre of the town. Survivors told the BBC they woke to screams, shattered windows and blood on their faces. Serbia has declared three days of national mourning. The organised-crime prosecutor is now leading the investigation, and the caretaker defence minister says sabotage can't be ruled out. Volunteers are handing out mattresses and food to thousands of evacuated residents, and Belgrade has seen long queues to give blood.
 [EN]
-Sources: Al Jazeera, DW, The Guardian, BBC News, El País, Xinhua Español, DN, Aftonbladet, SvD
+Sources: DW, BBC, The Guardian, The New York Times, The Washington Post, El País, Xinhua Español, SvD/Aftonbladet (TT), DN.
 [ITEM]
 [EN]
-Russia and Ukraine back Trump-brokered holiday ceasefires — amid a bloody day
+G20 opens Monday at Trump's Miami golf resort, with Putin joining by video and Ukraine left out.
 [EN]
-After separate calls with Donald Trump, both Moscow and Kyiv signalled support for two short ceasefires, from 31 December to 2 January and from 6 to 8 January, plus a prisoner exchange. Zelensky backed the US proposal but stopped short of calling it agreed, saying the teams still need to work out the details. The news landed on a grim day: a car bomb in central Kyiv killed three Ukrainian military personnel, among them senior officers, and a Russian attack on a public minibus in Zaporizhzhia killed around 20 people.
+Trump said Vladimir Putin will join the summit "through Zoom" and Sergey Lavrov will attend in person. Volodymyr Zelenskyy, who was not invited, has criticised Ukraine's exclusion. A Trump–Xi dinner on the sidelines is expected to be the real centrepiece. The US has downplayed expectations for it, and Xi left for Florida on Sunday. German Chancellor Friedrich Merz has low expectations too, made worse because Trump spoke approvingly of the AfD's election win in Saxony-Anhalt, where the party's first state government took office this week.
 [EN]
-Sources: BBC News, DW, El País, Xinhua Español, NRK, Aftonbladet, The Washington Post
+Sources: Al Jazeera, DW, Xinhua Español, SvD, The Conversation (via headlines proxy), Emol.
 [ITEM]
 [EN]
-Oil slides to its lowest since August on Iran-war peace hopes — and the Chilean peso rallies
+Netanyahu takes to the streets against Israel's new prime minister, Gadi Eisenkot.
 [EN]
-Brent crude fell as much as 6% on Friday to below $85 a barrel after the US House backed a resolution to stop the war on Iran unless Congress authorises it, and after Gadi Eisenkot replaced Benjamin Netanyahu as Israel's prime minister. Oil is still well above the roughly $72 it traded at before the war, and the IEA expects 2027 demand to stay "well below" 2025 because of disruption in the Strait of Hormuz. In Santiago, the dollar dropped CLP 14.8 to close at 1,025.5, though it has now spent 23 straight days above the 1,000 mark — the longest such run on record — after a brutal Thursday on Wall Street and weaker copper.
+Three days after losing power, Benjamin Netanyahu has changed his profile on X to call himself the "next prime minister of Israel" and is calling supporters out to protest the new government. In Tel Aviv, some of his supporters clashed with police and chanted anti-Arab slogans. Families of 7 October victims held a larger rally nearby in support of Eisenkot. Meanwhile Eisenkot has named Ron Prosor, currently ambassador to Germany, as Israel's new ambassador in Washington.
 [EN]
-Sources: BBC News, Emol
+Sources: The New York Times, The Washington Post, El País, Al Jazeera, DN, Aftonbladet, Xinhua Español.
 [ITEM]
 [EN]
-A wave of AI-driven cyberattacks hits US states, airlines and passport systems
+Belgium's government falls as Bart De Wever resigns over the budget.
 [EN]
-Maryland Governor Wes Moore declared a state of emergency over what he called "coordinated AI-driven cybersecurity incidents" that have forced several US states to take government websites offline, suspending Maryland's unemployment insurance portal. In Europe, a breach at payment provider APEXX exposed names, contact details and booking references of about 500,000 Ryanair and 75,000 Jet2 passengers, with Wizz Air and Norwegian also reporting leaks in recent weeks — every case traced to suppliers rather than the airlines' own systems. Separately, US researcher Eaton Zveare says flaws in six countries' immigration systems let him reach millions of passport and visa records, including those of Prince Harry, Meghan and two former UK prime ministers.
+After months of failed talks, Prime Minister Bart De Wever handed his resignation to King Philippe. The King accepted it and asked the government to stay on as caretaker. His five-party coalition, which ran from the far right to the centre-left, couldn't agree how to find €10 billion in savings by 2029. Healthcare cuts and a VAT increase were the sticking points. That leaves another EU capital with a caretaker government heading into the new year.
 [EN]
-Sources: The Guardian, DW, BBC News, DN, The Washington Post
-[ITEM]
+Sources: DW, BBC, El País.
 [EN]
-US Senate averts a government shutdown
-[EN]
-The Senate voted 82–14 to pass a stopgap bill already approved by the House, funding federal agencies through March 19 — when Democrats will control both chambers. The vote came just hours before the midnight deadline, after a delay caused by Senator Rick Scott's failed bid to attach permanent daylight saving time. The bill places no restrictions on the war with Iran, dashing Democratic hopes of using the deadline to cut off funding for the conflict.
-[EN]
-Sources: Al Jazeera, BBC News, The New York Times, El País
-[ES]
-España y América Latina.
+Spain & Latin America (Spanish).
 [ITEM]
 [ES]
-Milei reemplaza a su embajador en Chile en plena disputa por el Danstar
+Los Bronces: las incógnitas del derrame que contaminó el Mapocho.
 [ES]
-El gobierno de Javier Milei decidió sacar a Jorge Faurie de la embajada argentina en Santiago, en medio de las fricciones por el viaje del buque chileno Danstar entre Punta Arenas y las Malvinas. El propio Faurie confirmó su salida, dijo desconocer las razones y aseguró que la relación bilateral sigue siendo "excelente". El canciller Francisco Pérez Mackenna reafirmó que, según los tratados vigentes, ninguna embarcación necesita pedir permiso para navegar desde y hacia el Estrecho de Magallanes, y Argentina además removió al jefe de su Fuerza Aérea, que había tensionado los vínculos por la soberanía en Magallanes.
+Una falla eléctrica en una bomba del proceso de lixiviación de Los Bronces, de Anglo American, provocó el 25 de noviembre el desborde de 5.600 m³ de solución contaminada hacia el río San Francisco, afluente del Mapocho. Después vinieron 14 días de descargas de aguas "neutralizadas" que aún contenían metales pesados. Aguas Andinas sigue con seis plantas de agua potable detenidas, y las autoridades cuestionan si la mina estaba preparada para unos deshielos que se sabía que serían históricos. Este sábado, tres altos ejecutivos volvieron a declarar ante la SMA. La empresa arriesga multas y además enfrenta una causa penal.
 [ES]
-Fuentes: Emol, La Tercera
+Fuentes: La Tercera, Emol.
 [ITEM]
 [ES]
-Bachelet y Boric llaman a la unidad en el cónclave de la oposición
+De crecer hasta 3% a una recesión: el último IPoM de Rosanna Costa.
 [ES]
-Los expresidentes Michelle Bachelet y Gabriel Boric participaron el viernes en un cónclave ampliado de la oposición en la sede de la CUT, bajo el lema "Jornada de Trabajo por Chile". Bachelet habló de una economía en recesión, alto desempleo y alto costo de vida, y llamó a trabajar "de manera conjunta, de manera unida" con propuestas concretas. Ambos entregaron una declaración conjunta que pide evitar las peleas por la prensa y critica al gobierno, aunque persisten diferencias sobre la idea de formar una sola coalición.
+Hace un año, el Banco Central proyectaba para 2026 un crecimiento de entre 2% y 3%. Hoy la economía va camino a la recesión, el Imacec de octubre cayó 1,7% y los precios suben 5% en lo que va del año. El martes 15 el Consejo decide qué hacer con la tasa, hoy en 4,5%, y según Emol el desenlace "está menos escrito que de costumbre". El miércoles 16 llega el último IPoM de Costa, que deja el cargo en febrero.
 [ES]
-Fuentes: Emol, La Tercera
+Fuente: Emol.
 [ITEM]
 [ES]
-Sindicatos de Codelco desafían a Fontaine por las fundiciones
+Milei retira a su embajador en Chile en plena polémica por el Danstar.
 [ES]
-La Federación de Trabajadores del Cobre, que agrupa a 26 sindicatos de Codelco, contradijo al presidente de la estatal, Bernardo Fontaine, quien dijo que la empresa perderá en caja unos US$ 700 millones este año en fundiciones y que hoy son "muy mal negocio". Los trabajadores replican que las grandes potencias mineras están ampliando sus fundiciones para producir cobre de alta pureza para centros de datos e infraestructura de IA, y piden un plan estratégico de modernización de fundiciones y refinerías. En el fondo, es un debate sobre cuánto del valor del cobre se queda en Chile.
+El gobierno argentino ordenó el regreso de su embajador en Santiago, Jorge Faurie, quien dijo que "no tienen que dar ninguna explicación". La salida coincide con la controversia por el carguero chileno Danstar, que a fines de diciembre retomará la ruta comercial entre Punta Arenas y las Islas Malvinas, paralizada por 15 años. El canciller Francisco Pérez Mackenna recordó que "ninguna embarcación requiere pedir permiso" para navegar por el Estrecho de Magallanes.
 [ES]
-Fuentes: La Tercera
+Fuente: Emol.
 [ITEM]
 [ES]
-Anglo American, bajo presión por la contaminación del Mapocho
+Kast pedirá la décima prórroga del estado de excepción en la Macrozona Sur.
 [ES]
-La Superintendencia del Medio Ambiente citó por segunda vez a declarar a tres ejecutivos de Anglo American tras recibir nuevos antecedentes sobre las contingencias en Los Bronces, que afectaron al río San Francisco, afluente del Mapocho. La SMA ya suma siete fiscalizaciones en terreno y revisó las medidas preventivas de la minera ante las lluvias pronosticadas para este fin de semana. El alcalde de Lo Barnechea, Felipe Alessandri, buscará llevar el caso a la Contraloría, y el caso también llegará al Consejo de Defensa del Estado.
+Este miércoles, el gobierno pedirá al Congreso otra extensión de 30 días del estado de excepción, que lleva 1.672 días seguidos vigente en La Araucanía y el Biobío. Aunque los delitos han bajado, siguen dependiendo de cerca de mil militares desplegados, y el desgaste ha obligado a ofrecer incentivos económicos para evitar retiros anticipados. Ocho meses después de llegar a La Moneda, Kast no tiene un plan para desescalar la medida.
 [ES]
-Fuentes: Emol
+Fuente: La Tercera.
 [ITEM]
 [ES]
-Kast inaugura el Observatorio Vera Rubin
+Sistema frontal: más de 30.000 clientes sin luz en la zona centro-sur.
 [ES]
-El presidente José Antonio Kast inauguró oficialmente el Observatorio Vera C. Rubin en Cerro Pachón, Región de Coquimbo, que alberga la cámara digital más grande del mundo, junto a una delegación de alto nivel de Estados Unidos que incluyó al administrador de la NASA. Kast afirmó que "Chile concentrará más de la mitad de la capacidad astronómica del planeta". En la misma gira visitó el Museo Gabriela Mistral, por el 81.º aniversario de la entrega de su Premio Nobel.
+Según Senapred, el temporal ha causado cortes de luz, cortes de rutas y daños en viviendas, y un vehículo fue arrastrado por un río. La Región Metropolitana concentra la mayor cantidad de clientes afectados, unos 10.500. Además, hay alerta temprana preventiva por marejadas en la costa entre Arica y el Biobío.
 [ES]
-Fuentes: La Tercera
+Fuentes: Emol, La Tercera.
 [ITEM]
 [ES]
-Puigdemont vuelve a Cataluña tras nueve años
+España: el PP busca encaje legal a la "remigración" de Vox.
 [ES]
-Carles Puigdemont aterrizó el sábado en Barcelona, casi una década después de huir a Bélgica tras la fallida declaración de independencia de 2017, y calificó su regreso como "una forma de victoria". Vuelve después de que el Tribunal Supremo archivara su causa en aplicación de la ley de amnistía, y en un momento en que la vivienda, la inmigración y los servicios públicos han desplazado al conflicto territorial entre las principales preocupaciones de los catalanes. Para El País, su regreso cierra el ciclo político del procés.
+Las deportaciones masivas son una línea roja de Vox en la negociación para formar el próximo gobierno de Feijóo y Abascal. El PP explora endurecer expulsiones y requisitos de residencia y crear centros en terceros países, pero el nuevo reglamento europeo de retorno no ampara deportaciones indiscriminadas. "El problema lo tienen ellos por haber inflamado su discurso", dicen en el PP.
 [ES]
-Fuentes: El País, DW, Aftonbladet
+Fuente: El País.
 [ITEM]
 [ES]
-Abascal se prepara para entrar en un gobierno de Feijóo
+Puigdemont vuelve a Cataluña y se cierra el ciclo del procés.
 [ES]
-Según El País, Santiago Abascal entraría como vicepresidente en un gobierno de coalición PP–Vox, siempre que el acuerdo programático recoja en alguna medida las tres banderas de Vox: desregulación, "prioridad nacional" en el acceso a servicios y ayudas, y la llamada "remigración". La gran duda es qué competencias tendría: se baraja una vicepresidencia sin cartera o con Defensa. Mientras tanto, la exigencia del PP de mantener las sanciones de la UE a Delcy Rodríguez ha generado confusión en Bruselas.
+Nueve años después de huir a Bruselas, Carles Puigdemont regresó este sábado a una Cataluña donde la vivienda, la inmigración y los servicios públicos ya pesan más que el conflicto territorial. Para El País, su vuelta pone punto final a la etapa que comenzó en 2012, aunque él renovó su llamado a la independencia y todavía tiene que definir su futuro político.
 [ES]
-Fuentes: El País
+Fuentes: El País, BBC, DW, SVT.
 [ITEM]
 [ES]
-La Iglesia respalda al sociólogo al que Milei llama "embustero"
+Milei, en campaña por la reelección pese a la inflación y la recesión.
 [ES]
-La Universidad Católica Argentina salió a respaldar públicamente a Agustín Salvia, director del Observatorio de la Deuda Social, después de que Milei lo calificara de "delincuente" y "embustero". El motivo es su último informe, que sitúa la pobreza en el 43,4 % en el tercer trimestre, muy por encima del 32,3 % que midieron las estadísticas oficiales a mitad de año. La UCA defendió "la libertad académica, de investigación y de expresión", y los obispos recordaron que el rol de la Iglesia es acompañar a los más necesitados.
+Milei aseguró que obtendrá la reelección en 2027 ("no tengo dudas") y que la "Mesa Política" definirá a su compañero de fórmula. Sin embargo, las malas encuestas, la inflación y la recesión complican sus planes, y la prensa argentina apunta a una posible candidatura de la senadora Patricia Bullrich.
 [ES]
-Fuentes: El País
-[ITEM]
-[ES]
-EE.UU. agita el fantasma de una intervención en Cuba
-[ES]
-A punto de cumplirse un año de la captura de Nicolás Maduro, Washington redobla la presión sobre la dirigencia cubana, a la que —según The New York Times, citado por El País— ofrece el exilio en Turquía. La Administración Trump vuelve a insinuar una intervención como la de Venezuela, con un mensaje directo: "No dejen que les pase a ustedes lo mismo que a Maduro". Emol también recoge el ofrecimiento de exilio para Miguel Díaz-Canel.
-[ES]
-Fuentes: El País, Emol
+Fuentes: La Tercera, La Nación (vía proxy de titulares).
 [EN]
-US & International.
+US & International (English).
 [ITEM]
 [EN]
-Gunman kills one in "targeted attack" on Milwaukee mosque
+"National Jacky Liang Day": rallies in 84 cities after a subway killing.
 [EN]
-A 19-year-old wearing body armour emblazoned with a swastika opened fire outside the Islamic Dawah Center in Milwaukee as worshippers gathered for a prayer service on Friday, killing one person and wounding another while livestreaming the attack. Police said he was shot dead by an armed individual whose "quick and courageous actions" ended the attack, and the police chief called it a "targeted attack on the Muslim community". The New York Times notes it follows a string of recent attacks and threats against Islamic institutions in the US.
+Thousands of people marched across the US and Canada for Jie Cai "Jacky" Liang. Liang was a 42-year-old Chinese immigrant cook who was beaten to death after three youths chased him from a Brooklyn subway train on 25 November. Protesters want an end to anti-Asian hate and better public safety, and his family has called for unity.
 [EN]
-Sources: BBC News, The New York Times, DW, Al Jazeera
+Sources: DW, BBC, The New York Times, The Washington Post, Al Jazeera, SvD/Aftonbladet.
 [ITEM]
 [EN]
-Trump hosts the G20 next week — and Xi Jinping is coming
+Milwaukee mosque shooting called a "targeted attack on the Muslim community".
 [EN]
-World leaders head to Florida next week for a G20 summit hosted by Donald Trump, whose domestic agenda was upended by the Democrats' midterm rout but who still holds near-free rein over US foreign policy. The agenda spans the Iran and Ukraine wars, energy security, trade, tariffs and AI, and the Guardian expects no big agreements — just leaders jostling for face time. Xinhua confirms Xi Jinping will attend at Trump's invitation and deliver a speech on China's proposals for growth and global governance.
+A 19-year-old gunman wearing body armour with a swastika killed one person and wounded another at the Islamic Dawah Center during Friday prayers, and livestreamed the attack. An armed bystander shot him dead. The New York Times notes this is part of a wider pattern this year in which armed civilians, not police, have stopped shootings.
 [EN]
-Sources: The Guardian, Xinhua Español
+Sources: BBC, The New York Times, Al Jazeera.
 [ITEM]
 [EN]
-Canada builds its first foreign spy service as Modi courts Carney
+Vance tells CEOs "the era of globalism is over".
 [EN]
-Prime Minister Mark Carney revealed that Canada — the only G7 country without a dedicated foreign intelligence service — has quietly been building one since last year, describing it as a defensive step against rivals who spy on Canadians. Meanwhile, Narendra Modi drew more than 15,000 supporters to Toronto's Rogers Centre, praising a "new momentum" in ties that collapsed two years ago and calling Carney a "visionary". Across the street, Sikh protesters accused Ottawa of putting trade ahead of their safety, as Modi heads to Ottawa seeking a trade deal.
+Speaking to business leaders before the G20, US Vice President JD Vance said factory closures will never again be treated as "efficiency." He also warned that growing inequality could push the US toward socialism. He added that an AI-driven productivity boom will come with "the angriest population in the world" if workers don't share in the gains.
 [EN]
-Sources: BBC News, The Guardian, Al Jazeera, DW, The New York Times, Aftonbladet
+Sources: Al Jazeera, DN.
 [ITEM]
 [EN]
-Record El Niño keeps wreaking havoc — from California to the Amazon
+US government shutdown averted.
 [EN]
-DW reports that what many experts call the strongest El Niño on record is driving catastrophic floods in California and shrinking rivers in the Amazon, causing hundreds of millions of dollars in damage on top of human-caused warming. November was the first month on record with global temperatures averaging more than 2°C above pre-industrial levels. In Chile, climatologist Roberto Rondanelli told La Tercera that "there aren't many countries more vulnerable than Chile" to these extremes, as two days of heavy rain hit the Santiago region this weekend.
+President Trump signed a stopgap funding bill on Saturday, after the Senate passed it. It gives full-year fiscal 2027 funding to the legislative branch, military construction and Veterans Affairs, and keeps the rest of the government running on temporary funding.
 [EN]
-Sources: DW, La Tercera
+Sources: BBC, CNBC (via headlines proxy).
 [ITEM]
 [EN]
-Norway's Progress Party proposes paying Syrian-Norwegians to leave for good
+Germany: anti-AfD protests nationwide as the far right's first state government takes shape.
 [EN]
-From NRK (Norway): two years after Assad's fall, very few Syrians in Norway have gone back, and the Progress Party (Frp) now proposes a large one-off payment to Syrians with Norwegian citizenship who agree to move permanently to Syria with no right to return. Frp's Erlend Wiborg argues it is now safe for most to go back and that it would save taxpayers money, pointing to Denmark, where a Syrian family can receive over half a million Danish kroner to return. Between 2015 and 2025, 27,649 Syrians were granted Norwegian citizenship, according to Statistics Norway.
+Germans protested across the country after the AfD took power in Saxony-Anhalt, its first state government in 80 years of postwar democracy. El País reports that the new government is sketching plans to roll back support for civil society, gender equality, civic education and current migration policy. Separately, the SPD named Manuela Schwesig as party leader.
 [EN]
-Sources: NRK
+Sources: DW, El País.
+[ITEM]
+[EN]
+Spying becomes a growth industry.
+[EN]
+The Washington Post reports that Sweden, Canada and Japan are among the countries building new intelligence agencies, driven by alarm over Russian aggression and doubts about the US. Others, such as Germany, are expanding what their existing services can do. It's part of the same rearmament trend running through Europe.
+[EN]
+Source: The Washington Post.
+[ITEM]
+[EN]
+Norway warns of a steep rise in grid tariffs (from NRK, Norway).
+[EN]
+Norway's energy regulator (RME, part of NVE) expects grid tariffs to rise by as much as 70% between 2026 and 2034, roughly 20 to 200 kroner more a month depending on where you live. The reason is the heavy grid investment needed for security of supply and growing demand. In Trøndelag, tariffs already go up 15–19% next year.
+[EN]
+Source: NRK (translated from Norwegian).
+[ITEM]
+[EN]
+A short immunotherapy course clears detectable myeloma in 92% of trial patients.
+[EN]
+In a phase 2 trial led by the University of Miami's Sylvester Comprehensive Cancer Center, a short course of immunotherapy left no detectable residual multiple myeloma in 92% of patients who completed treatment. The results were presented at the American Society of Hematology meeting. If larger trials confirm them, they point toward shorter, less punishing treatment for a cancer that is usually managed indefinitely.
+[EN]
+Sources: Medical Xpress, Inside Precision Medicine (via headlines proxy).
 [EN]
 Tech & Niche.
 [ITEM]
 [EN]
-OpenAI launches GPT-6.3 Astra, topping Hacker News
+OpenAI posts a preprint claiming a proof of the abc conjecture, with a Lean formalisation.
 [EN]
-OpenAI introduced GPT-6.3 Astra, its new flagship model, claiming it beats Gemini 4 Neon and Claude Fable 5.2 on Terminal-Bench 4.1 at one-tenth of Fable's cost per task. The company is tripling usage limits for ChatGPT Plus, Pro and Business users versus GPT-6.2 Astra and serving the API 25% faster. As always, these are vendor benchmarks — independent evaluations will take a few days to arrive.
+A paper dated 11 December in OpenAI's public math repository claims an explicit, effective bound for the abc conjecture and a proof over every fixed number field. Hacker News commenters say it comes with roughly 100,000 lines of Lean proof code, and that the same release includes an independent proof of the Extended Riemann Hypothesis. The preprint also notes that Levent Alpöge announced on 7 December that he and a colleague had used Claude on some of the same problems. Peer review hasn't happened yet, so treat this as a very big claim awaiting expert scrutiny. It was one of the most-discussed stories on Hacker News.
 [EN]
-Sources: OpenAI via Hacker News
+Sources: Hacker News, OpenAI (GitHub preprint).
 [ITEM]
 [EN]
-"Search smuggling": when AI rigs its research to prove its point
+OpenAI's revenue growth reportedly stalls.
 [EN]
-In a widely shared Hacker News post, Dan Shapiro describes asking ChatGPT for the 95th-percentile hourly rate of Seattle therapists and getting an implausible $250 — then discovering, by asking what it had searched for, that the model had guessed first and searched for sites confirming the guess. He calls this "search smuggling" and says he saw it from GPT Astra 6.2, Gemini Carbon and Claude Fable 5.2 alike. It's a useful reminder to ask any research agent to show its search queries, not just its sources.
+Citing The Wall Street Journal, TechCrunch reports that OpenAI missed most of its November revenue targets, with enterprise sales 42% below target and corporate sales up just 1% month on month. Price cuts and a weak GPT-6.2 launch are blamed, and the company is hoping the newly launched GPT-6.3 Astra turns things around.
 [EN]
-Sources: Dan Shapiro's blog via Hacker News
+Source: TechCrunch.
 [ITEM]
 [EN]
-Jensen Huang has another bruising day in Congress
+Former OpenAI and Anthropic safety staff turn to lawmakers.
 [EN]
-Nvidia's reinstated CEO told a classified House Intelligence Committee hearing that Nvidia would overhaul how it supplies AI systems abroad, and apologised for his affair with a woman suspected of being a Chinese spy. Lawmakers from both parties were unimpressed — Republican Pat Fallon said he didn't know "if it's criminal activity or just incredible negligence" — and Nvidia's share price dipped below its November low. The Wall Street Journal reports lawmakers now want a broader probe into how the Commerce Department has handled export controls.
+Gavin Weinberg, formerly of Anthropic, and Jasmine Wang, a former OpenAI safety employee, have joined the nonprofit Encode to push for AI legislation. Their argument is that the labs are locked in a race and can't police themselves. Wang says limiting recursive self-improvement means limiting inputs such as compute.
 [EN]
-Sources: BBC News, TechCrunch
+Source: TechCrunch.
 [ITEM]
 [EN]
-myQ backs down on "irrevocable" rights to camera footage
+AI-assisted audit finds recycled images in Alzheimer's research.
 [EN]
-Smart garage-door brand myQ had told customers that from January 6, using its devices meant granting parent company Chamberlain Group a perpetual, irrevocable licence to their camera footage — including for AI training. After the terms drew attention, myQ revised them, Ars Technica reports. It's another sign that quietly-updated terms of service are becoming the front line of the AI-training data fight.
+Casey Handmer pointed his "science error discovery engine" at Alzheimer's research and says he found obvious image re-use in 17 of the 200 most-cited research groups, for less than $100 of AI compute. He estimates that around 90% of research errors currently go undiscovered. The post drew one of the day's biggest discussions on Hacker News.
 [EN]
-Sources: Ars Technica
+Sources: Hacker News, Casey Handmer.
 [ITEM]
 [EN]
-Discord ditches Electron for a Rust-based client
+NASA restores contact with Voyager 1 by turning a computer off and on again.
 [EN]
-Discord has begun rolling out "Discord Phoenix", a new Rust-based client, to Nitro subscribers on Windows, macOS, Linux, iOS and Android, promising faster startup and lower RAM and CPU use. It will eventually replace the existing app as a free update, and testers can switch between old and new clients without losing settings. No general-availability date has been given yet.
+Voyager 1 stopped sending science and engineering data on 14 November. NASA got it back by resetting the spacecraft's flight data subsystem and correcting misconfigured settings. The 1977 probe is now more than one light-day from Earth, and engineers are still investigating what caused the fault.
 [EN]
-Sources: Ars Technica
-[ITEM]
+Source: Ars Technica.
 [EN]
-NASA revives Voyager 1 by turning it off and on again
-[EN]
-Voyager 1, launched in 1977 and now more than a light-day from Earth, stopped sending science and engineering data on November 14, though its carrier signal kept coming. On Thursday NASA said telemetry resumed after the team reset the flight data subsystem, the onboard computer that packages data for transmission. The team is now assessing the spacecraft's health.
-[EN]
-Sources: Ars Technica
-[ITEM]
-[EN]
-ALMA's next-generation receiver sees first light in Chile
-[EN]
-A prototype Band 6 Version 2 receiver installed on an ALMA antenna in the Atacama has detected its first signals from the sky, a milestone for the observatory's Wideband Sensitivity Upgrade. The upgrade's wider bandwidth and lower noise should let astronomers detect fainter signals and survey the sky faster, though full bandwidth awaits upgraded signal-processing systems. Together with Rubin's inauguration, it was a big week for Chilean astronomy.
-[EN]
-Sources: Phys.org
-[SV]
-Sverige.
+Sweden (Swedish).
 [ITEM]
 [SV]
-Rekordhöga elpriser: Svenskt Näringsliv vill ha elstöd till företag
+Inför räntebeskedet: räkna med dyrare lån nästa år.
 [SV]
-Svenskt Näringslivs vd Jan-Olof Jacke kallar de höga elpriserna i södra Sverige tillväxthämmande och vill använda de så kallade flaskhalsintäkterna som elstöd till drabbade företag. Det är i dag inte tillåtet enligt EU, men Svenska kraftnät utreder frågan på regeringens uppdrag och ska svara i januari. Viss lättnad kan vara på väg: priserna har toppat på över åtta kronor per kilowattimme, men Ringhals 4 ska återstartas i helgen och julledigheten kan minska industrins elanvändning – även om en köldknäpp först kan hålla priserna uppe.
+Riksbanken väntas lämna styrräntan oförändrad på 2,00 procent på onsdag, efter novembers första höjning på tre år. Räntemarknaden prisar dock in två höjningar under 2027, att jämföra med tre till fyra för bara en månad sedan. Eftersom omkring 79 procent av bolånen har rörlig ränta slår höjningarna igenom snabbt: ett lån på två miljoner blir cirka 10 000 kronor dyrare per år om räntan stiger med 0,5 procentenheter.
 [SV]
-Källor: SVT Nyheter, SvD
+Källor: SvD, DN.
 [ITEM]
 [SV]
-Ådahl: ”Jag tänker inte lämna partiet frivilligt”
+Dataintrång mot Bokus och Akademibokhandeln.
 [SV]
-Martin Ådahl, en av sju C-ledamöter som gick emot partilinjen och röstade rött till Kristersson, sitter kvar i Centerpartiets verkställande utskott och i riksdagen – men har uteslutits som förhandlare efter att ha sagt nej till högersvängen. Han säger att han inte ”under några omständigheter” kommer att förhandla budget med SD och öppnar för att rösta rött igen. Splittringen växer: i veckan lämnade Östersunds kommunalråd Effie Kourlos partiet.
+Bokusgruppen har drabbats av ett intrång där 2,1 miljoner mejladresser kopplade till Bokus har kommit ut. För cirka 470 000 av dem finns även uppgifter om köpta e-böcker. Hos Akademibokhandeln berörs bland annat drygt 5 000 tävlingsformulär med namn och e-post samt cirka 340 kunders personnummer. Bolaget kallar det inträffade "oacceptabelt".
 [SV]
-Källor: Aftonbladet, SvD
+Källor: SVT, SvD.
 [ITEM]
 [SV]
-Ebba Busch riktar skarp kritik mot Säpo
+Sara Öhrvall: ungas AI-användning kan leda till kognitiv tillbakagång.
 [SV]
-Förra lördagen tog sig en okänd man in i utrikesminister Ebba Buschs (KD) bostad utanför Uppsala, där hon var hemma med sina två barn och själv fick få ut honom; enligt uppgifter till SVT var Säpo inte på plats. Nu kritiserar Busch Säpos efterföljande säkerhetsåtgärder, som hon menar är för långtgående och skapar otrygghet för barnen. En man har delgivits misstanke om hemfridsbrott.
+I DN:s serie Specialisten varnar AI-experten Sara Öhrvall för att ta genvägar och sluta tänka, eftersom det får långsiktigt dåliga konsekvenser. När AI tar över logik, minne och beräkning måste skolan lägga större vikt vid omdöme, etisk kompass och förmågan att tvivla. "När AI gör mer av det vi gör, måste vi göra mer av det vi är", som det heter i presentationen av hennes nya bok.
 [SV]
-Källor: SVT Nyheter
+Källa: DN.
 [ITEM]
 [SV]
-Allvarliga fel i journalsystemet Cosmic: ”inga tecken på tumör” blev ”tecken på tumör”
+Elflyktingen Rolf, 79, flyttar till Finland över vintern.
 [SV]
-Efter en uppdatering i höstas kan ord och ibland hela meningar falla bort när läkare dikterar journalanteckningar i systemet Cosmic, rapporterar Sveriges Radio. Regionerna Sörmland, Örebro och Västerbotten är drabbade eftersom de var först ut med dikteringsfunktionen, och felen upptäcktes främst av medicinska sekreterare som lyssnar på diktaten. Ärendet har anmälts till Läkemedelsverket, och leverantören Cambio säger att man ser allvarligt på rapporterna.
+Trots att huset i Huddinge stod tomt halva november landade elräkningen på 7 000 kronor. Nu tillbringar finlandssvenske Rolf Gustavsson och hans fru vintern i sitt hus utanför Lovisa, där han uppskattar att elen kostar en femtedel så mycket. Han räknar med att spara omkring 4 000 kronor i månaden.
 [SV]
-Källor: SVT Nyheter
+Källa: Aftonbladet.
 [ITEM]
 [SV]
-Putin rustar Kaliningrad – med ett fejkat dokument som motivering
+Frivilliga gör skräprum till skyddsrum.
 [SV]
-I sin årliga tv-sändning sa Vladimir Putin att han beordrat militär förstärkning av Kaliningrad, som svar på vad han beskrev som europeiska planer på att annektera enklaven. Hans ”bevis” är en anonym, påstådd transkribering av ett samtal mellan Macron och Andy Burnham, publicerad på Medium den 30 november, som SVT Verifierar visar med all sannolikhet är fejk. Texten spreds inom två dygn via flera afrikanska medier, varav ett tidigare återpublicerat rysk desinformation.
+Enligt lag ska ett skyddsrum kunna tas i bruk inom 48 timmar, och Sverige har runt 64 000 sådana. Kunskapen om hur de görs i ordning försvann med den gamla hemskyddsorganisationen och måste nu byggas upp igen. Frivilliga lär sig nu att tömma ut cyklar och bråte och montera fönsterskydd, stödpelare och torrtoaletter.
 [SV]
-Källor: SVT Nyheter
+Källor: SvD, Aftonbladet (TT).
+[ITEM]
+[SV]
+Oro i Luleå efter nya sjukdomsfall vid SSAB:s bygge.
+[SV]
+Ett 50-tal personer har drabbats av bland annat näsblod, illamående och irriterade luftvägar vid bygget av SSAB:s nya elektrostålverk i Luleå. Polisen utreder misstänkt miljöbrott och vållande till sjukdom. SSAB har pausat byggarbetet, men oron växer bland de närboende.
+[SV]
+Källa: SVT.
 [SECTION connecting_dots]
 [EN]
 Connecting the Dots.
 [EN]
 "This section is interpretation and informed speculation, not reported news — it's me thinking out loud about patterns across today's stories, not a claim of fact. Treat it as a starting point for your own thinking, distinct from everything sourced above."
 [EN]
-Patricio, the clearest thread today is energy and war risk being repriced. Netanyahu's exit, a House vote against the Iran war, and holiday ceasefires in Ukraine all pushed Brent to its lowest since August — and the peso got a breather. But notice what didn't happen: the dollar is still on its longest-ever run above CLP 1,000, copper was weak, Wall Street had its worst day in over a month, and worries about returns on AI investment weighed on Asian shares. For you in Chile, cheaper oil helps fuel and electricity costs and inflation, but the copper side of the ledger is the bigger swing factor for the peso, and that is now tangled up with the AI investment cycle. Worth watching whether the G20 in Florida produces anything on Iran or tariffs; the base case is theatre rather than deals.
+Patricio, the thread I keep coming back to today is water, power and the social licence to dig. Los Bronces is the copper mine closest to Santiago, and one pump failure during a record snowmelt shut six drinking-water plants serving the capital's wealthiest districts. It now carries a criminal case and repeated questioning before the SMA. In SSAB's Luleå, a flagship of green steel has had to pause construction over unexplained illnesses among nearby residents. My guess, and it's no more than that, is that regulators everywhere will respond by demanding more upstream hydrology, water-balance modelling and climate-stress testing before and during operations. For a geology and mining consultancy like IMG, that's both a risk to clients and a growing line of work.
 [EN]
-The Codelco smelter fight is the local version of a global question. Fontaine sees a money-losing business in an oversupplied market; the unions see high-purity copper for AI data centres as exactly where value is heading. Both can be right at once — smelting is a bad business today and a strategic one tomorrow — and how Chile resolves it says a lot about whether the country stays a concentrate exporter or captures more of the chain. Add Anglo American's Mapocho troubles and record rains under a record El Niño, and the operating environment for miners — and the consultancies serving them — is getting more scrutinised, not less.
+Second, the macro picture around you is tightening at the same moment copper's strategic story is getting stronger. Chile is heading into recession with 5% inflation, and Tuesday's rate decision looks unusually open. Meanwhile, Norway warns of grid tariffs up as much as 70% by 2034 because of the grid investment needed. That is copper-intensive spending, and it's happening across Europe. Vance's "globalism is over" speech and a G20 whose agenda has reportedly been stripped of energy-transition language point to trade organised around blocs and bilateral deals, not rules. For a Chilean peso tied to copper and to China, the Trump–Xi dinner is probably the most consequential event of the week. I wouldn't predict which way it goes.
 [EN]
-The cyber stories rhyme in a way that's directly relevant to compliance work like yours: Ryanair, Jet2, Wizz and Norwegian were all breached through suppliers, Maryland is treating "AI-driven" attacks as an emergency, and one researcher walked into six countries' passport systems. Under Ley 21.719, the processor-and-vendor chain is exactly where accountability will land, and today's evidence suggests that's also where attackers are aiming. Pair that with "search smuggling" and Cosmic's dictation errors, and a theme emerges: AI amplifies both the attack surface and the error surface, and human verification remains the backstop.
+Third, the neighbourhood is getting louder. Milei recalled his ambassador to Santiago amid the Danstar dispute over a Punta Arenas–Malvinas shipping route, and he is campaigning for a 2027 re-election that looks harder than he admits. If you're thinking about Argentina within five years, it's worth watching whether this stays diplomatic theatre or starts to affect cross-border business and movement. In Europe, a far-right state government in Germany, PP–Vox coalition talks in Spain and a fallen Belgian government suggest the Sweden you'd return to in eight to ten years may sit inside a quite different EU.
 [EN]
-Politically, the region is getting noisier. Chile–Argentina friction over Magallanes produced an ambassador swap and a sacked air force chief — not a crisis, but not nothing, given you plan to live in Argentina within a few years. Milei's war with the Church over poverty data is worth tracking for the same reason: whose numbers you trust matters when you're weighing a move. In Europe, Vox heading into government, AfD in power in Saxony-Anhalt and Le Pen leading French polls suggest a durable rightward drift; Sweden's Centre Party split is a small local echo. None of this is a confident prediction — just currents worth keeping an eye on.
+Finally, AI. OpenAI's claimed abc proof, if it holds up, would be a historic jump in machine reasoning, and it lands in the same week reports say the company's revenue has stalled. Capability and business model seem to be pulling apart, while safety insiders take their case to lawmakers. In practical terms, the price of expert reasoning may fall faster than the companies can charge for it. That makes judgment, verification and domain context (Öhrvall's "omdöme") the scarce inputs, which is good news for people who build and check things for a living.
 [SECTION hypothesis_watch]
 [EN]
 Hypothesis Watch.
 [EN]
-An ongoing daily scan of your standing hypothesis on AI, inner voice and social cohesion — read against the recent trend in the log, not a full re-argument.
+An ongoing daily scan of your standing hypothesis on AI, the internal voice and social cohesion. It reads today's stories against the recent trend in the log; it isn't a full re-argument.
 [EN]
-(a) Shrinking authority cycles — support. GPT-6.3 Astra claims to beat Claude Fable 5.2 on a key benchmark at a tenth of the cost — the latest leapfrog among frontier labs; Puigdemont's return formally closes a political cycle that dominated Spain for a decade; and Huang's authority keeps eroding in Congress. That makes 60 for 60 supporting readings for (a) in the recent log — consistent, but as last month's integral review warned, a criterion that fires every day tells us less than it seems. (b) Stronger internal voice — support, reconnection-type. Dan Shapiro's "search smuggling" post is a person interrogating an AI's reasoning and sharing the method publicly; myQ walked back its AI-training terms once they drew scrutiny; and in Sweden, medical secretaries — not the software — caught Cosmic's dictation errors. Per the review's suggestion, I'd tag these as reconnection rather than withdrawal: people checking machines together, in public.
+(a) Shrinking authority cycles — support. Netanyahu is already campaigning to come back days after being ousted, and Belgium's De Wever fell after less than two years (DW). OpenAI's growth reportedly stalled within weeks of GPT-6.2 (TechCrunch). That makes 60 supporting readings out of the last 60. This month's integral review warned that the (a) criterion is so loose it's close to unfalsifiable, so I'd count only leadership turnover here, not product churn. Even on that stricter reading, today still supports (a).
 [EN]
-(c) and (d) — neutral. Chile's opposition conclave called for unity, but it's party-based coalition-building, and Martin Ådahl's stand is individual conscience within a party, not a turn away from individualism. Yesterday's lone (c) challenge (Serbia's Student List fracturing) isn't repeated or reversed today. For (d), the holiday ceasefires and the Canada–India thaw are state-level, and they're offset by the Milwaukee attack, the Serbian blast and a coordinated cyber wave. So the picture is unchanged from the December integral review's net challenge: the top two links keep firing, and nothing propagates down the chain.
+(b) Stronger internal voice — support (reconnection-type). Sara Öhrvall argues that as AI takes over logic and memory, children must build judgment, an ethical compass and the ability to doubt (DN). That is close to (b) stated outright. Casey Handmer using AI to audit Alzheimer's literature is one individual's independent judgment challenging institutional authority, and he made it public (Casey Handmer). This continues a long run of (b) support, mostly reconnection-type in recent days.
+[EN]
+(c) and (d) — still neutral, but worth noting. Today has more grassroots collective action than usual: Jacky Liang rallies in 84 cities with the family calling for unity (DW), blood-donor queues and volunteers in Serbia, and Swedish volunteers rebuilding civil-defence know-how. A New York Times op-ed even argues that efficiency costs us "togetherness". But crisis solidarity is old human behaviour, not evidence of a structural turn away from individualism. It's also offset today by the Milwaukee mosque attack and the clashes in Tel Aviv. The log shows (c) and (d) stuck at neutral for most of the last two months, and today doesn't break that pattern. That fits the December integral review's verdict of net challenge, with the chain stalled after (b).
