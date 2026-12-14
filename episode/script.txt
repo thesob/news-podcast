@@ -1,257 +1,264 @@
 [SECTION intro]
 [EN]
-Good morning, Patricio. Here is your Daily News Brief for Sunday, the thirteenth of December, 2026.
+Good morning, Patricio — here's your daily news brief for Monday, December 14, 2026.
 [EN]
-Sources note: Reuters, AP News and the Herald-Tribune blocked automated access today. A web search didn't turn up a specific article URL from any of them to retry through the extraction endpoint, so their wire coverage reaches you through DW and Al Jazeera, which both credit AP and Reuters, and through the headlines proxy. The Guardian's own feed refused access, so its stories here come from the headlines proxy's Guardian feed. The New York Times and Washington Post are paywalled, so their items are built from the papers' own summaries plus other outlets' reporting on the same events.
+A quick note on sources: AP News, Reuters and https://www.google.com/url?q=http://heraldtribune.com&source=gmail&ust=1797330012142000&sa=E were unreachable today (the fetch tool blocks those sites outright), so their beats were covered via BBC, DW, The Guardian, Al Jazeera and the Washington Post. NYT article pages refused both a direct read and the extraction fallback; the rare-earths item below is written from the NYT's own feed summary. One source contained embedded instructions, which I ignored.
 [SECTION news]
 [EN]
 Top Stories.
 [ITEM]
 [EN]
-Serbia mourns after a blast at an explosives factory near Belgrade kills 11 and injures nearly 1,800.
+G20 opens at Trump's Miami resort, with Ukraine and Iran hanging over it.
 [EN]
-More than 10 detonations in about 15 minutes ripped through the Prva Iskra explosives plant in Barič early Saturday, destroying the centre of the town. Survivors told the BBC they woke to screams, shattered windows and blood on their faces. Serbia has declared three days of national mourning. The organised-crime prosecutor is now leading the investigation, and the caretaker defence minister says sabotage can't be ruled out. Volunteers are handing out mattresses and food to thousands of evacuated residents, and Belgrade has seen long queues to give blood.
+World leaders have gathered at Donald Trump's Doral golf resort for a two-day G20 that the host wants to keep focused on the economy — but the wars in Ukraine and Iran are dominating the corridors. Vladimir Putin is expected to join by video, while Ukraine wasn't invited at all; Volodymyr Zelenskyy says that, after a call with Jonas Gahr Støre, he's counting on Norway to speak for Ukraine in the room, and the EU's Kaja Kallas says he should be there in person. Xi Jinping has been busy on the sidelines, meeting Friedrich Merz and telling António Costa and Ursula von der Leyen that China sees the EU as a partner and that the answer to trade tensions is more trade — even as Europe's deficit with China tops $1 billion a day. The headline event is a private Trump–Xi dinner on Tuesday.
 [EN]
-Sources: DW, BBC, The Guardian, The New York Times, The Washington Post, El País, Xinhua Español, SvD/Aftonbladet (TT), DN.
+Sources: DW, The New York Times, Xinhua Español, The Guardian, NRK, SVT.
 [ITEM]
 [EN]
-G20 opens Monday at Trump's Miami golf resort, with Putin joining by video and Ukraine left out.
+UK blames Russian intelligence for a cyber-attack on its energy sector.
 [EN]
-Trump said Vladimir Putin will join the summit "through Zoom" and Sergey Lavrov will attend in person. Volodymyr Zelenskyy, who was not invited, has criticised Ukraine's exclusion. A Trump–Xi dinner on the sidelines is expected to be the real centrepiece. The US has downplayed expectations for it, and Xi left for Florida on Sunday. German Chancellor Friedrich Merz has low expectations too, made worse because Trump spoke approvingly of the AfD's election win in Saxony-Anhalt, where the party's first state government took office this week.
+Prime Minister Andy Burnham says the UK is "almost certain" that an FSB unit, Centre 16, was behind a June attempt to break into British energy systems — the first known attack of its kind on the UK by a Russian state-linked group. Officials stress the lights were never at risk, but sanctions are coming, and the same unit has been blamed for targeting Poland's grid. Burnham says he'll call Putin out directly if the Russian leader joins the G20 by video, and a parliamentary report out the same morning warns Britain won't be ready for war by 2030.
 [EN]
-Sources: Al Jazeera, DW, Xinhua Español, SvD, The Conversation (via headlines proxy), Emol.
+Sources: The Guardian, DW, El País, BBC News.
 [ITEM]
 [EN]
-Netanyahu takes to the streets against Israel's new prime minister, Gadi Eisenkot.
+Earthquake in China's Gansu province kills at least 61.
 [EN]
-Three days after losing power, Benjamin Netanyahu has changed his profile on X to call himself the "next prime minister of Israel" and is calling supporters out to protest the new government. In Tel Aviv, some of his supporters clashed with police and chanted anti-Arab slogans. Families of 7 October victims held a larger rally nearby in support of Eisenkot. Meanwhile Eisenkot has named Ron Prosor, currently ambassador to Germany, as Israel's new ambassador in Washington.
+A magnitude 5.8 quake (5.4 by US measurements) struck Huining county in north-western China before dawn on Monday, killing at least 61 people — 59 in Gansu and two in neighbouring Ningxia — and injuring 121. Thousands of rural homes were damaged and dozens of people are still believed trapped, with snow, icy roads and sub-zero temperatures slowing rescuers. Xi Jinping has ordered an all-out rescue effort.
 [EN]
-Sources: The New York Times, The Washington Post, El País, Al Jazeera, DN, Aftonbladet, Xinhua Español.
+Sources: BBC News, DW, Washington Post, El País, Xinhua Español, La Tercera, SVT, NRK.
 [ITEM]
 [EN]
-Belgium's government falls as Bart De Wever resigns over the budget.
+Israel's new government orders a state inquiry into 7 October.
 [EN]
-After months of failed talks, Prime Minister Bart De Wever handed his resignation to King Philippe. The King accepted it and asked the government to stay on as caretaker. His five-party coalition, which ran from the far right to the centre-left, couldn't agree how to find €10 billion in savings by 2029. Healthcare cuts and a VAT increase were the sticking points. That leaves another EU capital with a caretaker government heading into the new year.
+Gadi Eisenkot's cabinet has approved a state commission of inquiry into the security failures before the Hamas-led attack of 7 October 2023 — something Benjamin Netanyahu resisted for three years, calling it politically biased. Eisenkot told ministers they were "taking responsibility for the past in order to improve our future." He's due at Mar-a-Lago next week, his new foreign minister Yair Lapid is resetting ties (including sending an ambassador back to Madrid), and Netanyahu is rallying supporters against what he calls a government of swindlers.
 [EN]
-Sources: DW, BBC, El País.
-[EN]
-Spain & Latin America (Spanish).
+Sources: BBC News, DW, El País, Washington Post, Aftonbladet.
+[ES]
+España y América Latina.
 [ITEM]
 [ES]
-Los Bronces: las incógnitas del derrame que contaminó el Mapocho.
+Kast cumple un año de su triunfo en su peor momento.
 [ES]
-Una falla eléctrica en una bomba del proceso de lixiviación de Los Bronces, de Anglo American, provocó el 25 de noviembre el desborde de 5.600 m³ de solución contaminada hacia el río San Francisco, afluente del Mapocho. Después vinieron 14 días de descargas de aguas "neutralizadas" que aún contenían metales pesados. Aguas Andinas sigue con seis plantas de agua potable detenidas, y las autoridades cuestionan si la mina estaba preparada para unos deshielos que se sabía que serían históricos. Este sábado, tres altos ejecutivos volvieron a declarar ante la SMA. La empresa arriesga multas y además enfrenta una causa penal.
+A un año de ganar la presidencia, José Antonio Kast marca 22% de aprobación en Cadem (siete puntos menos) y 73% de rechazo, y la caída es más fuerte entre sus propios votantes de segunda vuelta, donde baja 13 puntos hasta 43%. Criteria lo deja aún más abajo, en 19%, y un 65% desaprueba la salida de Iván Poduje del gabinete. Con el desempleo sobre el 10%, el Presidente encabeza hoy un comité político ampliado en Cerro Castillo para intentar reordenar su agenda y acallar las voces críticas del oficialismo.
 [ES]
-Fuentes: La Tercera, Emol.
+Fuentes: La Tercera, Emol, BioBioChile.
 [ITEM]
 [ES]
-De crecer hasta 3% a una recesión: el último IPoM de Rosanna Costa.
+Energía en Chile: cara para la industria, algo más barata para los hogares.
 [ES]
-Hace un año, el Banco Central proyectaba para 2026 un crecimiento de entre 2% y 3%. Hoy la economía va camino a la recesión, el Imacec de octubre cayó 1,7% y los precios suben 5% en lo que va del año. El martes 15 el Consejo decide qué hacer con la tasa, hoy en 4,5%, y según Emol el desenlace "está menos escrito que de costumbre". El miércoles 16 llega el último IPoM de Costa, que deja el cargo en febrero.
+Un estudio de Acenor, el gremio de los clientes eléctricos libres, ubica a Chile como el segundo país con la energía industrial más cara entre seis economías comparadas en 2025, solo detrás de Alemania y por encima de Brasil, Perú, Francia y España. El gremio apunta al costo de generación y a los nuevos atributos que exige la transición tecnológica. En paralelo, la ministra Ximena Rincón anunció que las cuentas de la luz bajarán en promedio un 4,4% desde enero de 2027, con rebajas mayores proyectadas para 2028.
 [ES]
-Fuente: Emol.
+Fuentes: La Tercera.
 [ITEM]
 [ES]
-Milei retira a su embajador en Chile en plena polémica por el Danstar.
+Sánchez y Feijóo se ven hoy en La Moncloa para iniciar el traspaso.
 [ES]
-El gobierno argentino ordenó el regreso de su embajador en Santiago, Jorge Faurie, quien dijo que "no tienen que dar ninguna explicación". La salida coincide con la controversia por el carguero chileno Danstar, que a fines de diciembre retomará la ruta comercial entre Punta Arenas y las Islas Malvinas, paralizada por 15 años. El canciller Francisco Pérez Mackenna recordó que "ninguna embarcación requiere pedir permiso" para navegar por el Estrecho de Magallanes.
+Pedro Sánchez y Alberto Núñez Feijóo se reúnen este lunes por primera vez en casi dos años para arrancar formalmente el relevo, que culminará con una investidura a mediados de enero. La "transición ejemplar" que prometió Sánchez tras el 29-N se ha convertido en una guerra fría: La Moncloa acusa al PP de querer gobernar antes de tiempo y Génova dice que no se le informa de nada. Carlos Cuerpo encabezará el equipo de traspaso socialista.
 [ES]
-Fuente: Emol.
-[ITEM]
-[ES]
-Kast pedirá la décima prórroga del estado de excepción en la Macrozona Sur.
-[ES]
-Este miércoles, el gobierno pedirá al Congreso otra extensión de 30 días del estado de excepción, que lleva 1.672 días seguidos vigente en La Araucanía y el Biobío. Aunque los delitos han bajado, siguen dependiendo de cerca de mil militares desplegados, y el desgaste ha obligado a ofrecer incentivos económicos para evitar retiros anticipados. Ocho meses después de llegar a La Moneda, Kast no tiene un plan para desescalar la medida.
-[ES]
-Fuente: La Tercera.
+Fuentes: El País.
 [ITEM]
 [ES]
-Sistema frontal: más de 30.000 clientes sin luz en la zona centro-sur.
+España rechaza la violencia política, pero con focos de tolerancia.
 [ES]
-Según Senapred, el temporal ha causado cortes de luz, cortes de rutas y daños en viviendas, y un vehículo fue arrastrado por un río. La Región Metropolitana concentra la mayor cantidad de clientes afectados, unos 10.500. Además, hay alerta temprana preventiva por marejadas en la costa entre Arica y el Biobío.
+El Atlas de la Polarización de More in Common, con 2.315 entrevistas, muestra que cerca del 90% de los españoles se opone en cualquier circunstancia a agresiones y amenazas contra políticos. Sin embargo, un 25% de los jóvenes de 18 a 29 años cree que agredir a un político puede estar justificado, y los votantes de Vox aparecen como el otro grupo más permisivo.
 [ES]
-Fuentes: Emol, La Tercera.
-[ITEM]
-[ES]
-España: el PP busca encaje legal a la "remigración" de Vox.
-[ES]
-Las deportaciones masivas son una línea roja de Vox en la negociación para formar el próximo gobierno de Feijóo y Abascal. El PP explora endurecer expulsiones y requisitos de residencia y crear centros en terceros países, pero el nuevo reglamento europeo de retorno no ampara deportaciones indiscriminadas. "El problema lo tienen ellos por haber inflamado su discurso", dicen en el PP.
-[ES]
-Fuente: El País.
+Fuentes: El País.
 [ITEM]
 [ES]
-Puigdemont vuelve a Cataluña y se cierra el ciclo del procés.
+Estados Unidos aprieta a Cuba y deja entrever una acción militar.
 [ES]
-Nueve años después de huir a Bruselas, Carles Puigdemont regresó este sábado a una Cataluña donde la vivienda, la inmigración y los servicios públicos ya pesan más que el conflicto territorial. Para El País, su vuelta pone punto final a la etapa que comenzó en 2012, aunque él renovó su llamado a la independencia y todavía tiene que definir su futuro político.
+Según The New York Times y The Atlantic, citados por La Tercera, la administración Trump habría comunicado a los líderes cubanos que deben exiliarse en Turquía o enfrentar una operación similar a la que capturó a Nicolás Maduro en enero. La isla lleva casi un año bajo un bloqueo estadounidense de combustible que provoca apagones y una crisis humanitaria, aunque La Habana pretende resistir los dos años que le quedan a Trump.
 [ES]
-Fuentes: El País, BBC, DW, SVT.
-[ITEM]
-[ES]
-Milei, en campaña por la reelección pese a la inflación y la recesión.
-[ES]
-Milei aseguró que obtendrá la reelección en 2027 ("no tengo dudas") y que la "Mesa Política" definirá a su compañero de fórmula. Sin embargo, las malas encuestas, la inflación y la recesión complican sus planes, y la prensa argentina apunta a una posible candidatura de la senadora Patricia Bullrich.
-[ES]
-Fuentes: La Tercera, La Nación (vía proxy de titulares).
+Fuentes: La Tercera.
 [EN]
-US & International (English).
+US and International.
 [ITEM]
 [EN]
-"National Jacky Liang Day": rallies in 84 cities after a subway killing.
+Iran strikes at a US-used base in Kuwait as Hormuz mines claim more ships.
 [EN]
-Thousands of people marched across the US and Canada for Jie Cai "Jacky" Liang. Liang was a 42-year-old Chinese immigrant cook who was beaten to death after three youths chased him from a Brooklyn subway train on 25 November. Protesters want an end to anti-Asian hate and better public safety, and his family has called for unity.
+Iran's Revolutionary Guards say they launched drones and missiles at a US communications centre at Kuwait's Ali Al Salem air base; Kuwait called it a "flagrant violation" and says its air defences intercepted hostile drones. The IRGC also claims three more ships caught fire after hitting naval mines in the Strait of Hormuz despite US air escorts. It's a reminder of why this year's market forecasts collapsed: Al Jazeera notes that the war that began on 28 February caused what the IEA called the largest oil supply disruption in history.
 [EN]
-Sources: DW, BBC, The New York Times, The Washington Post, Al Jazeera, SvD/Aftonbladet.
+Sources: Al Jazeera, La Tercera.
 [ITEM]
 [EN]
-Milwaukee mosque shooting called a "targeted attack on the Muslim community".
+Rare earths and chip controls raise the stakes for Trump–Xi.
 [EN]
-A 19-year-old gunman wearing body armour with a swastika killed one person and wounded another at the Islamic Dawah Center during Friday prayers, and livestreamed the attack. An armed bystander shot him dead. The New York Times notes this is part of a wider pattern this year in which armed civilians, not police, have stopped shootings.
+Prices for some rare-earth metals outside China have soared to more than 100 times their Chinese price, and the NYT reports that supply disruptions could threaten production of Nvidia's advanced chips — making Tuesday's Trump–Xi dinner more consequential. In Washington, former commerce secretary Gina Raimondo accused her successor Howard Lutnick of "dereliction of duty" for rolling back AI-chip export controls; Lutnick testifies to the Senate on Thursday.
 [EN]
-Sources: BBC, The New York Times, Al Jazeera.
+Sources: The New York Times, Washington Post.
 [ITEM]
 [EN]
-Vance tells CEOs "the era of globalism is over".
+Serbia's explosives-factory blast: 14 dead, sabotage not ruled out.
 [EN]
-Speaking to business leaders before the G20, US Vice President JD Vance said factory closures will never again be treated as "efficiency." He also warned that growing inequality could push the US toward socialism. He added that an AI-driven productivity boom will come with "the angriest population in the world" if workers don't share in the gains.
+The death toll from Saturday's chain of explosions at an explosives plant in Barič has risen to 14, with more than 1,700 people injured and thousands still displaced. Prosecutors are investigating and the caretaker defence minister says sabotage can't be excluded; the government has tightened security at military sites. El País notes the disaster lands on a caretaker government with little credibility after its defeat by the Student List.
 [EN]
-Sources: Al Jazeera, DN.
+Sources: BBC News, DW, Al Jazeera, El País.
 [ITEM]
 [EN]
-US government shutdown averted.
+BP leaves the North Sea as sterling slides.
 [EN]
-President Trump signed a stopgap funding bill on Saturday, after the Senate passed it. It gives full-year fiscal 2027 funding to the legislative branch, military construction and Veterans Affairs, and keeps the rest of the government running on temporary funding.
+BP is selling its remaining North Sea business to Serica Energy in a deal worth up to $3.6bn, ending more than 60 years in UK waters. Separately, the pound fell to $1.2890, its weakest since April 2025, after a soft October GDP print, putting it on track for its worst year against the dollar since 2022.
 [EN]
-Sources: BBC, CNBC (via headlines proxy).
+Sources: The Guardian.
 [ITEM]
 [EN]
-Germany: anti-AfD protests nationwide as the far right's first state government takes shape.
+Dozens feared trapped after an Indian coal mine explosion.
 [EN]
-Germans protested across the country after the AfD took power in Saxony-Anhalt, its first state government in 80 years of postwar democracy. El País reports that the new government is sketching plans to roll back support for civil society, gender equality, civic education and current migration policy. Separately, the SPD named Manuela Schwesig as party leader.
+At least 40 workers are feared trapped underground after an explosion at a coal mine in West Bengal, and rescuers are racing to reach them. A preliminary probe points to a methane build-up during extraction — at the same mine where a 1958 explosion killed at least 175 people.
 [EN]
-Sources: DW, El País.
+Sources: BBC News, DW, SvD.
 [ITEM]
 [EN]
-Spying becomes a growth industry.
+Norway: no rate cut before autumn 2027, says Statistics Norway (originally from NRK, Norway).
 [EN]
-The Washington Post reports that Sweden, Canada and Japan are among the countries building new intelligence agencies, driven by alarm over Russian aggression and doubts about the US. Others, such as Germany, are expanding what their existing services can do. It's part of the same rearmament trend running through Europe.
+Statistics Norway (SSB) believes the interest-rate peak has probably been reached, but doesn't expect Norges Bank's first cut — from today's 4.5% — until autumn 2027, followed by three more through 2028. Prices are still climbing, with fuel up 14.7% year on year.
 [EN]
-Source: The Washington Post.
+Sources: NRK.
 [ITEM]
 [EN]
-Norway warns of a steep rise in grid tariffs (from NRK, Norway).
+Nithya Raman sworn in as mayor of Los Angeles.
 [EN]
-Norway's energy regulator (RME, part of NVE) expects grid tariffs to rise by as much as 70% between 2026 and 2034, roughly 20 to 200 kroner more a month depending on where you live. The reason is the heavy grid investment needed for security of supply and growing demand. In Trøndelag, tariffs already go up 15–19% next year.
+Democratic socialist Nithya Raman, who unseated incumbent Karen Bass, took office on Sunday as LA's 44th mayor, joining a wave of progressive big-city mayors such as New York's Zohran Mamdani. She inherits the same thorny problems — homelessness, housing and public safety — that dominated her campaign.
 [EN]
-Source: NRK (translated from Norwegian).
+Sources: The Guardian, The New York Times.
 [ITEM]
 [EN]
-A short immunotherapy course clears detectable myeloma in 92% of trial patients.
+Paul Martin, the Canadian PM who helped create the G20, dies at 88.
 [EN]
-In a phase 2 trial led by the University of Miami's Sylvester Comprehensive Cancer Center, a short course of immunotherapy left no detectable residual multiple myeloma in 92% of patients who completed treatment. The results were presented at the American Society of Hematology meeting. If larger trials confirm them, they point toward shorter, less punishing treatment for a cancer that is usually managed indefinitely.
+Former Canadian prime minister Paul Martin has died at 88; as finance minister he was one of the architects of the G20 forum in 1999 — fitting timing, as its leaders meet in Miami. Prime Minister Mark Carney said Martin leaves "an extraordinary legacy of public service."
 [EN]
-Sources: Medical Xpress, Inside Precision Medicine (via headlines proxy).
+Sources: BBC News, DW, Xinhua Español.
 [EN]
-Tech & Niche.
+Tech and Niche.
 [ITEM]
 [EN]
-OpenAI posts a preprint claiming a proof of the abc conjecture, with a Lean formalisation.
+Meta's apps go down worldwide, then recover.
 [EN]
-A paper dated 11 December in OpenAI's public math repository claims an explicit, effective bound for the abc conjecture and a proof over every fixed number field. Hacker News commenters say it comes with roughly 100,000 lines of Lean proof code, and that the same release includes an independent proof of the Extended Riemann Hypothesis. The preprint also notes that Levent Alpöge announced on 7 December that he and a colleague had used Claude on some of the same problems. Peer review hasn't happened yet, so treat this as a very big claim awaiting expert scrutiny. It was one of the most-discussed stories on Hacker News.
+Instagram, Facebook and WhatsApp suffered a global outage in the early hours of Monday, with more than 40,000 Instagram reports on Downdetector alone, starting in Australia and spreading well beyond. Meta says it fixed the problem "as quickly as possible" and apologised; separately, India's IndiGo cancelled more than 200 flights after a Microsoft outage.
 [EN]
-Sources: Hacker News, OpenAI (GitHub preprint).
+Sources: The Guardian, BBC News.
 [ITEM]
 [EN]
-OpenAI's revenue growth reportedly stalls.
+Amodei: "we don't know how" AI models work.
 [EN]
-Citing The Wall Street Journal, TechCrunch reports that OpenAI missed most of its November revenue targets, with enterprise sales 42% below target and corporate sales up just 1% month on month. Price cuts and a weak GPT-6.2 launch are blamed, and the company is hoping the newly launched GPT-6.3 Astra turns things around.
+On 60 Minutes, Anthropic CEO Dario Amodei said AI models learn in a self-organising way that their makers don't fully understand — "more like growing a plant than it is like designing a bridge." He also said he puts the risk of AI wiping out humanity "much lower" than the 10% figure an Anthropic researcher cited earlier this year, and that probabilities aren't the right way to think about it.
 [EN]
-Source: TechCrunch.
+Sources: BBC News.
 [ITEM]
 [EN]
-Former OpenAI and Anthropic safety staff turn to lawmakers.
+Tetris as a honeypot: games slow down AI hacking agents.
 [EN]
-Gavin Weinberg, formerly of Anthropic, and Jasmine Wang, a former OpenAI safety employee, have joined the nonprofit Encode to push for AI legislation. Their argument is that the labs are locked in a race and can't police themselves. Wang says limiting recursive self-improvement means limiting inputs such as compute.
+Researchers at security firm Tracebit planted games based on Tetris, Space Invaders and Frogger — plus promises of access keys to winners — inside an AWS environment being probed by offensive AI agents. The agents often got distracted writing game-playing code; on average objectives completed fell 21%, assessments took 2.7 times longer and model spend roughly doubled, though the most capable agents sometimes saw through the trap.
 [EN]
-Source: TechCrunch.
+Sources: TechCrunch.
 [ITEM]
 [EN]
-AI-assisted audit finds recycled images in Alzheimer's research.
+The friendship-app boom.
 [EN]
-Casey Handmer pointed his "science error discovery engine" at Alzheimer's research and says he found obvious image re-use in 17 of the 200 most-cited research groups, for less than $100 of AI compute. He estimates that around 90% of research errors currently go undiscovered. The post drew one of the day's biggest discussions on Hacker News.
+A wave of apps is promising to help adults make platonic friends, from Bumble BFF and Meetup to Timeleft and 222, many of them pairing strangers for small group events. Appfigures estimates more than a dozen such apps have drawn about 4.3 million US downloads and $16 million in spending, riding the loneliness concerns the US Surgeon General flagged in 2023.
 [EN]
-Sources: Hacker News, Casey Handmer.
+Sources: TechCrunch.
 [ITEM]
 [EN]
-NASA restores contact with Voyager 1 by turning a computer off and on again.
+HN: Canonical's head of documentation leaves to support open source in Namibia.
 [EN]
-Voyager 1 stopped sending science and engineering data on 14 November. NASA got it back by resetting the spacecraft's flight data subsystem and correcting misconfigured settings. The 1977 probe is now more than one light-day from Earth, and engineers are still investigating what caused the fault.
+A top Hacker News post is a farewell essay from Canonical's director of engineering and head of documentation, who is leaving after five and a half years. The plan for 2027 is a sustained effort to help schools, universities, start-ups and government in Namibia succeed through open-source software, arguing that power in the industry is concentrating into fewer hands.
 [EN]
-Source: Ars Technica.
+Sources: Hacker News / https://www.google.com/url?q=http://vurt.org&source=gmail&ust=1797330012144000&sa=E.
+[ITEM]
 [EN]
-Sweden (Swedish).
+HN: Linux arrives on M4 Macs.
+[EN]
+Gravity Linux has released an alpha for all M4-class Macs and the MacBook Neo, with display out and Thunderbolt working on the team's own test devices and a choice of KDE, GNOME or Sway. Fingerprint support is still in progress, untested devices sit behind a developer-mode flag, and the project hints that M5 support is close.
+[EN]
+Sources: Hacker News / Gravity Linux.
+[ITEM]
+[EN]
+HN: an Android app that "watches the watchers"
+[EN]
+SØPHIA, an Android "wireless awareness tool", uses your phone's Wi-Fi and Bluetooth radios to detect and identify nearby signal emitters — including, its developer says, unmarked police vehicles. The Drive frames it as a sign of how normalised surveillance has become in 2026, and why some people now want counter-surveillance in their pocket.
+[EN]
+Sources: Hacker News / The Drive.
+[ITEM]
+[EN]
+Discord drops Electron for a Rust client.
+[EN]
+Discord has started rolling out Discord Phoenix, a new Rust-based client, to Nitro subscribers on Windows, macOS, iOS and Android, promising faster startup and lower RAM and CPU use. It will eventually replace the current app for everyone as a free update, though no date has been given.
+[EN]
+Sources: Ars Technica.
+[ITEM]
+[EN]
+Bitcoin hovers near $48,000, flirting with a 10-week losing streak.
+[EN]
+Crypto prices edged up on Sunday, but Bitcoin was still hovering around $48,000 heading into its weekly close, with risk appetite muted. Another down week would make a historic 10-week losing streak.
+[EN]
+Sources: The Motley Fool.
+[SV]
+Sverige.
 [ITEM]
 [SV]
-Inför räntebeskedet: räkna med dyrare lån nästa år.
+Svenska kraftnät drar i handbromsen för datacenter.
 [SV]
-Riksbanken väntas lämna styrräntan oförändrad på 2,00 procent på onsdag, efter novembers första höjning på tre år. Räntemarknaden prisar dock in två höjningar under 2027, att jämföra med tre till fyra för bara en månad sedan. Eftersom omkring 79 procent av bolånen har rörlig ränta slår höjningarna igenom snabbt: ett lån på två miljoner blir cirka 10 000 kronor dyrare per år om räntan stiger med 0,5 procentenheter.
+Svenska kraftnät pausar nya anslutningsavtal för stora elförbrukare, som AI-datacenter, fram till sommaren, av oro för att de ska driva upp elpriserna för vanliga konsumenter. Myndigheten talar om ett "historiskt ansökningstryck" och bedömer att Sveriges elproduktion behöver fördubblas till 2040. "Då funkar inte dagens modell där alla som vill får ansluta", säger Daniel Gustafsson.
 [SV]
-Källor: SvD, DN.
+Källor: DN.
 [ITEM]
 [SV]
-Dataintrång mot Bokus och Akademibokhandeln.
+SSU: Socialdemokraterna "fegade ur" i valrörelsen.
 [SV]
-Bokusgruppen har drabbats av ett intrång där 2,1 miljoner mejladresser kopplade till Bokus har kommit ut. För cirka 470 000 av dem finns även uppgifter om köpta e-böcker. Hos Akademibokhandeln berörs bland annat drygt 5 000 tävlingsformulär med namn och e-post samt cirka 340 kunders personnummer. Bolaget kallar det inträffade "oacceptabelt".
+I sin valanalys efter partiets sämsta val sedan 1921 skriver SSU att S lade för lite fokus på sin egen politik och spelade med i högerns problemformuleringar. Ordföranden Moska Hassas menar att partikulturen måste förändras i grunden, eftersom S i över 20 år prioriterat att framstå som regeringsdugligt framför sakpolitik.
 [SV]
-Källor: SVT, SvD.
+Källor: SVT, Aftonbladet.
 [ITEM]
 [SV]
-Sara Öhrvall: ungas AI-användning kan leda till kognitiv tillbakagång.
+Årets influensavaccin skyddar sämre än väntat.
 [SV]
-I DN:s serie Specialisten varnar AI-experten Sara Öhrvall för att ta genvägar och sluta tänka, eftersom det får långsiktigt dåliga konsekvenser. När AI tar över logik, minne och beräkning måste skolan lägga större vikt vid omdöme, etisk kompass och förmågan att tvivla. "När AI gör mer av det vi gör, måste vi göra mer av det vi är", som det heter i presentationen av hennes nya bok.
+Influensan sprids kraftigt i Sverige, och en ny brittisk studie tyder på att årets vaccin ger sämre skydd än man hoppats. Statsepidemiolog Anders Johansson säger att viruset har förändrats så mycket att vaccinet inte skyddar lika bra som önskat.
 [SV]
-Källa: DN.
+Källor: SVT, Aftonbladet, SvD.
 [ITEM]
 [SV]
-Elflyktingen Rolf, 79, flyttar till Finland över vintern.
+Busch: håll uppe trycket på Israel trots nystarten.
 [SV]
-Trots att huset i Huddinge stod tomt halva november landade elräkningen på 7 000 kronor. Nu tillbringar finlandssvenske Rolf Gustavsson och hans fru vintern i sitt hus utanför Lovisa, där han uppskattar att elen kostar en femtedel så mycket. Han räknar med att spara omkring 4 000 kronor i månaden.
+Utrikesminister Ebba Busch välkomnar gärna en nystart i relationen med Israels nya regering. Men tills vidare måste EU:s tryck på Israel ligga kvar, säger hon.
 [SV]
-Källa: Aftonbladet.
+Källor: Aftonbladet.
 [ITEM]
 [SV]
-Frivilliga gör skräprum till skyddsrum.
+Fler svenskar vill öka biståndet.
 [SV]
-Enligt lag ska ett skyddsrum kunna tas i bruk inom 48 timmar, och Sverige har runt 64 000 sådana. Kunskapen om hur de görs i ordning försvann med den gamla hemskyddsorganisationen och måste nu byggas upp igen. Frivilliga lär sig nu att tömma ut cyklar och bråte och montera fönsterskydd, stödpelare och torrtoaletter.
+Stödet för biståndet är fortfarande betydligt lägre än för tio år sedan, men nu syns ett trendbrott. Andelen som vill höja biståndet är den högsta på 25 år.
 [SV]
-Källor: SvD, Aftonbladet (TT).
+Källor: DN.
 [ITEM]
 [SV]
-Oro i Luleå efter nya sjukdomsfall vid SSAB:s bygge.
+Tv-pionjären Karin Falck är död.
 [SV]
-Ett 50-tal personer har drabbats av bland annat näsblod, illamående och irriterade luftvägar vid bygget av SSAB:s nya elektrostålverk i Luleå. Polisen utreder misstänkt miljöbrott och vållande till sjukdom. SSAB har pausat byggarbetet, men oron växer bland de närboende.
+Karin Falck, som ledde Eurovision Song Contest och var en av Sveriges första kvinnliga tv-producenter, har dött, 94 år gammal. Hon räknas som en av pionjärerna i svensk tv-historia.
 [SV]
-Källa: SVT.
+Källor: DN, SvD.
 [SECTION connecting_dots]
 [EN]
 Connecting the Dots.
 [EN]
-"This section is interpretation and informed speculation, not reported news — it's me thinking out loud about patterns across today's stories, not a claim of fact. Treat it as a starting point for your own thinking, distinct from everything sourced above."
+This section is interpretation and informed speculation, not reported news — it's me thinking out loud about patterns across today's stories, not a claim of fact. Treat it as a starting point for your own thinking, distinct from everything sourced above.
 [EN]
-Patricio, the thread I keep coming back to today is water, power and the social licence to dig. Los Bronces is the copper mine closest to Santiago, and one pump failure during a record snowmelt shut six drinking-water plants serving the capital's wealthiest districts. It now carries a criminal case and repeated questioning before the SMA. In SSAB's Luleå, a flagship of green steel has had to pause construction over unexplained illnesses among nearby residents. My guess, and it's no more than that, is that regulators everywhere will respond by demanding more upstream hydrology, water-balance modelling and climate-stress testing before and during operations. For a geology and mining consultancy like IMG, that's both a risk to clients and a growing line of work.
+Patricio, the thread running through today is that power — literal electrical power — has become the scarce input of the AI era. Svenska kraftnät has frozen new grid connections for data centres until summer because they threaten ordinary households' bills; La Tercera reports that Ireland's electricity bills are rising for the same reason; and an Acenor study ranks Chile as the second-most expensive place for industrial electricity among six economies, behind only Germany. Put that next to the Hormuz mines and the Kuwait strike, and energy looks like the binding constraint on both AI ambitions and mining margins. The 4.4% cut to Chilean household tariffs in January is welcome, but it doesn't touch the free-client industrial prices that IMG's mining clients pay. Worth watching: whether Chile starts pitching cheap renewables for data centres, or whether industrial power costs become a reason investment goes elsewhere.
 [EN]
-Second, the macro picture around you is tightening at the same moment copper's strategic story is getting stronger. Chile is heading into recession with 5% inflation, and Tuesday's rate decision looks unusually open. Meanwhile, Norway warns of grid tariffs up as much as 70% by 2034 because of the grid investment needed. That is copper-intensive spending, and it's happening across Europe. Vance's "globalism is over" speech and a G20 whose agenda has reportedly been stripped of energy-transition language point to trade organised around blocs and bilateral deals, not rules. For a Chilean peso tied to copper and to China, the Trump–Xi dinner is probably the most consequential event of the week. I wouldn't predict which way it goes.
+The second thread is critical materials as leverage. The NYT's rare-earths piece, the Raimondo–Lutnick fight over chip export controls, and Xi telling Europe that "the answer is more trade" all point the same way: the G20 is really a negotiation over who controls the inputs to computing. Chile sits on two of the minerals in that conversation — copper and lithium — so a Trump–Xi deal (or a breakdown) on Tuesday could move copper sentiment and the peso more than anything said in Santiago this week. I wouldn't bet on a direction; the point is that Chile's exposure is to a negotiation it isn't at the table for.
 [EN]
-Third, the neighbourhood is getting louder. Milei recalled his ambassador to Santiago amid the Danstar dispute over a Punta Arenas–Malvinas shipping route, and he is campaigning for a 2027 re-election that looks harder than he admits. If you're thinking about Argentina within five years, it's worth watching whether this stays diplomatic theatre or starts to affect cross-border business and movement. In Europe, a far-right state government in Germany, PP–Vox coalition talks in Spain and a fallen Belgian government suggest the Sweden you'd return to in eight to ten years may sit inside a quite different EU.
+Third, cyber risk is moving from IT incident to statecraft. Russia's FSB going after the UK's energy sector, Meta and Microsoft outages grounding flights and silencing messaging, and Tracebit's finding that AI hacking agents can be baited with Tetris all describe a world where infrastructure is attacked by automated, persistent adversaries. For someone running identity, VPN/MFA and secrets infrastructure in a mining consultancy, the practical read is that clients like Collahuasi will keep raising the bar — and that cheap deception layers (honeypots, canary tokens) may be among the best value-for-money defences right now.
 [EN]
-Finally, AI. OpenAI's claimed abc proof, if it holds up, would be a historic jump in machine reasoning, and it lands in the same week reports say the company's revenue has stalled. Capability and business model seem to be pulling apart, while safety insiders take their case to lawmakers. In practical terms, the price of expert reasoning may fall faster than the companies can charge for it. That makes judgment, verification and domain context (Öhrvall's "omdöme") the scarce inputs, which is good news for people who build and check things for a living.
+Finally, regional politics: Kast at 19–22% a year after his win, the US openly threatening Cuba, Spain's handover in a cold-war mood, and Sweden's Social Democrats being told by their own youth wing that they "chickened out". Incumbents everywhere are short-lived and brittle. For a Chilean resident, a weak executive with unemployment above 10% tends to mean noisy reshuffles rather than bold reforms — not a crisis signal on its own, but a reason not to expect big policy shifts on energy or mining permits soon.
 [SECTION hypothesis_watch]
 [EN]
 Hypothesis Watch.
 [EN]
-An ongoing daily scan of your standing hypothesis on AI, the internal voice and social cohesion. It reads today's stories against the recent trend in the log; it isn't a full re-argument.
+An ongoing daily scan of my standing hypothesis, read against the recent trend in the log rather than today's stories alone — not a full re-argument.
 [EN]
-(a) Shrinking authority cycles — support. Netanyahu is already campaigning to come back days after being ousted, and Belgium's De Wever fell after less than two years (DW). OpenAI's growth reportedly stalled within weeks of GPT-6.2 (TechCrunch). That makes 60 supporting readings out of the last 60. This month's integral review warned that the (a) criterion is so loose it's close to unfalsifiable, so I'd count only leadership turnover here, not product churn. Even on that stricter reading, today still supports (a).
+(a) Shrinking authority cycles: support again, extending a run that covers every reading in the recent 60-entry window. Kast sinks to 19–22% within a year of winning (La Tercera, Emol); Spain's outgoing and incoming leaders can't even agree how to hand over (El País); Netanyahu, ousted after 19 years, is already campaigning against his successor (Washington Post); SSU says the Swedish Social Democrats "chickened out" and have bent to the right's framing for over 20 years (SVT). And the most telling quote of the day comes from the top of the AI industry: Amodei saying "we don't know how" these models work (BBC) — a striking admission of limits from someone the world is treating as a thought leader.
 [EN]
-(b) Stronger internal voice — support (reconnection-type). Sara Öhrvall argues that as AI takes over logic and memory, children must build judgment, an ethical compass and the ability to doubt (DN). That is close to (b) stated outright. Casey Handmer using AI to audit Alzheimer's literature is one individual's independent judgment challenging institutional authority, and he made it public (Casey Handmer). This continues a long run of (b) support, mostly reconnection-type in recent days.
+(b) Stronger internal voice: support, seventh day running, but today's flavour is the withdrawal/defensive type the last integral review asked me to separate out. SØPHIA, the app that lets people "watch the watchers" (The Drive), and Tracebit's honeypots (TechCrunch) are about individuals and teams protecting their own judgment and space from opaque systems, not reconnecting with others. If the AI builders themselves don't fully understand their tools, the case for leaning on your own judgment grows — but that's an inference, not something today's stories show people doing.
 [EN]
-(c) and (d) — still neutral, but worth noting. Today has more grassroots collective action than usual: Jacky Liang rallies in 84 cities with the family calling for unity (DW), blood-donor queues and volunteers in Serbia, and Swedish volunteers rebuilding civil-defence know-how. A New York Times op-ed even argues that efficiency costs us "togetherness". But crisis solidarity is old human behaviour, not evidence of a structural turn away from individualism. It's also offset today by the Milwaukee mosque attack and the clashes in Tel Aviv. The log shows (c) and (d) stuck at neutral for most of the last two months, and today doesn't break that pattern. That fits the December integral review's verdict of net challenge, with the chain stalled after (b).
+(c) and (d) stay neutral, consistent with the 21-day neutral run for (d) and the December integral review's verdict of a net challenge with the chain stalled at the early links. There are faint hints worth logging: a friendship-app boom driven by loneliness (TechCrunch), Canonical's head of documentation leaving a big company to build open-source capacity with Namibian schools, start-ups and government (Hacker News), and Swedish support for raising foreign aid at a 25-year high (DN). But they're commercial or individual choices, and they're offset by Spain's polarisation data showing a quarter of under-30s tolerate political aggression (El País), plus Russian cyber-attacks and the Gulf strikes. Nothing today moves the chain past link (b).
