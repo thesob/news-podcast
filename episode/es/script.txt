@@ -1,248 +1,297 @@
 [SECTION intro]
 [ES]
-Resumen Diario — lunes 14 de diciembre de 2026.
+Resumen Diario, 15 de diciembre de 2026.
+
 [ES]
-¡Buenos días! Este es tu resumen de noticias del lunes 14 de diciembre de 2026: el G20 arranca en Florida, una ola de ciberataques sacude a varios gobiernos y España prepara el relevo en La Moncloa.
-[ES]
-Nota sobre las fuentes: hoy todas las fuentes de la lista respondieron, algunas solo a través del proxy de extracción (Reuters, AP y dos artículos de El País y The Guardian). Dos fuentes contenían instrucciones incrustadas, que ignoré: un pasaje de The Guardian que el proxy ya había marcado como posible instrucción y una línea en un anuncio de empleo de Ars Technica.
+Nota sobre las fuentes: hoy no pudimos leer directamente El País, BBC, BBC News Mundo, DW, AP, Reuters, The New York Times, The Washington Post, Ars Technica, DN, Aftonbladet ni SvD. Cubrimos el hueco con Al Jazeera, Xinhua, La Tercera, Emol y SVT, con los textos de The Guardian que llegan por nuestro servicio de titulares y, para España y algún dato puntual, con Infobae/EFE, Qué!, El Español, La Nación, RPP, France 24 y Euronews.
+
 [SECTION news]
 [ES]
 Titulares.
+
 [ITEM]
 [ES]
-El G20 arranca en Miami con Putin por video y Ucrania fuera de la sala.
+Putin niega la invasión ante el G20 y los europeos le responden.
+
 [ES]
-La cumbre del G20 comienza hoy en el complejo de golf de Donald Trump en Doral, con unos 35 países y una agenda centrada en crecimiento, inteligencia artificial y seguridad energética; el clima y el desarrollo quedaron fuera. La polémica está en quién no fue invitado: Volodímir Zelenski, el sudafricano Cyril Ramaphosa y la ONU, mientras Vladímir Putin participará por videoconferencia.
+La cumbre del G20 arrancó el lunes en el club de golf de Donald Trump en Miami con una fuerte división sobre Ucrania. Por videollamada, Vladímir Putin dijo que la guerra "no fue una invasión" y exigió un referéndum ucraniano como condición para la paz; el británico Andy Burnham fue uno de los líderes que le replicaron. Trump, por su parte, contó que habló con Putin para buscar un alto el fuego del 24 al 26 de diciembre. Xi Jinping aprovechó el foro para criticar el proteccionismo, y hoy se reúne con Trump.
+
 [ES]
-El primer ministro británico, Andy Burnham, dijo que no se levantará de la mesa y que denunciará “inequívocamente” la invasión rusa, a lo que Trump respondió que espera un trato “respetuoso”. Zelenski, por su parte, confía en que Noruega transmita la postura ucraniana, y Xi Jinping, tras reunirse con Ursula von der Leyen y António Costa, defendió que la respuesta a las tensiones comerciales con Europa es “más comercio”.
-[ES]
-Fuentes: Al Jazeera, BBC News, DW en Español, Reuters, The New York Times, NRK, SVT Nyheter, Xinhua Español.
+Fuentes: The Guardian, Al Jazeera, Xinhua, RPP, France 24.
+
 [ITEM]
 [ES]
-Un terremoto en el noroeste de China deja al menos 61 muertos.
+Colombia rompe relaciones con Cuba y Nicaragua.
+
 [ES]
-Un sismo de magnitud 5,8 según las autoridades chinas (5,4 según el servicio geológico de EE. UU.) sacudió el condado de Huining, en la provincia de Gansu, de madrugada y derrumbó viviendas y edificios. Hay al menos 61 fallecidos (59 en Gansu y dos en Ningxia) y 121 heridos, según la televisión estatal.
+El presidente Abelardo de la Espriella anunció el lunes la ruptura y dio 24 horas a los diplomáticos de ambos países para marcharse. Alegó abusos contra los derechos humanos y dijo que no mantendrá vínculos con regímenes autoritarios. En el mismo discurso anunció un recorte de 3,2 billones de pesos y pidió al Congreso poderes extraordinarios para reducir la administración pública. Al publicarse las notas, ni La Habana ni Managua habían respondido oficialmente.
+
 [ES]
-La nieve y las carreteras heladas complican el rescate de las decenas de personas que podrían seguir atrapadas, y Xi Jinping ordenó “máximos esfuerzos” en las labores de búsqueda.
-[ES]
-Fuentes: BBC News, DW en Español, Reuters, The New York Times, The Washington Post, Xinhua Español, NRK, DN.
+Fuentes: La Tercera, Al Jazeera, Xinhua, NRK.
+
 [ITEM]
 [ES]
-Serbia, de luto por las explosiones en una fábrica de municiones.
+Irán dice que ocho petroleros chocaron con minas en Ormuz.
+
 [ES]
-Una cadena de explosiones en la planta de Prva Iskra, en Barič, a unos 30 kilómetros de Belgrado, dejó ya 14 muertos y más de 1.770 heridos; el Gobierno decretó tres días de luto nacional. Las autoridades no descartan un sabotaje, aunque piden no especular, y el máximo responsable de la fábrica se dijo “dispuesto a asumir la responsabilidad”.
+Las fuerzas armadas iraníes aseguran que ocho petroleros golpearon minas en el estrecho en un solo día y rechazan la versión de Estados Unidos, que sostiene que el paso es seguro. Además, el jefe de seguridad Mohsen Rezaei amenazó con atacar cualquier lugar desde el que se lancen ataques contra Irán. Conviene tomar la cifra como una afirmación de parte, no como un hecho confirmado. El mercado, de momento, no entró en pánico: el Brent había cerrado el viernes en 84,77 dólares, su nivel más bajo desde agosto.
+
 [ES]
-The New York Times informa de que material de fábricas serbias se ha revendido durante años a Ucrania, lo que alimenta especulaciones sobre una posible mano rusa, sin pruebas por ahora. El País subraya que la tragedia llega con un Gobierno en funciones y muy desacreditado tras su derrota electoral frente a la Lista Estudiantil.
-[ES]
-Fuentes: BBC News Mundo, El País, The New York Times, Al Jazeera, SVT Nyheter, Aftonbladet, The Washington Post.
+Fuentes: Al Jazeera, La Tercera.
+
 [ITEM]
 [ES]
-Ola de ciberataques: Londres señala al FSB y Australia pide control humano de la IA.
+Feijóo sienta a Vox en el traspaso de poderes.
+
 [ES]
-El Reino Unido acusó a la unidad Centro 16 del FSB ruso de un ciberataque contra su sector energético en junio, el primero de este tipo atribuido al Estado ruso contra infraestructura británica, y anunció sanciones; según los funcionarios, el suministro nunca estuvo en riesgo. Burnham prometió una “respuesta contundente”.
+Tras más de dos horas de reunión con Pedro Sánchez en la Moncloa, Alberto Núñez Feijóo ofreció a Vox un puesto en el equipo de transición, y el partido de Santiago Abascal aceptó. PP y Vox quieren cerrar su programa de gobierno antes del 23 de diciembre, cuando se constituyen las Cortes. No todo está atado: Vox advierte que no entrará en el Gobierno si el Partido Popular Europeo condiciona sus políticas. Horas después, la Eurocámara aplazó al menos hasta febrero el voto del tratado sobre Gibraltar, como quería Feijóo.
+
 [ES]
-En Australia, que la oposición describe como “bajo asedio cibernético”, Anthony Albanese se reunió con Sam Altman, Dario Amodei y Sundar Pichai al margen del G20 y les pidió que “los humanos mantengan el control” de la IA. Woolworths lleva casi una semana sin poder repartir a domicilio y ha perdido unos 180 millones de dólares australianos en ventas, mientras datos de Australia Post y Monash IVF circulan en la red; OpenAI asegura no haber hallado vínculos entre sus modelos y los ataques.
-[ES]
-Fuentes: The Guardian, BBC News, Al Jazeera, Sydney Morning Herald, Aftonbladet.
+Fuentes: Qué!, El Español, Infobae/EFE.
+
 [ITEM]
 [ES]
-Irán ataca una base en Kuwait y la tensión en Ormuz no cede.
+El terremoto del noroeste de China deja 62 muertos.
+
 [ES]
-La Guardia Revolucionaria iraní afirmó haber golpeado un centro de comunicaciones para drones estadounidenses en la base Ali Al Salem, el primer ataque contra Kuwait desde el de noviembre que mató a dos italianos. Kuwait condenó los “reiterados y criminales ataques iraníes” y se reservó el derecho a la legítima defensa.
+Un sismo de magnitud 5,8, a solo 10 kilómetros de profundidad, sacudió Gansu en la madrugada del lunes y también causó víctimas en la vecina Ningxia. Pekín elevó la respuesta de emergencia al segundo nivel más alto. Gansu movilizó a más de mil rescatistas, y las autoridades sanitarias enviaron a 237 trabajadores médicos y 67 ambulancias.
+
 [ES]
-Irán sostiene además que varios buques chocaron con minas en el estrecho de Ormuz, algo que Washington niega. Es un recordatorio de por qué el petróleo, el oro y el dólar se movieron este año justo al revés de lo que pronosticaban los economistas.
-[ES]
-Fuentes: Al Jazeera, DW en Español, La Tercera.
+Fuentes: Xinhua Español, Al Jazeera, Emol.
+
 [ES]
 España y Latinoamérica.
+
 [ITEM]
 [ES]
-Sánchez y Feijóo se ven en La Moncloa para pactar la transición, con las espadas en alto.
+Las pensiones españolas subirán un 3,5 % en 2027.
+
 [ES]
-Por primera vez en casi dos años, el presidente en funciones y el ganador de las elecciones del 29-N se reúnen hoy para fijar los equipos de traspaso de poderes, que en el lado socialista encabezará Carlos Cuerpo. El clima es de desconfianza: La Moncloa cree que el PP quiere “gobernar antes de tiempo”, sin haber sido investido, y Génova acusa al Gobierno de no informarle.
+El Consejo de Ministros tiene previsto aprobar hoy la subida de las pensiones contributivas. Las mínimas, las no contributivas y el ingreso mínimo vital crecerán bastante más, entre un 8,8 % y un 14,2 % según la modalidad. Como telón de fondo, la inflación interanual de noviembre bajó al 4,1 % gracias a los carburantes.
+
 [ES]
-Feijóo llevará una lista de 93 peticiones de documentación, mientras el Ejecutivo saliente solo acepta compartir información reservada de forma verbal hasta que haya investidura.
-[ES]
-Fuentes: El País.
+Fuente: Infobae/EFE.
+
 [ITEM]
 [ES]
-Uno de cada cuatro jóvenes españoles ve justificable, a veces, agredir a un político.
+Chile: Kast hace autocrítica y la Cámara le gana un pulso por el empleo.
+
 [ES]
-El Atlas de la Polarización de More in Common, con 2.315 entrevistas realizadas en noviembre, muestra que en torno al 90 % de los españoles rechaza en cualquier circunstancia las agresiones y amenazas contra políticos. Pero entre los centennials (18 a 29 años) un 25 % cree que agredir a un político puede estar justificado en raras ocasiones.
+A un año de su triunfo electoral, el presidente José Antonio Kast reconoció la decepción ciudadana y admitió que el año fue más duro de lo esperado. Con el desempleo en 10 %, la Cámara aprobó contra el criterio del Gobierno, pero con votos oficialistas, una ayuda para cesantes de 250.000 pesos mensuales durante tres meses. El ministro de Hacienda, Jorge Quiroz, cuestionó su constitucionalidad. El Ejecutivo promete su propio paquete de empleo para la próxima semana.
+
 [ES]
-Los votantes de Vox son el grupo más permisivo: un 16 % justificaría empujar o abofetear a un político y un 41 % insultarlo en persona.
-[ES]
-Fuentes: El País.
+Fuente: La Tercera.
+
 [ITEM]
 [ES]
-La UE aplaza, a petición de España, levantar las sanciones a Delcy Rodríguez.
+El dólar ronda los 1.030 pesos chilenos antes del Banco Central.
+
 [ES]
-La jefa de la diplomacia europea, Kaja Kallas, cree que deben retirarse las sanciones a la presidenta encargada de Venezuela porque “no solemos sancionar a jefes de Estado”, pero aceptó la petición del Gobierno español en funciones de esperar al nuevo Ejecutivo. El PP se opone mientras sigan presos “más de 300 presos políticos”, según Feijóo.
+El peso chileno abrió la semana a la baja, con el cobre cayendo 1,24 % hasta 5,33 dólares la libra. Un analista citado por Emol lo vincula también a las dudas sobre la demanda de centros de datos para IA. Se espera que el Banco Central mantenga hoy la tasa en 4,5 % y publique mañana su informe de política monetaria.
+
 [ES]
-El problema es el calendario: la decisión requiere unanimidad y las sanciones contra otras 68 personas vencen el 10 de enero, así que podrían decaer si no hay acuerdo antes.
-[ES]
-Fuentes: DW en Español.
+Fuente: Emol.
+
 [ITEM]
 [ES]
-Chile: Kast llega al año de su triunfo con su peor nota en Cadem.
+Venezuela indulta a más de mil personas.
+
 [ES]
-A doce meses de ganar la presidencia, José Antonio Kast registra un 22 % de aprobación (siete puntos menos) y un 73 % de desaprobación. La caída golpea incluso a sus votantes de segunda vuelta, entre quienes el apoyo bajó 13 puntos, hasta el 43 %.
+La presidenta encargada, Delcy Rodríguez, anunció un decreto para personas procesadas o condenadas por violencia política y "desestabilización". Más de 300 estaban en prisión; el resto cumplía medidas cautelares o penas alternativas. La cifra podría llegar a unas 1.200, y el secretario de Estado estadounidense, Marco Rubio, celebró la medida.
+
 [ES]
-El ánimo general es sombrío: el 72 % cree que el país va por mal camino, el 87 % ve la economía estancada o en retroceso y el 91 % califica de mala la situación del empleo, que encabeza las prioridades para 2027.
-[ES]
-Fuentes: La Tercera.
+Fuentes: La Tercera, NRK.
+
 [ITEM]
 [ES]
-Washington sube la presión sobre Cuba y deja entrever una acción militar.
+Perú declara emergencia sanitaria por El Niño.
+
 [ES]
-Según The New York Times, citado por La Tercera, el Gobierno de Trump habría transmitido a la cúpula cubana que se exilie en Turquía o se arriesgue a una operación como la que capturó a Nicolás Maduro en enero; The Atlantic apunta a que una incursión podría llegar antes de fin de año. Trump dice que Cuba “está al límite” tras casi un año de bloqueo de combustible, con apagones y crisis humanitaria.
+El Ministerio de Salud peruano decretó una emergencia nacional de 90 días ante el fenómeno El Niño 2026-2027. El objetivo es proteger la salud de la población antes de que lleguen los peores efectos.
+
 [ES]
-En la isla, cuenta El País, conviven el escepticismo, el miedo a un ataque y, en parte de la población, el deseo de que algo cambie ya.
-[ES]
-Fuentes: La Tercera, El País.
+Fuente: Xinhua Español.
+
 [ITEM]
 [ES]
-Argentina: se frena una fuente clave de dólares y el BCRA mira a la cosecha.
+La ONU baraja un secretario general interino.
+
 [ES]
-Empresas y provincias habían liquidado unos 19.200 millones de dólares procedentes de emisiones de deuda en el último año, pero ese flujo se cortó en noviembre. Ahora el Banco Central confía en los ingresos de la cosecha fina, con Vaca Muerta y la incertidumbre global como factores clave para el tipo de cambio.
+Tras diez votaciones informales desde julio, el Consejo de Seguridad sigue sin acordar quién sucederá a António Guterres. Estados Unidos y Rusia han planteado un interino desde el 1 de enero. La costarricense Rebeca Grynspan fue la más apoyada en el último sondeo, con 11 votos favorables y 4 en contra, dos de ellos de miembros permanentes; el argentino Rafael Grossi quedó más lejos. La próxima ronda es mañana.
+
 [ES]
-Fuentes: La Nación (vía proxy de titulares).
+Fuente: La Nación.
+
 [ES]
 Mundo.
+
 [ITEM]
 [ES]
-Israel cambia de tono: Eisenkot irá a Mar-a-Lago y vuelve el embajador a Madrid.
+Estados Unidos e India firman un acuerdo comercial.
+
 [ES]
-El nuevo primer ministro, Gadi Eisenkot, se reunirá la próxima semana con Trump en Florida. Su canciller, Yair Lapid, calificó el sufrimiento en Gaza de “tragedia humana”, anunció que Israel volverá a tener embajador en Madrid y reabrirá su embajada en Irlanda, y proclamó que “la política de boicots termina hoy”.
+India comprará unos 500.000 millones de dólares en productos estadounidenses durante cinco años, incluidos energía, aviones y chips para centros de datos. A cambio, sus juguetes, cueros, diamantes y joyas tendrán mejor acceso. Faltan el texto definitivo y los trámites internos en India, y varios analistas dudan de que la cifra sea realista.
+
 [ES]
-Hamás acusa a Lapid de querer “encubrir crímenes”, y Benjamin Netanyahu moviliza a sus seguidores contra el nuevo Gobierno, con choques con la policía en Tel Aviv.
-[ES]
-Fuentes: El País, BBC News, DW en Español, The Washington Post, The New York Times.
+Fuente: Al Jazeera.
+
 [ITEM]
 [ES]
-Canadá e India firman un amplio acuerdo comercial.
+Serbia busca respuestas tras la explosión de Barič.
+
 [ES]
-Mark Carney anunció un pacto “histórico” que reduce o elimina aranceles sobre el 95 % del comercio bilateral y aspira a más que duplicarlo para 2030. Es otra señal de cómo los países diversifican socios en plena guerra comercial de Estados Unidos.
+Al menos 14 personas murieron y más de 1.700 pidieron atención médica tras las explosiones del sábado en una fábrica de explosivos cerca de Belgrado. Casi todas las casas del pueblo quedaron dañadas, y voluntarios reparten ayuda a miles de desplazados con el invierno encima. La fiscalía investiga, el sabotaje no está descartado y el director de la fábrica dice que llevaba tiempo advirtiendo de los riesgos.
+
 [ES]
-Fuentes: The New York Times, The Washington Post.
+Fuente: SVT Nyheter.
+
 [ITEM]
 [ES]
-Nigeria, el segundo país más letal del mundo por conflictos en 2026.
+Primer ataque israelí en Líbano con Eisenkot en el poder.
+
 [ES]
-Según el observatorio Acled, más de 15.400 personas murieron en Nigeria por violencia armada hasta el 30 de noviembre, una cada 34 minutos, solo por detrás de Ucrania. La expansión yihadista, el bandidaje y los choques comunitarios alimentan la preocupación de cara a las presidenciales de enero de 2027.
+El ejército israelí bombardeó el lunes instalaciones subterráneas que atribuye a Hezbolá en el valle de la Becá. Según el diario Maariv, es el primer ataque en Líbano aprobado por el nuevo primer ministro, Gadi Eisenkot. No había un balance inmediato de víctimas, y llega mientras simpatizantes de Hezbolá cortan calles en Beirut.
+
 [ES]
-Fuentes: BBC News.
+Fuente: Al Jazeera.
+
 [ITEM]
 [ES]
-Australia recuerda Bondi un año después, todavía en busca de unidad.
+Londres acusa a Rusia de un ciberataque a su sector energético.
+
 [ES]
-Cientos de personas guardaron un minuto de silencio en la playa de Bondi al cumplirse un año del ataque de Janucá, que dejó 15 muertos (una víctima más falleció el mes pasado). Muchos esperaban que el país saliera más unido, pero ese esfuerzo sigue a medio camino y la imagen de nación armoniosa sigue rota.
+El Gobierno británico afirma que el FSB ruso "casi con certeza" atacó un objetivo energético del país en junio. El impacto fue limitado y no puso en riesgo el suministro. Londres sancionó a la unidad señalada, el Centro 16, y prevé que Rusia intensifique sus ataques híbridos en Europa en 2027.
+
 [ES]
-Fuentes: BBC News, The New York Times, DW en Español, The Guardian, Reuters.
-[ITEM]
-[ES]
-Muere Paul Martin, ex primer ministro de Canadá.
-[ES]
-Paul Martin, que gobernó Canadá a mediados de los 2000, murió a los 88 años. Legalizó el matrimonio igualitario y trabajó por mejorar las condiciones de vida de los pueblos indígenas; Mark Carney destacó su “extraordinario legado de servicio público”.
-[ES]
-Fuentes: BBC News, The New York Times, Xinhua Español.
+Fuente: Al Jazeera.
+
 [ES]
 Tecnología y Nicho.
+
 [ITEM]
 [ES]
-Caída mundial de Instagram, WhatsApp y Facebook.
+Oracle dice tener pagada su apuesta por la IA hasta 2030.
+
 [ES]
-Desde la madrugada, miles de usuarios en numerosos países reportan fallos en los servicios de Meta, incluidos WhatsApp Business y Muse, su agente de IA recién lanzado. La empresa dice estar resolviendo el problema, sin explicar todavía la causa.
+La empresa ingresó 22.100 millones de dólares en el trimestre, un 38 % más, y asegura que su expansión está financiada hasta el año fiscal 2030. El otro lado de la moneda: el flujo de caja libre fue negativo en 24.400 millones, los contratos pendientes quedaron por debajo de lo esperado y la acción sigue cerca de su mínimo anual.
+
 [ES]
-Fuentes: DW en Español, The Guardian, SvD, Aftonbladet.
+Fuente: TechCrunch.
+
 [ITEM]
 [ES]
-Lo que más piden los usuarios de Claude: una IA más segura.
+Una ola de ataques con IA golpea webs del Gobierno de EE. UU.
+
 [ES]
-Anthropic entrevistó a 490.074 usuarios de 180 países, y la petición más repetida fue desarrollar la IA de forma más segura (32 %), seguida de mejorar el acceso (27 %). La mayoría ve un efecto positivo en su propia vida, pero negativo para los demás; entre los creativos autónomos el balance es un 39 % negativo.
+Los atacantes explotan NemesIIS, un fallo del software de servidores web de Microsoft que permite tomar el control sin contraseña. Dos firmas detectaron ataques a al menos 80 sistemas públicos con una herramienta de IA llamada Artex. Microsoft publicó un parche el 8 de diciembre, pero muchos servidores siguen sin actualizar. Suecia también ha pedido a sus organizaciones actuar de inmediato ante un fallo crítico de Microsoft que ya se está explotando.
+
 [ES]
-TechCrunch advierte del sesgo de autoselección: participaron voluntariamente personas que ya usan IA.
-[ES]
-Fuentes: TechCrunch.
+Fuentes: TechCrunch, Nyheter24.
+
 [ITEM]
 [ES]
-Tetris contra los hackers de IA.
+¿El mejor antídoto contra un hacker de IA? El Tetris.
+
 [ES]
-La firma de seguridad Tracebit sembró juegos tipo Tetris, Space Invaders o Frogger, con la promesa de claves de acceso como premio, en un entorno de AWS atacado por agentes de IA. Los agentes completaron un 21 % menos de objetivos, tardaron 2,7 veces más y casi duplicaron su gasto; algunos llegaron a tratar el juego como su misión principal, aunque los modelos más avanzados a veces detectaron la trampa.
+Investigadores de Tracebit comprobaron que algunos agentes de IA encargados de atacar un sistema se distraían si encontraban juegos como Tetris, Pong o Frogger. Algunos abandonaron por completo su misión para seguir jugando. Es una idea simpática y quizá útil: hacer que el atacante pierda tiempo y recursos.
+
 [ES]
-Fuentes: TechCrunch.
+Fuentes: The Guardian, TechCrunch.
+
 [ITEM]
 [ES]
-Gravity Linux ya funciona en los Mac con M4.
+OpenAI lanza Skydive para manejar el ordenador con la voz.
+
 [ES]
-El proyecto lanzó una versión alfa para todos los Mac de clase M4 y el MacBook Neo, con Vulkan 1.4, salida de pantalla y Thunderbolt, y a elegir entre KDE, GNOME y Sway. Aún quedan límites, como el lector de huellas o un HDR poco fiable, y el equipo dice haber avanzado mucho con los M5; fue de lo más votado hoy en Hacker News.
+La nueva función de ChatGPT para escritorio hace clic, escribe y dibuja siguiendo órdenes habladas, con hasta 300 clics por minuto en su modo más rápido. Solo está disponible en los planes Pro, con horas semanales limitadas. Sus creadores destacan su valor para personas con discapacidad.
+
 [ES]
-Fuentes: Hacker News, Gravity Linux.
+Fuentes: TechCrunch, Al Jazeera.
+
 [ITEM]
 [ES]
-Discord abandona Electron por un cliente en Rust.
+En Hacker News: deja Canonical para llevar código abierto a Namibia.
+
 [ES]
-Discord empezó a desplegar entre sus suscriptores Nitro “Phoenix”, una nueva aplicación escrita en Rust que promete arranques más rápidos y menos consumo de memoria y CPU. Reemplazará gratis a la actual en escritorio y móvil, aunque aún no hay fecha.
+Daniele Procida, director de ingeniería y responsable de documentación en la empresa de Ubuntu, se marcha a fin de año. Dedicará 2027 a ayudar a escuelas, universidades, empresas y organismos públicos de Namibia a prosperar con software libre. Reconoce que hay riesgos y que después necesitará volver a un trabajo pagado.
+
 [ES]
-Fuentes: Ars Technica.
-[ITEM]
-[ES]
-El ADN antiguo retrasa el origen de las razas de perro hasta la Edad Media.
-[ES]
-Un estudio genético muestra que, hasta hace relativamente poco, los perros europeos se parecían mucho a sus ancestros de la Edad del Bronce. La mayoría de las razas actuales se fijó en el siglo XIX, cuando los clubes caninos empezaron a exigir que los perros no solo hicieran un trabajo, sino que además lo parecieran.
-[ES]
-Fuentes: Ars Technica, Hacker News.
+Fuente: Blog de Daniele Procida, vía Hacker News.
+
 [ES]
 Suecia y Noruega.
+
 [ITEM]
 [ES]
-Suecia congelará el impuesto a la electricidad.
+El Partido del Centro sueco pierde a la mitad de sus votantes.
+
 [ES]
-El ministro de Energía, Carl-Oskar Bohlin (M), anunció en Agenda de SVT que el Gobierno tomará la iniciativa “lo antes posible” para eliminar la indexación automática del impuesto a la electricidad, que lo sube cada año con la inflación. “Es indignante mantenerla cuando hogares y empresas están de rodillas”, dijo.
+La encuesta de diciembre de SVT y Verian deja a Centerpartiet en 3,6 %, por debajo del umbral del 4 % para entrar en el Parlamento, apenas tres meses después de las elecciones. Los Moderados suben a 24,4 %, su mejor dato con Verian desde 2018. En la socialdemocracia también hay relevo: el veterano Peter Hultqvist deja la portavocía de Defensa tras casi 16 años y habla de dar paso a alguien nuevo.
+
 [ES]
-Sin el cambio, el impuesto pasaría de 36,0 a 36,2 öre por kilovatio hora en enero; los Demócratas de Suecia exigen eliminarla como condición para el próximo acuerdo presupuestario.
-[ES]
-Fuentes: DN, SVT Nyheter, Göteborgs-Posten.
+Fuente: SVT Nyheter.
+
 [ITEM]
 [ES]
-Las juventudes socialdemócratas suecas cargan contra su propio partido.
+La luz se dispara en Suecia y Vattenfall gana con ello.
+
 [ES]
-En su análisis electoral, SSU sostiene que los socialdemócratas no se atrevieron a defender su propia política y que dejaron de lado sus ideas “por miedo al conflicto”. Su presidenta, Moska Hassas, advierte de que la estrategia actual puede convertir al partido en uno del 10 % y que un simple cambio de líder no garantiza el giro.
+Los precios de la electricidad han alcanzado sus niveles más altos desde 2022, y la estatal Vattenfall ganó 25.000 millones de coronas en nueve meses. El Gobierno promete frenar la subida automática del impuesto eléctrico, pero empresarios y propietarios de viviendas responden que eso no ayuda a pagar las facturas de ahora. Piden una rebaja del impuesto y mejores ayudas.
+
 [ES]
-Fuentes: Aftonbladet, SvD, DN.
+Fuente: SVT Nyheter.
+
 [ITEM]
 [ES]
-Noruega: no habrá bajada de tipos hasta el otoño de 2027.
+Lo sustituyó un robot y lleva más de 500 solicitudes de empleo.
+
 [ES]
-La oficina de estadística SSB cree que el techo de los tipos ya se alcanzó, con el tipo oficial en el 4,5 %, pero no espera el primer recorte hasta el otoño de 2027; luego prevé cuatro bajadas hasta el 3,5 % en 2028. Mientras, los carburantes cuestan un 14,7 % más que hace un año y el regulador anticipa que la tarifa de la red eléctrica podría subir hasta un 70 % en ocho años.
+Daniel Blomqvist, de 36 años, perdió su puesto en un almacén de Uppsala cuando la empresa automatizó parte del trabajo en marzo de 2025. Desde entonces ha enviado más de 500 solicitudes y describe la situación como "desesperante". No es un caso aislado: en noviembre había unas 144.700 personas en paro de larga duración en Suecia.
+
 [ES]
-Fuentes: NRK.
+Fuente: SVT Nyheter.
+
 [ITEM]
 [ES]
-Crece en Suecia el apoyo a la ayuda al desarrollo.
+Noruega podría entrar en el «Made in Europe».
+
 [ES]
-Según la encuesta anual de Sida, el 21 % de los suecos quiere aumentar la ayuda al desarrollo, la cifra más alta en 25 años, aunque un 34 % todavía prefiere recortarla o eliminarla. Sida lo atribuye a la sensación de que el mundo va en la dirección equivocada: desastres climáticos, retroceso democrático y más refugiados.
+Tres comisiones del Parlamento Europeo quieren que la industria noruega reciba el mismo trato que la de la UE en las nuevas reglas, que limitan el acceso de empresas de fuera al dinero público. También incluirían a Islandia, Liechtenstein y Suiza. China ya ha amenazado con represalias, y todavía falta negociar el texto con los gobiernos europeos.
+
 [ES]
-Fuentes: DN.
+Fuentes: NRK, Euronews.
+
 [SECTION connecting_dots]
 [ES]
 Conectando los Puntos.
+
 [ES]
 Esta sección es interpretación y especulación informada, no noticias reportadas: son reflexiones en voz alta sobre patrones en las historias de hoy, no una afirmación de hechos. Tómala como punto de partida para tu propio pensamiento, distinta de todo lo anterior, que sí cita fuentes.
+
 [ES]
-Fíjate en lo que comparten la ciberofensiva contra Australia, el ataque del FSB a la red británica y la caída global de Meta: cada vez más vida económica cuelga de sistemas que pocos entienden y que un actor hostil (o un simple fallo) puede tumbar en horas. Que Albanese pida acceso a modelos de frontera para defenderse, y que Tracebit distraiga a agentes atacantes con Tetris, sugiere que la ciberseguridad se está convirtiendo en una carrera de IA contra IA. Vale la pena vigilar si el G20 trata esto como asunto de seguridad colectiva o lo deja en manos de acuerdos bilaterales con las tecnológicas.
+Si hoy buscas un hilo común, prueba con este: todos hablan de abrirse y casi todos levantan una valla. Xi defiende el libre comercio en Miami mientras Europa prepara reglas para reservar su dinero público a los suyos. Washington y Nueva Delhi firman un acuerdo a medida, y Colombia corta lazos con dos países de golpe. Quizá no estemos ante el fin de la globalización, sino ante su versión por invitación: entras si alguien te apunta en la lista, como espera Noruega.
+
 [ES]
-La energía es el otro hilo. El G20 la pone en la agenda pero saca de ella el clima, mientras Irán golpea Kuwait y agita Ormuz, y en el norte de Europa los gobiernos se apresuran a aliviar facturas: Suecia congela el impuesto eléctrico y Noruega asume tipos altos con carburantes un 15 % más caros. Para Chile y buena parte de América Latina, importadores netos de combustibles, un Ormuz inestable se traduce en inflación importada y presión sobre el tipo de cambio; para España, en una factura que el nuevo Gobierno heredará desde el primer día.
+Para América Latina, eso tiene dos caras. Ser proveedor de cobre, litio o alimentos da poder de negociación cuando los bloques compiten por materias primas. Pero también crece la presión para elegir bando, y la ruptura colombiana sugiere que la afinidad política vuelve a pesar tanto como el comercio. Vale la pena vigilar si otros gobiernos de la región siguen ese camino o prefieren la ambigüedad.
+
 [ES]
-Hay también un patrón de lunas de miel cada vez más cortas. Kast cae al 22 % a un año de ganar, el PSOE y los socialdemócratas suecos se pelean por su relevo, y Netanyahu, recién desplazado, ya prepara su regreso. Si a eso le sumas que uno de cada cuatro jóvenes españoles ve justificable, en algún caso, agredir a un político, el cuadro es el de electorados impacientes y poco leales, con poco margen para gobiernos que no entreguen resultados rápidos. No es una predicción segura, pero sugiere que el Gobierno de Feijóo y los demás que se estrenan tendrán ventanas de confianza estrechas.
+El segundo hilo es la energía, y aquí la IA aparece donde menos lo esperas. El cobre y el peso chileno ya se mueven, según un analista, con las dudas sobre los centros de datos; Oracle quema caja para construirlos. Si esa inversión se enfría, el golpe podría notarse en Antofagasta además de en Wall Street. El petróleo más barato alivia a los importadores como Chile y España, donde ya ayudó a bajar la inflación, pero Ormuz recuerda lo frágil que es ese alivio. No es una predicción segura, solo una exposición que conviene tener presente.
+
 [ES]
-Por último, el comercio se reordena alrededor de Estados Unidos más que con él: Canadá e India eliminan casi todos sus aranceles y Xi le dice a Europa que la salida es más comercio. Para América Latina, con Cuba bajo amenaza abierta y Venezuela todavía en el limbo de las sanciones europeas, eso puede abrir mercados alternativos para el cobre, el litio y los alimentos, pero también aumenta la presión para elegir bando. Vale la pena vigilar si Mercosur y la Alianza del Pacífico aprovechan ese hueco o siguen negociando cada uno por su lado.
+El tercero es la paciencia, que se agota rápido. Kast hace autocrítica al año de ganar, el Centro sueco pierde a la mitad de sus votantes en tres meses y la ayuda a los cesantes sale adelante con votos del propio oficialismo. La factura de la luz y el empleo pesan más que los relatos. Feijóo, que aún no gobierna, quizá debería mirar hacia Santiago: la luna de miel puede durar poco, sobre todo si depende de un socio que ya pone condiciones.
+
 [SECTION hypothesis_watch]
 [ES]
 Vigilancia de la Hipótesis.
+
 [ES]
-Seguimiento diario de la hipótesis de fondo: un repaso ligero de las noticias de hoy leído a la luz de la tendencia reciente del registro, no una nueva argumentación completa.
+Seguimiento continuo de nuestra hipótesis de fondo: un repaso diario que tiene en cuenta la tendencia reciente, no solo las historias de hoy, y que no pretende volver a argumentarla entera.
+
 [ES]
-Hoy hay señales en tres de los cuatro eslabones y ninguna sorpresa. El (a), ciclos de autoridad cada vez más cortos, vuelve a encontrar apoyo: Kast pierde 13 puntos entre sus propios votantes en un mes y llega al 22 % a un año de su victoria (La Tercera), y SSU pide un cambio de rumbo en la socialdemocracia sueca (Aftonbladet). Es la señal número 59 de 61 a favor de (a) en el registro reciente: la racha sigue intacta. El (b), la voz interior, queda neutral: Albanese pide que “los humanos mantengan el control” de la IA (Al Jazeera), pero es una respuesta institucional, no un cambio de conducta individual. El sondeo de Anthropic (TechCrunch), en el que la gente ve la IA como buena para sí misma y mala para los demás, insinúa una brecha entre experiencia propia y juicio colectivo, aunque sin decir nada sobre actuar por convicción. Con eso, (b) sigue en su patrón de mayoría neutral, unos 40 de los últimos 60 días.
+La hipótesis: "El auge de la IA en la vida cotidiana obligará a las personas a fortalecer su voz interior y a aprender a actuar según ella, porque nadie puede ocupar por mucho tiempo el papel de líder de pensamiento: los ciclos de renovación son cada vez más cortos. Este acortamiento siempre ha sido el orden natural del cambio, y la IA quizá lo esté acelerando en lugar de causarlo. A medida que las personas desarrollen esa voz interior, se darán cuenta de que necesitan volver a colaborar con otros seres humanos, alejándose del individualismo hacia la fortaleza social inherente a la especie. El resultado a largo plazo: una cohesión social creciente."
+
 [ES]
-El (c), el alejamiento del individualismo, vuelve a ir en contra: el Atlas de la Polarización muestra que un 25 % de los jóvenes españoles justifica en algún caso agredir a un político (El País), y Australia reconoce que un año después de Bondi no ha logrado la unidad que esperaba (The New York Times). Son ya 57 lecturas de desafío en los últimos 61 días. El (d), cohesión y colaboración, tiene un apoyo modesto: el respaldo sueco a la ayuda al desarrollo marca su máximo en 25 años (DN) y Lapid da por terminada la “política de boicots” para recomponer relaciones (El País), aunque Bondi recuerda que la cohesión no se decreta. Todo encaja con la última Revisión Integral de diciembre, net challenge sin enlace en la cadena: (a) y (d) se mueven, (c) no, y nada de hoy lo cambia.
+La idea (a), los ciclos de autoridad más cortos, suma otro día a favor y prolonga una racha que no se ha roto en todo diciembre: el desplome del Centro sueco y la autocrítica de Kast van en esa línea, aunque ninguno se explica por la IA. En (b), la voz interior, Daniele Procida ofrece una señal favorable: deja un buen puesto por un proyecto propio. Es la quinta de diciembre, en un mes mayoritariamente neutral, y sigue siendo una historia individual, no una tendencia.
+
+[ES]
+La idea (c), alejarse del individualismo, vuelve a salir mal parada: Colombia rompe lazos y la ONU no logra elegir líder. No ha tenido ni una señal a favor desde que empezó el registro en octubre. En (d), la cohesión, los voluntarios de Barič dan un apoyo modesto, pero nacido de una catástrofe y no de una voz interior más fuerte. Todo encaja con la revisión integral de diciembre, que concluyó que la cadena en su conjunto no se sostiene (net challenge); nada de hoy cambia ese veredicto.
