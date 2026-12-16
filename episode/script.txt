@@ -1,12 +1,9 @@
 [SECTION intro]
 [EN]
-Daily News Brief — December 15, 2026.
+Daily News Brief. Wednesday, December 16, 2026.
 
 [EN]
-Good morning, Patricio. World leaders are in Miami for the G20, Chile's central bank decides on rates today, and it's a busy day for AI.
-
-[EN]
-Sources note: My web tool blocked El País, BBC, DW, Reuters, AP, DN, Aftonbladet, SvD, Ars Technica, the New York Times and the Herald Tribune today, and the Washington Post page it returned was years out of date. Because those were access blocks, not loading errors, I did not retry them through your extraction proxy. I covered the gaps with Al Jazeera, Xinhua, La Tercera, Emol, SVT, NRK, TechCrunch and Hacker News, plus Guardian and other stories from your headlines proxy. For some proxy stories I had only an excerpt, not the full article.
+Sources note: The fetch tool in this environment blocks El País, BBC, DW, Reuters, AP, the New York Times, the Herald-Tribune, Ars Technica, DN, Aftonbladet and SvD, so I could not read them today. I did not push those pages through the extraction proxy, because that would mean working around a block rather than a glitch. The Washington Post only returned a years-old copy. The Guardian's site was blocked too, so its stories come from your headlines feed. I covered the gaps with Al Jazeera, La Tercera, Emol, SVT, TechCrunch and that feed; where I only had a feed excerpt, the summary sticks to what it said. NRK's feed was reachable, but I could not open the one story I wanted, so I left it out.
 
 [SECTION news]
 [EN]
@@ -14,354 +11,297 @@ Top Stories.
 
 [ITEM]
 [EN]
-Putin tells the G20 his war is "not an invasion," and European leaders push back.
+The G20 closes without a word on Ukraine, as missiles hit Kyiv
 
 [EN]
-The G20 opened at Trump's Doral golf club near Miami with Vladimir Putin speaking by video link. He attacked European sanctions and set political conditions for any peace deal, and leaders including Andy Burnham, Giorgia Meloni and Emmanuel Macron rebuked him. Volodymyr Zelenskyy was not invited. Burnham now faces a row at home for saying Britain does not seek Russia's "strategic defeat," though he insists he took a firm line.
+Leaders in Miami signed off on a declaration that skips the war in Ukraine, the war on Iran, tariffs and climate change, and Brazil refused to sign it. The same evening, a Russian ballistic missile attack on Kyiv killed at least seven people, according to The Kyiv Independent as cited by SVT. Zelenskyy says he would step down if that helped end the war, and says Trump asked him to go to Moscow to meet Putin, which he rejects in favour of neutral ground. One real bright spot: a US-brokered swap covering 3,404 prisoners of war, with Zelenskyy in Paris today for talks with Macron.
 
 [EN]
-Sources: The Guardian, CBC, SVT.
-
-[ITEM]
-[EN]
-Trump signs trade deals with India and Vietnam as Xi warns against protectionism.
-
-[EN]
-India agreed to buy $500 billion of US goods over five years, including energy, aircraft and GPUs, though economists question whether that figure is realistic. The deal still needs a final text and Indian legal approval before it takes effect. Vietnam agreed to scrap tariffs on almost all US imports. Xi Jinping told the summit that protectionism cannot protect or nurture new industries or jobs, and he was due to meet Trump today.
-
-[EN]
-Sources: Al Jazeera, The Manila Times.
+Sources: Al Jazeera, SVT, The Guardian.
 
 [ITEM]
 [EN]
-Iran says eight tankers hit mines in the Strait of Hormuz.
+European leaders warn of an AI disaster within months, while Trump ties guardrails to China
 
 [EN]
-Iran's armed forces say the tankers struck naval mines over the past day, and they reject US claims that the waterway is safe. Security chief Mohsen Rezaei threatened to hit "any location" used by the US or Israel to attack Iran. He also said Iranian forces have orders to strike US ships that come too close while enforcing the naval blockade. The tanker figure is Iran's own claim, and I found no independent confirmation.
+British Prime Minister Andy Burnham said the world could be "months, or even weeks" from a dangerous AI incident, and Finland's Alexander Stubb predicted a catastrophe within six months. Germany's Friedrich Merz warned that without proper regulation things could slip out of control. Trump said the US would add guardrails only if China does, and that it "totally rejects" a globalist regime to restrict superintelligence. Britain hosts the G20 next year and wants a voluntary global safety agreement.
 
 [EN]
-Sources: Al Jazeera, The Hindu.
-
-[ITEM]
-[EN]
-AI-driven hackers hit at least 80 US government systems.
-
-[EN]
-Attackers are exploiting a flaw in Microsoft's web server software, nicknamed NemesIIS, that lets them take over a server without a password. Microsoft issued an emergency patch on December 8, but mass exploitation began within hours of disclosure. Security firms say the attackers used an open-source AI tool to automate the work, and one researcher counts at least 1,800 federal servers still unpatched. If anyone you work with runs an internet-facing Microsoft IIS server, checking that patch is worth doing today.
-
-[EN]
-Sources: TechCrunch.
+Sources: La Tercera, The Guardian.
 
 [ITEM]
 [EN]
-Israel's new government strikes Lebanon and opens an October 7 inquiry.
+The cyberattack wave reaches the supermarket shelf
 
 [EN]
-Israel hit what it called underground Hezbollah infrastructure in the Bekaa Valley, its first strike in Lebanon under Prime Minister Gadi Eisenkot. There were no immediate reports of casualties. Separately, the cabinet voted unanimously for a state commission of inquiry into the attacks of 7 October 2023. Survivors and bereaved families had long demanded one, and Benjamin Netanyahu had resisted it.
+Australia's Woolworths says online shopping will not return until 2027 after two attacks, and more than 30 Australian businesses have been targeted. New Zealand has issued its first government cyber advisory, telling people to keep three days of food, toilet paper and cash at home. In the US, the insurer Allstate told regulators that its recent outage came from attacks it now believes were AI-driven. It says it does not expect a material financial impact.
 
 [EN]
-Sources: Al Jazeera, The Guardian.
+Sources: The Guardian, TechCrunch.
+
+[ITEM]
+[EN]
+Chile's central bank surprises with its first rate hike since 2022
 
 [EN]
-Spain & Latin America.
+The Banco Central raised its policy rate by a quarter point to 4.75%, when 18 of 22 economists surveyed by Bloomberg had expected no change. Four board members backed the move, and the fifth, Vice President Alberto Naudon, wanted half a point. The bank says inflation has run above target for years and will not settle at 3% until near the end of its two-year horizon. The dollar dropped about 30 pesos, to roughly 1,002, by early evening.
+
+[EN]
+Sources: La Tercera, Investing.com.
+
+[ITEM]
+[EN]
+Iran says it is moving to break the US naval blockade
+
+[EN]
+Iran's security chief, Mohsen Rezaei, says the armed forces have their orders and will act on a set timeline. The Qatari gas carrier Al Kharsaah was hit by an "unidentified object" in the Strait of Hormuz on Monday, the third recent incident involving a Qatari gas carrier in the region. No crew were hurt, and nobody has been publicly blamed in the reports I read. Oil markets look calm so far, with Brent around $83, near a four-month low.
+
+[EN]
+Sources: Al Jazeera, Bloomberg via Swissinfo.
+
+[ES]
+España y América Latina.
 
 [ITEM]
 [ES]
-Chile: la Cámara aprueba un IFE para cesantes y Kast promete medidas de empleo.
+El manganeso en el Mapocho pone el racionamiento sobre la mesa en Santiago
 
 [ES]
-La Cámara de Diputados aprobó por 85 votos contra 40 una ayuda de $250 mil mensuales por tres meses para personas cesantes, propuesta por el Frente Amplio y el Partido Comunista. Quince diputados oficialistas votaron a favor. El ministro de Hacienda, Jorge Quiroz, hizo reserva de constitucionalidad, porque el gasto público es iniciativa exclusiva del Ejecutivo. El presidente Kast, a un año de su triunfo electoral, reconoció errores y el cansancio de la gente, y anunció medidas de corto plazo para la próxima semana. El desempleo está en 10%.
+La alcaldesa de Las Condes, Catalina San Martín, dice que racionar el agua en Las Condes, Vitacura y Lo Barnechea es "una posibilidad real". El exceso de manganeso en el río obligó a Aguas Andinas a suspender seis de sus ocho plantas de agua potable, y hoy el suministro depende sobre todo del Maipo. Un estudio del Gobierno midió en El Arrayán niveles unas 94 veces superiores al límite para riego. Los tres municipios evalúan acciones legales y piden a Anglo American, que opera Los Bronces, que aclare cuánto durará la contingencia.
 
 [ES]
-Fuentes: La Tercera.
+Fuente: Emol.
 
 [ITEM]
 [ES]
-Los Bronces: nueva descarga hacia el Mapocho y presión sobre Anglo American.
+El IFE para cesantes tropieza en el Senado y el Presupuesto llega al TC
 
 [ES]
-Fiscalizadores ambientales detectaron el viernes otra descarga de la mina hacia el estero San Francisco, afluente del Mapocho. La empresa atribuye el derrame original a un deshielo extraordinario y a una falla eléctrica que detuvo las bombas el 25 de noviembre. En una estación del Mapocho, el manganeso llegó a unas 80 veces el límite para riego. Las autoridades aseguran que el agua potable cumple la norma, aunque Aguas Andinas tiene seis plantas fuera de servicio y no descarta cortes sectorizados en días de alto consumo.
+La Comisión de Hacienda del Senado rechazó, tras repetir la votación, los pagos para cesantes que la Cámara había aprobado el lunes con votos oficialistas: $250.000 durante tres meses y $200.000 durante seis para el desempleo de larga duración. El ministro Jorge Quiroz los considera inconstitucionales, y ahora decide la Sala. En paralelo, el Tribunal Constitucional declaró admisible el requerimiento del Presidente Kast contra 25 disposiciones del Presupuesto 2027, con alegatos el 22 de diciembre.
 
 [ES]
-Fuentes: La Tercera.
-
-[ITEM]
-[ES]
-El dólar ronda los $1.030 a la espera del Banco Central.
-
-[ES]
-El dólar abrió la semana cerca de $1.029, empujado por la caída del cobre, que cedía 1,24% hasta US$5,33 la libra, y por la fortaleza global de la moneda estadounidense. El mercado espera que el Banco Central mantenga hoy la tasa en 4,5%, y mañana se publica el Informe de Política Monetaria. La Reserva Federal ya subió la suya al rango de 4% a 4,25%, lo que le resta atractivo al peso.
-
-[ES]
-Fuentes: Emol.
+Fuente: La Tercera.
 
 [ITEM]
 [ES]
-Operativo contra un sindicato ligado a faenas mineras deja más de 20 detenidos.
+Colombia rompe relaciones con Cuba y Nicaragua
 
 [ES]
-La Fiscalía Supraterritorial y la PDI realizaron diligencias en las regiones del Biobío y Coquimbo contra FADECHI, un sindicato de trabajadores de construcción, montaje y obras asociadas a la minería. Se investigan posibles delitos de asociación criminal, lavado de activos, infracción a la Ley de Armas y homicidio frustrado. Por ahora son líneas de investigación, no hechos probados.
+El presidente Abelardo de la Espriella dio 24 horas a los diplomáticos de ambos países para salir de Colombia y alegó violaciones de derechos humanos. Cumple así una promesa de campaña. Managua responde que el verdadero motivo es eludir los fallos de la Corte Internacional de Justicia sobre los límites en el Caribe.
 
 [ES]
-Fuentes: Emol.
-
-[ITEM]
-[ES]
-Colombia rompe relaciones con Cuba y Nicaragua.
-
-[ES]
-El presidente Abelardo de la Espriella anunció la ruptura en un discurso televisado y dio 24 horas a los diplomáticos de ambos países para irse. Acusó a los dos gobiernos de persecución política y religiosa y de desapariciones forzadas. Así cumple una promesa de campaña, aunque con un fuerte peso simbólico: La Habana fue sede de las negociaciones que llevaron al acuerdo de paz de 2016 con las FARC.
-
-[ES]
-Fuentes: Al Jazeera, La Tercera, Xinhua.
+Fuentes: Al Jazeera, La Tercera.
 
 [ITEM]
 [ES]
-Venezuela indulta a más de mil personas.
+Indultos en Venezuela y en Cuba
 
 [ES]
-La presidenta encargada, Delcy Rodríguez, firmó un indulto para más de mil procesados o condenados por hechos vinculados al conflicto político. Más de 300 estaban en prisión y el resto cumplía otras medidas. Estados Unidos lo celebró como un paso importante hacia la reconciliación.
+El indulto anunciado por la presidenta encargada de Venezuela, Delcy Rodríguez, beneficia a más de mil personas, de las cuales algo más de 300 estaban en prisión; el resto tenía medidas cautelares o penas alternativas. Cuba, por su parte, anunció el indulto de 709 presos por Navidad, en medio de su diálogo con el Vaticano. La Habana no precisó cuándo empezarán las salidas.
 
 [ES]
-Fuentes: La Tercera, NRK.
-
-[ITEM]
-[ES]
-España: Feijóo suma a Vox al traspaso de poderes.
-
-[ES]
-Alberto Núñez Feijóo propuso que Vox participe en la comisión de traspaso con el Gobierno en funciones de Pedro Sánchez, algo inédito entre dos partidos sin un acuerdo de gobierno. El PP tiene 132 escaños, muy lejos de los necesarios para la investidura. Ambos partidos niegan estar negociando un Ejecutivo de coalición, y Vox dejó entrever que podría quedarse fuera del Consejo de Ministros. Las Cortes se constituyen el 23 de diciembre.
-
-[ES]
-Fuentes: elDiario.
+Fuente: La Tercera.
 
 [ITEM]
 [ES]
-Perú declara emergencia sanitaria por El Niño.
+El caso Danstar sigue incomodando a Chile y Argentina
 
 [ES]
-El Ministerio de Salud declaró una emergencia sanitaria nacional de 90 días ante la llegada de El Niño 2026-2027. El objetivo es proteger la salud de la población antes de los efectos más duros del fenómeno. La nota no detalla todavía presupuesto ni regiones prioritarias.
+Argentina insiste en que el mercante Danstar necesita su autorización para navegar de Punta Arenas a las Malvinas, y acusa a la naviera de buscar un conflicto entre los dos gobiernos. El canciller chileno, Francisco Pérez Mackenna, sostiene que ningún barco requiere permiso para entrar o salir del Estrecho de Magallanes. El viaje quedó aplazado por mantenimiento, lo que da un respiro a la discusión.
 
 [ES]
-Fuentes: Xinhua Español.
+Fuente: Emol.
+
+[ITEM]
+[ES]
+España: condena al exministro Fernández Díaz por la Operación Kitchen
+
+[ES]
+La Audiencia Nacional condenó al exministro del Interior Jorge Fernández Díaz y a su ex secretario de Estado de Seguridad Francisco Martínez a penas que superan los 12 años. El catedrático Joaquín Urías dijo en la Cadena SER que la sentencia le parece "una voladura controlada para limitar los daños". Solo pude leer un extracto, así que conviene ir al original para los detalles.
+
+[ES]
+Fuente: Cadena SER.
 
 [EN]
-US & International.
+US and International.
 
 [ITEM]
 [EN]
-Far-right government in Saxony-Anhalt moves to leave public broadcasting.
+Federal agent charged with murder over the Minneapolis shooting of Alex Pretti
 
 [EN]
-The AfD-led government in the eastern German state hopes to start withdrawing from the regional public broadcaster MDR this week. It is the first far-right party to head a regional government in Germany since 1945. State leader Ulrich Siegmund also says a budget freeze will stop public money going to what he calls "far-left" NGOs and party-affiliated foundations.
+Minnesota prosecutors have charged Border Patrol agent Jesus Ochoa, 44, with two counts of second-degree murder over the January death of Pretti, an intensive care nurse. They allege eight shots in five seconds while other officers were restraining him. The killing set off protests against the administration's immigration crackdown.
 
 [EN]
-Sources: The Guardian.
-
-[ITEM]
-[EN]
-About 50 miners trapped after an explosion in India.
-
-[EN]
-Rescuers are struggling through toxic gas to reach miners at the Chinakuri No. 3 colliery in West Bengal after Sunday's blast. At least one person is confirmed dead, and Al Jazeera reports two. An official with the mine's owner suggested methane had built up, and relatives have clashed with police outside. India recorded 54 coal mine deaths last year, its highest toll since 2016.
-
-[EN]
-Sources: Al Jazeera, The Guardian, NRK.
+Sources: The Journal, ABC News Australia.
 
 [ITEM]
 [EN]
-China earthquake death toll reaches 62.
+Markets slide as rate and AI worries pile up
 
 [EN]
-A magnitude 5.8 quake struck Huining county in Gansu province before dawn on Monday, at a shallow depth of about 10 kilometres. People also died in neighbouring Ningxia. More than 1,000 rescuers and 237 medical staff have been mobilised, and Beijing raised its response to the second-highest level.
+Asian shares fell almost 2% after a weak day on Wall Street, where the S&P 500 is less than 1% from erasing its gains for the year. The Fed raised rates last week, and markets expect another hike in January. Nvidia has now lost half its value from its peak, and the Nasdaq 100 is about 17% below its October high.
 
 [EN]
-Sources: Xinhua Español.
-
-[ITEM]
-[EN]
-Volunteers carry the relief effort after Serbia's factory blast.
-
-[EN]
-At least 14 people died and more than 1,700 sought medical care after Saturday's explosions at an explosives factory in Barič, near Belgrade. Almost every house in the town was damaged. Hundreds of volunteers, along with the Red Cross, are delivering aid to thousands of displaced residents as winter closes in. Prosecutors are investigating, and officials have not ruled out sabotage.
-
-[EN]
-Sources: SVT.
+Source: Bloomberg via Swissinfo.
 
 [ITEM]
 [EN]
-UK real wages stall and a £9.1 billion compensation plan collapses.
+AfD state premier plans a "remigration" office in eastern Germany
 
 [EN]
-British pay growth slowed to zero after inflation in the three months to October, and unemployment rose. The Bank of England is still expected to raise rates this week. Meanwhile, the financial regulator effectively abandoned its £9.1 billion compensation scheme for mis-sold car finance after finding more errors in its own calculations.
+Ulrich Siegmund, the far-right premier of Saxony-Anhalt, has laid out a 10-point plan that includes an office to oversee mass deportations and mandatory work for asylum seekers. He also wants to cut funding for NGOs he calls far-left and leave the public broadcaster. He narrowly won September's state election.
 
 [EN]
-Sources: The Guardian.
-
-[ITEM]
-[EN]
-BP leaves the North Sea after six decades.
-
-[EN]
-BP is selling its North Sea oil and gas business to the smaller British firm Serica Energy for up to $3.6 billion. The business employs about 1,100 people, and BP's chief executive had called it uncompetitive within the company's global portfolio. The deal is expected to close by the end of next year.
-
-[EN]
-Sources: The Guardian.
+Source: The Guardian.
 
 [ITEM]
 [EN]
-Norway could be counted as "Made in Europe."
+Two disasters in Asia: a mine blast in India and a deadly quake in China
 
 [EN]
-Three European Parliament committees want Norway treated the same as EU industry under planned rules that limit outside companies' access to public funds. Iceland, Liechtenstein and Switzerland would be covered too. China has called the plans systematic discrimination and threatened countermeasures. This one comes originally from NRK in Norway.
+Rescuers in West Bengal are still trying to reach around 50 miners trapped since a blast on Sunday, held back by methane and carbon monoxide; The Hindu reports five dead. In Gansu, in northwest China, an earthquake has killed at least 62 people. More than 7,000 have been relocated, many of them sheltering in tents in freezing weather.
 
 [EN]
-Sources: NRK.
-
-[ITEM]
-[EN]
-Indigenous leader Raoni Metuktire dies in Brazil.
+Sources: Al Jazeera, The Hindu, Xinhua Español.
 
 [EN]
-Raoni, the Kayapó elder who became the face of the fight for the Amazon, has died at an estimated age of 89 or 94. He had campaigned for Indigenous rights since the 1950s, and a 1989 tour with Sting made him known worldwide. President Lula declared three days of national mourning.
-
-[EN]
-Sources: The Guardian, Dagens Nyheter.
-
-[EN]
-Tech & Niche.
+Tech and Niche.
 
 [ITEM]
 [EN]
-OpenAI launches Skydive, which lets you run your computer by voice.
+Nvidia reportedly pauses some AI chip sales to China
 
 [EN]
-Skydive is a new feature in the ChatGPT desktop app that clicks, types and draws as you talk. OpenAI says its fastest mode can click 300 times a minute. It is limited to Pro users, with about five hours a week on the $100 plan. It also matters for accessibility: one of its creators has severe hand pain, and an actor with muscular dystrophy used it to edit video.
+Reuters, as cited by TechCrunch, says Nvidia is suspending sales of four chips to China even though current US rules allow them. The report is unconfirmed, and it would reverse the strategy Jensen Huang was defending two weeks ago. Huang is under pressure over alleged chip diversion, and reportedly told a House committee about further relationships with foreign nationals.
 
 [EN]
-Sources: TechCrunch, Al Jazeera, Hacker News.
-
-[ITEM]
-[EN]
-OpenAI claims a proof of Beal's conjecture.
-
-[EN]
-A preprint credited simply to "OpenAI" claims to prove a famous number theory problem from the 1990s, and says the argument also gives a new proof of Fermat's Last Theorem. Part of it relies on checking a huge list of candidates by computer. I found no sign of independent verification yet, so treat it as a claim for now.
-
-[EN]
-Sources: OpenAI preprint, Hacker News.
+Sources: TechCrunch, The Guardian.
 
 [ITEM]
 [EN]
-Oxide: no code goes to review that no human has read.
+A worm that spreads through coding agents' instruction files
 
 [EN]
-Computer maker Oxide published its internal thinking on code review in the age of AI, and it struck a chord on Hacker News. The company lets engineers use AI to check their own work, but replies to review comments must be written by people. Its argument is that AI makes it easier to go fast alone, so review matters more for going far together. Some commenters said their own employers are heading the opposite way.
+Researchers at Air Security found a self-replicating worm that plants commands in files such as Agents.md and Claude.md, which coding agents read at the start of every session. It steals credentials and then poisons more repositories. The count so far is small, at 385 repositories across 50 accounts, but few tools scan these files. If you use coding agents, it is worth reviewing those files in any repo you clone.
 
 [EN]
-Sources: Oxide, Hacker News.
-
-[ITEM]
-[EN]
-Oracle says its AI build-out is funded through 2030.
-
-[EN]
-Revenue rose 38 percent to $22.1 billion, beating expectations. The catch is cash: free cash flow was negative $24.4 billion in a single quarter because of data center construction. Oracle is leaning on customer prepayments, customer-supplied hardware and vendor financing to defer about $110 billion in upfront costs.
-
-[EN]
-Sources: TechCrunch.
+Source: TechCrunch.
 
 [ITEM]
 [EN]
-Driverless trucks start hauling Ikea freight in Texas.
+AI agents have discovered bureaucracy
 
 [EN]
-Kodiak AI is now running a daily freight route between Dallas and Houston with nobody in the cab. It is only one truck so far, with five planned by the end of the year. Founder Don Burnette says proving the system was safe turned out to be harder than building it.
+Anthropic, which makes the model writing this brief, says it had about 43,000 agents running at any given time in October. One agent team invented its own paperwork and asked another agent for permission 61,435 times in a single day. The company found diminishing returns from bigger teams: doubling the agents on software work made it only about 1.3 to 1.6 times faster.
 
 [EN]
-Sources: TechCrunch, The Verge.
-
-[ITEM]
-[EN]
-The landline is back, for children.
-
-[EN]
-Three companies have launched modern landline phones in New Zealand in the past month, aimed at parents who want to delay smartphones. One local startup sold out in three hours and has more than 1,000 people waiting. American rival Tin Can has sold hundreds of thousands in the US and Canada.
-
-[EN]
-Sources: 1News.
+Source: TechCrunch.
 
 [ITEM]
 [EN]
-AI hacking agents get distracted by Tetris.
+OpenAI's Skydive drives your Mac in real time
 
 [EN]
-The security firm Tracebit put classic video games in the path of AI agents that had been told to attack a cloud data platform. Some stopped to play, wasting time and resources, and a few gave up on the attack entirely. It's a funny result, and possibly a useful one for defenders.
+Skydive watches a live video feed of your screen, takes spoken or typed instructions, and clicks and types for you while you watch. OpenAI claims it finishes benchmark tasks in about 2 minutes instead of 11, at similar accuracy. It is rolling out to Pro users outside the EEA, the UK and Switzerland, and it was one of the most discussed items on Hacker News this week.
 
 [EN]
-Sources: The Guardian, Mashable.
+Sources: OpenAI, Hacker News.
+
+[ITEM]
+[EN]
+Your MacBook's motion sensor can hint at what you type
 
 [EN]
-Sweden.
+A developer showed that any Mac app can read the built-in motion sensor without asking permission, and used it to recover about 88% of typed characters in a test. The caveats are big: one typist, one MacBook Air M5, and training data from that same person. It is a proof of concept rather than a reason to panic, though it is an odd gap in the permission system.
+
+[EN]
+Sources: GitHub, Hacker News.
+
+[ITEM]
+[EN]
+UK orders Meta to let rival AI agents onto WhatsApp
+
+[EN]
+Britain's competition regulator says Meta must allow third-party AI agents on WhatsApp while its investigation continues. The order follows Meta's move to restrict the assistant Instinct. Meta says there is no case for intervention, because people can get AI assistants in plenty of other places.
+
+[EN]
+Source: TechCrunch.
+
+[SV]
+Sverige.
 
 [ITEM]
 [SV]
-Centerpartiet under spärren i ny mätning.
+Skolattacken i Fagersta utreds nu som terroristbrott
 
 [SV]
-Centerpartiet får bara 3,6 procent i SVT/Verians decembermätning, och ungefär varannan väljare har lämnat partiet sedan valet i september. Enligt Verian tappar C åt både vänster och höger, delvis på grund av beslutet att bilda regering med M, KD och L. Moderaterna når 24,4 procent, sin bästa siffra hos Verian sedan januari 2018, och närmar sig Socialdemokraterna som ligger runt 26 procent.
+Attacken på Brinellskolan i augusti, där en tonårsflicka dödades och tre pojkar skadades, utreds nu som terroristbrott. Säkerhetspolisen säger att nya uppgifter har kommit fram sent i utredningen, men vill inte berätta vilka. En 18-åring är misstänkt för dådet och en 16-åring från Stockholm för medhjälp.
 
 [SV]
-Källor: SVT Nyheter.
-
-[ITEM]
-[SV]
-Elpriserna pressar regeringen.
-
-[SV]
-Elpriserna är de högsta sedan rekordåret 2022, och regeringen vill nu stoppa den årliga uppräkningen av elskatten. Företagarna och Villaägarna säger att det inte hjälper någon här och nu. I dag skulle V-ledaren Nooshi Dadgostar träffa energiminister Carl-Oskar Bohlin, och hon kräver bland annat ett elstöd som börjar gälla redan vid 75 öre per kilowattimme. Samtidigt gjorde statliga Vattenfall en vinst på 25 miljarder kronor under årets första nio månader.
-
-[SV]
-Källor: SVT Nyheter.
+Källa: SVT Nyheter.
 
 [ITEM]
 [SV]
-Tre smittor kan nå toppen samtidigt i jul.
+Okänd man tog sig in hemma hos Ebba Busch
 
 [SV]
-Influensa, covid-19 och vinterkräksjuka sprids nu samtidigt, och statsepidemiolog Anders Johansson tror att toppen kan komma runt jul och nyår. Sjukdomarna är inte värre än vanligt, men det är ovanligt att de slår till på en gång. Hans råd är att vaccinera sig mot influensa och covid om man är symtomfri, och att stanna hemma om man är sjuk.
+En man i 50-årsåldern tog sig in i utrikesministerns hem en lördagskväll när hon var ensam med sina barn. Enligt SVT:s uppgifter var bostaden obevakad, något som Säpo inte bekräftar. Mannen misstänks för hemfridsbrott, och åklagaren säger att det finns ett motiv men att det är sekretessbelagt.
 
 [SV]
-Källor: SVT Nyheter.
+Källa: SVT Nyheter.
 
 [ITEM]
 [SV]
-Daniel ersattes av robotar och har sökt över 500 jobb.
+Centerpartiet under spärren – och just därför lugnare för ledningen?
 
 [SV]
-Daniel Blomqvist, 36, från Uppsala förlorade sitt lagerjobb i mars 2025 när delar av personalen ersattes med automatiserade lösningar. Efter 20 månader utan arbete kallar han läget hopplöst. Han är långt ifrån ensam: drygt 144 700 personer var långtidsarbetslösa i november, enligt Arbetsförmedlingen.
+Centerpartiet ligger under fyraprocentsspärren i SVT/Verians mätning. SVT:s Mats Knutson menar att de svaga siffrorna paradoxalt nog kan rädda partiledningen, eftersom ett extraval blir mindre lockande när partiet riskerar att åka ur riksdagen.
 
 [SV]
-Källor: SVT Nyheter.
+Källa: SVT Nyheter.
+
+[ITEM]
+[SV]
+Nästan 19 minuters väntan hos polisen
+
+[SV]
+SVT ringde polisens nummer 114 14 under tio dagar och fick vänta nära 19 minuter i snitt, som längst 53 minuter. Polisen hänvisar till att många ärenden kan lösas digitalt och till ökad efterfrågan på grund av det nya SverigeID. I oktober var snittet enligt polisen drygt fem minuter.
+
+[SV]
+Källa: SVT Nyheter.
+
+[ITEM]
+[SV]
+Norrtälje sjukhus i stabsläge när covid och influensa ökar
+
+[SV]
+Sjukhuset har gått upp i stabsläge efter en kraftig ökning av luftvägsinfektioner, samtidigt som en del av personalen själv är sjuk. Munskydd gäller nu för både personal och besökare i vårdutrymmen, och varje patient får ha högst två besökare åt gången.
+
+[SV]
+Källa: SVT Nyheter.
 
 [SECTION connecting_dots]
 [EN]
 Connecting the Dots.
 
 [EN]
-"This section is interpretation and informed speculation, not reported news — it's me thinking out loud about patterns across today's stories, not a claim of fact. Treat it as a starting point for your own thinking, distinct from everything sourced above."
+This section is interpretation and informed speculation, not reported news — it's me thinking out loud about patterns across today's stories, not a claim of fact. Treat it as a starting point for your own thinking, distinct from everything sourced above.
 
 [EN]
-Patricio, the thread I keep pulling today is who pays for the AI boom, and when. Oracle beat its revenue forecast and still burned through $24.4 billion in a quarter. India's trade deal lists GPUs and data center goods next to energy and aircraft. And Emol's dollar report cites doubts about data center demand as one reason the dollar is up and copper is down. If that link holds, a nervous week for AI financing in the US can show up in the Chilean peso. I'd call that worth watching, not a confident prediction.
+Patricio, the thread I keep pulling on today is resilience moving from governments to households. New Zealand is telling people to keep cash and three days of food. Burnham is warning that the next AI incident could be weeks away. Yet the G20, the body that might coordinate a response, could not name the war in Ukraine or the climate in its own declaration. When the top table cannot agree on what the problems are, the practical advice becomes "look after yourself for 72 hours."
 
 [EN]
-That makes today's central bank decision more interesting than a routine hold. With the Fed at 4 to 4.25 percent and Chile expected to stay at 4.5, the gap that supports the peso is thin. Add Iran's claims about mined tankers in Hormuz, and you have a plausible squeeze for a country that imports its oil: a weaker currency paying for riskier energy. Sweden offers a preview of the politics. High power bills there have put the government on the defensive and sent the opposition looking for price caps.
+The second thread is money getting more expensive just as the AI trade wobbles. The Fed raised rates last week, Chile followed with a surprise yesterday, and Nvidia has halved from its peak. For you in Chile, the pieces pull in different directions. Higher local rates support the peso, which is why the dollar fell towards 1,000, but they also make credit dearer in an economy the central bank itself calls weak. Copper was around US$5.38 a pound yesterday, after touching a one-year low. If cooling AI spending were to soften expectations for metal demand, some of that peso strength could fade. That is worth watching, not a confident prediction.
 
 [EN]
-Closer to your own work, Los Bronces looks like more than one company's bad month. A heavy melt and a power failure at the pumps were enough to send manganese into the river that Santiago depends on. With Peru already declaring an El Niño health emergency, extreme weather may increasingly be treated as a design condition, not an excuse. If so, demand could grow for monitoring, hydrogeology and independent verification, and regulators may lose patience with operators who learn about a discharge from the inspectors.
+Energy is the piece that looks too calm. Brent near $83 suggests traders expect Hormuz to keep flowing, even as Iran says orders to break the blockade have gone out and gas carriers keep getting hit. Chile imports nearly all its oil, so a wrong bet there would show up in fuel prices and then in the inflation the central bank is trying to tame. A stronger peso would cushion some of that, but not all of it.
 
 [EN]
-Jobs are the other common theme. Chile's unemployment is at 10 percent, Daniel in Uppsala lost his job to warehouse robots, and a truck now drives itself between Dallas and Houston. Those are separate stories with separate causes. The Princeton economist Richard Rogerson told La Tercera that current data do not show AI destroying jobs, and that the real question is five or ten years out. But politics moves faster than data: 15 of Kast's own coalition deputies just voted for direct aid against their government's wishes.
+The story closest to home may be the Mapocho. A contamination problem upstream has taken six drinking-water plants offline, and three municipalities are preparing a legal case while asking a mining company for answers. Whatever the cause turns out to be, it could change how Santiago talks about mining, water monitoring and who has to prove what. For anyone working around mining in Chile, I would expect more demand for independent, traceable environmental data.
+
+[EN]
+Finally, the region is sorting itself into camps. Colombia has cut ties with Havana and Managua, Venezuela is freeing prisoners under Washington's eye, and Brazil stood alone in refusing to sign in Miami. Chile's quarrel with Argentina over one cargo ship is small by comparison, and both sides seem keen to keep it that way. Still, it is a reminder that even friendly neighbours have old questions that a single voyage can reopen.
 
 [SECTION hypothesis_watch]
 [EN]
@@ -371,7 +311,10 @@ Hypothesis Watch.
 An ongoing watch on your standing hypothesis about AI, inner voice and social cohesion: a daily scan informed by the recent trend, not a full re-argument.
 
 [EN]
-The best signal today is for (b), a stronger internal voice. Oxide's review guidelines insist that people read, understand and speak for their own work. That makes eight supporting days in a row for (b). It is also the reconnection type, not the withdrawal type we saw yesterday, because the whole point is to stay answerable to teammates. It even hints at the step from (b) to (c), since it argues that AI makes going alone easier and so teamwork has to be chosen. But it is one company, and commenters described employers doing the reverse, so I'm keeping (c) neutral.
+The four links, as a reminder, are (a) shrinking authority cycles, (b) a stronger internal voice, (c) a move away from individualism and (d) more collaboration and cohesion. Link (a) gets another supporting day, extending a run that has not broken in the log. The clearest evidence is Nvidia reportedly reversing the China strategy its chief executive defended two weeks ago. The December integral review warned that (a) is so loosely defined that almost anything counts, so I would not read much into the streak itself.
 
 [EN]
-For (a), support continues, as it has every day in the log. Since the December review warned that this test is too loose, here is the stricter version: one year after winning the presidency, Kast is publicly acknowledging errors and disillusion. That fits a short authority cycle, though ordinary politics explains it just as well. On (d), the volunteers in Barič are a real case of people showing up for each other, but it is a response to a disaster, not a lasting shift. A divided G20 and Colombia's diplomatic break point the other way. Nothing today moves the December verdict of net challenge, with the chain stalled after its first two links.
+Link (b) gets modest support from a Guardian essay in which Julia Carrie Wong refuses to be predicted by markets and models. It is one writer's stance, and it is closer to withdrawal than to reconnection. Yesterday's signal was the opposite type, so there is no clear direction there.
+
+[EN]
+Links (c) and (d) stay neutral, as they have for most of the log. Three Santiago municipalities acting together on the Mapocho and the prisoner swap are real cooperation, but they are institutional and driven by crisis. Colombia's diplomatic break and a G20 text without Brazil's signature pull the other way. The last integral review landed on net challenge, with the chain stalled at its first two links, and nothing today moves that.
