@@ -1,9 +1,9 @@
 [SECTION intro]
 [ES]
-Resumen Diario — 16 de diciembre de 2026.
+Resumen Diario — 17 de diciembre de 2026
 
 [ES]
-Nota de fuentes: hoy no pude abrir directamente El País, BBC (incluida BBC Mundo), DW, The New York Times, Reuters, AP, Ars Technica, DN, Aftonbladet ni SvD: el acceso estaba bloqueado desde este entorno y no intenté extraer sus páginas por otra vía. The Washington Post solo devolvió una portada antigua. Cubrí esos huecos con Al Jazeera, La Tercera, Emol, Infobae, elDiario.es, Euronews, PBS (que publica a AP) y SVT. The Guardian se leyó a través de su servicio de titulares, con extractos y no artículos completos.
+Nota sobre las fuentes: De NRK, Svenska Dagbladet y Aftonbladet solo pudimos leer titulares y extractos, no los artículos completos; lo cubrimos con SVT, Dagens Nyheter y otros medios suecos que citan los mismos datos. The New York Times y The Washington Post son de pago, así que sus temas van con la BBC, Al Jazeera y la propia Agencia Internacional de la Energía. La portada de Xinhua Español no traía noticias de las últimas 24 horas.
 
 [SECTION news]
 [ES]
@@ -11,275 +11,265 @@ Titulares.
 
 [ITEM]
 [ES]
-El G20 cierra en Miami sin Brasil y sin nombrar la guerra de Ucrania.
+Trump veta la ley de los archivos de Epstein a minutos del plazo.
 
 [ES]
-La cumbre organizada por Donald Trump terminó con una declaración respaldada por los demás miembros permanentes, pero no por Brasil. Lula objetó que el texto no incluyera compromisos explícitos sobre el calentamiento global, un tema presente en las declaraciones del grupo durante 18 años. El documento tampoco menciona las guerras de Ucrania e Irán: habla solo, en general, de resolver los conflictos en curso. Sí pide libertad de navegación en corredores como el estrecho de Ormuz.
+Donald Trump vetó la ley que habría obligado a su gobierno a entregar más documentos sobre Jeffrey Epstein, unos 20 minutos antes de que entrara en vigor. La calificó de "manifiestamente inconstitucional", pero el proyecto tenía un apoyo bipartidista muy amplio y el Congreso puede anular el veto con dos tercios de los votos. La Cámara de Representantes prevé votarlo hoy mismo, con varios republicanos ya en contra del presidente.
 
 [ES]
-Fuentes: Infobae, The Guardian, Al Jazeera, La Tercera.
-
-[ITEM]
-[ES]
-Líderes europeos temen una catástrofe de IA; Trump y Xi cenan sin anunciar un acuerdo.
-
-[ES]
-El primer ministro británico, Andy Burnham, advirtió que el mundo podría estar a meses, quizá semanas, de un incidente peligroso con inteligencia artificial, y el finlandés Alexander Stubb habló de una catástrofe en los próximos seis meses. Trump dijo que rechaza por completo un régimen global de regulación, aunque se mostró abierto a discutir salvaguardas con China. Después cenó en privado con Xi Jinping, en su cuarto encuentro del año. Según The Guardian, ambos países coinciden en principio en cooperar sobre IA, pero las cuatro citas no han dejado avances de peso.
-
-[ES]
-Fuentes: La Tercera, PBS/AP, The Guardian, SVT Nyheter.
+Fuentes: BBC News; también AP, El País, DW, Al Jazeera y SVT.
 
 [ITEM]
 [ES]
-Zelenski ofrece dejar el cargo a cambio de la paz, en una noche de misiles sobre Kiev.
+Zelenski responde a Trump y Europa busca dinero para Ucrania.
 
 [ES]
-El presidente ucraniano dijo a Reuters que renunciaría y no se presentaría a las próximas elecciones si eso ayuda a terminar la guerra: "Si el precio soy yo, estoy listo desde ayer". Exige garantías de seguridad respaldadas por Estados Unidos y cuenta que rechazó la petición de Trump de viajar a Moscú. Mientras tanto comenzó el mayor canje de prisioneros de la guerra, previsto para 1.702 personas por bando. Esa misma noche, un ataque ruso con misiles balísticos contra Kiev dejó al menos siete muertos y doce heridos, entre ellos cuatro niños.
+Volodímir Zelenski llamó "un disparate" a la afirmación de Trump de que es Ucrania, y no Rusia, quien no quiere la paz, y lo acusó de ponerse del lado de Moscú. En Bruselas, la UE anunció que prorrogará las sanciones a Rusia, pero el nuevo préstamo de 45.000 millones de euros sigue atascado por Hungría, Chequia y Eslovaquia. "Están secuestrando a Ucrania", se quejó el primer ministro sueco, Ulf Kristersson. La buena noticia de la semana: más de 2.000 prisioneros canjeados, el mayor intercambio de la guerra.
 
 [ES]
-Fuentes: La Tercera, SVT Nyheter, The Guardian.
-
-[ITEM]
-[ES]
-Condenan a 12 años al exministro español Jorge Fernández Díaz por la operación Kitchen.
-
-[ES]
-La Audiencia Nacional impuso 12 años y tres meses de prisión al exministro del Interior de Mariano Rajoy y la misma pena a su número dos, Francisco Martínez. El tribunal da por probado que desde el ministerio se montó en 2013 una operación policial ilegal para hacerse con documentos del extesorero Luis Bárcenas que podían comprometer al PP. Hay seis condenados, entre ellos el excomisario Villarejo, y cuatro absueltos. La sentencia no es firme y ambos ex altos cargos anunciaron que recurrirán al Tribunal Supremo.
-
-[ES]
-Fuentes: Euronews, elDiario.es.
+Fuentes: BBC News; también Dagens Nyheter, El País y DW.
 
 [ITEM]
 [ES]
-El Banco Central de Chile sorprende y sube la tasa por primera vez en cuatro años.
+Mueren cuatro cascos azules nepalíes por artillería israelí en el Golán.
 
 [ES]
-El consejo elevó la tasa de política monetaria 25 puntos base, hasta 4,75%, y el vicepresidente Alberto Naudon votó incluso por una subida de 50. La razón es una inflación que ha seguido aumentando: el regreso a la meta del 3% se retrasa hasta mediados de 2028. El mercado no lo esperaba, y el dólar cayó unos 30 pesos, hasta rondar los 1.002. Fue además la penúltima reunión de Rosanna Costa como presidenta.
+Cuatro soldados de paz de Nepal murieron cuando un proyectil israelí alcanzó su posición de la ONU en la zona del monte Hermón, en el sur de Siria. Israel habla de un impacto "involuntario", expresó su "profundo pesar" y promete investigarlo. Nepal lo considera una grave violación del derecho internacional y Siria también lo condenó.
 
 [ES]
-Fuentes: La Tercera, Diario Financiero.
+Fuentes: BBC News; también BBC News Mundo, Reuters y The Washington Post.
+
+[ITEM]
+[ES]
+La UE y la India firman su gran acuerdo comercial.
+
+[ES]
+Casi veinte años después de empezar a negociar, la Unión Europea y la India firmaron un tratado de libre comercio que abarca a unos 2.000 millones de personas. El 90 % de los aranceles bajará o desaparecerá, y Bruselas calcula que sus exportaciones anuales a la India crecerán en 58.000 millones de euros. Bajan mucho los aranceles al vino y al aceite de oliva europeos, mientras que la carne de vacuno, el azúcar y el arroz quedan fuera.
+
+[ES]
+Fuentes: SVT Nyheter; también Al Jazeera.
+
+[ITEM]
+[ES]
+La crisis de Ormuz lleva el consumo de carbón a un récord.
+
+[ES]
+La Agencia Internacional de la Energía calcula que el mundo quemará este año unos 8.900 millones de toneladas de carbón, un nuevo máximo. La causa es la guerra con Irán: los problemas en el estrecho de Ormuz encarecieron el gas y empujaron a varios países a volver al carbón para producir electricidad. Sin el conflicto, dice la agencia, la demanda habría bajado ligeramente.
+
+[ES]
+Fuentes: Agencia Internacional de la Energía; también Reuters y The New York Times.
 
 [ES]
 España y Latinoamérica.
 
 [ITEM]
 [ES]
-Ayuso carga contra el posible indulto al ex fiscal general.
+La Fiscalía Europea pide documentos en la sede de Vox.
 
 [ES]
-La presidenta madrileña aprovechó la cena navideña del PP para criticar el plan del Gobierno de Pedro Sánchez de indultar a Álvaro García Ortiz, condenado por el Supremo por filtrar un correo del abogado de su pareja. "Da igual lo que hagan", dijo, porque a su juicio el daño a la carrera fiscal ya está hecho. También opuso su "prioridad humana" a la "prioridad nacional" de Vox, justo cuando ambos partidos negocian.
+Agentes de la Policía acudieron hoy a la sede de Vox en Madrid, por encargo de la Fiscalía Europea, para reclamar documentación sobre el presunto uso irregular de fondos de la UE. No es un registro, según las fuentes de El País, aunque sí se pidió permiso judicial para copiar algunos dispositivos. La Fiscalía también ha solicitado levantar la inmunidad del eurodiputado Jorge Buxadé; el partido defiende su inocencia y habla de persecución.
 
 [ES]
-Fuentes: elDiario.es.
-
-[ITEM]
-[ES]
-Casi tres semanas con el agua del Mapocho fuera de servicio.
-
-[ES]
-Seis plantas de agua potable del sector oriente de Santiago siguen detenidas tras una descarga minera de Los Bronces, de Anglo American, en un afluente del río. El lunes el manganeso llegó a 8,28 miligramos por litro en la toma de Aguas Andinas, muy por encima del umbral de 0,6 fijado para volver a operar. La Contraloría pidió explicaciones a los reguladores, que tienen hasta el 24 de diciembre para responder. La minera lo atribuye a un deshielo inusual y a una falla eléctrica; la sanitaria asegura que el agua de esas plantas no llegó a los hogares.
-
-[ES]
-Fuentes: La Tercera.
+Fuente: El País.
 
 [ITEM]
 [ES]
-La Moneda, molesta con los diputados oficialistas que abrieron paso a un nuevo IFE.
+El BCE apunta hoy a su tercera subida de tipos del año.
 
 [ES]
-La oposición chilena logró declarar admisibles dos ayudas de emergencia para personas desempleadas, con votos y abstenciones de la propia coalición de gobierno. El ministro de Hacienda, Jorge Quiroz, las considera inconstitucionales porque ese gasto es iniciativa exclusiva del presidente. El debate llega con un desempleo cercano al 10%, según recordó la presidenta de RN, y el proyecto vuelve a la Cámara el próximo lunes.
+Salvo gran sorpresa, el Banco Central Europeo subirá hoy el tipo de depósito al 2,75 %, después de los aumentos de junio y septiembre. La inflación de la eurozona sigue alta, en el 3,7 % en noviembre, mientras el crecimiento pierde fuerza. Es la penúltima reunión de Christine Lagarde, que en febrero cederá el cargo al español Pablo Hernández de Cos.
 
 [ES]
-Fuentes: La Tercera.
-
-[ITEM]
-[ES]
-Un barco a las Malvinas tensa la relación entre Chile y Argentina.
-
-[ES]
-El Danstar, un buque comercial de bandera chilena, tenía anunciado navegar entre Punta Arenas y las Malvinas, y Argentina insiste en que debe pedir permiso. El canciller Francisco Pérez Mackenna dijo a los diputados que la soberanía chilena en el estrecho de Magallanes es "indiscutible" y que las reglas de navegación no se negocian. Varias preguntas quedaron sin respuesta, así que habrá una nueva sesión, esta vez secreta.
-
-[ES]
-Fuentes: La Tercera, Emol.
+Fuente: El País.
 
 [ITEM]
 [ES]
-Mueren tres soldados salvadoreños en Haití.
+Chile confirma recesión y Kast prepara cambios en su gabinete.
 
 [ES]
-El ejército de El Salvador confirmó la muerte de tres militares en choques con pandillas, sin precisar dónde ni cómo ocurrieron. Nayib Bukele envió a más de 2.500 efectivos a fines de octubre para rescatar a cuatro aviadores desaparecidos tras una emboscada. La ONU contabiliza al menos 297 muertos en la ofensiva sobre Carrefour entre el 2 y el 10 de diciembre, y su jefe de derechos humanos pide una investigación independiente.
+El Banco Central de Chile prevé que la economía se contraiga un 0,5 % este año y rebajó su proyección para 2027. El desempleo llega al 10 %, y el organismo lo atribuye al ciclo económico, a los avances tecnológicos y a los mayores costos laborales. El presidente José Antonio Kast ya decidió remover al ministro del Trabajo, Tomás Rau, según La Tercera. Anoche, el Senado frenó el ingreso de emergencia para cesantes que había aprobado la Cámara.
 
 [ES]
-Fuentes: Al Jazeera.
+Fuentes: La Tercera; también Emol.
 
 [ITEM]
 [ES]
-México: condenan a Mario Marín por la tortura a Lydia Cacho.
+Contaminación del Mapocho: hoy se conocen las medidas contra Anglo American.
 
 [ES]
-El exgobernador de Puebla, conocido como el "Góber Precioso", recibió una pena de 6 años, 4 meses y 15 días de prisión por torturar a la periodista. Marín está recluido en el penal del Altiplano desde 2025.
+La Superintendencia del Medio Ambiente chilena anunciará hoy sus acciones por el derrame que el 25 de noviembre llegó a un afluente del río Mapocho desde la mina Los Bronces. Un informe municipal encontró manganeso 54 veces por encima del límite para riego, además de cobre y cadmio. Las autoridades aseguran que el agua potable es segura, y la empresa sostiene que la calidad del río mejora de forma sostenida desde el 8 de diciembre.
 
 [ES]
-Fuentes: El Financiero.
+Fuentes: La Tercera; también Emol.
+
+[ITEM]
+[ES]
+Argentina entra en recesión técnica.
+
+[ES]
+La economía argentina cayó un 1,6 % en el tercer trimestre, tras un descenso del 0,6 % en el segundo. Es una economía a dos velocidades: minería, energía y agro baten récords de exportación, pero generan poco empleo, mientras la industria, el comercio y la construcción despiden gente. Es una mala señal para Javier Milei, que buscará la reelección en octubre de 2027.
+
+[ES]
+Fuente: BBC News Mundo.
+
+[ITEM]
+[ES]
+Maduro pide en Nueva York que se archive su caso.
+
+[ES]
+Una jueza federal escucha hoy los argumentos sobre si Nicolás Maduro y Cilia Flores tienen inmunidad frente a los cargos de narcotráfico y tortura. Si la jueza Analisa Torres les da la razón, el caso termina; si no, el juicio sigue previsto para junio de 2027. Ambos se declaran inocentes y están presos en Brooklyn desde que fuerzas estadounidenses los capturaron en Caracas en enero.
+
+[ES]
+Fuentes: Al Jazeera; también DW.
 
 [ES]
 Mundo.
 
 [ITEM]
 [ES]
-Irán dice que ya dio pasos para romper el bloqueo naval de Estados Unidos.
+La ONU se encamina a empezar 2027 con un liderazgo interino.
 
 [ES]
-El jefe de seguridad iraní, Mohsen Rezaei, afirmó que las fuerzas armadas tienen órdenes y seguirán un calendario ya definido. Washington mantiene el bloqueo en respuesta al cierre iraní del estrecho de Ormuz, que ha encarecido la energía en todo el mundo. Un síntoma: el costo de las importaciones japonesas de petróleo marcó en noviembre un récord en yenes.
+El Consejo de Seguridad fracasó por undécima vez en elegir al sucesor de António Guterres, cuyo mandato termina el 31 de diciembre. La costarricense Rebeca Grynspan fue la más votada, con diez apoyos, pero choca con Estados Unidos y Rusia. El Reino Unido, por su parte, veta a la emiratí Lana Nusseibeh por el papel de su país en la guerra de Sudán.
 
 [ES]
-Fuentes: Al Jazeera.
-
-[ITEM]
-[ES]
-Irak ordena disolver tres brigadas vinculadas a Kataib Hezbolá.
-
-[ES]
-El primer ministro Ali al-Zaidi dio 72 horas a los combatientes para trasladarse a campamentos designados y entregar armas, vehículos y edificios al Estado. La orden llegó después de que el grupo, respaldado por Irán, se negara a abandonar su bastión de Jurf al-Sakhar. Su portavoz dice que la decisión contradice acuerdos previos, aunque pidió moderación a los suyos.
-
-[ES]
-Fuentes: Al Jazeera.
+Fuentes: El País; también DW, Al Jazeera y Emol.
 
 [ITEM]
 [ES]
-El nuevo gobierno israelí promete frenar la violencia de los colonos y reformar las cárceles.
+Filipinas destituye a la vicepresidenta Sara Duterte.
 
 [ES]
-El ministro de Exteriores, Yair Lapid, se comprometió a actuar contra los colonos extremistas y a recomponer los lazos con la Unión Europea, aunque su gobierno sigue apoyando la expansión de los asentamientos. El nuevo ministro de Seguridad, Yair Golan, anunció además que revisará la política de detención, en medio de un brote de sarna en las prisiones que investiga el Tribunal Supremo.
+El Senado filipino declaró culpable a Sara Duterte por riqueza injustificada, con los 14 votos que hacían falta para apartarla del cargo. La decisión golpea de lleno su aspiración de llegar a la presidencia en 2028. Uno de los votos decisivos fue una sorpresa: el de la senadora Pia Cayetano, del bloque minoritario formado sobre todo por aliados de Duterte.
 
 [ES]
-Fuentes: The Guardian.
-
-[ITEM]
-[ES]
-La AfD estrena poder en Sajonia-Anhalt con una oficina de deportaciones.
-
-[ES]
-Ulrich Siegmund, jefe del gobierno regional, presentó en Magdeburgo un plan de diez puntos que incluye una oficina para supervisar deportaciones masivas y trabajo obligatorio para solicitantes de asilo. También quiere recortar fondos a organizaciones que considera de extrema izquierda.
-
-[ES]
-Fuentes: The Guardian.
+Fuentes: Reuters; también DW y Rappler.
 
 [ITEM]
 [ES]
-Nueva Zelanda pide guardar comida y efectivo por si hay ciberataques.
+Australia pide no acaparar comida tras los ciberataques.
 
 [ES]
-En su primer aviso de este tipo, el país recomienda tener en casa comida para tres días, papel higiénico y dinero en efectivo. El banco central sugiere incluso abrir una segunda cuenta en otro banco. La recomendación llega en plena ola internacional de ataques informáticos.
+El gobierno australiano pidió a la población comprar "solo lo necesario" después de que un ciberataque dejara estantes vacíos en Woolworths, la mayor cadena de supermercados del país. La empresa ha perdido más de 7.000 millones de dólares australianos en bolsa y su tienda en línea no volverá hasta 2027. Según el ministro Tony Burke, en el ataque se usaron herramientas de inteligencia artificial, que bandas criminales están potenciando en todo el mundo.
 
 [ES]
-Fuentes: The Guardian.
+Fuente: The Guardian.
 
 [ITEM]
 [ES]
-Las áreas protegidas de Europa arden cada vez más.
+Le Pen pierde un recurso, pero sigue en carrera.
 
 [ES]
-Casi un tercio de la superficie quemada entre 2020 y 2025 estaba dentro de zonas de conservación, frente al 13% de 2002 a 2006. Una de las causas es el abandono de tierras de pastoreo, que deja más vegetación lista para arder. Es un dato para tener presente en la península ibérica antes del próximo verano.
+El máximo tribunal francés rechazó llevar al Consejo Constitucional las objeciones de Marine Le Pen contra su condena por malversar fondos europeos. La corte estudiará su apelación el 4 de marzo y decidiría cerca de un mes después, justo antes de la primera vuelta presidencial del 18 de abril. Ella dice estar dispuesta a hacer campaña "con una bola y una cadena" en el tobillo.
 
 [ES]
-Fuentes: The Guardian.
+Fuentes: Al Jazeera; también DW.
+
+[ITEM]
+[ES]
+La Gran Barrera de Coral, ante otro blanqueamiento severo.
+
+[ES]
+Toda la Gran Barrera de Coral australiana corre el riesgo de sufrir un blanqueamiento severo de aquí a febrero, según nuevas previsiones. Sería parte del quinto episodio mundial de estrés térmico, menos de dos años después del anterior. El Niño aporta calor extra, pero los investigadores señalan a la crisis climática como causa principal; el Caribe ya ha soportado niveles peligrosos en los últimos meses.
+
+[ES]
+Fuente: The Guardian.
 
 [ES]
 Tecnología y Nicho.
 
 [ITEM]
 [ES]
-Nvidia ha perdido casi la mitad de su valor desde octubre.
+Google pagará 1.000 millones y dejará apagar la IA en las escuelas.
 
 [ES]
-La acción cerró el martes en 119,22 dólares, su nivel más bajo desde mayo de 2025, tras caer un 3,5% en el día. Desde el pico de octubre se han esfumado unos 2,9 billones de dólares en capitalización (millones de millones). Pesan el escrutinio del Congreso por los chips que llegan a China, las dudas sobre la continuidad de Jensen Huang y la competencia de los chips propios de Amazon y Google.
+Google permitirá que los colegios de Estados Unidos usen su buscador sin funciones de inteligencia artificial, y dará controles parecidos a las familias. Forma parte de un acuerdo de 1.000 millones de dólares con la Comisión Federal de Comercio, que lo acusaba de ofrecer Gemini a menores de 13 años sin permiso de los padres. Hace apenas un mes, la empresa decía que separar la IA del buscador no era posible.
 
 [ES]
-Fuentes: Yahoo Finance.
-
-[ITEM]
-[ES]
-Una herramienta de IA ataca decenas de sitios del gobierno de Estados Unidos.
-
-[ES]
-Investigadores detectaron ataques a al menos 80 sistemas públicos con Artex, una herramienta capaz de actuar de forma autónoma. Aprovecha NemesIIS, una falla en servidores web de Microsoft que tiene parche desde el 8 de diciembre, pero que muchos no habían instalado. Las notas de los atacantes estaban en chino, aunque no está claro quién es el responsable.
-
-[ES]
-Fuentes: TechCrunch.
+Fuentes: TechCrunch; también Ars Technica, The Guardian y La Tercera.
 
 [ITEM]
 [ES]
-OpenAI lanza Skydive: manejar el computador hablando.
+Exinvestigadores acusan a OpenAI y Anthropic de relajar la seguridad.
 
 [ES]
-La función, incluida en la app de escritorio de ChatGPT, ejecuta órdenes de voz y puede hacer hasta 300 clics por minuto. Por ahora es solo para usuarios Pro y con horas limitadas, porque consume mucho cómputo. Para personas con dolor o movilidad reducida en las manos puede ser un cambio enorme. El anuncio superó los 1.400 comentarios en Hacker News.
+Antiguos empleados de ambas empresas afirman, en declaraciones juradas, que la presión por competir pesó más que la seguridad al lanzar algunos modelos. Los testimonios forman parte de la demanda de cuatro fiscales generales que quieren frenar la IA más avanzada hasta que haya una verificación independiente. Anthropic dice apoyar una supervisión pública fuerte, pero rechaza la demanda y no comentó los testimonios; OpenAI no respondió. (Transparencia: este resumen se redacta con un modelo de Anthropic.)
 
 [ES]
-Fuentes: TechCrunch, Hacker News.
-
-[ITEM]
-[ES]
-DeepSeek actualiza su modelo rápido, entrenado también con chips Ascend.
-
-[ES]
-La nueva versión de V4.1 Flash se entrenó combinando procesadores de Nvidia y Ascend 950DT, y mantiene el precio. La empresa dice que termina antes las tareas y que maneja mejor el computador en trabajos largos. Fue una de las noticias más votadas en Hacker News.
-
-[ES]
-Fuentes: DeepSeek, Hacker News.
+Fuente: TechCrunch.
 
 [ITEM]
 [ES]
-Tu MacBook podría delatar lo que escribes por sus vibraciones.
+Canadá aprueba su ley de acceso a datos y Windscribe se marcha.
 
 [ES]
-Un proyecto abierto llamado keytremor deduce las teclas pulsadas con los sensores de movimiento del portátil, sin que macOS pida permiso. Con ayuda de un modelo de lenguaje acierta alrededor del 90% de los caracteres. Ojo con el alcance: se probó con una sola persona, un solo equipo y una única sesión.
+La ley C-22 ya está en vigor y permite al gobierno canadiense obligar a empresas digitales a guardar metadatos de sus usuarios hasta seis meses, y a hacerlo en secreto. El proveedor de VPN Windscribe anunció que trasladará su sede fuera del país antes que debilitar su privacidad, aunque admite que las partes que le afectan tardarán en aplicarse. Fue uno de los temas más comentados del día en Hacker News.
 
 [ES]
-Fuentes: keytremor en GitHub, Hacker News.
+Fuentes: Windscribe; vía Hacker News.
+
+[ITEM]
+[ES]
+Anna's Archive anuncia su probable final.
+
+[ES]
+La gran biblioteca en línea no autorizada dice haber perdido el acceso a sus servidores por lo que parece una acción legal. Sus voluntarios aseguran que la mayor parte de los datos tiene copia de respaldo y que dedicarán lo que les queda a conservarla. Para unos era piratería a gran escala; para otros, una herramienta de investigación difícil de reemplazar.
+
+[ES]
+Fuente: Hacker News.
+
+[ITEM]
+[ES]
+Nuevas revelaciones complican a Jensen Huang.
+
+[ES]
+El jefe de Nvidia admitió ante el Congreso, en una sesión reservada, más relaciones con ciudadanas extranjeras de las que había reconocido, según supo la BBC. Huang volvió al cargo hace pocas semanas, tras dimitir en noviembre por su relación con una presunta espía china. Su portavoz sostiene que nada de lo dicho contradice sus declaraciones anteriores.
+
+[ES]
+Fuentes: BBC News; también The New York Times, Reuters y The Guardian.
 
 [ES]
 Suecia y Noruega.
 
 [ITEM]
 [ES]
-El Partido del Centro sueco se hunde por debajo del umbral parlamentario.
+El sur de Suecia se rebela contra el precio de la luz.
 
 [ES]
-El sondeo de diciembre de SVT y Verian le da un 3,6%, bajo el 4% necesario para entrar al Riksdag y entre los peores datos que ha medido la encuestadora. Cerca de la mitad de sus votantes se ha marchado desde las elecciones. Los Moderados, en cambio, suben al 24,4%, su mejor resultado con Verian desde enero de 2018, y los socialdemócratas rondan el 26%.
+Los directivos de 33 empresas energéticas del sur de Suecia firmaron un llamamiento conjunto: la situación de hogares y empresas es "insostenible" y exigen medidas políticas concretas. Piden bajar el impuesto a la electricidad, crear una protección eficaz frente a los precios altos y convocar ya conversaciones entre partidos. Seis de los ocho partidos del Parlamento dicen a SVT que quieren bajar ese impuesto; llevarlo al mínimo europeo costaría unos 30.000 millones de coronas al año.
 
 [ES]
-Fuentes: SVT Nyheter.
-
-[ITEM]
-[ES]
-Los laboristas noruegos caen bajo el 20% y el Partido del Progreso marca récord.
-
-[ES]
-La encuesta de Norstat para NRK da un 35,1% al derechista Frp y un 19,7% al partido del primer ministro Jonas Gahr Støre. Frp y los conservadores de Høyre sumarían mayoría por sí solos. NRK matiza que otros cinco sondeos de diciembre todavía sitúan a los laboristas por encima del 20%.
-
-[ES]
-Fuentes: NRK.
+Fuentes: SVT Nyheter; también Svenska Dagbladet y Dagens Nyheter.
 
 [ITEM]
 [ES]
-La luz cara aprieta a los dos países.
+Los Moderados pasan a ser el partido más grande de Suecia.
 
 [ES]
-Noruega extenderá durante todo 2027 el tope al precio de la energía que se usa para calcular la tarifa de red, fijado en 40 øre por kilovatio hora. El anuncio coincidió con los recortes en la planta de Eramet en Kvinesdal, que apagó uno de sus tres hornos y suspenderá a unos 20 trabajadores. En Suecia, con los precios más altos desde 2022, el gobierno aceptó estudiar los "precios suecos" que propone el Partido de la Izquierda, aunque sin compromisos.
+El partido del primer ministro Ulf Kristersson llega al 27 % en el sondeo de diciembre de Demoskop, frente al 19,9 % que obtuvo en las elecciones de septiembre. Los socialdemócratas bajan al 25,9 % y el Partido del Centro ha perdido la mitad de su apoyo, hasta quedar por debajo del umbral para entrar en el Parlamento. El propio instituto avisa de que es pronto para saber si la subida durará.
 
 [ES]
-Fuentes: NRK, SVT Nyheter.
+Fuentes: Svenska Dagbladet; también Aftonbladet, con datos citados por News55 y Bulletin.
 
 [ITEM]
 [ES]
-El ataque a la escuela de Fagersta se investiga ahora como terrorismo.
+El petróleo ruso sigue llegando a Europa pese al veto.
 
 [ES]
-La policía de seguridad sueca reclasificó el ataque del 21 de agosto, en el que murió una adolescente y tres chicos resultaron heridos. Un joven de 18 años es sospechoso de delito terrorista mediante asesinato, y otro de 16, de complicidad. Ni la policía ni el fiscal quisieron explicar qué información motivó el cambio.
+La UE prohibió en enero importar productos hechos con crudo ruso en terceros países, pero el comercio indirecto continúa. Un informe de las organizaciones CREA y CSD calcula que dejó a Rusia unos 5.000 millones de coronas suecas entre enero y agosto. En Suecia, el 54 % de la gasolina y el diésel fósiles vendidos el año pasado tenía un origen desconocido.
 
 [ES]
-Fuentes: SVT Nyheter.
+Fuente: SVT Nyheter.
+
+[ITEM]
+[ES]
+Noruega prolonga el alivio eléctrico para su industria.
+
+[ES]
+El gobierno noruego mantendrá durante todo 2027 el tope a una parte de la tarifa de red que paga la industria. La ministra Cecilie Myrseth lo anunció el mismo día en que visitaba una empresa que debe suspender temporalmente a parte de su plantilla por recortes de producción. Los precios de la electricidad están en su nivel más alto en cuatro años.
+
+[ES]
+Fuente: NRK.
 
 [SECTION connecting_dots]
 [ES]
@@ -289,26 +279,26 @@ Conectando los Puntos.
 Esta sección es interpretación y especulación informada, no noticias reportadas: son reflexiones en voz alta sobre patrones en las historias de hoy, no una afirmación de hechos. Tómala como punto de partida para tu propio pensamiento, distinta de todo lo anterior, que sí cita fuentes.
 
 [ES]
-Si hoy tuvieras que elegir un solo hilo, yo tiraría del de la energía. Ormuz sigue en disputa, Japón paga un récord por su petróleo, un horno se apaga en Noruega y Suecia discute cómo separar sus precios de los europeos. No todo tiene la misma causa, pero el resultado se parece: los gobiernos vuelven a poner topes, subsidios y fronteras a algo que durante años trataron como un mercado abierto. Vale la pena vigilar si esa tentación llega también a España y a los países latinoamericanos que importan combustible.
+Si hoy tiras de un solo hilo, que sea el de la energía. El mismo estrecho de Ormuz aparece detrás del récord mundial de carbón y, probablemente, de parte de la inflación que empuja al BCE a subir tipos; y la energía cara reaparece en las facturas que enfadan al sur de Suecia y en el alivio que Noruega prolonga a su industria. En Chile, el Banco Central también cita el golpe de los combustibles entre las razones del menor gasto. Una guerra lejana termina sentada a la mesa de casi todo el mundo, y el clima paga otra parte: más carbón justo cuando los corales afrontan otro episodio de calor.
 
 [ES]
-El segundo hilo es la distancia entre la alarma y la acción. En Miami varios líderes hablaron de una catástrofe de IA en meses, y la declaración final apenas celebró el potencial de la tecnología. Mientras tanto, la parte concreta ya ocurre a otra escala: servidores públicos atacados con herramientas autónomas y un país que aconseja guardar efectivo. Quizá la regulación no llegue primero por un gran tratado, sino por la suma de parches, avisos y planes de contingencia. No es una predicción segura, pero sí una buena razón para actualizar tus sistemas esta semana.
+El segundo hilo es la confianza en quien se vigila a sí mismo. Google decía que no podía separar la IA de su buscador, hasta que un acuerdo de 1.000 millones lo hizo posible. Antiguos investigadores cuentan bajo juramento que los equipos de lanzamiento aprobaban su propia seguridad. Y en el Mapocho hay una empresa que habla de mejora sostenida y un municipio que midió metales muy por encima de la norma. Son casos muy distintos, pero la pregunta se parece: ¿quién comprueba? Vale la pena vigilar si 2027 trae más verificación externa, sea por leyes, tribunales o demandas.
 
 [ES]
-El tercero es el dinero. Chile sube la tasa cuando el mercado esperaba otra cosa, y Nvidia pierde la mitad de su valor en dos meses. Son historias distintas, pero ambas recuerdan que los consensos financieros pueden durar poco. Para quien vive en Chile, un dólar cerca de los mil pesos alivia lo importado, mientras que el crédito más caro aprieta justo cuando el desempleo ronda el 10%. Para el resto de la región, la pregunta abierta es si otros bancos centrales también tendrán que reaccionar a una inflación que no cede.
+El tercero es la parálisis de las mesas grandes. En la ONU, unos pocos vetos bastan para dejar el sillón vacío; en la UE, unos pocos gobiernos frenan el dinero para Ucrania. Mientras tanto avanzan los acuerdos entre dos partes, como el de Bruselas con Nueva Delhi. Quizá el mundo no deje de cooperar, sino que coopere en formatos más pequeños y más interesados, donde los países medianos pesan menos si llegan solos.
 
 [ES]
-Y queda el Mapocho, que aterriza todo lo anterior. El mundo necesita cobre para electrificarse y para alimentar centros de datos, pero una falla en una operación minera puede dejar fuera de servicio seis plantas de agua durante semanas. Es posible que la próxima discusión minera en Chile, y quizá en Perú y Argentina, trate menos de cuánto se produce y más de quién responde, y con qué rapidez, cuando algo sale mal.
+¿Qué puede significar para ti? Si vives en España, una hipoteca variable puede seguir encareciéndose aunque la economía se enfríe, y el aceite y el vino ganan una puerta en la India. Si estás en Chile o Argentina, los dos países muestran una tensión parecida: los recursos naturales traen dólares, pero no necesariamente empleo, y en Chile la propia minería se ha contraído. No es una predicción segura, pero el precio de la energía, el rumbo de las tasas y el ánimo del mercado laboral parecen hoy mejores pistas sobre la política de 2027 que cualquier discurso.
 
 [SECTION hypothesis_watch]
 [ES]
 Vigilancia de la Hipótesis.
 
 [ES]
-Seguimiento continuo de nuestra hipótesis de fondo: una lectura diaria, apoyada en la tendencia reciente y no solo en las noticias de hoy, sin volver a argumentarla completa.
+Seguimiento continuo de nuestra hipótesis de fondo: una lectura diaria, apoyada en la tendencia reciente y no solo en las noticias de hoy, que no pretende reargumentarla por completo.
 
 [ES]
-La señal más clara vuelve a estar en (a), los ciclos de autoridad cada vez más cortos, y ya son trece días seguidos de apoyo. El Partido del Centro sueco ha perdido a cerca de la mitad de sus votantes desde las elecciones, los laboristas noruegos caen bajo el 20% y Nvidia, referente indiscutido hasta hace poco, vale casi la mitad que en octubre. En (b), la voz interior, hoy no hay una señal fuerte: las respuestas a la IA que vimos son de gobiernos y empresas, no de personas que actúan por convicción propia. Eso corta el apoyo que registramos ayer.
+En (a), los ciclos de autoridad cada vez más cortos, hoy hay otra señal de apoyo, y ya son más de veinte lecturas seguidas. Los Moderados suecos ganan siete puntos en tres meses mientras el Centro pierde la mitad de su apoyo, Sara Duterte pasa de aspirante a destituida y Jensen Huang sigue sin estabilizarse. Conviene un matiz: una señal que sale positiva casi siempre distingue poco. En (b), la voz interior, también hay apoyo, aunque modesto: los exinvestigadores que declaran contra sus antiguas empresas actúan según su propio criterio, y Windscribe prefiere mudarse a ceder. Esta semana (b) alterna un día de apoyo y otro neutral, sin formar racha.
 
 [ES]
-En (c), el alejamiento del individualismo, la lectura sigue en contra, también por decimotercer día: un G20 que no logra un texto común y una oficina de deportaciones en Alemania apuntan a bloques más cerrados. En (d) hay un apoyo modesto, el séptimo día seguido: Noruega eligió como palabra del año "¡Ro!", el grito de remo que sus hinchas corearon juntos en el Mundial, y el Consejo de la Lengua la describió como algo que los une. La revisión integral de diciembre concluyó un desafío neto a la cadena completa, porque (a) y (d) avanzan sin que (c) se mueva. Nada de lo de hoy cambia ese veredicto.
+En (c), el alejamiento del individualismo, el día vuelve a ser de desafío: vetos cruzados en la ONU y el bloqueo del préstamo a Ucrania. En las últimas 60 lecturas no hay ni un solo apoyo aquí. En (d), la colaboración, sí lo hay: 33 empresas que hablan con una sola voz y los grandes chefs suecos que cocinaron en Estocolmo para personas vulnerables, en un almuerzo navideño que cumple doce años. La revisión integral de diciembre concluyó que la evidencia va, en conjunto, en contra de la cadena, y nada de hoy lo cambia: (a) y (d) se mueven, pero (c) sigue sin conectar los eslabones.
