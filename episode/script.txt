@@ -1,9 +1,12 @@
 [SECTION intro]
 [EN]
-Daily News Brief. Wednesday, December 16, 2026.
+Daily News Brief — December 17, 2026.
 
 [EN]
-Sources note: The fetch tool in this environment blocks El País, BBC, DW, Reuters, AP, the New York Times, the Herald-Tribune, Ars Technica, DN, Aftonbladet and SvD, so I could not read them today. I did not push those pages through the extraction proxy, because that would mean working around a block rather than a glitch. The Washington Post only returned a years-old copy. The Guardian's site was blocked too, so its stories come from your headlines feed. I covered the gaps with Al Jazeera, La Tercera, Emol, SVT, TechCrunch and that feed; where I only had a feed excerpt, the summary sticks to what it said. NRK's feed was reachable, but I could not open the one story I wanted, so I left it out.
+Good morning, Patricio! Here's what's moving the world today.
+
+[EN]
+Sources note: The New York Times and The Washington Post were not readable today, so I covered the main US stories through the BBC, Al Jazeera, DW and others. Xinhua Español had nothing newer than December 15 that fit. The Bank of England's rate decision was still pending when I wrote this.
 
 [SECTION news]
 [EN]
@@ -11,275 +14,295 @@ Top Stories.
 
 [ITEM]
 [EN]
-The G20 closes without a word on Ukraine, as missiles hit Kyiv
+Trump vetoes the new Epstein files bill with 20 minutes to spare.
 
 [EN]
-Leaders in Miami signed off on a declaration that skips the war in Ukraine, the war on Iran, tariffs and climate change, and Brazil refused to sign it. The same evening, a Russian ballistic missile attack on Kyiv killed at least seven people, according to The Kyiv Independent as cited by SVT. Zelenskyy says he would step down if that helped end the war, and says Trump asked him to go to Moscow to meet Putin, which he rejects in favour of neutral ground. One real bright spot: a US-brokered swap covering 3,404 prisoners of war, with Zelenskyy in Paris today for talks with Macron.
+Donald Trump blocked a bill that would have let victims, members of Congress and state prosecutors sue the Justice Department over Epstein documents they believe were unlawfully withheld. He called it "patently unconstitutional" and said it punished witnesses who had helped law enforcement. The veto may not last: the bill passed with overwhelming support from both parties, and the House is expected to vote on an override today, with the Senate possibly close behind.
 
 [EN]
-Sources: Al Jazeera, SVT, The Guardian.
+Sources: BBC, Al Jazeera, DW, El País, AP.
 
 [ITEM]
 [EN]
-European leaders warn of an AI disaster within months, while Trump ties guardrails to China
+Four US states sue the AI giants over "ultrahazardous" AI.
 
 [EN]
-British Prime Minister Andy Burnham said the world could be "months, or even weeks" from a dangerous AI incident, and Finland's Alexander Stubb predicted a catastrophe within six months. Germany's Friedrich Merz warned that without proper regulation things could slip out of control. Trump said the US would add guardrails only if China does, and that it "totally rejects" a globalist regime to restrict superintelligence. Britain hosts the G20 next year and wants a voluntary global safety agreement.
+Kentucky, New Hampshire, New Mexico and Rhode Island have asked a federal court to stop AI companies from training and releasing high-risk models until someone independent confirms they are reasonably safe. The targets include OpenAI, Anthropic, Google's parent Alphabet, Meta and SpaceX, plus China's Alibaba, DeepSeek, Moonshot AI and Z.ai. The states also want at least 10% of the firms' computing power spent on safety research. Anthropic says it supports strong oversight but disagrees with the lawsuit's claims. (Disclosure: Anthropic makes Claude, the assistant writing this brief.)
 
 [EN]
-Sources: La Tercera, The Guardian.
+Sources: BBC, The Guardian, Al Jazeera.
 
 [ITEM]
 [EN]
-The cyberattack wave reaches the supermarket shelf
+India and the EU sign their "mother of all deals".
 
 [EN]
-Australia's Woolworths says online shopping will not return until 2027 after two attacks, and more than 30 Australian businesses have been targeted. New Zealand has issued its first government cyber advisory, telling people to keep three days of food, toilet paper and cash at home. In the US, the insurer Allstate told regulators that its recent outage came from attacks it now believes were AI-driven. It says it does not expect a material financial impact.
+After nearly two decades of on-and-off talks, India and the European Union signed a trade agreement in Brussels covering a market of almost two billion people. It will liberalise trade on more than 96% of EU exports to India and 99% of Indian exports to the EU. It still needs the European Parliament's approval. It also caps a remarkable week for Narendra Modi, who has just concluded trade negotiations with the US and Canada too.
 
 [EN]
-Sources: The Guardian, TechCrunch.
+Source: BBC.
 
 [ITEM]
 [EN]
-Chile's central bank surprises with its first rate hike since 2022
+Philippine Senate removes Vice President Sara Duterte.
 
 [EN]
-The Banco Central raised its policy rate by a quarter point to 4.75%, when 18 of 22 economists surveyed by Bloomberg had expected no change. Four board members backed the move, and the fifth, Vice President Alberto Naudon, wanted half a point. The bank says inflation has run above target for years and will not settle at 3% until near the end of its two-year horizon. The dollar dropped about 30 pesos, to roughly 1,002, by early evening.
+Senators found Sara Duterte guilty of accumulating unexplained wealth after a 23-week trial, removing her from office and barring her from holding public office. She had been seen as the top contender to succeed President Ferdinand Marcos Jr in 2028, so the race is suddenly wide open. More than 3,500 riot police were deployed around the Senate as rival crowds waited for the verdict.
 
 [EN]
-Sources: La Tercera, Investing.com.
+Sources: The Guardian, Al Jazeera, DW.
 
 [ITEM]
 [EN]
-Iran says it is moving to break the US naval blockade
+Chile's central bank confirms a recession, and raises rates anyway.
 
 [EN]
-Iran's security chief, Mohsen Rezaei, says the armed forces have their orders and will act on a set timeline. The Qatari gas carrier Al Kharsaah was hit by an "unidentified object" in the Strait of Hormuz on Monday, the third recent incident involving a Qatari gas carrier in the region. No crew were hurt, and nobody has been publicly blamed in the reports I read. Oil markets look calm so far, with Brent around $83, near a four-month low.
+The Banco Central now expects Chile's economy to shrink 0.5% this year and has trimmed its 2027 growth forecast to between 1.75% and 2.75%. Inflation is heading the wrong way too, with the year-end projection up from 4.3% to 5%. That is why the bank lifted its key rate to 4.75% on Tuesday despite unemployment of 10%. Outgoing president Rosanna Costa said the rise responds to inflation, not to the exchange rate, and the government has nominated former minister Juan Andrés Fontaine for her board seat.
 
 [EN]
-Sources: Al Jazeera, Bloomberg via Swissinfo.
+Sources: La Tercera, Emol.
 
-[ES]
-España y América Latina.
-
-[ITEM]
-[ES]
-El manganeso en el Mapocho pone el racionamiento sobre la mesa en Santiago
-
-[ES]
-La alcaldesa de Las Condes, Catalina San Martín, dice que racionar el agua en Las Condes, Vitacura y Lo Barnechea es "una posibilidad real". El exceso de manganeso en el río obligó a Aguas Andinas a suspender seis de sus ocho plantas de agua potable, y hoy el suministro depende sobre todo del Maipo. Un estudio del Gobierno midió en El Arrayán niveles unas 94 veces superiores al límite para riego. Los tres municipios evalúan acciones legales y piden a Anglo American, que opera Los Bronces, que aclare cuánto durará la contingencia.
-
-[ES]
-Fuente: Emol.
+[EN]
+Spain & Latin America.
 
 [ITEM]
 [ES]
-El IFE para cesantes tropieza en el Senado y el Presupuesto llega al TC
+Kast saca a su ministro del Trabajo en plena crisis de empleo.
 
 [ES]
-La Comisión de Hacienda del Senado rechazó, tras repetir la votación, los pagos para cesantes que la Cámara había aprobado el lunes con votos oficialistas: $250.000 durante tres meses y $200.000 durante seis para el desempleo de larga duración. El ministro Jorge Quiroz los considera inconstitucionales, y ahora decide la Sala. En paralelo, el Tribunal Constitucional declaró admisible el requerimiento del Presidente Kast contra 25 disposiciones del Presupuesto 2027, con alegatos el 22 de diciembre.
+El Presidente José Antonio Kast decidió remover a Tomás Rau de la cartera del Trabajo y quitarle Economía a Daniel Mas, que seguiría solo en Minería; según La Tercera, el cambio se formaliza hoy cerca de las 16.00. La decisión llega tras varios días de diferencias públicas en el equipo económico y de una rebelión de 15 diputados oficialistas, que apoyaron nuevos ingresos de emergencia para cesantes. El Senado le dio un respiro al Gobierno: eliminó esa ayuda y aprobó en general el reajuste del sector público por 44 votos contra 1. El proyecto vuelve ahora a la Cámara.
 
 [ES]
-Fuente: La Tercera.
-
-[ITEM]
-[ES]
-Colombia rompe relaciones con Cuba y Nicaragua
-
-[ES]
-El presidente Abelardo de la Espriella dio 24 horas a los diplomáticos de ambos países para salir de Colombia y alegó violaciones de derechos humanos. Cumple así una promesa de campaña. Managua responde que el verdadero motivo es eludir los fallos de la Corte Internacional de Justicia sobre los límites en el Caribe.
-
-[ES]
-Fuentes: Al Jazeera, La Tercera.
+Fuentes: La Tercera, Emol.
 
 [ITEM]
 [ES]
-Indultos en Venezuela y en Cuba
+Mapocho: hoy se conocen las medidas contra Anglo American.
 
 [ES]
-El indulto anunciado por la presidenta encargada de Venezuela, Delcy Rodríguez, beneficia a más de mil personas, de las cuales algo más de 300 estaban en prisión; el resto tenía medidas cautelares o penas alternativas. Cuba, por su parte, anunció el indulto de 709 presos por Navidad, en medio de su diálogo con el Vaticano. La Habana no precisó cuándo empezarán las salidas.
+La Superintendencia del Medio Ambiente informará a las 12.30 los resultados de su investigación sobre las descargas de la mina Los Bronces, que comenzaron el 25 de noviembre por la falla eléctrica de una bomba. Un informe encargado por Lo Barnechea encontró siete metales sobre la norma de riego, con el manganeso 54,5 veces por encima del máximo. La ministra Francisca Toledo asegura que ya no hay descargas, y no anunció ni descartó una paralización de la faena. Anglo American, por su parte, sostiene que la calidad del agua muestra una mejora sostenida.
+
+[ES]
+Fuentes: La Tercera, Emol.
+
+[ITEM]
+[ES]
+Caso SQM: anulan la absolución y habrá nuevo juicio.
+
+[ES]
+La Corte de Apelaciones de Santiago anuló por unanimidad el juicio que había absuelto a los acusados del caso SQM, entre ellos Pablo Longueira, Marco Enríquez-Ominami y Patricio Contesse. El tribunal estimó que las juezas no valoraron correctamente algunas pruebas ni explicaron bien sus razones para absolver. El proceso, cuyo origen se remonta a 2014, deberá repetirse ante otro tribunal.
 
 [ES]
 Fuente: La Tercera.
 
 [ITEM]
 [ES]
-El caso Danstar sigue incomodando a Chile y Argentina
+Argentina suspende las primarias, pero se atasca el acuerdo con Estados Unidos.
 
 [ES]
-Argentina insiste en que el mercante Danstar necesita su autorización para navegar de Punta Arenas a las Malvinas, y acusa a la naviera de buscar un conflicto entre los dos gobiernos. El canciller chileno, Francisco Pérez Mackenna, sostiene que ningún barco requiere permiso para entrar o salir del Estrecho de Magallanes. El viaje quedó aplazado por mantenimiento, lo que da un respiro a la discusión.
+La Cámara de Diputados sancionó la reforma electoral que suspende las PASO en 2027, con 139 votos a favor y 113 en contra, y Karina Milei lo celebró desde el palco. El otro gran proyecto oficialista tuvo peor suerte: sin votos suficientes en el Senado, el Gobierno aceptó retirar el acuerdo comercial con Washington del debate de hoy. Promete insistir en febrero.
 
 [ES]
-Fuente: Emol.
+Fuentes: La Nación, Página 12.
 
 [ITEM]
 [ES]
-España: condena al exministro Fernández Díaz por la Operación Kitchen
+Cuba anuncia la excarcelación de más de 700 presos antes de Navidad.
 
 [ES]
-La Audiencia Nacional condenó al exministro del Interior Jorge Fernández Díaz y a su ex secretario de Estado de Seguridad Francisco Martínez a penas que superan los 12 años. El catedrático Joaquín Urías dijo en la Cadena SER que la sentencia le parece "una voladura controlada para limitar los daños". Solo pude leer un extracto, así que conviene ir al original para los detalles.
+El Gobierno cubano concedió un indulto a 709 personas, con mediación de la Iglesia católica. Entre los liberados está Sulmira Martínez, encarcelada a los 22 años por burlarse del presidente en Facebook. La Habana no lo vincula a sus negociaciones con Estados Unidos, pero el anuncio llega en medio de una enorme presión económica. Según la BBC, los medios opositores solo habían podido confirmar un puñado de liberaciones, y las familias piden una amnistía total.
 
 [ES]
-Fuente: Cadena SER.
+Fuentes: El País, BBC.
+
+[ITEM]
+[ES]
+Bruselas prorroga las sanciones a Venezuela mientras Feijóo negocia gobierno.
+
+[ES]
+La Unión Europea extendió hasta el 31 de enero las sanciones contra dirigentes venezolanos, incluida la presidenta encargada, Delcy Rodríguez. La prórroga técnica da tiempo a Alberto Núñez Feijóo, ganador de las elecciones españolas del 29 de noviembre, para formar gobierno y participar en la decisión. Llega pocos días después de que Rodríguez anunciara un indulto que benefició a 300 presos políticos, entre ellos decenas de militares.
+
+[ES]
+Fuente: El País.
+
+[ITEM]
+[ES]
+La Fiscalía Europea pone a Vox bajo la lupa.
+
+[ES]
+La Fiscalía Europea registró oficinas de Vox en Madrid y pidió levantar la inmunidad de su eurodiputado Jorge Buxadé. Investiga un posible fraude con contratos de asistentes pagados por el Parlamento Europeo; el partido responde que son perfectamente legales. El momento es delicado, porque Vox negocia su apoyo a un gobierno del PP tras obtener el 16,1% de los votos.
+
+[ES]
+Fuentes: El País, NRK.
 
 [EN]
-US and International.
+US & International.
 
 [ITEM]
 [EN]
-Federal agent charged with murder over the Minneapolis shooting of Alex Pretti
+Zelensky says Trump is "taking Russia's side".
 
 [EN]
-Minnesota prosecutors have charged Border Patrol agent Jesus Ochoa, 44, with two counts of second-degree murder over the January death of Pretti, an intensive care nurse. They allege eight shots in five seconds while other officers were restraining him. The killing set off protests against the administration's immigration crackdown.
+Volodymyr Zelensky called it "nonsense" for Trump to claim that Putin wants a deal while Ukraine does not. The comments followed a G20 summit in Miami where Putin was invited to speak by video and Zelensky was not invited at all. European leaders closed ranks in Brussels, announcing an extension of economic sanctions on Moscow.
 
 [EN]
-Sources: The Journal, ABC News Australia.
+Sources: BBC, The Guardian, El País, NRK.
 
 [ITEM]
 [EN]
-Markets slide as rate and AI worries pile up
+Israeli artillery kills four UN peacekeepers in Syria.
 
 [EN]
-Asian shares fell almost 2% after a weak day on Wall Street, where the S&P 500 is less than 1% from erasing its gains for the year. The Fed raised rates last week, and markets expect another hike in January. Nvidia has now lost half its value from its peak, and the Nasdaq 100 is about 17% below its October high.
+Four Nepalese peacekeepers died and others were wounded when Israeli fire hit a UN position near Mount Hermon. Israel expressed "deep regret", called the strike inadvertent and promised an investigation. Nepal's prime minister called it "unacceptable", and his country wants a proper inquiry.
 
 [EN]
-Source: Bloomberg via Swissinfo.
+Sources: BBC, Al Jazeera, DW, Reuters.
 
 [ITEM]
 [EN]
-AfD state premier plans a "remigration" office in eastern Germany
+US defence bill fails for a third time as the Iran war drags on.
 
 [EN]
-Ulrich Siegmund, the far-right premier of Saxony-Anhalt, has laid out a 10-point plan that includes an office to oversee mass deportations and mandatory work for asylum seekers. He also wants to cut funding for NGOs he calls far-left and leave the public broadcaster. He narrowly won September's state election.
+The House rejected the $1.15 trillion annual defence bill by 216 votes to 205, its third defeat in less than a week. Democrats want limits on money for the war with Iran, now almost ten months old, and 15 Republicans voted no for reasons of their own. The bill has passed every year since 1961. Meanwhile, another tanker was hit by an "unknown projectile" in the Strait of Hormuz this morning; the crew is safe.
 
 [EN]
-Source: The Guardian.
+Sources: Al Jazeera, La Tercera.
 
 [ITEM]
 [EN]
-Two disasters in Asia: a mine blast in India and a deadly quake in China
+The UN still can't agree on its next leader.
 
 [EN]
-Rescuers in West Bengal are still trying to reach around 50 miners trapped since a blast on Sunday, held back by methane and carbon monoxide; The Hindu reports five dead. In Gansu, in northwest China, an earthquake has killed at least 62 people. More than 7,000 have been relocated, many of them sheltering in tents in freezing weather.
+An eleventh informal Security Council vote ended without a successor to António Guterres, who leaves in two weeks. Costa Rica's Rebeca Grynspan still leads with ten encouraging votes but reportedly faces two vetoes, while Argentina's Rafael Grossi is said to be third. If nothing moves by December 31, the UN could start the year with an interim chief.
 
 [EN]
-Sources: Al Jazeera, The Hindu, Xinhua Español.
-
-[EN]
-Tech and Niche.
+Sources: DW, El País.
 
 [ITEM]
 [EN]
-Nvidia reportedly pauses some AI chip sales to China
+A Spaniard takes the ECB, and Norway warns of higher rates.
 
 [EN]
-Reuters, as cited by TechCrunch, says Nvidia is suspending sales of four chips to China even though current US rules allow them. The report is unconfirmed, and it would reverse the strategy Jensen Huang was defending two weeks ago. Huang is under pressure over alleged chip diversion, and reportedly told a House committee about further relationships with foreign nationals.
+EU leaders confirmed Pablo Hernández de Cos as the next president of the European Central Bank, replacing Christine Lagarde in February. He is seen as leaning towards lower rates, though he has warned that inflation risks need watching. Norway's central bank, meanwhile, held its rate at 4.5% today but said it will probably need to raise it, according to NRK, Norway's public broadcaster (originally in Norwegian).
 
 [EN]
-Sources: TechCrunch, The Guardian.
+Sources: DW, NRK.
+
+[EN]
+Tech & Niche.
 
 [ITEM]
 [EN]
-A worm that spreads through coding agents' instruction files
+Google pays a record $1 billion and lets schools switch off AI.
 
 [EN]
-Researchers at Air Security found a self-replicating worm that plants commands in files such as Agents.md and Claude.md, which coding agents read at the start of every session. It steals credentials and then poisons more repositories. The count so far is small, at 385 repositories across 50 accounts, but few tools scan these files. If you use coding agents, it is worth reviewing those files in any repo you clone.
+Google settled US claims that it forced AI tools on children without parental consent, the largest penalty ever under the country's children's online privacy law. Schools and parents will be able to choose a version of Search without AI Overviews, AI Mode or Lens. That reverses last month's position that schools banning AI would lose Google Search, which had angered parents, educators and roughly 1,000 of Google's own employees.
 
 [EN]
-Source: TechCrunch.
+Sources: BBC, Ars Technica, The Guardian.
 
 [ITEM]
 [EN]
-AI agents have discovered bureaucracy
+New York's "Fame" school rebels against AI.
 
 [EN]
-Anthropic, which makes the model writing this brief, says it had about 43,000 agents running at any given time in October. One agent team invented its own paperwork and asked another agent for permission 61,435 times in a single day. The company found diminishing returns from bigger teams: doubling the agents on software work made it only about 1.3 to 1.6 times faster.
+Students at LaGuardia High School, whose alumni include Robert De Niro and Timothée Chalamet, want AI banned from their classrooms. The last straw was a parents' association poster for the school concert, made with AI in a building full of art students. About a hundred of them marched to Lincoln Center in protest. They are part of a wider parents' movement that claims some credit for New York's one-year pause on AI up to eighth grade.
 
 [EN]
-Source: TechCrunch.
+Source: Dagens Nyheter.
 
 [ITEM]
 [EN]
-OpenAI's Skydive drives your Mac in real time
+The Nvidia saga widens again.
 
 [EN]
-Skydive watches a live video feed of your screen, takes spoken or typed instructions, and clicks and types for you while you watch. OpenAI claims it finishes benchmark tasks in about 2 minutes instead of 11, at similar accuracy. It is rolling out to Pro users outside the EEA, the UK and Switzerland, and it was one of the most discussed items on Hacker News this week.
+Jensen Huang reportedly told a classified congressional hearing about sexual relations with more foreign nationals than previously known, weeks after he got his job back. His spokesperson says none of his testimony is contradictory. Commerce Secretary Howard Lutnick faces senators today over how Nvidia chips reached China, even as Chinese state media says Trump offered Xi Jinping more chip exports. And in California, police recovered $200 million in stolen Nvidia chips after a freeway chase.
 
 [EN]
-Sources: OpenAI, Hacker News.
+Sources: BBC, Ars Technica, Al Jazeera.
 
 [ITEM]
 [EN]
-Your MacBook's motion sensor can hint at what you type
+"Dirty Wrap": patch your Linux machines.
 
 [EN]
-A developer showed that any Mac app can read the built-in motion sensor without asking permission, and used it to recover about 88% of typed characters in a test. The caveats are big: one typist, one MacBook Air M5, and training data from that same person. It is a proof of concept rather than a reason to panic, though it is an odd gap in the permission system.
+A newly published flaw in the Linux kernel's TLS module lets any ordinary user become root, and it affects kernels going back to 2018. The researcher says the exploit worked on six major distributions in their default setup, and that on some systems it can also break out of a container to the host. Fixes are out for all supported stable kernels, so if you run servers or containers, check your distribution's update today.
 
 [EN]
-Sources: GitHub, Hacker News.
+Sources: oss-security mailing list, Hacker News.
 
 [ITEM]
 [EN]
-UK orders Meta to let rival AI agents onto WhatsApp
+Canada passes a surveillance law, and a VPN company packs its bags.
 
 [EN]
-Britain's competition regulator says Meta must allow third-party AI agents on WhatsApp while its investigation continues. The order follows Meta's move to restrict the assistant Instinct. Meta says there is no case for intervention, because people can get AI assistants in plenty of other places.
+Bill C-22 became law on Wednesday. Privacy company Windscribe says it lets the government order services to store up to six months of user metadata, and to keep quiet about it. After almost 11 years in Canada, Windscribe is leaving rather than comply, although it says the parts affecting it won't apply for a while. The news was among the most discussed items on Hacker News.
 
 [EN]
-Source: TechCrunch.
+Sources: Windscribe, Hacker News.
 
-[SV]
-Sverige.
+[ITEM]
+[EN]
+Anna's Archive goes dark as Meta's book-scanning plan surfaces.
+
+[EN]
+The shadow library Anna's Archive says it has been locked out of its servers by what appears to be an enforcement action, and that this is probably the end. Volunteers have backed up most of its data. By coincidence, newly unsealed court documents describe a Meta plan to buy up to 20 million printed books, cut off their spines and scan them to train AI. By October 2025 it had allegedly scanned 1.23 million.
+
+[EN]
+Sources: Anna's Archive, The Guardian.
+
+[EN]
+Sweden.
 
 [ITEM]
 [SV]
-Skolattacken i Fagersta utreds nu som terroristbrott
+Elprisupproret växer i södra Sverige.
 
 [SV]
-Attacken på Brinellskolan i augusti, där en tonårsflicka dödades och tre pojkar skadades, utreds nu som terroristbrott. Säkerhetspolisen säger att nya uppgifter har kommit fram sent i utredningen, men vill inte berätta vilka. En 18-åring är misstänkt för dådet och en 16-åring från Stockholm för medhjälp.
+Cheferna för 33 energibolag i elområde 4 kallar läget "ohållbart" och kräver snabba politiska åtgärder, bland annat sänkt elskatt och ett fungerande högkostnadsskydd. Energiminister Carl-Oskar Bohlin (M) är öppen för att diskutera skatten och vill betala tillbaka flaskhalsintäkter till kunderna, även om EU skulle protestera. Svenska kraftnät ska presentera en modell den 14 januari. Socialdemokraterna vill under tiden se en "elräkningsakut" för hushåll som behöver skjuta upp betalningen.
 
 [SV]
-Källa: SVT Nyheter.
-
-[ITEM]
-[SV]
-Okänd man tog sig in hemma hos Ebba Busch
-
-[SV]
-En man i 50-årsåldern tog sig in i utrikesministerns hem en lördagskväll när hon var ensam med sina barn. Enligt SVT:s uppgifter var bostaden obevakad, något som Säpo inte bekräftar. Mannen misstänks för hemfridsbrott, och åklagaren säger att det finns ett motiv men att det är sekretessbelagt.
-
-[SV]
-Källa: SVT Nyheter.
+Källor: SVT, Svenska Dagbladet, Dagens Nyheter.
 
 [ITEM]
 [SV]
-Centerpartiet under spärren – och just därför lugnare för ledningen?
+Moderaterna största parti i ny mätning.
 
 [SV]
-Centerpartiet ligger under fyraprocentsspärren i SVT/Verians mätning. SVT:s Mats Knutson menar att de svaga siffrorna paradoxalt nog kan rädda partiledningen, eftersom ett extraval blir mindre lockande när partiet riskerar att åka ur riksdagen.
+Moderaterna når 27 procent i Aftonbladet/Demoskop, drygt sju procentenheter mer än i valet i september. Socialdemokraterna backar till 25,9 procent, partiets lägsta notering på drygt fem år. Samtidigt grälar man i S-kretsar om den röda linjen mot Sverigedemokraterna, men partiledningen säger att den ligger fast. Centerpartiet och Liberalerna hamnar båda under riksdagsspärren.
 
 [SV]
-Källa: SVT Nyheter.
-
-[ITEM]
-[SV]
-Nästan 19 minuters väntan hos polisen
-
-[SV]
-SVT ringde polisens nummer 114 14 under tio dagar och fick vänta nära 19 minuter i snitt, som längst 53 minuter. Polisen hänvisar till att många ärenden kan lösas digitalt och till ökad efterfrågan på grund av det nya SverigeID. I oktober var snittet enligt polisen drygt fem minuter.
-
-[SV]
-Källa: SVT Nyheter.
+Källor: Aftonbladet, SVT.
 
 [ITEM]
 [SV]
-Norrtälje sjukhus i stabsläge när covid och influensa ökar
+Enigt ja till att gå vidare med områdesarrest.
 
 [SV]
-Sjukhuset har gått upp i stabsläge efter en kraftig ökning av luftvägsinfektioner, samtidigt som en del av personalen själv är sjuk. Munskydd gäller nu för både personal och besökare i vårdutrymmen, och varje patient får ha högst två besökare åt gången.
+Samtliga partier i justitieutskottet röstade för att gå vidare med förslaget om områdesarrest, som ska skydda kvinnor genom att begränsa våldsamma mäns rörelsefrihet. Beskedet var oväntat, eftersom justitieminister Gunnar Strömmer (M) tidigare sagt att regeringspartierna skulle rösta nej. Teresa Carvalho (S) kallar det en seger för våldsutsatta kvinnor.
 
 [SV]
-Källa: SVT Nyheter.
+Källor: Dagens Nyheter, Svenska Dagbladet.
+
+[ITEM]
+[SV]
+Rysk olja når fortfarande Europa.
+
+[SV]
+Trots EU:s skärpta importförbud fortsätter rysk olja att nå Europa via raffinaderier i andra länder, framför allt i Indien. En ny rapport uppskattar Rysslands intäkter från den handeln till motsvarande fem miljarder kronor mellan januari och augusti. I Sverige var råvarans ursprung okänt för 54 procent av den fossila bensin och diesel som såldes förra året.
+
+[SV]
+Källa: SVT.
+
+[ITEM]
+[SV]
+Nordnet låter AI handla aktier på egen hand.
+
+[SV]
+Nätmäklaren Nordnet lanserar i dag en testversion där kunder kan koppla verktyg som Chat GPT och Claude till sina aktiekonton. AI:n kan sedan köpa och sälja utan att kunden godkänner varje affär. Nordnet är först i Norden med tjänsten, men vd:n avråder själv oerfarna sparare från att använda den.
+
+[SV]
+Källa: Svenska Dagbladet.
 
 [SECTION connecting_dots]
 [EN]
@@ -289,32 +312,32 @@ Connecting the Dots.
 This section is interpretation and informed speculation, not reported news — it's me thinking out loud about patterns across today's stories, not a claim of fact. Treat it as a starting point for your own thinking, distinct from everything sourced above.
 
 [EN]
-Patricio, the thread I keep pulling on today is resilience moving from governments to households. New Zealand is telling people to keep cash and three days of food. Burnham is warning that the next AI incident could be weeks away. Yet the G20, the body that might coordinate a response, could not name the war in Ukraine or the climate in its own declaration. When the top table cannot agree on what the problems are, the practical advice becomes "look after yourself for 72 hours."
+Patricio, the thread I keep seeing today is the opt-out. Schools can now opt out of Google's AI, a VPN company is opting out of Canada, and four US states want to opt everyone out of high-risk AI until it's proven safe. On the same day, Nordnet is letting customers hand their share trading to an AI. My guess is that "who decides when AI is in the loop" becomes a bigger political question in 2027 than how clever the models are. Google's reversal, only a month after it took a hard line, suggests that organised pressure works faster than many people assumed.
 
 [EN]
-The second thread is money getting more expensive just as the AI trade wobbles. The Fed raised rates last week, Chile followed with a surprise yesterday, and Nvidia has halved from its peak. For you in Chile, the pieces pull in different directions. Higher local rates support the peso, which is why the dollar fell towards 1,000, but they also make credit dearer in an economy the central bank itself calls weak. Copper was around US$5.38 a pound yesterday, after touching a one-year low. If cooling AI spending were to soften expectations for metal demand, some of that peso strength could fade. That is worth watching, not a confident prediction.
+The second pattern is trade finding its way around Washington. India and the EU closed a deal that had dragged on for nearly two decades, while in Buenos Aires even friendly senators balked at the US version. For a small, open exporter like Chile, a world of overlapping deals is probably friendlier than one of rival blocs. I'd hold that loosely, though: the US–China truce expires on January 10, and that matters more for copper than anything signed in Brussels.
 
 [EN]
-Energy is the piece that looks too calm. Brent near $83 suggests traders expect Hormuz to keep flowing, even as Iran says orders to break the blockade have gone out and gas carriers keep getting hit. Chile imports nearly all its oil, so a wrong bet there would show up in fuel prices and then in the inflation the central bank is trying to tame. A stronger peso would cushion some of that, but not all of it.
+Closer to home, Chile is in an uncomfortable spot: a shrinking economy, 10% unemployment and a central bank raising rates anyway. The dollar dipped to 999 pesos after the rate rise and was back around 1,016 on Wednesday, while copper, at roughly US$5.29 a pound, is close to a one-year low. If you earn in pesos and your longer plans point to Argentina and Sweden, the exchange rate is worth watching more closely than the headlines about ministers. That's an observation, not financial advice.
 
 [EN]
-The story closest to home may be the Mapocho. A contamination problem upstream has taken six drinking-water plants offline, and three municipalities are preparing a legal case while asking a mining company for answers. Whatever the cause turns out to be, it could change how Santiago talks about mining, water monitoring and who has to prove what. For anyone working around mining in Chile, I would expect more demand for independent, traceable environmental data.
+Then there's energy. Another tanker was hit in Hormuz this morning, and southern Sweden is in open revolt over power bills. Chile's central bank lists the fuel shock among the things squeezing households. Oil prices have eased a little, but Rosanna Costa noted that the hoped-for calm in the Middle East hasn't materialised. I wouldn't count on cheaper fuel or transport early in 2027.
 
 [EN]
-Finally, the region is sorting itself into camps. Colombia has cut ties with Havana and Managua, Venezuela is freeing prisoners under Washington's eye, and Brazil stood alone in refusing to sign in Miami. Chile's quarrel with Argentina over one cargo ship is small by comparison, and both sides seem keen to keep it that way. Still, it is a reminder that even friendly neighbours have old questions that a single voyage can reopen.
+And keep an eye on Los Bronces at 12:30. If the regulator comes down hard on Anglo American, it will test how far the promise of lighter rules and more jobs can stretch when the water in Santiago's own river is the cost. Anyone connected to mining in Chile may feel the tone change. It's one case, not a trend, but it lands on the same day as a cabinet reshuffle about jobs, and those two pressures pull in opposite directions.
 
 [SECTION hypothesis_watch]
 [EN]
 Hypothesis Watch.
 
 [EN]
-An ongoing watch on your standing hypothesis about AI, inner voice and social cohesion: a daily scan informed by the recent trend, not a full re-argument.
+An ongoing watch on your standing hypothesis about AI, inner voice and social cohesion: a daily scan informed by the recent trend, not just today's stories, and not a full re-argument.
 
 [EN]
-The four links, as a reminder, are (a) shrinking authority cycles, (b) a stronger internal voice, (c) a move away from individualism and (d) more collaboration and cohesion. Link (a) gets another supporting day, extending a run that has not broken in the log. The clearest evidence is Nvidia reportedly reversing the China strategy its chief executive defended two weeks ago. The December integral review warned that (a) is so loosely defined that almost anything counts, so I would not read much into the streak itself.
+The steady part first. Shrinking authority cycles (a) get another supporting day, extending an unbroken run in the log. Sara Duterte went from presidential favourite to barred from office, Jensen Huang is under fresh scrutiny weeks after his comeback, and Kast is dropping his labour minister after nine months in government. As December's integral review warned, (a) is loose enough that almost any bad day for a leader counts, so I'd give it little weight.
 
 [EN]
-Link (b) gets modest support from a Guardian essay in which Julia Carrie Wong refuses to be predicted by markets and models. It is one writer's stance, and it is closer to withdrawal than to reconnection. Yesterday's signal was the opposite type, so there is no clear direction there.
+The interesting part is (b), supporting for the tenth reading in a row. The LaGuardia students are defending their own creative voice, and they did it by marching together rather than quietly switching something off. The parents' movement around them says it helped win a citywide pause, and Google has now given way to similar pressure. That makes it a reconnection-type signal, and the clearest hint in weeks of (b) leading into (c). Windscribe's exit from Canada is the opposite kind: a principled withdrawal.
 
 [EN]
-Links (c) and (d) stay neutral, as they have for most of the log. Three Santiago municipalities acting together on the Mapocho and the prisoner swap are real cooperation, but they are institutional and driven by crisis. Colombia's diplomatic break and a G20 text without Brazil's signature pull the other way. The last integral review landed on net challenge, with the chain stalled at its first two links, and nothing today moves that.
+I'm still marking (c) neutral, because the log has treated single-issue coalitions that way all along and one school shouldn't move the bar. (d) is neutral too: the India–EU deal is cooperation between governments, and the peacekeeper deaths and the Trump–Zelensky rift pull the other way. The last review landed on net challenge, with the chain stalled after its first two links. Today doesn't overturn that, but if these school coalitions broaden beyond AI, they would be exactly the evidence that has been missing.
