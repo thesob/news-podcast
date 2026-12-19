@@ -1,9 +1,9 @@
 [SECTION intro]
 [ES]
-Resumen Diario, 18 de diciembre de 2026.
+Resumen Diario, 19 de diciembre de 2026.
 
 [ES]
-Nota de fuentes: hoy no pude acceder a El País, BBC y BBC Mundo, DW, The Guardian, Reuters, AP, The New York Times, The Washington Post, Ars Technica, DN, Aftonbladet ni SvD. Cubrí ese hueco con Al Jazeera, La Tercera, Emol, Xinhua, TechCrunch, SVT y NRK.
+Nota sobre las fuentes: Hoy no pude abrir directamente El País, BBC, BBC News Mundo, DW en Español, The Guardian, Reuters, AP, The New York Times, Ars Technica, DN, Aftonbladet ni SvD, porque el acceso a esos sitios está bloqueado en esta sesión; respeté ese bloqueo y no usé el extractor para sortearlo. The Washington Post solo devolvió una copia antigua. Cubrí el hueco con el servicio de titulares (que sí trae extractos de The Guardian, DN y Aftonbladet), Al Jazeera, Emol, La Tercera, TechCrunch y búsquedas web. NRK y parte de SVT las seguí a través de búsquedas y resúmenes.
 
 [SECTION news]
 [ES]
@@ -11,235 +11,275 @@ Titulares.
 
 [ITEM]
 [ES]
-Irán golpea ocho petroleros en un día, un récord desde que empezó la guerra.
+Cuba: nuevas sanciones, una economía en caída libre y planes militares en Washington.
 
 [ES]
-Al menos ocho petroleros fueron alcanzados en 24 horas en el Golfo, seis de ellos cargados de crudo, según fuentes de seguridad marítima citadas por Reuters. Teherán apunta cada vez más a los barcos que usan el lado omaní del estrecho de Ormuz, en respuesta al bloqueo estadounidense de su petróleo, y habla de una «nueva fase» de control del paso. La televisión sueca SVT, que logró llegar a la zona iraní del estrecho, describe un punto muerto que pesa mucho sobre la gente corriente.
+Estados Unidos sancionó el viernes a 11 entidades y cinco personas vinculadas a las finanzas, la industria y la energía de Cuba. El mismo día, La Habana reconoció que su economía se contraerá un 12% este año, con apenas el 30% de los visitantes previstos y el 73% de los hoteles cerrados. Además, CNN informa, citando a cuatro fuentes, de que el Pentágono planifica una posible operación militar en la isla. El Pentágono no quiso especular sobre operaciones futuras, así que conviene leerlo como planificación, no como decisión tomada.
 
 [ES]
-Fuentes: Al Jazeera, SVT Nyheter.
-
-[ITEM]
-[ES]
-El Congreso de EE. UU. anula el veto de Trump sobre los archivos Epstein.
-
-[ES]
-Fue una rebelión poco común dentro de su propio partido: 415 votos contra 5 en la Cámara y 98 contra 1 en el Senado, apenas horas después del veto. La nueva ley permite a víctimas y fiscales estatales acudir a los tribunales para reclamar más documentos al Departamento de Justicia. Trump la considera inconstitucional y asegura que no tiene «nada que ocultar».
-
-[ES]
-Fuentes: Al Jazeera, La Tercera.
+Fuentes: Al Jazeera, La Tercera, DN, Euronews.
 
 [ITEM]
 [ES]
-La policía entra en la sede de Vox el mismo día en que el partido se estrena en el traspaso de poderes.
+Chile: hasta 38 años de cárcel por los incendios que mataron a 138 personas.
 
 [ES]
-Agentes de la UDEF acudieron a la sede de Madrid por una investigación de la Fiscalía Europea sobre la contratación de asistentes en el Parlamento Europeo. Se investigan posibles delitos de fraude al presupuesto de la UE, malversación y falsedad documental, y la Fiscalía ha pedido levantar la inmunidad del eurodiputado Jorge Buxadé. Vox defiende que sus contratos son legales y habla de persecución política. Horas después, sus representantes se sentaron con el Gobierno en funciones y el PP para preparar el relevo.
+Un tribunal chileno condenó a siete bomberos y trabajadores forestales a penas de entre 21 y 38 años por los incendios de febrero de 2024 en la zona de Viña del Mar. Según la investigación, el grupo planeó los fuegos para cobrar más horas extra. La pena más alta fue para Franco Pinto, exfuncionario forestal, y otros dos acusados quedaron absueltos. Para algunos damnificados no basta: la fiscalía había pedido cadena perpetua.
 
 [ES]
-Fuentes: La Tercera, Al Jazeera, Emol, elDiario punto es.
-
-[ITEM]
-[ES]
-El BCE sube los tipos al 2,75 %.
-
-[ES]
-Es la tercera subida de 2026 y la última del año. El banco central explica que la perturbación energética iniciada en marzo «ha resultado ser más persistente», así que espera más presión sobre los precios a corto plazo. Para quien tenga una hipoteca variable en España, el alivio tendrá que esperar.
-
-[ES]
-Fuente: La Tercera.
+Fuentes: Al Jazeera, DN, Göteborgs-Posten.
 
 [ITEM]
 [ES]
-Bruselas multa a TikTok con 1.910 millones de euros por su diseño adictivo.
+La ONU se queda sin acuerdo y prepara una jefatura interina.
 
 [ES]
-Es la mayor sanción hasta ahora bajo la Ley de Servicios Digitales. La comisaria Henna Virkkunen comparó la aplicación con una máquina tragaperras abierta a los niños a cualquier hora, y la Comisión calcula que el 15 % de los usuarios menores pasa más de cuatro horas diarias en ella. TikTok puede recurrir, pero debe presentar un plan de cambios antes de mayo de 2027.
+Tras 11 votaciones fallidas desde julio, el Consejo de Seguridad no logró elegir a quien suceda a António Guterres, cuyo mandato termina el 31 de diciembre. Diplomáticos señalan que se ha propuesto a la guyanesa Catherine Pollard como jefa interina por dos meses prorrogables. La costarricense Rebeca Grynspan encabezó casi todos los sondeos informales, pero podría toparse con el veto de Estados Unidos o de Rusia. No ocurría algo así desde 1961.
 
 [ES]
-Fuente: SVT Nyheter.
+Fuente: Al Jazeera.
+
+[ITEM]
+[ES]
+Trump amenaza con retirar las tropas de Corea del Sur.
+
+[ES]
+En Mar-a-Lago, Donald Trump le dijo al presidente surcoreano, Lee Jae-myung, que las tropas estadounidenses podrían marcharse si Seúl no reduce el déficit comercial y asume más costos. También adelantó que planea reunirse con Kim Jong-un el próximo año. En el mismo encuentro afirmó que los chips «se fabrican en China» porque Taiwán pertenece a ese país, una frase delicada cuando Washington insiste en que su política hacia la isla no ha cambiado.
+
+[ES]
+Fuentes: The Guardian, Emol.
+
+[ITEM]
+[ES]
+Un investigador clave de Google DeepMind renuncia y advierte de un «Chernóbil de la IA».
+
+[ES]
+Neel Nanda, uno de los responsables del equipo que intenta entender cómo «piensan» por dentro los modelos, dejó la empresa el jueves. Sostiene que la industria avanza demasiado rápido y que podría perder la capacidad de vigilar sus propios sistemas. Por eso pide frenar antes de que ocurra un accidente grave.
+
+[ES]
+Fuentes: The Guardian, Morgonbladet.
 
 [ES]
 España y Latinoamérica.
 
 [ITEM]
 [ES]
-Cuba refuerza sus defensas ante la presión militar de Washington.
+Kast rehace su gabinete y abre la billetera contra el desempleo.
 
 [ES]
-El general Roberto Legra Sotolongo dijo ante la Asamblea Nacional que la isla ha revisado sus planes de emergencia por si hubiera ataques aéreos estadounidenses, con más de 1.700 ejercicios de defensa local. El Parlamento prometió responder «con todas sus fuerzas», aunque también pidió diálogo. Todo ocurre en medio de una crisis económica con apagones generalizados y escasez de productos básicos.
-
-[ES]
-Fuente: Al Jazeera.
-
-[ITEM]
-[ES]
-Maduro pide que se anule su caso por inmunidad soberana.
-
-[ES]
-La defensa de Nicolás Maduro y Cilia Flores argumentó en Nueva York que la inmunidad de jefe de Estado los protege. La discusión gira en torno a si la negativa de Washington a reconocerlo como presidente le quita esa protección. La jueza Analisa Torres aún no ha decidido; el juicio está previsto para el 14 de junio de 2027.
-
-[ES]
-Fuentes: Al Jazeera, La Tercera.
-
-[ITEM]
-[ES]
-Chile formula cargos contra Anglo American por la contaminación del Mapocho.
-
-[ES]
-La Superintendencia del Medio Ambiente presentó tres cargos por las descargas de la mina Los Bronces, uno de ellos gravísimo, por obstruir la fiscalización. La empresa arriesga multas de unos 13,8 millones de dólares e incluso la revocación de su permiso ambiental. Anglo American niega haber obstruido la investigación y atribuye la emergencia a un deshielo extraordinario. Las autoridades sanitarias dicen que el agua potable de Santiago es segura.
+El presidente chileno sumó a dos figuras de la derecha tradicional: Diego Schalper (RN) en Trabajo y Guillermo Ramírez (UDI) en Energía. Ximena Rincón pasa a Economía, y Daniel Mas se queda solo con Minería. El ajuste viene con hasta 550 mil millones de pesos adicionales para empleo, sobre todo juvenil, con una desocupación cercana al 10%.
 
 [ES]
 Fuentes: La Tercera, Emol.
 
 [ITEM]
 [ES]
-Sale el ministro del Trabajo chileno, con críticas a la política económica.
+Contaminación del Mapocho: la fiscalía llega a Los Bronces.
 
 [ES]
-Tomás Rau dejó el cargo tras 281 días y citó «diferencias de criterio» en materia económica y presupuestaria. Dijo que el país está en recesión, con cerca de un millón de personas desempleadas. El presidente José Antonio Kast llega a este cambio con una aprobación del 19 % en una encuesta y del 12 % en otra.
+Fiscales y policías pasaron unas nueve horas en la mina Los Bronces por las descargas de líquidos ácidos con metales disueltos al río Mapocho, ocurridas el 25 y el 27 de noviembre. Se llevaron equipos electrónicos, entregados voluntariamente, y tomaron nuevas muestras de agua. El fiscal dice que busca establecer quién estaba de turno y quién tomó las decisiones, y que es pronto para apuntar a ejecutivos. Los alcaldes de Lo Barnechea, Las Condes y Vitacura evalúan acciones legales.
 
 [ES]
-Fuente: Emol.
-
-[ITEM]
-[ES]
-Un alud sepulta viviendas en Huancavelica, Perú.
-
-[ES]
-Al Jazeera informaba de al menos 13 muertos; un balance posterior de la agencia EFE elevó la cifra a 19, con 15 desaparecidos. Al Jazeera lo vincula a las fuertes lluvias de El Niño, mientras que un responsable regional citado por EFE apunta a la rotura de una tubería en el cerro. Equipos de emergencia y voluntarios siguen buscando entre el barro.
-
-[ES]
-Fuentes: Al Jazeera, EFE vía Infobae.
+Fuentes: La Tercera, Emol.
 
 [ITEM]
 [ES]
-La CEPAL ve una región que crece, pero poco.
+España: traspaso de poderes en marcha y la número dos de Interior ante la jueza.
 
 [ES]
-Latinoamérica y el Caribe crecerían un 1,9 % este año y un 2,4 % en 2027, un repunte que la CEPAL considera insuficiente para salir de su largo estancamiento. La inflación mediana subió del 3,1 % en diciembre de 2025 al 4,5 % en septiembre. Entre los riesgos figuran las tensiones geopolíticas y El Niño, que puede encarecer alimentos y energía.
+PP y Vox siguen negociando el próximo Gobierno, mientras el Ejecutivo en funciones entregó 28 documentos para el traspaso, sin incluir los del CNI. El mismo viernes, la secretaria de Estado de Seguridad, Aina Calvo, declaró como investigada por la entrada masiva de migrantes en Ceuta a finales de julio. Según las crónicas de su declaración, negó que los servicios de inteligencia hubieran alertado específicamente de una avalancha.
 
 [ES]
-Fuente: Xinhua Español.
+Fuentes: elDiario.es, El Diario de Madrid, EFE.
+
+[ITEM]
+[ES]
+Illa y Puigdemont se reúnen en el Palau, nueve años después.
+
+[ES]
+El presidente catalán, Salvador Illa, recibió a Carles Puigdemont en el Palau de la Generalitat, en su primer encuentro oficial en Cataluña desde el regreso del líder de Junts. Horas antes habían mostrado sus diferencias en el Parlament. Aun así, la reunión se presentó como una forma de retomar las relaciones institucionales.
+
+[ES]
+Fuentes: El Plural, El Nacional.
+
+[ITEM]
+[ES]
+Perú: 21 muertos por un alud en Huancavelica.
+
+[ES]
+Un torrente de barro y piedras arrasó la noche del miércoles parte de Huancavelica, en los Andes peruanos, y dejó al menos 21 muertos y 11 desaparecidos. Un informe técnico de 2018 ya advertía de un riesgo muy alto en la zona. Las autoridades no han confirmado si influyó El Niño, que este año golpea con fuerza a la región: también hay inundaciones en Ecuador y miles de hogares desplazados en Paraguay.
+
+[ES]
+Fuentes: Al Jazeera, The Guardian, Xinhua Español.
+
+[ITEM]
+[ES]
+Confirman 14 años de prisión para el expresidente peruano Vizcarra.
+
+[ES]
+Un tribunal de apelaciones ratificó la condena a Martín Vizcarra por recibir sobornos cuando era gobernador de Moquegua, por unos 2,3 millones de soles. Seguirá en el penal de Barbadillo, donde también están Alejandro Toledo y Pedro Castillo. Él insiste en que se trata de una persecución política.
+
+[ES]
+Fuente: Emol (EFE).
+
+[ITEM]
+[ES]
+El peso mexicano cruza la barrera de los 20 por dólar.
+
+[ES]
+La moneda mexicana perdió casi un 1% el viernes y cerró en 20,13 por dólar, un día después de que el Banco de México mantuviera su tasa en 6,25%. En la semana acumula una baja del 1,39%. Algunos analistas creen que la postura del banco central podría debilitarla más.
+
+[ES]
+Fuente: El Financiero.
+
+[ITEM]
+[ES]
+Argentina: las reservas, en su nivel más alto desde 2019.
+
+[ES]
+El Banco Central argentino ya compró más de 17.000 millones de dólares este año, y sus reservas rozan los 52.000 millones. Solo en la última semana subieron 2.140 millones. Parte del impulso vino de un desembolso de 845 millones del FMI.
+
+[ES]
+Fuente: Ámbito.
 
 [ES]
 Mundo.
 
 [ITEM]
 [ES]
-Guterres se despide de la ONU sin sucesor a la vista.
+Naufragio en Lampedusa: mueren ocho mujeres y siete menores.
 
 [ES]
-Tras diez años en el cargo, el secretario general admitió ante el Consejo de Seguridad los «fracasos» de la organización al proteger a civiles en Ucrania, Gaza, Myanmar y Sudán. Su mandato termina en unas dos semanas y, después de once votaciones informales, las cinco potencias con veto siguen divididas. Se baraja nombrar a alguien de forma interina.
+Una lancha que había salido de Libia con 49 personas chocó contra las rocas a pocos metros de la costa de Lampedusa. Sobrevivieron 32 y al menos dos siguen desaparecidas. Ocurrió en el Día Internacional del Migrante. Según la OIM, este año llegan menos personas por esta ruta, pero las muertes han subido un 68%.
 
 [ES]
 Fuente: Emol.
 
 [ITEM]
 [ES]
-El nuevo Gobierno israelí se reúne con la Junta de Paz para Gaza.
+Drones golpean tres barcos mercantes frente a Rumania.
 
 [ES]
-El ministro de Defensa, Avigdor Lieberman, recibe hoy a Nickolay Mladenov, y el primer ministro, Gadi Eisenkot, verá a Trump el martes. Los analistas esperan más disposición que con Netanyahu a avanzar en el plan de paz. El gran obstáculo sigue siendo el orden de los pasos: el desarme de Hamás y la retirada israelí.
-
-[ES]
-Fuente: Al Jazeera.
-
-[ITEM]
-[ES]
-Rumanía dice haber frustrado sabotajes vinculados a Rusia.
-
-[ES]
-Entre los objetivos estaban la base aérea Mihail Kogălniceanu, que aloja tropas de la OTAN, fabricantes de drones y explosivos e instalaciones energéticas. Según el Ministerio de Defensa, se captaba por Telegram a extranjeros con problemas económicos o adicciones. Rusia ha negado repetidamente librar una guerra híbrida contra Europa. El mismo día, la UE adoptó su paquete de sanciones número 22 contra Moscú.
+Los ataques ocurrieron el viernes cerca de Sulina, junto a la frontera con Ucrania. Un petrolero que navegaba sin carga se incendió, y su capitán está desaparecido. Rumania envió dos cazas F-16 y equipos de rescate, pero no ha dicho de dónde venían los drones. La zona es hoy una salida vital para las exportaciones ucranianas.
 
 [ES]
 Fuente: Al Jazeera.
 
 [ITEM]
 [ES]
-Suben a 42 los muertos en una mina de carbón en la India.
+Ucrania: Zelenski ve en las treguas navideñas una oportunidad.
 
 [ES]
-Los equipos recuperaron seis cuerpos más tras la explosión del domingo en la mina Chinakuri n.º 3, en Bengala Occidental. El monóxido de carbono supera en algunas zonas 40 veces el límite permitido, lo que complica el rescate. Un dirigente sindical acusa a los operadores de ignorar las advertencias de seguridad.
+El presidente ucraniano cree que las pausas temporales mediadas por Estados Unidos ofrecen una «buena posibilidad» de llegar a un alto el fuego más largo. Cubrirán Navidad, Año Nuevo y la Navidad ortodoxa, y Rusia dice que la primera irá del 24 al 26 de diciembre. Hay motivos para la cautela: en treguas anteriores bajaron los ataques aéreos, pero hubo acusaciones de violaciones.
 
 [ES]
-Fuente: Al Jazeera.
+Fuente: The Guardian.
+
+[ITEM]
+[ES]
+Doce estados alemanes estudiarán si se puede prohibir AfD.
+
+[ES]
+Doce de los 16 estados federados votaron a favor de crear un grupo de trabajo que examine una posible prohibición del partido de ultraderecha. Se opusieron, entre otros, Baviera y Sajonia-Anhalt, donde AfD ya encabeza el gobierno. Por ahora es un examen, no una petición formal de prohibición.
+
+[ES]
+Fuente: The Guardian.
 
 [ES]
 Tecnología y Nicho.
 
 [ITEM]
 [ES]
-El Senado de EE. UU. cita al consejo de Nvidia por el contrabando de chips a China.
+Los jefes de ciberseguridad, agotados ante los ataques con IA.
 
 [ES]
-El republicano Tim Scott y la demócrata Elizabeth Warren quieren que varios consejeros declaren en público en enero, y amenazan con citaciones obligatorias si se niegan. En paralelo, el secretario de Comercio, Howard Lutnick, anunció una norma para que los chips se apaguen si acaban en China. También defendió al consejero delegado, Jensen Huang.
-
-[ES]
-Fuente: TechCrunch.
-
-[ITEM]
-[ES]
-Mistral lanza dos modelos abiertos para competir con China.
-
-[ES]
-La empresa francesa presentó Mistral Nano y Mistral Flash 5, solo cuatro meses después de su modelo insignia anterior. Asegura que Flash 5 está a la par del último modelo de DeepSeek, aunque reconoce que aún no alcanza a Kimi K3.1. Su argumento de venta es que los clientes europeos puedan tener la IA y sus datos en casa.
+TechCrunch habló con cerca de una docena de responsables de seguridad que se describen como exhaustos y desbordados, y que temen un 2027 peor. Un ejemplo del momento: AdvancedMD, cuyo software usan unos 65.000 profesionales de la salud en Estados Unidos, desconectó sus sistemas por un «problema de seguridad». Muchos ataques aprovechan algo básico, como cuentas sin verificación en dos pasos.
 
 [ES]
 Fuente: TechCrunch.
 
 [ITEM]
 [ES]
-Lo más comentado en Hacker News: un fallo de Linux y el final de Anna's Archive.
+Anthropic pide ir más despacio; Wall Street apuesta por acelerar.
 
 [ES]
-Un fallo del kernel de Linux, apodado «Dirty Wrap», permite a un usuario local sin privilegios hacerse con el control total del sistema. Afecta a versiones desde la 4.20, de 2018, y ya hay parches, así que toca actualizar. La comunidad también debatió el anuncio de Anna's Archive, la polémica biblioteca digital en la sombra, que dice haber perdido el acceso a sus servidores y que probablemente cierre.
+JPMorgan y Wells Fargo calculan que Anthropic podría superar el billón de dólares de ingresos anuales en 2031. Mientras tanto, la empresa pide regulación y retrasó al menos seis semanas el preentrenamiento de su próximo modelo. Curiosamente, la acción subió cerca de un 15% tras ese anuncio. (Transparencia: este resumen lo redacta Claude, un modelo de Anthropic.)
 
 [ES]
-Fuentes: oss-sec, Hacker News.
+Fuente: TechCrunch.
+
+[ITEM]
+[ES]
+Una extensión gratuita para quitar la IA del buscador.
+
+[ES]
+La Electronic Frontier Foundation lanzó «Just the Links», una extensión que elimina los resúmenes de IA en Google y Bing. La organización pide que Google ofrezca esa opción a todo el mundo, después de aceptarla para las escuelas en un acuerdo de 1.000 millones de dólares con la FTC. Ella misma admite que la extensión es un parche: pocos usuarios la buscarán.
+
+[ES]
+Fuente: TechCrunch.
+
+[ITEM]
+[ES]
+Nvidia consultó a la Casa Blanca antes de readmitir a Jensen Huang.
+
+[ES]
+Según una carta del consejo de la empresa al Congreso, altos funcionarios dijeron que el regreso de Huang no suponía un riesgo para la seguridad nacional. El senador demócrata Cory Booker nota una ausencia: la carta no menciona a Trump, quien asegura haber «cerrado el trato». Booker pide respuestas a 17 preguntas antes del 3 de enero.
+
+[ES]
+Fuente: La Tercera.
+
+[ITEM]
+[ES]
+En Hacker News: no te fíes de los rankings de IA.
+
+[ES]
+Un artículo muy comentado revisa varias pruebas públicas de modelos y encuentra fallos llamativos, desde respuestas correctas mal calificadas hasta un agente que buscó la solución en GitHub. El consejo de sus autores es sencillo: mira qué mide de verdad cada prueba. Y, antes de elegir un modelo, evalúalo con tus propias tareas.
+
+[ES]
+Fuentes: Hacker News, el blog de Hamel Husain.
 
 [ES]
 Suecia y Noruega.
 
 [ITEM]
 [ES]
-Filtrados datos de embarazo de usuarias de Natural Cycles, que no serán avisadas.
+Noruega quiere prohibir las redes sociales «dañinas» antes de los 16.
 
 [ES]
-Un intruso accedió a 553 perfiles de la aplicación sueca de fertilidad, con datos sobre embarazos y anticonceptivos. La empresa sostiene que estaban seudonimizados y que el riesgo no es alto, por lo que no informará a las afectadas. La autoridad sueca de privacidad recibe en diciembre unos 19 avisos diarios de incidentes del sector privado, frente a 0,9 en el primer semestre. Su director apenas ve otra explicación que el uso de IA por parte de los atacantes.
+El Gobierno de Jonas Gahr Støre presentó el viernes su proyecto de ley: los menores no podrían usar redes sociales dañinas hasta el 1 de enero del año en que cumplen 16. La verificación de edad quedaría en manos de las tecnológicas, y también podrían verse afectados videojuegos y servicios de mensajería. Dagbladet destaca un detalle polémico: formalmente, quien infringiría la ley sería el menor. Ahora le toca decidir al Parlamento.
 
 [ES]
-Fuente: SVT Nyheter.
-
-[ITEM]
-[ES]
-Suecia quiere devolver a hogares y empresas parte de lo recaudado con la luz.
-
-[ES]
-El Gobierno cree que una carta del comisario europeo de Energía, Dan Jørgensen, le da margen para repartir ingresos que genera la congestión de la red eléctrica. A finales de septiembre había 97.000 millones de coronas sin usar. El ministro Carl-Oskar Bohlin confía en lograrlo y avisa de que habrá pelea si Bruselas se opone.
-
-[ES]
-Fuente: SVT Nyheter.
+Fuentes: Gobierno de Noruega, Dagbladet, kode24.
 
 [ITEM]
 [ES]
-Mensaje navideño frío del banco central noruego.
+Suecia busca devolver dinero de la luz, pero la carta de Bruselas trae condiciones.
 
 [ES]
-Norges Bank mantuvo el tipo en el 4,5 %, pero su gobernadora, Ida Wolden Bache, avisó de que podría hacer falta subirlo, quizá ya en enero o marzo. La inflación resulta más terca de lo previsto, mientras el desempleo apunta al alza. En una casa unifamiliar típica, los intereses se llevan unas 127.000 de las 225.000 coronas de gasto anual en vivienda.
+El Gobierno sueco quiere compensar a hogares y empresas con los ingresos que genera la diferencia de precios eléctricos entre zonas del país, unos 97.000 millones de coronas sin usar a finales de septiembre. Se apoya en una carta del comisario europeo de Energía, Dan Jørgensen, a la que tuvo acceso SVT. El texto deja margen, pero no es un cheque en blanco: la prioridad debe ser reforzar la red.
 
 [ES]
-Fuente: NRK.
+Fuentes: SVT Nyheter, Nu.
 
 [ITEM]
 [ES]
-Baja el apoyo a la monarquía noruega, sobre todo entre los jóvenes.
+Oslo tiende la mano a una mina de hierro junto a Rusia.
 
 [ES]
-El 67 % de los noruegos respalda la monarquía, cinco puntos menos que en el sondeo hecho justo después de la muerte del rey Harald. Entre los 18 y los 39 años, el apoyo cayó del 72 % en agosto al 59 %. La comentarista Eva Grinde cree que los escándalos han marcado más a los jóvenes. La reina Sonja sigue siendo la figura más querida.
+El Gobierno noruego quiere ayudar a reabrir Sydvaranger, en el extremo norte, con una posible subvención, aunque descarta ser accionista. La propietaria sueca, Grangex, había pedido 400 millones de coronas. La ministra de Industria, Cecilie Myrseth, habla de una importancia estratégica para la región.
 
 [ES]
-Fuente: NRK.
+Fuentes: NRK, Gobierno de Noruega.
+
+[ITEM]
+[ES]
+Suecia llega a la Navidad con tres virus a la vez.
+
+[ES]
+Gripe, covid y norovirus circulan juntos, y los hospitales se preparan para unas fiestas complicadas. Los casos semanales de gripe y covid subieron en varios cientos cada uno. El ministro de Sanidad, Jakob Forssmed, sugiere que algunas familias quizá tengan que aplazar la celebración un par de días.
+
+[ES]
+Fuente: Aftonbladet.
 
 [SECTION connecting_dots]
 [ES]
@@ -249,26 +289,26 @@ Conectando los Puntos.
 Esta sección es interpretación y especulación informada, no noticias reportadas: son reflexiones en voz alta sobre patrones en las historias de hoy, no una afirmación de hechos. Tómala como punto de partida para tu propio pensamiento, distinta de todo lo anterior, que sí cita fuentes.
 
 [ES]
-El hilo más claro de hoy empieza en un estrecho y acaba en tu recibo. Los ataques en Ormuz mantienen viva la tensión energética, el BCE sube los tipos citando precisamente ese golpe y Noruega avisa de que podría seguirle. Suecia, mientras tanto, busca cómo devolver dinero de la luz a sus ciudadanos. Si el punto muerto se alarga, vale la pena vigilar un 2027 con crédito caro a ambos lados del Atlántico, aunque no es una predicción segura: una negociación con Irán podría cambiar el cuadro con rapidez.
+Si miras juntas las historias de Cuba, Corea del Sur y la ONU, aparece un mismo patrón: las reglas comunes pierden peso y gana terreno la negociación directa, con presión incluida. Washington combina sanciones y planificación militar en el Caribe, y en Asia pone precio a una alianza de décadas. Mientras tanto, la institución que debería arbitrar ni siquiera logra elegir a quien la dirija. Para América Latina hay un matiz amargo, porque por tradición le tocaba el turno y la candidata mejor situada es costarricense.
 
 [ES]
-Para Latinoamérica, la combinación es incómoda. La CEPAL dibuja poco crecimiento con inflación al alza, y Chile lo vive en directo: su banco central subió la tasa al 4,75 % pese a confirmar una recesión. Los países que importan combustible sufren por partida doble, en precios y en moneda; los exportadores de crudo podrían ganar ingresos, pero no necesariamente estabilidad. Si tienes deudas a tasa variable o ingresos en moneda local, este es el frente que más conviene seguir.
+El segundo hilo pasa por la tierra y la energía. Noruega está dispuesta a poner dinero público en una mina de hierro por razones estratégicas, mientras en Chile la fiscalía toma muestras en un gran yacimiento de cobre. Son dos caras de la misma moneda: los minerales importan cada vez más, pero el permiso social para extraerlos no se regala. Si vives en un país minero, vale la pena vigilar si la urgencia geopolítica acelera proyectos o si casos como el del Mapocho endurecen los controles. Podrían ocurrir ambas cosas a la vez.
 
 [ES]
-El segundo hilo es el control. Bruselas castiga un diseño adictivo, Washington quiere chips que se apaguen a distancia, Mistral vende soberanía y una agencia sueca se ve desbordada por las filtraciones. Todos preguntan lo mismo: quién manda sobre la tecnología que usamos. El mundo hispanohablante compra casi toda la suya fuera, así que un chip que otro gobierno pueda apagar no es un detalle técnico. Es posible que los modelos abiertos ganen atractivo aquí por esa razón.
+En tecnología, el freno y el acelerador están pisados al mismo tiempo. Un investigador renuncia pidiendo calma, Noruega quiere apartar a los menores de las redes, y los equipos de ciberseguridad dicen que no dan abasto; a la vez, los bancos proyectan ingresos gigantescos para la IA. Una lectura posible es que los límites lleguen menos por convicción de la industria que por leyes, demandas y accidentes. No es una predicción segura, pero para ti la parte práctica es inmediata: activar la verificación en dos pasos cuesta minutos.
 
 [ES]
-El tercero es el de los contrapesos. Un Congreso que frena a su propio presidente, una fiscalía europea que llama a la puerta de un partido a punto de gobernar, un regulador que formula cargos contra una gran minera. Son casos muy distintos y ninguno está cerrado, pero sugieren que las instituciones todavía muerden. La excepción es la ONU, sin sucesor para Guterres justo cuando Cuba y Venezuela ponen a prueba las reglas internacionales en el Caribe.
+Y queda el bolsillo. El peso mexicano se debilita mientras Argentina acumula reservas con ayuda del FMI, y Chile afloja el gasto para atacar el desempleo. Son recetas distintas ante un entorno parecido, con un comercio más tenso y un clima que golpea: El Niño ya se siente en Perú, Ecuador y Paraguay. Si esa combinación persiste, la presión podría notarse en alimentos, energía y tipo de cambio, aunque las historias de hoy no bastan para saber cuánto.
 
 [SECTION hypothesis_watch]
 [ES]
 Vigilancia de la Hipótesis.
 
 [ES]
-Seguimiento continuo de la hipótesis de fondo: un repaso diario, leído a la luz de la tendencia reciente y no solo de las historias de hoy, sin volver a argumentarla entera.
+Seguimiento continuo de la hipótesis sobre la IA, la voz interior y la cohesión social: una lectura diaria, apoyada en la tendencia reciente y no solo en las noticias de hoy, que no pretende reargumentarla entera.
 
 [ES]
-La hipótesis sostiene que la IA acorta los ciclos de autoridad (a), que eso empuja a cada persona a fortalecer su voz interior (b), que de ahí nace un alejamiento del individualismo (c) y que el resultado es más colaboración y cohesión (d). Hoy (a) vuelve a recibir apoyo y prolonga una racha que viene de finales de octubre: el consejo de Nvidia tendrá que dar explicaciones, Mistral renueva su oferta en cuatro meses y hasta la monarquía noruega pierde a los jóvenes. Eso sí, la última no tiene nada que ver con la IA. En (b) la señal es neutra, tras el apoyo de ayer: Rau se marcha por diferencias de criterio, pero en el caso de TikTok es el regulador, no el usuario, quien pone el límite.
+Hoy hay señal a favor de (a), los ciclos de autoridad cada vez más cortos. Una voz reconocida de Google DeepMind se marcha cuestionando el rumbo del sector, y hasta los rankings que coronan a los líderes quedan en duda. Esto prolonga una racha que no se ha roto en diciembre, al menos hasta el día 17, la última entrada que pude leer. También hay apoyo modesto para (b), la voz interior: Nanda actúa según su convicción, y la extensión de la EFF devuelve al usuario una decisión propia. Ojo, eso sí: es un experto y una herramienta, no un cambio visible en la mayoría.
 
 [ES]
-En (c) sigue el desafío: las potencias no logran acordar un sucesor para Guterres, y el registro no contiene todavía ni un solo día de apoyo a este eslabón. En (d) hay apoyo por noveno día seguido, con los voluntarios de Huancavelica y un voto casi unánime entre partidos rivales. Pero es cooperación ante una desgracia o un agravio, no fruto de una voz interior más fuerte. La revisión integral de diciembre concluyó que la cadena, en conjunto, sale desafiada, y nada de hoy cambia ese veredicto.
+En (c), el alejamiento del individualismo, la señal vuelve a ser contraria, como casi siempre en los últimos dos meses: la ONU no logra un acuerdo y una alianza histórica se trata como una factura. En (d), la cohesión, me quedo en neutral y corto una serie de ocho lecturas a favor. El encuentro entre Illa y Puigdemont es un gesto de deshielo, pero entre instituciones, no en la vida cotidiana. La revisión integral de diciembre concluyó que la cadena, en conjunto, sale desfavorecida, y nada de lo de hoy cambia ese veredicto.
