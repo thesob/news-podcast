@@ -1,287 +1,286 @@
 [SECTION intro]
-[ES]
-Resumen Diario, 19 de diciembre de 2026.
 
 [ES]
-Nota sobre las fuentes: Hoy no pude abrir directamente El País, BBC, BBC News Mundo, DW en Español, The Guardian, Reuters, AP, The New York Times, Ars Technica, DN, Aftonbladet ni SvD, porque el acceso a esos sitios está bloqueado en esta sesión; respeté ese bloqueo y no usé el extractor para sortearlo. The Washington Post solo devolvió una copia antigua. Cubrí el hueco con el servicio de titulares (que sí trae extractos de The Guardian, DN y Aftonbladet), Al Jazeera, Emol, La Tercera, TechCrunch y búsquedas web. NRK y parte de SVT las seguí a través de búsquedas y resúmenes.
+Resumen Diario — 20 de diciembre de 2026.
+
+[ES]
+Nota de fuentes: The New York Times y The Washington Post están tras muro de pago; hoy solo pude leer sus titulares y entradillas, y cubrí esas historias con BBC News, Reuters, El País y otros medios de la lista.
+
+[ES]
+Buenos días. Aquí tienes lo más importante de las últimas 24 horas, para leer con calma este domingo.
 
 [SECTION news]
+
 [ES]
 Titulares.
 
 [ITEM]
-[ES]
-Cuba: nuevas sanciones, una economía en caída libre y planes militares en Washington.
 
 [ES]
-Estados Unidos sancionó el viernes a 11 entidades y cinco personas vinculadas a las finanzas, la industria y la energía de Cuba. El mismo día, La Habana reconoció que su economía se contraerá un 12% este año, con apenas el 30% de los visitantes previstos y el 73% de los hoteles cerrados. Además, CNN informa, citando a cuatro fuentes, de que el Pentágono planifica una posible operación militar en la isla. El Pentágono no quiso especular sobre operaciones futuras, así que conviene leerlo como planificación, no como decisión tomada.
+Chile paraliza Los Bronces tras un nuevo derrame que llega a la cuenca del Mapocho.
 
 [ES]
-Fuentes: Al Jazeera, La Tercera, DN, Euronews.
-
-[ITEM]
-[ES]
-Chile: hasta 38 años de cárcel por los incendios que mataron a 138 personas.
+La justicia ambiental chilena autorizó detener durante diez días la mina de cobre Los Bronces, controlada por Anglo American, después de otra descarga de aguas ácidas con metales disueltos hacia un afluente del río Mapocho. La empresa acatará la orden y atribuye el episodio al deshielo repentino, que sobrecargó sus depósitos. Las autoridades y Aguas Andinas aseguran que el agua potable es segura, pero el Gobierno cerró 19 bocatomas de riego y declaró emergencia agrícola en la Región Metropolitana mientras espera los análisis. Según el cálculo de Emol, diez días de pausa equivalen a unas 4.510 toneladas de cobre, unos 53,5 millones de dólares, aunque parte de esa producción podría recuperarse después.
 
 [ES]
-Un tribunal chileno condenó a siete bomberos y trabajadores forestales a penas de entre 21 y 38 años por los incendios de febrero de 2024 en la zona de Viña del Mar. Según la investigación, el grupo planeó los fuegos para cobrar más horas extra. La pena más alta fue para Franco Pinto, exfuncionario forestal, y otros dos acusados quedaron absueltos. Para algunos damnificados no basta: la fiscalía había pedido cadena perpetua.
-
-[ES]
-Fuentes: Al Jazeera, DN, Göteborgs-Posten.
+Fuentes: BBC News, Emol y La Tercera.
 
 [ITEM]
-[ES]
-La ONU se queda sin acuerdo y prepara una jefatura interina.
 
 [ES]
-Tras 11 votaciones fallidas desde julio, el Consejo de Seguridad no logró elegir a quien suceda a António Guterres, cuyo mandato termina el 31 de diciembre. Diplomáticos señalan que se ha propuesto a la guyanesa Catherine Pollard como jefa interina por dos meses prorrogables. La costarricense Rebeca Grynspan encabezó casi todos los sondeos informales, pero podría toparse con el veto de Estados Unidos o de Rusia. No ocurría algo así desde 1961.
+Netanyahu llama a tumbar al nuevo Gobierno israelí y la protesta termina en choques.
 
 [ES]
-Fuente: Al Jazeera.
-
-[ITEM]
-[ES]
-Trump amenaza con retirar las tropas de Corea del Sur.
+Miles de manifestantes de derecha salieron a las calles de Tel Aviv contra el primer ministro Gadi Eisenkot, que llegó al poder hace apenas una semana con apoyo de partidos árabes. La policía habla de 43 agentes heridos y 45 detenidos, y hubo hogueras, pedradas y gritos de «muerte a los árabes». Netanyahu prometió pelear «en la Knéset, en las calles y en todas partes»; el ministro de Seguridad Interior, Yair Golan, lo acusó de avivar el odio y de arrastrar al país hacia una guerra civil.
 
 [ES]
-En Mar-a-Lago, Donald Trump le dijo al presidente surcoreano, Lee Jae-myung, que las tropas estadounidenses podrían marcharse si Seúl no reduce el déficit comercial y asume más costos. También adelantó que planea reunirse con Kim Jong-un el próximo año. En el mismo encuentro afirmó que los chips «se fabrican en China» porque Taiwán pertenece a ese país, una frase delicada cuando Washington insiste en que su política hacia la isla no ha cambiado.
-
-[ES]
-Fuentes: The Guardian, Emol.
+Fuentes: BBC News, Al Jazeera y El País.
 
 [ITEM]
-[ES]
-Un investigador clave de Google DeepMind renuncia y advierte de un «Chernóbil de la IA».
 
 [ES]
-Neel Nanda, uno de los responsables del equipo que intenta entender cómo «piensan» por dentro los modelos, dejó la empresa el jueves. Sostiene que la industria avanza demasiado rápido y que podría perder la capacidad de vigilar sus propios sistemas. Por eso pide frenar antes de que ocurra un accidente grave.
+Serbia pide ayuda internacional para investigar la explosión de Barič.
 
 [ES]
-Fuentes: The Guardian, Morgonbladet.
+Una semana después del estallido en la fábrica Prva Iskra, que dejó 16 muertos, más de 1.700 heridos y 6.000 desplazados, Belgrado quiere internacionalizar la investigación. Lo anunció el presidente interino, Aleksandar Čupić, quien dice que no se descarta ninguna causa. The New York Times, citando a funcionarios anónimos, informó que la inteligencia de Estados Unidos cree que detrás está el GRU, el espionaje militar ruso. Moscú lo niega, y por ahora no hay pruebas públicas.
+
+[ES]
+Fuentes: BBC News y El País.
+
+[ITEM]
+
+[ES]
+Cuba advierte de un «infierno en la Tierra» si Estados Unidos la ataca.
+
+[ES]
+El presidente Miguel Díaz-Canel dijo el sábado ante el Parlamento que quiere evitar un choque militar, pero que una agresión tendría consecuencias devastadoras. Responde a días de presión: once sanciones nuevas contra el sector financiero de la isla, una frase de Donald Trump sobre «algo muy dramático y positivo» que ocurriría en Cuba y reportes de ABC y CNN sobre una reunión de mandos estadounidenses para estudiar opciones militares. Un experto de la Universidad de Upsala recuerda en Svenska Dagbladet que planificar no significa que el ataque vaya a ocurrir, y que los riesgos para Washington serían grandes.
+
+[ES]
+Fuentes: Aftonbladet, El País y Svenska Dagbladet.
+
+[ITEM]
+
+[ES]
+Francia: casi tantos policías como manifestantes y 662 detenidos.
+
+[ES]
+Unas 73.000 personas protestaron el sábado por el coste de la vida en varias ciudades francesas, frente a un despliegue de 70.000 agentes. El Gobierno había prohibido las marchas en muchos centros urbanos por miedo a repetir los saqueos del 17 de octubre, en plena campaña de compras navideñas. Esta vez no se registraron incidentes graves, y el ministro del Interior dio la misión por cumplida.
+
+[ES]
+Fuentes: Reuters y El País.
 
 [ES]
 España y Latinoamérica.
 
 [ITEM]
-[ES]
-Kast rehace su gabinete y abre la billetera contra el desempleo.
 
 [ES]
-El presidente chileno sumó a dos figuras de la derecha tradicional: Diego Schalper (RN) en Trabajo y Guillermo Ramírez (UDI) en Energía. Ximena Rincón pasa a Economía, y Daniel Mas se queda solo con Minería. El ajuste viene con hasta 550 mil millones de pesos adicionales para empleo, sobre todo juvenil, con una desocupación cercana al 10%.
+PP y Vox se acercan a su primer reparto: el control de las Cortes.
 
 [ES]
-Fuentes: La Tercera, Emol.
-
-[ITEM]
-[ES]
-Contaminación del Mapocho: la fiscalía llega a Los Bronces.
+Los populares dan por hecho que antes del miércoles 23 habrá acuerdo para las mesas del Congreso y del Senado, donde Cuca Gamarra suena como favorita para presidir la Cámara baja. Juntos suman 186 diputados, suficientes para controlar la mesa. Lo difícil viene después: todavía no se sabe si Vox querrá entrar en el Gobierno de Feijóo o apoyarlo desde fuera, y la audiencia de Abascal con el Rey está prevista para el día 29.
 
 [ES]
-Fiscales y policías pasaron unas nueve horas en la mina Los Bronces por las descargas de líquidos ácidos con metales disueltos al río Mapocho, ocurridas el 25 y el 27 de noviembre. Se llevaron equipos electrónicos, entregados voluntariamente, y tomaron nuevas muestras de agua. El fiscal dice que busca establecer quién estaba de turno y quién tomó las decisiones, y que es pronto para apuntar a ejecutivos. Los alcaldes de Lo Barnechea, Las Condes y Vitacura evalúan acciones legales.
-
-[ES]
-Fuentes: La Tercera, Emol.
+Fuente: El País.
 
 [ITEM]
-[ES]
-España: traspaso de poderes en marcha y la número dos de Interior ante la jueza.
 
 [ES]
-PP y Vox siguen negociando el próximo Gobierno, mientras el Ejecutivo en funciones entregó 28 documentos para el traspaso, sin incluir los del CNI. El mismo viernes, la secretaria de Estado de Seguridad, Aina Calvo, declaró como investigada por la entrada masiva de migrantes en Ceuta a finales de julio. Según las crónicas de su declaración, negó que los servicios de inteligencia hubieran alertado específicamente de una avalancha.
+El desempleo obliga a Kast a cambiar de guion.
 
 [ES]
-Fuentes: elDiario.es, El Diario de Madrid, EFE.
-
-[ITEM]
-[ES]
-Illa y Puigdemont se reúnen en el Palau, nueve años después.
-
-[ES]
-El presidente catalán, Salvador Illa, recibió a Carles Puigdemont en el Palau de la Generalitat, en su primer encuentro oficial en Cataluña desde el regreso del líder de Junts. Horas antes habían mostrado sus diferencias en el Parlament. Aun así, la reunión se presentó como una forma de retomar las relaciones institucionales.
-
-[ES]
-Fuentes: El Plural, El Nacional.
-
-[ITEM]
-[ES]
-Perú: 21 muertos por un alud en Huancavelica.
-
-[ES]
-Un torrente de barro y piedras arrasó la noche del miércoles parte de Huancavelica, en los Andes peruanos, y dejó al menos 21 muertos y 11 desaparecidos. Un informe técnico de 2018 ya advertía de un riesgo muy alto en la zona. Las autoridades no han confirmado si influyó El Niño, que este año golpea con fuerza a la región: también hay inundaciones en Ecuador y miles de hogares desplazados en Paraguay.
-
-[ES]
-Fuentes: Al Jazeera, The Guardian, Xinhua Español.
-
-[ITEM]
-[ES]
-Confirman 14 años de prisión para el expresidente peruano Vizcarra.
-
-[ES]
-Un tribunal de apelaciones ratificó la condena a Martín Vizcarra por recibir sobornos cuando era gobernador de Moquegua, por unos 2,3 millones de soles. Seguirá en el penal de Barbadillo, donde también están Alejandro Toledo y Pedro Castillo. Él insiste en que se trata de una persecución política.
-
-[ES]
-Fuente: Emol (EFE).
-
-[ITEM]
-[ES]
-El peso mexicano cruza la barrera de los 20 por dólar.
-
-[ES]
-La moneda mexicana perdió casi un 1% el viernes y cerró en 20,13 por dólar, un día después de que el Banco de México mantuviera su tasa en 6,25%. En la semana acumula una baja del 1,39%. Algunos analistas creen que la postura del banco central podría debilitarla más.
-
-[ES]
-Fuente: El Financiero.
-
-[ITEM]
-[ES]
-Argentina: las reservas, en su nivel más alto desde 2019.
-
-[ES]
-El Banco Central argentino ya compró más de 17.000 millones de dólares este año, y sus reservas rozan los 52.000 millones. Solo en la última semana subieron 2.140 millones. Parte del impulso vino de un desembolso de 845 millones del FMI.
-
-[ES]
-Fuente: Ámbito.
-
-[ES]
-Mundo.
-
-[ITEM]
-[ES]
-Naufragio en Lampedusa: mueren ocho mujeres y siete menores.
-
-[ES]
-Una lancha que había salido de Libia con 49 personas chocó contra las rocas a pocos metros de la costa de Lampedusa. Sobrevivieron 32 y al menos dos siguen desaparecidas. Ocurrió en el Día Internacional del Migrante. Según la OIM, este año llegan menos personas por esta ruta, pero las muertes han subido un 68%.
-
-[ES]
-Fuente: Emol.
-
-[ITEM]
-[ES]
-Drones golpean tres barcos mercantes frente a Rumania.
-
-[ES]
-Los ataques ocurrieron el viernes cerca de Sulina, junto a la frontera con Ucrania. Un petrolero que navegaba sin carga se incendió, y su capitán está desaparecido. Rumania envió dos cazas F-16 y equipos de rescate, pero no ha dicho de dónde venían los drones. La zona es hoy una salida vital para las exportaciones ucranianas.
-
-[ES]
-Fuente: Al Jazeera.
-
-[ITEM]
-[ES]
-Ucrania: Zelenski ve en las treguas navideñas una oportunidad.
-
-[ES]
-El presidente ucraniano cree que las pausas temporales mediadas por Estados Unidos ofrecen una «buena posibilidad» de llegar a un alto el fuego más largo. Cubrirán Navidad, Año Nuevo y la Navidad ortodoxa, y Rusia dice que la primera irá del 24 al 26 de diciembre. Hay motivos para la cautela: en treguas anteriores bajaron los ataques aéreos, pero hubo acusaciones de violaciones.
-
-[ES]
-Fuente: The Guardian.
-
-[ITEM]
-[ES]
-Doce estados alemanes estudiarán si se puede prohibir AfD.
-
-[ES]
-Doce de los 16 estados federados votaron a favor de crear un grupo de trabajo que examine una posible prohibición del partido de ultraderecha. Se opusieron, entre otros, Baviera y Sajonia-Anhalt, donde AfD ya encabeza el gobierno. Por ahora es un examen, no una petición formal de prohibición.
-
-[ES]
-Fuente: The Guardian.
-
-[ES]
-Tecnología y Nicho.
-
-[ITEM]
-[ES]
-Los jefes de ciberseguridad, agotados ante los ataques con IA.
-
-[ES]
-TechCrunch habló con cerca de una docena de responsables de seguridad que se describen como exhaustos y desbordados, y que temen un 2027 peor. Un ejemplo del momento: AdvancedMD, cuyo software usan unos 65.000 profesionales de la salud en Estados Unidos, desconectó sus sistemas por un «problema de seguridad». Muchos ataques aprovechan algo básico, como cuentas sin verificación en dos pasos.
-
-[ES]
-Fuente: TechCrunch.
-
-[ITEM]
-[ES]
-Anthropic pide ir más despacio; Wall Street apuesta por acelerar.
-
-[ES]
-JPMorgan y Wells Fargo calculan que Anthropic podría superar el billón de dólares de ingresos anuales en 2031. Mientras tanto, la empresa pide regulación y retrasó al menos seis semanas el preentrenamiento de su próximo modelo. Curiosamente, la acción subió cerca de un 15% tras ese anuncio. (Transparencia: este resumen lo redacta Claude, un modelo de Anthropic.)
-
-[ES]
-Fuente: TechCrunch.
-
-[ITEM]
-[ES]
-Una extensión gratuita para quitar la IA del buscador.
-
-[ES]
-La Electronic Frontier Foundation lanzó «Just the Links», una extensión que elimina los resúmenes de IA en Google y Bing. La organización pide que Google ofrezca esa opción a todo el mundo, después de aceptarla para las escuelas en un acuerdo de 1.000 millones de dólares con la FTC. Ella misma admite que la extensión es un parche: pocos usuarios la buscarán.
-
-[ES]
-Fuente: TechCrunch.
-
-[ITEM]
-[ES]
-Nvidia consultó a la Casa Blanca antes de readmitir a Jensen Huang.
-
-[ES]
-Según una carta del consejo de la empresa al Congreso, altos funcionarios dijeron que el regreso de Huang no suponía un riesgo para la seguridad nacional. El senador demócrata Cory Booker nota una ausencia: la carta no menciona a Trump, quien asegura haber «cerrado el trato». Booker pide respuestas a 17 preguntas antes del 3 de enero.
+El presidente chileno hizo el viernes su cuarto ajuste ministerial y abrió la puerta a los partidos de Chile Vamos, después de haber apostado por perfiles técnicos e independientes. Diego Schalper asume en Trabajo, Guillermo Ramírez en Energía y Ximena Rincón pasa a Economía. El detonante es una tasa de desempleo que llegó al 10 % entre agosto y octubre, con más de un millón de personas sin trabajo.
 
 [ES]
 Fuente: La Tercera.
 
 [ITEM]
-[ES]
-En Hacker News: no te fíes de los rankings de IA.
 
 [ES]
-Un artículo muy comentado revisa varias pruebas públicas de modelos y encuentra fallos llamativos, desde respuestas correctas mal calificadas hasta un agente que buscó la solución en GitHub. El consejo de sus autores es sencillo: mira qué mide de verdad cada prueba. Y, antes de elegir un modelo, evalúalo con tus propias tareas.
+Las Malvinas enfrían la relación entre Chile y Argentina.
 
 [ES]
-Fuentes: Hacker News, el blog de Hamel Husain.
+Una cumbre para llevar gas y petróleo de Vaca Muerta a puertos chilenos quedó suspendida después de que la delegación argentina avisara que no asistiría. El motivo fue la cercanía de la fecha con el zarpe del carguero Danstar desde Punta Arenas hacia las islas. En la Cancillería chilena lo leen como la primera señal concreta de que la disputa contamina el resto de la agenda, pese a la sintonía política entre Kast y Milei.
+
+[ES]
+Fuente: La Tercera.
+
+[ITEM]
+
+[ES]
+Brasil rebaja penas a decenas de condenados por el asalto de 2023.
+
+[ES]
+El juez Alexandre de Moraes firmó desde el jueves más de cien decisiones que reducen condenas por la toma de las sedes de los tres poderes en Brasilia. Aplica una ley que el Supremo validó esta semana y que también podría acortar la pena de Jair Bolsonaro, sentenciado a 27 años y tres meses. Según analistas, su tiempo en régimen cerrado podría bajar de siete años a poco más de dos.
+
+[ES]
+Fuente: Al Jazeera.
+
+[ITEM]
+
+[ES]
+Los zapatistas marchan junto a las familias de los desaparecidos en México.
+
+[ES]
+Unos 1.550 miembros del EZLN, con sus pasamontañas, acompañaron en Ciudad de México a los colectivos de madres que buscan a sus hijos. En el país hay más de 130.000 personas registradas como desaparecidas. «Organicémonos en torno a lo que tenemos en común», pidió Jaqueline Palmeros, cuya hija desapareció en 2020.
+
+[ES]
+Fuente: Al Jazeera.
+
+[ES]
+Mundo.
+
+[ITEM]
+
+[ES]
+La ONU, a días de quedarse sin secretario general.
+
+[ES]
+El mandato de António Guterres vence el 31 de diciembre y las cinco potencias con veto siguen sin acordar un sucesor. El viernes fracasó también el intento de pactar un liderazgo provisional; habrá otra cita el lunes, con la guyanesa Catherine Pollard como favorita para un interinato de dos meses como máximo. «No sabemos hacia dónde vamos», resume una fuente diplomática.
+
+[ES]
+Fuente: El País.
+
+[ITEM]
+
+[ES]
+Rumania acusa a Rusia de atacar tres cargueros en sus aguas.
+
+[ES]
+El presidente Nicușor Dan dice que, por sus trayectorias, «no hay duda» de que los drones salieron de Crimea. El capitán turco de uno de los barcos sigue desaparecido, y horas después un F-16 rumano derribó otro dron sobre el mar Negro. Rusia niega atacar barcos mercantes en un corredor del que dependen las exportaciones ucranianas de grano y aceite de girasol.
+
+[ES]
+Fuentes: BBC News y El País.
+
+[ITEM]
+
+[ES]
+Abuchean a Vance en su propio terreno.
+
+[ES]
+El vicepresidente de Estados Unidos fue interrumpido varias veces en la conferencia conservadora de Turning Point, sobre todo por jóvenes contrarios a la guerra en Irán. Vance retó a uno de ellos a subir al escenario y reconoció que hay mucha frustración. El discurso se leía como un ensayo para 2028, un mes después de la dura derrota republicana en las legislativas.
+
+[ES]
+Fuentes: BBC News y Al Jazeera.
+
+[ITEM]
+
+[ES]
+Washington abre la vía para deportar a miles de refugiados somalíes.
+
+[ES]
+El secretario de Estado, Marco Rubio, declaró que los refugiados somalíes sin residencia permanente son una amenaza para la política exterior. La medida podría afectar a más de 4.400 personas que entraron legalmente como refugiadas. Una abogada del International Refugee Assistance Project señala que esas normas suelen aplicarse a individuos, no a toda una nacionalidad.
+
+[ES]
+Fuentes: NPR y El País.
+
+[ITEM]
+
+[ES]
+Australia encadena ciberataques y ahora cae parte de su Ministerio del Interior.
+
+[ES]
+El departamento encargado precisamente de la ciberseguridad desconectó formularios y portales por precaución mientras investiga un incidente. Llega tras semanas de golpes a supermercados, al correo y a la banca; Woolworths no recuperará sus servicios en línea hasta el año nuevo y hay estantes vacíos. El ministro Tony Burke vincula varios de estos ataques con herramientas de inteligencia artificial.
+
+[ES]
+Fuente: BBC News.
+
+[ES]
+Tecnología y Nicho.
+
+[ITEM]
+
+[ES]
+OpenAI presenta una prueba de otro problema del milenio.
+
+[ES]
+La empresa publicó un manuscrito de 896 páginas que, según afirma, demuestra la conjetura de Birch y Swinnerton-Dyer sobre el rango de las curvas elípticas, uno de los siete problemas premiados con un millón de dólares. Cubre la igualdad de rangos, no la versión más fuerte de la conjetura. Es una prepublicación, y en lo que pude leer no consta una verificación independiente. En Hacker News conviven el asombro y el vértigo: un comentario pide hablar, aunque sea un segundo, de matemáticas y no de IA.
+
+[ES]
+Fuentes: alphaXiv y Hacker News.
+
+[ITEM]
+
+[ES]
+Anthropic limitará el uso de sus modelos para investigar IA y desata críticas.
+
+[ES]
+La próxima versión de Opus bloqueará la investigación sobre preentrenamiento, la primera fase de construcción de los grandes modelos de lenguaje. La compañía lo justifica por seguridad y para no ayudar a Gobiernos autoritarios; muchos desarrolladores lo ven como una maniobra contra la competencia. En paralelo, uno de los hilos más votados de Hacker News es el de un investigador biomédico que cuenta que Opus 5.5 rechaza su código aunque solo analiza datos de donantes sanos. (Transparencia: este resumen lo redacta Claude, un modelo de Anthropic).
+
+[ES]
+Fuentes: TechCrunch y Hacker News.
+
+[ITEM]
+
+[ES]
+Los bots ya llaman por teléfono en nuestro nombre.
+
+[ES]
+La firma de seguridad Pindrop ha contado más de 2,6 millones de llamadas hechas por IA desde julio a las empresas que vigila, solo en Estados Unidos. La BBC probó uno: se entendió bien con un restaurante, pero un proveedor de internet pidió hablar con la persona titular y colgó. Wells Fargo ya advierte en sus condiciones que el cliente responde por todo lo que haga su agente.
+
+[ES]
+Fuente: BBC News.
+
+[ITEM]
+
+[ES]
+Google reemplaza un modelo de IA que tenía un mes de vida.
+
+[ES]
+Gemini Helium sustituirá a Gemini 4 Hydrogen, lanzado hace apenas un mes, como opción ligera de la compañía. Google promete tareas de programación hasta el doble de rápidas y menos consumo de tokens al mismo precio. Son cifras de la propia empresa, así que conviene esperar pruebas externas.
+
+[ES]
+Fuente: Ars Technica.
+
+[ITEM]
+
+[ES]
+¿Y si cada ciudad tuviera su propia wiki?
+
+[ES]
+Un veterano de las wikis de videojuegos propone recuperar la idea de DavisWiki, el sitio donde unos 25.000 vecinos de Davis, en California, documentaron su ciudad hace dos décadas. Cuenta que en su mejor momento lo visitaba con regularidad cerca del 70 % de la población. Su apuesta es que la gente colabora cuando puede aportar lo pequeño y raro que solo ella conoce, y se ofrece a alojar nuevas versiones.
+
+[ES]
+Fuentes: Weird Gloop y Hacker News.
 
 [ES]
 Suecia y Noruega.
 
 [ITEM]
-[ES]
-Noruega quiere prohibir las redes sociales «dañinas» antes de los 16.
 
 [ES]
-El Gobierno de Jonas Gahr Støre presentó el viernes su proyecto de ley: los menores no podrían usar redes sociales dañinas hasta el 1 de enero del año en que cumplen 16. La verificación de edad quedaría en manos de las tecnológicas, y también podrían verse afectados videojuegos y servicios de mensajería. Dagbladet destaca un detalle polémico: formalmente, quien infringiría la ley sería el menor. Ahora le toca decidir al Parlamento.
+Se hunde la confianza en dos líderes suecas tras la formación de Gobierno.
 
 [ES]
-Fuentes: Gobierno de Noruega, Dagbladet, kode24.
-
-[ITEM]
-[ES]
-Suecia busca devolver dinero de la luz, pero la carta de Bruselas trae condiciones.
+Solo el 27 % de los votantes dice confiar mucho en la socialdemócrata Magdalena Andersson, cinco puntos menos que en noviembre, según Demoskop. Elisabeth Thand Ringqvist, del Partido del Centro, cae del 13 al 8 % y queda última, castigada por entrar en un Gobierno que depende de los Demócratas de Suecia. El primer ministro, Ulf Kristersson, lidera con un 47 %, y los Moderados ya superan a los socialdemócratas como primer partido.
 
 [ES]
-El Gobierno sueco quiere compensar a hogares y empresas con los ingresos que genera la diferencia de precios eléctricos entre zonas del país, unos 97.000 millones de coronas sin usar a finales de septiembre. Se apoya en una carta del comisario europeo de Energía, Dan Jørgensen, a la que tuvo acceso SVT. El texto deja margen, pero no es un cheque en blanco: la prioridad debe ser reforzar la red.
-
-[ES]
-Fuentes: SVT Nyheter, Nu.
+Fuentes: Aftonbladet y Svenska Dagbladet.
 
 [ITEM]
-[ES]
-Oslo tiende la mano a una mina de hierro junto a Rusia.
 
 [ES]
-El Gobierno noruego quiere ayudar a reabrir Sydvaranger, en el extremo norte, con una posible subvención, aunque descarta ser accionista. La propietaria sueca, Grangex, había pedido 400 millones de coronas. La ministra de Industria, Cecilie Myrseth, habla de una importancia estratégica para la región.
+La policía sueca ve un giro en la violencia de las bandas.
 
 [ES]
-Fuentes: NRK, Gobierno de Noruega.
-
-[ITEM]
-[ES]
-Suecia llega a la Navidad con tres virus a la vez.
-
-[ES]
-Gripe, covid y norovirus circulan juntos, y los hospitales se preparan para unas fiestas complicadas. Los casos semanales de gripe y covid subieron en varios cientos cada uno. El ministro de Sanidad, Jakob Forssmed, sugiere que algunas familias quizá tengan que aplazar la celebración un par de días.
+Los tiroteos han bajado un 80 % en tres años y los muertos y heridos un 75 %, según la jefa nacional de la policía, Petra Lundh. También se ha reducido a la mitad en un año el número de jóvenes sospechosos de cometer ataques por encargo. Lundh evita cantar victoria: la red Foxtrot sigue activa y se dirige en gran parte desde el extranjero.
 
 [ES]
 Fuente: Aftonbladet.
 
+[ITEM]
+
+[ES]
+La electricidad nórdica choca con los centros de datos de la IA.
+
+[ES]
+En Dagens Nyheter, Peter Wolodarski critica en un editorial que Suecia deje a dos municipios decidir sobre un centro de Google de 1.000 megavatios, ampliable al doble, en plena crisis de precios de la luz. Lo compara con entregar la potencia de todo el río Indalsälven. En Noruega, Blackstone quiere construir otro gigante cerca de Gjøvik, pero el operador Statnett calcula que no habrá red suficiente hasta después de 2040.
+
+[ES]
+Fuentes: Dagens Nyheter y NRK.
+
 [SECTION connecting_dots]
+
 [ES]
 Conectando los Puntos.
 
@@ -289,26 +288,33 @@ Conectando los Puntos.
 Esta sección es interpretación y especulación informada, no noticias reportadas: son reflexiones en voz alta sobre patrones en las historias de hoy, no una afirmación de hechos. Tómala como punto de partida para tu propio pensamiento, distinta de todo lo anterior, que sí cita fuentes.
 
 [ES]
-Si miras juntas las historias de Cuba, Corea del Sur y la ONU, aparece un mismo patrón: las reglas comunes pierden peso y gana terreno la negociación directa, con presión incluida. Washington combina sanciones y planificación militar en el Caribe, y en Asia pone precio a una alianza de décadas. Mientras tanto, la institución que debería arbitrar ni siquiera logra elegir a quien la dirija. Para América Latina hay un matiz amargo, porque por tradición le tocaba el turno y la candidata mejor situada es costarricense.
+Si hoy tuvieras que quedarte con una sola imagen, quizá sería la de una infraestructura que no da abasto. Una mina desbordada por el deshielo, un ministerio australiano que desconecta portales, una red eléctrica noruega con cola hasta después de 2040 y una ONU que no logra nombrar a quien la dirija. Son historias distintas, con causas distintas, pero todas hablan de sistemas construidos con poco margen para la sorpresa.
 
 [ES]
-El segundo hilo pasa por la tierra y la energía. Noruega está dispuesta a poner dinero público en una mina de hierro por razones estratégicas, mientras en Chile la fiscalía toma muestras en un gran yacimiento de cobre. Son dos caras de la misma moneda: los minerales importan cada vez más, pero el permiso social para extraerlos no se regala. Si vives en un país minero, vale la pena vigilar si la urgencia geopolítica acelera proyectos o si casos como el del Mapocho endurecen los controles. Podrían ocurrir ambas cosas a la vez.
+El hilo más claro une el cobre con la inteligencia artificial. Los centros de datos que Google y Blackstone quieren levantar en el norte necesitan electricidad, y la electricidad necesita cobre. Que la presión llegue al mismo tiempo a un río sueco y a un afluente del Mapocho es una coincidencia de calendario, pero ilustra algo de fondo: la IA parece inmaterial y deja una huella muy física. Para Chile y Perú, vale la pena vigilar si esa demanda sostiene los precios y, a la vez, endurece la exigencia social y ambiental sobre cada faena. Diez días de pausa en una mina difícilmente moverán el mercado mundial por sí solos; una cadena de suspensiones sí podría hacerlo.
 
 [ES]
-En tecnología, el freno y el acelerador están pisados al mismo tiempo. Un investigador renuncia pidiendo calma, Noruega quiere apartar a los menores de las redes, y los equipos de ciberseguridad dicen que no dan abasto; a la vez, los bancos proyectan ingresos gigantescos para la IA. Una lectura posible es que los límites lleguen menos por convicción de la industria que por leyes, demandas y accidentes. No es una predicción segura, pero para ti la parte práctica es inmediata: activar la verificación en dos pasos cuesta minutos.
+El segundo hilo es la política de los perdedores que no se retiran y los ganadores que no terminan de mandar. Netanyahu lleva la pelea a la calle, Vance descubre que su propia base lo abuchea, el Centro sueco paga caro haber entrado en el Gobierno y Kast cambia de equipo porque el empleo no esperó a su plan. En España, PP y Vox tienen los votos, pero aún no han dicho quién se sentará en qué silla. Una lectura posible es que ganar elecciones cuesta menos que conservar la paciencia de quienes te votaron.
 
 [ES]
-Y queda el bolsillo. El peso mexicano se debilita mientras Argentina acumula reservas con ayuda del FMI, y Chile afloja el gasto para atacar el desempleo. Son recetas distintas ante un entorno parecido, con un comercio más tenso y un clima que golpea: El Niño ya se siente en Perú, Ecuador y Paraguay. Si esa combinación persiste, la presión podría notarse en alimentos, energía y tipo de cambio, aunque las historias de hoy no bastan para saber cuánto.
+Para América Latina, el riesgo más inmediato está en el Caribe. Una operación contra Cuba no es segura, pero la sola amenaza puede pesar sobre migración, remesas y turismo en toda la zona. Más al sur, la tensión por las Malvinas muestra que la afinidad ideológica no basta: si se enfría el plan de sacar gas y petróleo de Vaca Muerta por puertos chilenos, pierden los dos lados de la cordillera. Y si vives en España, la guerra en el mar Negro puede parecer lejana hasta que recuerdas cuánto aceite de girasol y cuánto cereal pasan por esa ruta.
+
+[ES]
+¿Qué harías con todo esto? Quizá lo más práctico sea fijarte en los márgenes más que en los titulares: el nivel de los embalses, la capacidad de la red, los plazos de reparación. No es una predicción segura, pero 2027 podría premiar menos a quien crezca más rápido y más a quien tenga un plan para cuando algo falle.
 
 [SECTION hypothesis_watch]
+
 [ES]
 Vigilancia de la Hipótesis.
 
 [ES]
-Seguimiento continuo de la hipótesis sobre la IA, la voz interior y la cohesión social: una lectura diaria, apoyada en la tendencia reciente y no solo en las noticias de hoy, que no pretende reargumentarla entera.
+Vigilancia continua de la hipótesis de fondo de esta edición: una lectura diaria, apoyada en la tendencia reciente y no solo en las historias de hoy, y no un nuevo debate completo.
 
 [ES]
-Hoy hay señal a favor de (a), los ciclos de autoridad cada vez más cortos. Una voz reconocida de Google DeepMind se marcha cuestionando el rumbo del sector, y hasta los rankings que coronan a los líderes quedan en duda. Esto prolonga una racha que no se ha roto en diciembre, al menos hasta el día 17, la última entrada que pude leer. También hay apoyo modesto para (b), la voz interior: Nanda actúa según su convicción, y la extensión de la EFF devuelve al usuario una decisión propia. Ojo, eso sí: es un experto y una herramienta, no un cambio visible en la mayoría.
+El eslabón (a), los ciclos de autoridad cada vez más cortos, vuelve a recibir apoyo y prolonga una racha que no se interrumpe desde finales de octubre. Google jubila un modelo con un mes de vida, y OpenAI presenta una prueba de un problema abierto durante décadas, a falta de que otros la confirmen. En (b), la voz interior, hoy la señal va en contra, algo que no ocurría desde el 18 de noviembre: millones de llamadas las hacen ya bots en nombre de alguien. Es delegar justo lo que antes obligaba a hablar por uno mismo. Los abucheos a Vance podrían leerse como criterio propio frente a un líder, pero también como simple pelea entre facciones, así que no los cuento a favor.
 
 [ES]
-En (c), el alejamiento del individualismo, la señal vuelve a ser contraria, como casi siempre en los últimos dos meses: la ONU no logra un acuerdo y una alianza histórica se trata como una factura. En (d), la cohesión, me quedo en neutral y corto una serie de ocho lecturas a favor. El encuentro entre Illa y Puigdemont es un gesto de deshielo, pero entre instituciones, no en la vida cotidiana. La revisión integral de diciembre concluyó que la cadena, en conjunto, sale desfavorecida, y nada de lo de hoy cambia ese veredicto.
+En (c), el alejamiento del individualismo, sigue el desafío: lleva en contra todas las entradas del registro desde el 6 de noviembre, y la noche de Tel Aviv encaja en ese patrón de bloques enfrentados. En (d), en cambio, vuelve el apoyo tras la pausa neutral de ayer. Los zapatistas junto a las madres buscadoras son dos causas distintas que deciden caminar juntas, y la propuesta de las wikis de ciudad imagina colaboración cotidiana, sin enemigo de por medio.
+
+[ES]
+La revisión integral de diciembre concluyó que la evidencia va, en conjunto, en contra de la cadena, y nada de hoy lo cambia. Los extremos se mueven, pero el centro sigue sin conectar: hay cooperación, aunque no se ve que nazca de una voz interior más fuerte.
