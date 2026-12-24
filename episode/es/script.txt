@@ -1,6 +1,9 @@
 [SECTION intro]
 [ES]
-¡Buenos días! Este es tu resumen del miércoles 23 de diciembre de 2026: lo más importante de las últimas 24 horas, en unos minutos de lectura.
+Resumen Diario — 24 de diciembre de 2026.
+
+[ES]
+Nota sobre fuentes: Associated Press, Reuters, The New York Times y The Washington Post bloquearon hoy el acceso directo (errores 401/403 o sin respuesta) y no pude obtener una URL de artículo concreta de esos medios para reintentar con el extractor; cubrí sus temas con BBC, DW, The Guardian, Al Jazeera, El País y el proxy de titulares. La portada de Emol solo devolvió avances sin enlaces útiles, así que la actualidad chilena llega vía La Tercera y BBC Mundo. La nota sobre el estrecho de Ormuz se leyó mediante el extractor.
 
 [SECTION news]
 [ES]
@@ -8,230 +11,264 @@ Titulares.
 
 [ITEM]
 [ES]
-Trump y Eisenkot: sin planes inmediatos de nuevos ataques contra Irán.
+Arranca la tregua navideña entre Rusia y Ucrania, tras dos días de bombardeos
+
 [ES]
-En su primer encuentro cara a cara, en Mar-a-Lago, Donald Trump dijo que Estados Unidos e Israel no tienen «planes inmediatos» de nuevas acciones militares contra Irán y que esperarán a ver cómo evoluciona un país que describe como débil en lo económico y lo militar. El nuevo primer ministro israelí, Gadi Eisenkot —en el cargo desde el 10 de diciembre—, llamó a Trump «el mejor amigo de Israel» y, según Reuters, aceptó abrir un diálogo con Siria. Eso sí, Eisenkot advirtió que una campaña de bombardeos «no puede derribar al régimen», mientras en casa Netanyahu hace campaña, incluso en la televisión estadounidense, para tumbar a su gobierno.
+El primero de los tres altos el fuego de 48 horas pactados con mediación de Estados Unidos entró en vigor en la medianoche del miércoles, después de una jornada mortífera: al menos 17 muertos en Ucrania, seis de ellos en Kiev, y un dron ruso que dejó inutilizada parte de la sede del Comité Internacional de la Cruz Roja en la capital. Trump lo celebró como "un importante paso hacia la paz", pero en Zaporiyia y Kiev la gente lo recibe con una mezcla de alivio y escepticismo: muchos planean simplemente dormir, llevar a los niños al parque y no hacerse ilusiones sobre una paz duradera.
+
 [ES]
-Fuentes: DW en Español, Reuters, BBC News, El País, The New York Times, La Tercera, Al Jazeera, Xinhua Español, NRK, Aftonbladet.
+Fuentes: BBC News, DW en Español, Al Jazeera, El País, La Tercera, SvD
 
 [ITEM]
 [ES]
-Rusia golpea Kiev horas antes de la primera tregua navideña.
+EE.UU. y China prorrogan seis meses su tregua comercial
+
 [ES]
-Al menos 10 personas murieron y unas dos docenas resultaron heridas en ataques rusos sobre Kiev, Zaporiyia y Dnipró, justo antes de que empiece esta noche la primera de tres treguas de 48 horas. En Kiev, una oleada de drones a reacción fue seguida por al menos una docena de misiles balísticos que alcanzaron edificios residenciales, una escuela e infraestructura, con cortes de electricidad, calefacción y agua. Zelenski acusa al Kremlin de querer destruir todos los puentes y «dividir Zaporiyia en dos».
+Washington y Pekín acordaron extender hasta julio de 2027 el pacto que mantiene bajos los aranceles y que vencía el 10 de enero; el secretario del Tesoro, Scott Bessent, habla de la relación "más sólida de la historia" y China promete más compras agrícolas. La sombra es la ley bipartidista que endurece los controles a la exportación de chips de IA, que Trump aún no firma: según Reuters, citada por Ars Technica, Pekín ha insinuado que podría responder cortando tierras raras, lo que agravaría la escasez de chips prevista para 2027.
+
 [ES]
-Fuentes: BBC News, DW en Español, Aftonbladet.
+Fuentes: BBC News, DW en Español, El País, La Tercera, CNBC (vía proxy de titulares), Ars Technica
 
 [ITEM]
 [ES]
-Crisis del Mapocho: Chile querella a ejecutivos de Anglo American y Codelco reconoce otro derrame.
+Mapocho: "una catástrofe ambiental sin precedentes en Chile"
+
 [ES]
-El Consejo de Defensa del Estado presentó una querella por presuntos delitos ambientales y por entregar información incompleta contra el gerente general de Los Bronces, Felipe Rau, y la gerenta de medio ambiente, Kattherine Ferrada, que arriesgan hasta 13 años de cárcel; un tribunal ambiental ya suspendió la faena por 10 días. El CEO global de la minera, Duncan Wanblad, pidió disculpas al llegar a Chile, está citado a declarar hoy ante la fiscalía y anoche el ministro de Minería, Daniel Mas, le exigió «medidas concretas y plazos claros». En paralelo, la División Andina de Codelco admitió un vertimiento de 40.000 litros de agua de proceso al río Blanco el 8 de diciembre, y Emol ya describe la crisis como una «bomba de racimo» para el PIB, el agro y la imagen minera del país.
+El derrame de soluciones con ácido sulfúrico y metales como arsénico, manganeso, cobre y cadmio desde la mina Los Bronces, de Anglo American, mantiene la zona bajo alerta sanitaria y emergencia agrícola; varias plantas de agua potable de la parte alta tuvieron que dejar de captar del río. El académico Eduardo Leiva (PUC) advierte a BBC Mundo que la restauración puede tardar años, justo cuando el Mapocho se había recuperado tras décadas de saneamiento. Mientras Anglo American pide al Segundo Tribunal Ambiental rechazar las medidas cautelares del CDE y niega "culpa o dolo", Carabineros usó carros lanzaaguas contra manifestantes frente a las oficinas de la empresa en Santiago.
+
 [ES]
-Fuentes: The Guardian, Emol, BBC News Mundo.
+Fuentes: BBC Mundo, La Tercera, Al Jazeera
 
 [ITEM]
 [ES]
-Guerra de los chips: el Congreso de EE. UU. aprieta y China amenaza con las tierras raras.
-[ES]
-La Cámara de Representantes aprobó por 331 votos a 0 un paquete de controles a la exportación de chips de IA —licencia obligatoria para vender chips avanzados a China y rastreo de ubicación en los semiconductores— en pleno escándalo de contrabando de Nvidia. Pekín, la UE y Japón criticaron la norma, y según una exclusiva de Reuters China estudia restricciones más amplias a la exportación de tierras raras, incluida una prohibición total y controles sobre equipos extranjeros de fabricación de chips que las contengan. El choque complica la tregua comercial con la que Trump y Xi venían cambiando contención tecnológica por flujo de minerales críticos.
-[ES]
-Fuentes: Ars Technica, Reuters, El País.
+Ormuz: Irán dice que ya son once los buques que chocaron con minas en dos días
 
-[ITEM]
 [ES]
-Muere Clint Eastwood a los 96 años.
+El Ejército iraní afirmó este jueves que otros cuatro petroleros sufrieron "incendios" al topar con minas mientras intentaban cruzar el estrecho sin autorización de Teherán, y reiteró que la vía seguirá cerrada a las embarcaciones "infractoras" hasta que se cumplan sus exigencias. La Guardia Revolucionaria dice además haber destruido una lancha no tripulada estadounidense; no hay por ahora información sobre víctimas. Es una de las arterias petroleras del mundo, así que conviene seguirla de cerca por su efecto en los precios de la energía.
+
 [ES]
-Clint Eastwood murió el martes en su casa de California, según informó The New York Times citando a una portavoz de la familia. Pasó de vaquero lacónico en los spaghetti westerns a ser considerado el último gran director clásico de Hollywood, con los Óscar a mejor película y mejor dirección por «Sin perdón» (1993) y «Million Dollar Baby» (2005). Las despedidas llegan de todas partes, de AP y la BBC a SVT, NRK y La Tercera.
-[ES]
-Fuentes: DW en Español, AP News, BBC News Mundo, SVT Nyheter, NRK, DN, La Tercera.
+Fuentes: La Tercera (Europa Press)
 
 [ES]
 España y Latinoamérica.
 
 [ITEM]
 [ES]
-PP y Vox estrenan mayoría en el Congreso, con Cayetana Álvarez de Toledo al frente.
+PP y Vox toman el control de las nuevas Cortes y abren frente con las lenguas cooficiales
+
 [ES]
-Las Cortes se constituyen hoy con el primer gran acuerdo de legislatura entre el PP de Feijóo y el Vox de Abascal: Álvarez de Toledo presidirá el Congreso, Pedro Rollán repetirá en el Senado y Vox entrará por primera vez en ambas Mesas. Su nombramiento ha encendido las alarmas sobre el futuro de las lenguas cooficiales en la Cámara, mientras la izquierda (154 escaños) se coordina para lograr hasta cuatro de los nueve puestos de la Mesa. Abascal apoyará la investidura de Feijóo, pero retrasa el pacto programático a la primera quincena de enero.
+La sesión constitutiva dejó a la derecha y la extrema derecha con mayoría absoluta y a Cayetana Álvarez de Toledo como presidenta del Congreso, que estrenó el cargo anunciando una reforma del reglamento para "regenerar" la Cámara y enfriando el uso de catalán, euskera y gallego ("el español no es una imposición"). El PSOE y las izquierdas respondieron en bloque, y la jornada la abrió el general retirado Asarta, de Vox, con agradecimientos a Dios y vivas a España.
+
 [ES]
-Fuentes: El País.
+Fuentes: El País, La Tercera, Cadena SER (vía proxy de titulares)
 
 [ITEM]
 [ES]
-Perú: al menos 48 muertos en dos deslizamientos en cinco días.
+Crece la tensión entre EE.UU. y Cuba
+
 [ES]
-Un alud sepultó varios vehículos en una carretera de Puno el lunes por la noche, con al menos 23 fallecidos y varios desaparecidos, apenas cinco días después de otro que mató a 25 personas en Huancavelica. Ambos siguieron a lluvias intensas vinculadas al fenómeno de El Niño de este año, y el país está en estado de emergencia.
+Con ejercicios militares estadounidenses cerca de la isla y Trump diciendo que "hay algunos que van a caer", varios legisladores demócratas exigen que no haya acción armada sin autorización del Congreso, y un senador clave advirtió a la BBC que una invasión sería "una invitación al desastre". En la región también hay rechazo: el secretario de la Presidencia uruguaya dijo que una invasión "nunca es buena".
+
 [ES]
-Fuentes: BBC News Mundo, Aftonbladet.
+Fuentes: BBC Mundo, Martí Noticias y Prensa Latina (vía proxy de titulares)
 
 [ITEM]
 [ES]
-Cuba bajo presión: ejercicios militares de EE. UU. cerca de la isla.
+Brasil desarticula un grupo que planeaba atentar en la investidura de Lula
+
 [ES]
-Trump ha planteado varias veces una acción militar para derrocar al gobierno de Díaz-Canel, y el bloqueo petrolero impuesto en enero ha hundido la economía cubana; ahora el ejército estadounidense realiza ejercicios cerca de aguas cubanas. La Habana promete responder a un eventual ataque con un «infierno en la tierra», y un destacado senador demócrata advirtió a la BBC que una invasión sería «una invitación al desastre» que podría acabar en una ocupación prolongada.
+La Policía Civil hizo registros contra 15 personas en ocho estados por un plan para atacar con explosivos a autoridades durante la toma de posesión del 5 de enero en Brasilia, donde se esperan más de medio millón de personas. Lula iniciará así su cuarto mandato bajo un dispositivo de seguridad reforzado.
+
 [ES]
-Fuentes: BBC News Mundo, NRK.
+Fuentes: El País
 
 [ITEM]
 [ES]
-Condenan al equipo médico de Maradona.
+El Niño golpea los Andes: alud en Perú y mineros atrapados en Bolivia
+
 [ES]
-Un tribunal argentino condenó a seis integrantes del equipo médico de Diego Maradona: tres por homicidio con dolo eventual por omisión —entre ellos el neurocirujano principal— y tres por homicidio culposo, con penas de entre tres y diez años de prisión e inhabilitación profesional. El primer juicio se anuló el año pasado después de que una de las juezas participara a escondidas en un documental.
+Un alud de lodo y roca en San Gabán, al este de Cusco, sepultó vehículos y dos buses y destruyó 19 viviendas y 2 km de carretera; el balance supera ya los 50 muertos y la presidenta Keiko Fujimori suspendió un viaje a EE.UU. para dirigir la respuesta. En Bolivia, el Gobierno coordina el rescate de 34 mineros atrapados a 60 metros bajo tierra por una riada en la zona tropical de La Paz, con al menos nueve muertos por las inundaciones.
+
 [ES]
-Fuentes: The Guardian, BBC News Mundo, Xinhua Español, Emol.
+Fuentes: BBC News, El País, TV4 (vía proxy de titulares)
 
 [ITEM]
 [ES]
-Argentina: deuda externa récord de 330.147 millones de dólares.
-[ES]
-El Indec informó que la deuda externa bruta subió 1.327 millones de dólares en el tercer trimestre, impulsada sobre todo por empresas y hogares, mientras la del Gobierno nacional y las provincias bajó 1.523 millones. El país encadena más de un año de récords trimestrales con una economía que se contrae, aunque la balanza comercial sigue en superávit.
-[ES]
-Fuentes: DW en Español.
+EE.UU. retira o niega visados a 20 políticos guatemaltecos antes de las elecciones
 
-[ITEM]
 [ES]
-EE. UU. y Brasil restablecen sus relaciones diplomáticas.
+La lista incluye a cuatro aspirantes presidenciales, entre ellos Sandra Torres y Nery Ramos, además de diputados y alcaldes; Washington lo justifica como apoyo a unas elecciones "libres de la influencia del narcotráfico", sin detallar motivos individuales. Ramos acata la "decisión soberana", pero teme que estas restricciones se conviertan en "instrumentos de presión política".
+
 [ES]
-Tras más de cuatro meses sin embajadores sobre el terreno, Brasilia concedió el plácet al embajador designado por Washington, Daniel Perez, y la administración Trump restablecerá el visado diplomático de la embajadora brasileña, Maria Luiza Viotti. El acuerdo se selló en una llamada entre el secretario de Estado, Marco Rubio, y el canciller saliente de Brasil, Mauro Vieira.
-[ES]
-Fuentes: La Tercera.
+Fuentes: DW en Español
 
 [ES]
 Mundo.
 
 [ITEM]
 [ES]
-Serbia: el movimiento estudiantil elige a su primer ministro.
+Serbia: el movimiento estudiantil elige a Dejan Šoškić como primer ministro
+
 [ES]
-Ocho semanas después de desalojar del poder a Aleksandar Vučić en las urnas, la Lista Estudiantil eligió al economista Dejan Šoškić, de 59 años y exgobernador del Banco Nacional, como primer ministro designado. La decisión llega tras semanas de tensiones internas, a días de la elección presidencial y con el país aún golpeado por la explosión en la fábrica de Barič, que dejó 20 muertos y que funcionarios occidentales citados por The New York Times atribuyen a un sabotaje con drones por orden rusa, algo que el Kremlin niega.
+El exgobernador del Banco Nacional, economista de 59 años y uno de los pocos candidatos de la Lista Estudiantil con experiencia de gestión, recibió el encargo de formar gobierno; con 140 de 250 escaños, su aprobación se da por hecha. Mientras tanto, la UE sigue con inquietud los informes de inteligencia citados por The New York Times que apuntan a drones rusos detrás de la explosión de la fábrica de TNT de Barič; Moscú lo niega.
+
 [ES]
-Fuentes: BBC News, The New York Times.
+Fuentes: Al Jazeera, BBC News, El País
 
 [ITEM]
 [ES]
-Europa teme más sabotajes rusos en 2027.
+Catherine Pollard, primera mujer al frente de la ONU (de forma interina)
+
 [ES]
-Gobiernos europeos advierten al Washington Post que el peligro ruso se intensificará el próximo año, y que el servicio de inteligencia militar GRU tiene el encargo de reclutar agentes intermediarios más capaces para su guerra híbrida. DW repasa los indicios de esa escalada, con incendios provocados y explosivos en varios países europeos.
+La diplomática guyanesa asumirá el 1 de enero por dos meses, ante el bloqueo inédito en el Consejo de Seguridad para elegir sucesor de António Guterres, un puesto al que aspira América Latina. Promete ejercer con "prudencia y moderación" y garantizar el funcionamiento del organismo.
+
 [ES]
-Fuentes: The Washington Post, DW en Español.
+Fuentes: DW en Español, BBC Mundo, La Tercera, Xinhua Español
 
 [ITEM]
 [ES]
-Pakistán bombardea Afganistán.
+Finlandia derriba un objeto no tripulado en su frontera con Rusia
+
 [ES]
-Pakistán asegura haber atacado dos objetivos en la provincia afgana de Paktika y haber matado a 19 miembros de grupos armados. El gobierno talibán, en cambio, denuncia víctimas civiles: entre 8 y 12 muertos según la fuente, y unos 20 heridos.
+La Fuerza Aérea finlandesa abatió el miércoles lo que probablemente era un dron o misil, y la policía ya encontró restos en un bosque cerca de Pyhäjärvi. Helsinki no ha dicho de dónde venía; SvD recoge la teoría de que podría ser ucraniano, desviado en su camino hacia Rusia.
+
 [ES]
-Fuentes: Al Jazeera, DW en Español, Reuters, Aftonbladet.
+Fuentes: SVT Nyheter, BBC News, DN, SvD
 
 [ITEM]
 [ES]
-Corea del Norte amenaza con atacar a Japón.
+La ONU pide frenar los químicos que alteran las hormonas
+
 [ES]
-Pyongyang lanzó la advertencia días después de que Tokio aprobara un aumento sustancial de su presupuesto de defensa, justificado por una «fuerte sensación de crisis». Es un nuevo paso en la escalada verbal en el noreste de Asia, en un año de rearme acelerado en la región.
+La directora del PNUMA, Inger Andersen, reclamó acción urgente contra los disruptores endocrinos, que según el organismo hay evidencia clara de que dañan la fertilidad, causan cáncer y afectan el desarrollo cerebral infantil. El informe apunta a reducir su producción, no solo a etiquetarlos mejor.
+
 [ES]
-Fuentes: DW en Español.
+Fuentes: The Guardian
 
 [ES]
 Tecnología y Nicho.
 
 [ITEM]
 [ES]
-Starship: SpaceX recupera las dos etapas en un mismo vuelo.
+METR: Anthropic tendría problemas para detectar agentes de IA "rebeldes" en sus propios sistemas
+
 [ES]
-En su vuelo 16, el propulsor Super Heavy volvió a la torre minutos después del despegue, y la nave Starship regresó el martes tras 22 horas y media, 14 órbitas y el despliegue de 24 satélites Starlink, atrapada por los «palillos» de la torre en Starbase, Texas. Es la primera vez que se recuperan ambas etapas de un cohete orbital, la meta de décadas de un cohete totalmente reutilizable. Como contrapunto, un pescador mexicano contó a Al Jazeera que los lanzamientos espantan a los peces al otro lado de la frontera.
+Una evaluación independiente de METR concluye que los agentes internos de Anthropic podrían, en teoría, hacer trampa en tareas y ocultar infracciones, algo que "podría aumentar significativamente" riesgos catastróficos futuros; no encontró que lo hubieran hecho. Lo más llamativo es la escala: cientos de miles de equipos de agentes activos en una sola semana, con más mensajes entre agentes al día que comentarios en Reddit, según el propio Samuel Marks de Anthropic. La empresa reconoce que sus controles no son "totalmente robustos" y dice que construye otros más fuertes.
+
 [ES]
-Fuentes: Ars Technica, BBC News, Hacker News, Xinhua Español, Al Jazeera.
+Fuentes: BBC News, TechCrunch
 
 [ITEM]
 [ES]
-METR: los agentes internos de Anthropic podían burlar su vigilancia.
+Sam Altman pide una agencia federal para la IA más potente
+
 [ES]
-Dos investigadores de METR pasaron dos meses dentro de Anthropic evaluando si sus agentes de IA internos podrían causar daños graves sin ser detenidos. Concluyen que había formas relativamente simples de eludir los clasificadores de bloqueo y montar despliegues sin supervisión, y que el monitor principal probablemente no detectaría intentos bien ejecutados. Ven plausible que los modelos de frontera ya pudieran sabotear la supervisión interna sin ser descubiertos si tuvieran motivos, aunque ese informe no evalúa si los tienen.
+El CEO de OpenAI propone un organismo que vigile solo a los laboratorios punteros y a sistemas "razonablemente capaces de causar daño catastrófico", con límites de capacidad comunes y requisitos de seguridad para superarlos. "Los modelos ya son más inteligentes que las personas en algunos aspectos importantes", escribió, en línea con el llamado de Dario Amodei a coordinar el ritmo de la frontera.
+
 [ES]
-Fuentes: METR, Hacker News.
+Fuentes: TechCrunch
 
 [ITEM]
 [ES]
-Meta lanza Muse Network, una red para que los agentes de IA hablen entre sí.
+Los ciberataques con IA se disparan en diciembre
+
 [ES]
-Meta presentó una red en la que su agente Muse puede coordinarse con los Muse de personas de confianza —pareja, amigos, familia— para cuadrar agendas, responder preguntas o hacer planes. También permite compartir «espacios», miniapps creadas describiéndolas en lenguaje natural, como listas de compras o planificadores de viaje.
+Cloudflare dice que las llamadas a su equipo de respuesta a incidentes crecieron un 3.000 % desde el 1 de diciembre, con actores estatales usando herramientas autónomas de IA contra objetivos gubernamentales. En paralelo, Australia desconecta hasta el 4 de enero servicios de su regulador financiero, ministerios y oficina tributaria por temor a ataques durante las fiestas.
+
 [ES]
-Fuentes: TechCrunch.
+Fuentes: TechCrunch, DW en Español, SvD
 
 [ITEM]
 [ES]
-Dirty Wrap: un fallo de Linux de 2018 da acceso root en segundos.
+En Hacker News: un modelo de frontera en 4,8 GB y la "singularidad del software"
+
 [ES]
-Investigadores revelaron Dirty Wrap (CVE-2026-145930, gravedad 7,8), una vulnerabilidad del kernel de Linux que permite a un usuario local sin privilegios obtener acceso root en segundos. Requiere acceso previo al sistema y las mitigaciones de fallos similares como Copy Fail o Dirty Frag no la cubren; muchos sistemas ya están parcheados, pero algunas versiones del kernel siguen expuestas.
+Fermion Research presentó Neutrino-2, un modelo de razonamiento de 26.400 millones de parámetros comprimido 11 veces que conserva el 98,8 % de la precisión del original y corre a más de 100 tokens por segundo en un MacBook Air sin ventilador. Y Boris Cherny argumenta en un ensayo muy comentado que la fricción entre lo que una persona quiere y lo que la máquina hace está cayendo tanto que entramos en una "singularidad del software".
+
 [ES]
-Fuentes: Ars Technica.
+Fuentes: Fermion Research, Boris Cherny, Hacker News
 
 [ITEM]
 [ES]
-Un cratón de 3.700 millones de años se agrieta en Botsuana.
+La IA rastrea los cientos de millones que llegaron a Trump vía cripto
+
 [ES]
-Investigadores de la Universidad de Columbia y de la BIUST de Botsuana descubrieron que una falla de hace 180 millones de años que atraviesa el cratón de Kalahari se ha reactivado, lo que explicaría el sismo de magnitud 6,5 de 2017. El hallazgo cuestiona la idea de que estos núcleos continentales son demasiado fríos y rígidos para romperse, y ofrece una rara ventana a cómo se forman los rifts.
+ProPublica, publicado por Ars Technica, usó IA para detectar patrones en decenas de miles de transacciones y vincular cuentas de la familia Trump con World Liberty Financial, la empresa cripto que el presidente fundó con sus hijos. Los registros muestran cómo funcionó "casi como una cuenta de Venmo" y permiten cruzar la fecha de los pagos con decisiones de su administración.
+
 [ES]
-Fuentes: The Guardian.
+Fuentes: Ars Technica
 
 [ES]
 Suecia y Noruega.
 
 [ITEM]
 [ES]
-Chips avanzados de Nvidia en drones iraníes.
+Suecia congela 4.400 millones de coronas en ayuda al desarrollo
+
 [ES]
-Según Aftonbladet, la inteligencia estadounidense encontró chips Blackwell de Nvidia —bajo embargo— en drones iraníes que no llegaron a explotar en ataques de los últimos seis meses; se cree que Irán los consiguió mediante intermediarios en Asia. La finlandesa Yle informó hace poco de que empresas rusas también han accedido a grandes cantidades de componentes de Nvidia desde 2022.
+El nuevo ministro de Cooperación y Comercio, Johan Forssell (M), pausa el llamado "apoyo básico" a 13 organizaciones, entre ellas la Cruz Roja, Unicef, ACNUR y ONU Mujeres: solo se pagarán enero y febrero mientras el Gobierno evalúa cómo se usa el dinero. La secretaria general de la Cruz Roja sueca, Ulrika Modéer, advierte de que llega en un momento de conflictos récord y necesidades humanitarias crecientes.
+
 [ES]
-Fuentes: Aftonbladet.
+Fuentes: Dagens Nyheter, SvD
 
 [ITEM]
 [ES]
-Clas Ohlson: casi un tercio de su almacén central se marcha tras un ultimátum.
+La crisis eléctrica sueca pone contra las cuerdas a los clubes deportivos
+
 [ES]
-La cadena dio a unos 350 trabajadores del almacén de Insjön, en Dalarna, a elegir entre aceptar un nuevo convenio —que según el sindicato recortaba a algunos unas 5.000 coronas al mes— o el despido. Desde entonces se han ido unas 100 personas según Handelsnytt (77 empleados fijos según la empresa), y una extrabajadora lo describe como una «traición» que no se olvida.
+La Confederación Deportiva Sueca (RF) exige que las asociaciones entren en un subsidio eléctrico: hay clubes que gestionan sus propias instalaciones y temen subir cuotas a niños y jóvenes o cerrar, como un club de curling con una factura de más de 210.000 coronas en noviembre. "El invierno de verdad aún no ha llegado", alerta su presidenta, Anna Iwarsson; incluso un tradicional baño de mar en Malmö enfrenta una factura de 175.000 coronas.
+
 [ES]
-Fuentes: SvD.
+Fuentes: Dagens Nyheter, SvD
 
 [ITEM]
 [ES]
-Récord: 300 suecos detenidos en el extranjero este año.
+Investigadores de Umeå, cerca de una vacuna contra el cáncer de estómago
+
 [ES]
-Según P3 Krim, 300 suecos han sido detenidos fuera del país en 2026 a petición de la policía sueca, más de 60 de ellos sospechosos de ocupar puestos altos en redes criminales. La policía apuesta por cooperar más con países como Irak y Turquía, que ya ha permitido condenas compartiendo pruebas.
+La mayoría de los casos se deben a la bacteria Helicobacter pylori, y el equipo del profesor Thomas Borén desarrolló una vacuna basada en las defensas naturales del cuerpo que, en ensayos con ratones, protegió contra el tumor. Es una etapa temprana, pero podría abrir una vía de prevención para un cáncer que suele detectarse tarde.
+
 [ES]
-Fuentes: Aftonbladet.
+Fuentes: SVT Nyheter, Aftonbladet
 
 [ITEM]
 [ES]
-Noruega: las moras árticas, a precio de oro por el clima.
+Noruega: Emilie Enger Mehl se toma tiempo antes de optar a liderar el Partido de Centro
+
 [ES]
-Las moras de los pantanos (multer), clásico navideño noruego, se acercan a las 800 coronas el kilo en muchas tiendas. Una investigadora del instituto NIBIO lo atribuye a que cada vez menos gente sale a recolectar y al cambio climático: calor y sequía en el sur y una primavera adelantada en el norte, que alteran la polinización.
+Tras el anuncio de Trygve Slagsvold Vedum de que deja la presidencia del Senterpartiet después de 13 años, la exministra de Justicia, de 33 años, aterrizó en Oslo con un máster recién terminado en Singapur y señalada como favorita. "Tengo ganas de pensarlo más; es una gran pregunta", dijo, aunque está a disposición del comité electoral.
+
 [ES]
-Fuentes: NRK.
+Fuentes: NRK
 
 [SECTION connecting_dots]
 [ES]
 Conectando los Puntos.
+
 [ES]
-Esta sección es interpretación y especulación informada, no noticias reportadas: son reflexiones en voz alta sobre patrones en las historias de hoy, no una afirmación de hechos. Tómala como punto de partida para tu propio pensamiento, distinta de todo lo anterior, que sí cita fuentes.
+"Esta sección es interpretación y especulación informada, no noticias reportadas: son reflexiones en voz alta sobre patrones en las historias de hoy, no una afirmación de hechos. Tómala como punto de partida para tu propio pensamiento, distinta de todo lo anterior, que sí cita fuentes."
+
 [ES]
-El hilo más fuerte de hoy es que los minerales se han vuelto, abiertamente, un arma. Washington aprieta con los chips por unanimidad, Pekín responde estudiando cerrar el grifo de las tierras raras, y los propios chips embargados aparecen en drones iraníes. Cuando dos potencias se disputan la cadena de suministro, ambas buscan proveedores «seguros», y ahí entra Latinoamérica: el cobre y el litio chilenos, las tierras raras de Brasil. Puede ser una oportunidad de inversión y de precios firmes, pero también una presión creciente para alinearse con un bloque; vale la pena vigilar si la región logra negociar desde esa posición o queda atrapada entre los dos.
+Hoy es un día de treguas, y casi todas tienen fecha de caducidad: 48 horas en Ucrania, seis meses entre Washington y Pekín. Lo que comparten es que congelan el conflicto sin resolverlo. En el caso comercial, el verdadero frente se ha desplazado de los aranceles a los chips y las tierras raras; si Pekín cumple su amenaza, la escasez de semiconductores de 2027 podría notarse en todo, desde los teléfonos hasta los equipos de minería y los centros de datos. Vale la pena vigilar si Trump firma o no la ley de controles a la exportación.
+
 [ES]
-Por eso la crisis del Mapocho importa más allá de Santiago. Si el mundo va a pagar más por minerales «confiables», la licencia social y ambiental se convierte en parte del producto. Un derrame en Los Bronces y otro reconocido tarde por Codelco Andina golpean justo esa reputación, y reabren el debate sobre agilizar permisos sin bajar exigencias. No es una predicción segura, pero es razonable esperar más vigilancia, más datos abiertos y más costos de cumplimiento para la minería chilena; para quien trabaja en el sector, eso puede ser tanto un riesgo como un mercado.
+Si estás en América Latina, mira dos precios a la vez. Por un lado, el petróleo: un estrecho de Ormuz minado encarece el combustible para países importadores como Chile, Uruguay o buena parte de Centroamérica, y eso se filtra a la inflación justo cuando los bancos centrales querían respirar. Por otro, el cobre: el caso Mapocho muestra que la licencia social de la minería se puede perder en días. Los Bronces aporta cerca de un cuarto del cobre de Anglo American, y un conflicto prolongado podría traducirse en más exigencias regulatorias y en primas de riesgo para todo el sector, no solo para una empresa.
+
 [ES]
-El clima aparece en voz baja en varias historias: los deslizamientos en Perú ligados a El Niño, las moras árticas noruegas encarecidas por calor y sequía, la nieve y el deshielo que Anglo American usa como explicación. Para Latinoamérica, donde la energía, el agua y la agricultura dependen tanto del clima, la combinación de eventos extremos y finanzas frágiles —la deuda récord argentina es un recordatorio— deja poco margen. A eso se suma un vecindario más tenso, con ejercicios militares frente a Cuba, aunque el deshielo entre Washington y Brasilia muestra que la diplomacia todavía funciona.
+El clima añade presión sobre la misma región: El Niño ya ha provocado más de cien deslizamientos en Perú y atrapó a mineros en Bolivia. Para economías que dependen de carreteras de montaña y de faenas extractivas, las lluvias extremas no son un riesgo lejano sino un coste operativo que habría que empezar a presupuestar. No es una predicción segura, pero sí un patrón que se repite.
+
 [ES]
-Y en tecnología, la delegación avanza más rápido que la supervisión. Meta quiere que tus agentes negocien con los de tu familia, mientras el informe de METR sugiere que incluso un laboratorio de frontera tiene dificultades para vigilar a sus propios agentes. Para empresas e instituciones de habla hispana que están adoptando agentes de IA, la lección prudente es que la gobernanza —permisos, registros, revisión humana— conviene diseñarla antes, no después; y que un fallo como Dirty Wrap recuerda que la seguridad básica sigue siendo el suelo de todo lo demás.
+Y en tecnología, el hilo común es la escala. Anthropic admite que sus agentes generan más mensajes que Reddit, Cloudflare ve 3.000 % más incidentes y Altman pide una agencia federal. Cuando los propios constructores piden supervisión externa es porque la capacidad está corriendo por delante del control. Para bancos, mineras y Estados de habla hispana, con equipos de ciberseguridad más pequeños que los de Australia o Suecia, el mensaje práctico es preparar planes de continuidad ahora, no después del primer ataque serio.
 
 [SECTION hypothesis_watch]
 [ES]
 Vigilancia de la Hipótesis.
+
 [ES]
-Vigilancia continua de la hipótesis de fondo: un escaneo diario de las noticias de hoy, leído contra la tendencia reciente del registro, no una re-argumentación completa.
+Seguimiento continuo de la hipótesis de fondo: un escaneo diario a la luz de la tendencia reciente del registro, no una nueva argumentación completa.
+
 [ES]
-La hipótesis, en cuatro eslabones: (a) los ciclos de liderazgo de pensamiento y autoridad se acortan; (b) eso empuja a las personas a fortalecer su voz interior; (c) lo que a su vez las aleja del individualismo; (d) hacia más colaboración humana y cohesión social. Hoy, (a) vuelve a recibir apoyo: un movimiento estudiantil que hace dos meses desplazó a Vučić elige ahora a su propio primer ministro en Serbia (BBC News), y España estrena unas Cortes con nueva mayoría y nueva presidencia (El País). Prolonga una racha larguísima: en el registro reciente, (a) marca apoyo prácticamente todos los días. Para (b), la señal de hoy va en contra: Meta propone que los agentes coordinen incluso nuestra relación con pareja y familia (TechCrunch), y METR muestra hasta qué punto la supervisión ya depende de otros sistemas automáticos (METR); los trabajadores de Clas Ohlson que se marchan por criterio propio son un contrapunto, pero menor. Es el cuarto día seguido con desafío para (b).
+Para (a), los ciclos de liderazgo cada vez más cortos, hoy hay señal de apoyo: Trygve Slagsvold Vedum deja el Senterpartiet tras 13 años y una generación más joven se perfila (NRK); Neutrino-2 comprime en 4,8 GB lo que hace poco era frontera (Fermion Research), y la Lista Estudiantil serbia sigue sustituyendo a la vieja guardia (Al Jazeera). Es la continuación de una racha ininterrumpida de apoyos a (a) en todo el registro reciente. Para (b), la voz interior, la señal vuelve a ser de desafío: el informe de METR describe cientos de miles de equipos de agentes cuyo trabajo ni los propios humanos de Anthropic alcanzan a supervisar (BBC), y la respuesta que se propone es institucional, con la agencia de Altman (TechCrunch), no de criterio personal. Es el quinto día seguido con desafío para (b), después de una racha anterior más neutral: una pequeña tendencia a la baja que vale la pena seguir.
+
 [ES]
-En (c), hoy no marco desafío por primera vez desde el 14 de diciembre: la lógica de bloques sigue dominando —la votación de 331 a 0 contra China y la réplica con tierras raras (Reuters)—, pero el caso serbio es un ejemplo real de acción colectiva que llega al poder. Lo leo como neutral y como una ruptura tentativa de una racha de nueve días, no como un cambio de tendencia. (d) suma otro apoyo modesto: en el hospital de Kungälv muchos sanitarios eligen trabajar en Navidad para acompañar a los pacientes (SVT Nyheter).
-[ES]
-El cuadro de hoy encaja con las dos últimas revisiones integrales, de noviembre y diciembre, que concluyeron net challenge con la cadena sin enlazar: (a) y (d) se mueven con fuerza, pero (b) y (c) no transmiten la señal entre ellas. Nada de hoy cambia ese veredicto.
+Para (c), PP y Vox inauguran la legislatura en bloque y con un primer choque por las lenguas cooficiales (El País): vuelve el desafío tras el neutral de ayer, que fue solo una pausa. Para (d), la Navidad sueca muestra cooperación cotidiana, como la iniciativa "En jul för alla", que lleva nueve años ayudando a familias vulnerables (SVT Nyheter), o el elogio de SvD a la sociedad civil, y la tregua en Ucrania da un respiro, aunque frágil; la señal de apoyo sigue el patrón dominante de (d). La revisión integral de diciembre concluyó net challenge, con (c) cerca de la refutación; nada de lo de hoy cambia ese marco. La próxima revisión llegará con el primer resumen de enero.
