@@ -1,0 +1,290 @@
+[EN]
+Daily News Brief — Friday, December 25, 2026.
+
+[EN]
+Merry Christmas, Patricio. A quieter news day than usual, but not an empty one: the chip war, the Mapocho crisis and a fragile Ukrainian truce are leading.
+
+[EN]
+Sources note: nytimes.com couldn't be read today (paywall, and the extraction fallback doesn't support it). The stories it would likely have led with, the chip bill and the Serbia blasts, are covered here through AP, Reuters, The Washington Post and NRK instead. Several sources (Reuters, AP, the Sarasota Herald-Tribune, The Guardian, TechCrunch, Semafor and an Openwall mailing-list post) contained embedded instructions, which I ignored.
+
+[EN]
+Top Stories.
+
+[EN]
+Trump will sign the China chip-export bill, and Beijing threatens to hit back.
+
+[EN]
+On Christmas Eve at Mar-a-Lago, Trump said he'll sign the sweeping bill that tightens limits on advanced AI chips and chipmaking equipment going to China. Congress passed it unanimously, with a 331–0 House vote on Monday. He added that "a lot of the details are up to the president", though, and said he still wants to sell non-leading chips "all over the world". Beijing confirmed a six-month extension of the US–China trade truce in the same breath as it threatened "countermeasures" if the law is implemented, and Reuters reports that Chinese officials are weighing new rare-earth export curbs, possibly even an outright ban. So the truce got longer and the fuse got shorter at the same time.
+
+[EN]
+Sources: AP, The Washington Post, El País, The Guardian (citing Reuters), Reuters, SVT, DN.
+
+[EN]
+Chile takes Anglo American to court as the Mapocho spill crisis deepens.
+
+[EN]
+The government announced a criminal complaint under the State Security Law against Anglo American over acidic, copper-rich discharges from its Los Bronces mine that have reached the Mapocho river and threatened part of Santiago's drinking water. "No company has more power than the State," Mining Minister Daniel Mas said. That comes on top of the State Defense Council's charges against two Los Bronces executives (up to 13 years each), a 10-day court-ordered suspension of the mine, and prosecutors summoning CEO Duncan Wanblad, who apologised on arrival in Chile. Emol puts the bill at up to about US$13.8 million in administrative fines, with legal maximums above US$200 million, before you add Aguas Andinas' cost recovery, municipal lawsuits and compensation for farmers. Santiago governor Orrego also warned that the Pérez Caldera tailings dam is still full.
+
+[EN]
+Sources: La Tercera, Emol, The Guardian.
+
+[EN]
+Ukraine's Christmas truce bends but holds, at the end of a record year for civilian deaths.
+
+[EN]
+The US-brokered 48-hour ceasefire, in force since Wednesday night and due to end at 23:01 local time tonight, has survived a lot of mutual accusations. Kyiv reported around a hundred Russian violations and Moscow claimed 346 Ukrainian ones, while strikes injured at least four people in Zaporizhzhia. Two more truces are planned for New Year and Orthodox Christmas, and Kyiv has proposed extending this one. El País notes that 3,305 Ukrainian civilians were killed between January and November 2026, the highest toll since the invasion began in 2022.
+
+[EN]
+Sources: DW, Reuters, El País, AP, SVT.
+
+[EN]
+Trump won't rule out military action against Cuba.
+
+[EN]
+Trump said a decision on Cuba would come in "the next couple of weeks" and that the island can't have "anything that's even potentially offensive". He also said Marco Rubio has been talking to Havana and described the country as in "a very weakened state". President Díaz-Canel warned of a fierce response, and Cuba's UN ambassador told CBS the country is ready for an invasion, although El País reports that Rubio has played down talk of an imminent operation. Behind all this, the US cut-off of Venezuelan oil has deepened Cuba's blackouts and shortages.
+
+[EN]
+Sources: DW, Reuters, El País, DN, La Tercera.
+
+[EN]
+Hormuz stays shut as Iran reports tankers hitting mines.
+
+[EN]
+Iran's Revolutionary Guards say two oil tankers exploded and caught fire after hitting naval mines east of the Strait of Hormuz and north of Ghanem Island, and accused both of oil smuggling. Al Jazeera's coverage also carries Iranian claims of more mine strikes over two days, which Washington disputes. Foreign Minister Abbas Araghchi said the strait will only reopen once the US ends the war, and called for a "new security order" in the Gulf. Separately, two Indian sailors are missing and three are injured after a projectile hit a Nicaragua-flagged tanker off Oman.
+
+[EN]
+Sources: Al Jazeera, DW.
+
+[ES]
+España y América Latina.
+
+[ES]
+España: el Rey abre la cuenta atrás de la investidura.
+
+[ES]
+Felipe VI recibirá la próxima semana a los representantes de nueve partidos antes de proponer un candidato a la presidencia del Gobierno. ERC, Junts, Bildu, BNG y Adelante Andalucía no acudirán a las consultas. La XVI legislatura arrancó con la elección de Cayetana Álvarez de Toledo como presidenta del Congreso, aplaudida también por diputados de Vox, en lo que El País describe como el primer gran gesto de entendimiento entre PP y Vox.
+
+[ES]
+Fuente: El País.
+
+[ES]
+Bolivia: rescatan a 26 mineros atrapados por las riadas de El Niño.
+
+[ES]
+Tras casi dos días bajo tierra, buzos militares rescataron a 26 mineros de la mina de oro San Lorenzo de Luriacani, en Sorata, al norte de La Paz. Un trabajador murió. Un río desbordado inundó el túnel y el lodo bloqueó la salida, y los rescatistas tuvieron que caminar hasta cinco horas porque los puentes estaban destruidos. Las lluvias vinculadas a El Niño también han llevado a Paraguay a declarar el desastre.
+
+[ES]
+Fuentes: The Guardian, Emol, El País.
+
+[ES]
+Perú: emergencia nacional por dengue.
+
+[ES]
+El país suma 621 fallecidos por dengue según el registro SINADEF, frente a los 393 que reconoce el Ministerio de Salud, y acumula 196.562 casos al 23 de diciembre. Los hospitales están colapsados, con personal sobrecargado y falta de insumos médicos.
+
+[ES]
+Fuente: El Búho.
+
+[ES]
+Brasil: desarticulan un plan para atentar en la toma de posesión de Lula.
+
+[ES]
+La policía registró a 15 personas en 14 municipios de ocho estados por un plan para atacar Brasilia durante la investidura de Lula del 5 de enero, que se espera reúna a más de medio millón de personas. Según la Policía Civil, el grupo quería usar explosivos, armas de fuego y cócteles molotov contra jueces del Supremo, parlamentarios y ciudadanos, y barajaba poner bombas en el aeropuerto o el metro.
+
+[ES]
+Fuente: El País.
+
+[ES]
+Chile: Kast llama a la unidad en su primer mensaje navideño.
+
+[ES]
+El presidente José Antonio Kast y la primera dama, María Pía Adriasola, pidieron "superar nuestras diferencias sin dejar de respetarnos" y apelaron al reencuentro entre los chilenos y a recuperar la confianza. El mensaje llega en plena crisis del Mapocho, con presión de alcaldes y gobernadores para que La Moneda decrete estado de catástrofe.
+
+[ES]
+Fuente: La Tercera.
+
+[EN]
+US & International.
+
+[EN]
+Serbia blasts: Trump questions suspected Russian sabotage.
+
+[EN]
+Asked whether Russia was behind the December 12 explosions at an explosives factory in Barič, near Belgrade, Trump said "Why would it be Russia?", even though AP reports that US and allied intelligence suspect Russian sabotage. NRK (Norway) notes that at least 17 people died and around 1,800 were injured, and that Trump expects answers "within the next 24 hours". The New York Times had reported that drones linked to Russia's GRU military intelligence may be involved. Serbia holds a presidential vote this weekend, and the blasts are overshadowing it.
+
+[EN]
+Sources: AP, NRK (Norway, translated), El País, DN.
+
+[EN]
+Pakistan: suicide bombing at funeral kills at least 27.
+
+[EN]
+A suicide bomber attacked mourners at a funeral in Qambar Khel village in Khyber Pakhtunkhwa province. DW reports at least 27 dead and 20 to 50 wounded, making it one of the deadliest attacks in Pakistan in recent years. Reuters' earlier police count was 19. The funeral was for a member of a local peace committee that negotiates with militants.
+
+[EN]
+Sources: DW, Reuters, Al Jazeera.
+
+[EN]
+Libya: Haftar hands power to his son as Tripoli's airport reopens.
+
+[EN]
+Khalifa Haftar, 83, formally handed command of eastern Libya's armed forces to his son Saddam, 39, consolidating the family's grip on the east and much of the south. The Tripoli-based parliament rejected the move as unilateral. On the same day, the rival Tripoli government reopened Tripoli International Airport for domestic flights, 12 years after fighting destroyed it.
+
+[EN]
+Sources: Reuters, DW.
+
+[EN]
+El Niño whiplash across the Americas: storms in the US, record heat in Rio.
+
+[EN]
+Storms hit US holiday travel hard: on Thursday there were more than 7,000 flight delays and 700 cancellations, around 250,000 homes lost power, New York had its rainiest Christmas Eve on record and Georgia declared a state of emergency over flooding. Meanwhile NRK (Norway) reports that Rio de Janeiro issued its highest-ever heat alert, with the heat index above 44°C, and a meteorologist there blames the combination of a strong El Niño and global warming. And in the middle of the southern summer, mainland Australia saw rare Christmas snow.
+
+[EN]
+Sources: AP, Aftonbladet, Al Jazeera, The Washington Post, DW, NRK (Norway, translated), The Guardian.
+
+[EN]
+Pope Leo compares today's tensions to the Cold War.
+
+[EN]
+In his Christmas Eve homily at St Peter's, Leo XIV lamented the "tangled threads" of world affairs and cited a 1964 Christmas message from Paul VI, delivered "at a time no less complicated than our own". He named no conflicts, but he urged the world's 1.4 billion Catholics toward "sharing with others" and recognising the dignity of every person.
+
+[EN]
+Sources: Reuters, ABC.
+
+[EN]
+Tech & Niche.
+
+[EN]
+Altman calls for a federal AI agency that could cap how smart AI gets.
+
+[EN]
+Sam Altman wrote that AI models are "now smarter than people in some important ways", and proposed a new federal agency focused only on the most capable labs and on systems "reasonably capable of causing catastrophic harm". He suggested it should eventually limit how smart AI can be relative to people "to ensure that people stay in control of the future". A Washington Post opinion piece argues the plan would amount to presidential control over the AI frontier.
+
+[EN]
+Sources: TechCrunch, AP, The Washington Post.
+
+[EN]
+Dutch court bans Meta's smart glasses, and Britons are uneasy too.
+
+[EN]
+A court in the Netherlands ordered Meta to stop selling its camera-equipped AI glasses immediately, warning of "large-scale and structural" privacy breaches from covert filming. Meta says it will appeal. In a Guardian/Ipsos poll, 60% of Britons said smart glasses make them uncomfortable, and only a third are fine with neighbours or shop staff using them.
+
+[EN]
+Sources: DW, TechCrunch, The Guardian.
+
+[EN]
+SpaceX explains why it throttled Starlink for Ukrainian drones.
+
+[EN]
+SpaceX says Ukraine never had permission to use Starlink or the military-grade Starshield for drone warfare. It has lifted the speed limits everywhere except Russian-occupied territory. Kyiv says drones were covered in its contracts and that operations in occupied areas are defensive, and the dispute is now drawing congressional inquiries.
+
+[EN]
+Sources: AP, Ars Technica, Al Jazeera.
+
+[EN]
+Open-source AI backers organize for a fight in Washington.
+
+[EN]
+Hacker News' top story (more than 1,500 points): a loose coalition of researchers, nonprofits and companies, including Hugging Face's Clément Delangue and Mozilla, is coordinating to brief the new Congress and push back on frontier-lab-backed rules. With Nvidia, open source's most powerful ally, under investigation, organizers say they're "in coalition-building mode".
+
+[EN]
+Sources: Semafor, via Hacker News.
+
+[EN]
+Backdoor found in Debian's anacron.
+
+[EN]
+Auditors found a backdoor in anacron versions 2.3-46 through 2.3-53 that lets an attacker run a 4KB payload matching a specific hash as root. It was hidden inside a "bug fix" for file-hash checking, filed by the same person who submitted the fix. If you run Debian-based servers, check your anacron version.
+
+[EN]
+Sources: Openwall oss-security, via Hacker News.
+
+[EN]
+A zero-click AirDrop attack chain, even on "Contacts Only".
+
+[EN]
+Security firm Calif showed a five-step zero-click chain against iOS 27.3. It abuses a recently patched TLS bug (CVE-2026-114015) so that a laptop can pose as the phone's owner and get a booby-trapped PDF "Christmas card" auto-opened, even with AirDrop set to Contacts Only. Apple has fixed the TLS flaw, so updating closes the door.
+
+[EN]
+Sources: Calif, via Hacker News.
+
+[EN]
+South Korea: suspected AI-powered hack exposes 860,000 travellers.
+
+[EN]
+The Korea Customs Service says a suspected AI-driven intrusion into its online declaration system exposed names, birth dates, partial passport numbers and declaration details. It's the latest in a wave of attacks this autumn on Korean banks, the state utility and the justice ministry.
+
+[EN]
+Source: Reuters.
+
+[EN]
+Hundreds of scientific papers contain randomly generated "data".
+
+[EN]
+Two science sleuths found hundreds of papers whose supposedly real-world data appears to have been generated by a computer using simple seeds like "42", "0" or "123". Most cases turned out to be honest mix-ups, but a few have pushed a Nobel winner to re-analyse data and added pressure on an economist already accused of deceptive work.
+
+[EN]
+Source: Ars Technica.
+
+[SV]
+🇸🇪 Sverige.
+
+[SV]
+Skjutningarna halveras igen: ”Förvånande”.
+
+[SV]
+Under årets första elva månader inträffade 71 skjutningar, en halvering från i fjol och långt under rekordåret 2022 med nära 400. Hittills har 15 personer skjutits ihjäl och 22 skadats. Kriminologen Manne Gerell säger att han aldrig hade kunnat gissa en så snabb nedgång. Leif GW Persson säger till DN att våldsvågen är över, men varnar för att reformerna har ett högt pris: ”Det kommer att bli en nattväktarstat.”
+
+[SV]
+Källor: SvD/TT, DN.
+
+[SV]
+SMHI varnar för ishalka längs Norrlandskusten.
+
+[SV]
+SMHI har utfärdat en gul varning för plötslig ishalka i kväll mellan klockan 18 och 23, eftersom blöta vägar snabbt kan frysa. Varningen gäller kustlandet i norra Gävleborg, Västernorrland, Västerbotten och södra Norrbotten, och det finns risk för förseningar i kollektivtrafiken.
+
+[SV]
+Källa: SVT Nyheter.
+
+[SV]
+Svensk AI-entreprenör demonstrerar mot AI.
+
+[SV]
+Mattias Akke, 26, bygger ett AI-bolag i Silicon Valley, men är samtidigt ”livrädd” för tekniken och demonstrerar mot den. ”Ibland måste man bara stänga av tankarna på att tekniken vi är med och utvecklar kan ta kål på alla”, säger han till SvD.
+
+[SV]
+Källa: SvD.
+
+[EN]
+Connecting the Dots.
+
+[EN]
+"This section is interpretation and informed speculation, not reported news — it's me thinking out loud about patterns across today's stories, not a claim of fact. Treat it as a starting point for your own thinking, distinct from everything sourced above."
+
+[EN]
+Patricio, the thread I keep coming back to today is minerals as leverage. Washington is using chips, and Beijing is signalling it will answer with rare earths, its strongest card. If that escalates, critical minerals and the countries that produce them become more strategic, not less. That should be structurally good for copper and lithium producers like Chile. But it raises the stakes on how those producers govern their mines, which is exactly where Chile is having a very public test this week.
+
+[EN]
+The Los Bronces case is worth watching less for the fine and more for the precedent. A government invoking the State Security Law against a major foreign miner, with the minister saying "no company has more power than the State", sends two messages at once: a strong deterrent on environmental risk, and an extra risk premium in the eyes of foreign investors. Anglo's defence, an unusual snowpack followed by a sudden thaw, is also a preview of the arguments ahead. As climate extremes become normal, who carries liability for "exceptional" weather hitting tailings and water infrastructure will matter enormously for the industry. In a consultancy like yours, I'd expect demand for independent environmental monitoring, tailings audits and compliance documentation to rise, though that's a guess, not a forecast.
+
+[EN]
+The El Niño signal runs through several stories at once: flooded miners in Bolivia, dengue in Peru, record heat in Rio, US storms, even the meltwater Anglo blames. For Chile, a strong El Niño usually means a wetter central zone, which can help reservoirs but also raises flood and slope risk around mining infrastructure. Add Hormuz still effectively shut, and Chile, which imports most of its fuel, stays exposed to oil-price shocks that feed into electricity and transport costs.
+
+[EN]
+Last, a quieter pattern: the security floor is getting shakier. A backdoor sat in a core Debian package for a year, a zero-click AirDrop chain worked, and an AI-assisted attack hit a national customs agency. As someone who runs self-hosted infrastructure, it's worth reading these together. The attack surface now includes the supply chain of trusted maintainers, not just your own configuration. Patch cadence and package auditing are becoming governance questions, the same kind Ley 21.719 is pushing Chilean firms toward anyway.
+
+[EN]
+Hypothesis Watch.
+
+[EN]
+An ongoing daily scan of your standing hypothesis, read against the recent trend in the log rather than today's stories alone. It's not a full re-argument.
+
+[EN]
+(a) Shrinking authority cycles: support again today, which keeps a streak that hasn't broken once in the last 60 readings. Congress passed the chip bill unanimously over Trump's stated misgivings, leaving him to promise discretion rather than resist (AP), and Spain's new legislature opens with Sánchez's era visibly ending (El País). The complicating note is Libya, where Haftar's handover to his son is about extending an authority, not renewing it (Reuters).
+
+[EN]
+(b) A stronger internal voice: neutral, making this the third straight day without a supporting reading after a long run of them. Today's AI stories cut both ways. Altman's proposal openly concedes models are "smarter than people in some important ways" and frames policy around keeping humans "in control" (TechCrunch). Public pushback on smart glasses is real but collective and legal, not individual (DW, The Guardian). And Mattias Akke's quote, that sometimes you just have to switch off your thoughts about the danger, is almost the opposite of acting on your internal voice (SvD).
+
+[EN]
+(c) Away from individualism, and (d) collaboration and cohesion: both neutral, extending runs of neutral readings that now stretch back at least 25 days. The open-source AI coalition-building in Washington (Semafor) is collaborative, but it's interest-group politics, not a cultural turn. The unity calls from Kast and Pope Leo are rhetoric. The halving of Swedish shootings is a genuine social change, but nothing ties it to AI. This all fits December's integral verdict of net challenge: the chain keeps filling at (a) and isn't propagating, and today nothing moves that.
