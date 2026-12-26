@@ -1,12 +1,12 @@
 [SECTION intro]
 [EN]
-Daily News Brief — Friday, December 25, 2026.
+Daily News Brief — Saturday, December 26, 2026
 
 [EN]
-Merry Christmas, Patricio. A quieter news day than usual, but not an empty one: the chip war, the Mapocho crisis and a fragile Ukrainian truce are leading.
+Good morning, Patricio. Here's your Boxing Day brief.
 
 [EN]
-Sources note: https://www.google.com/url?q=http://nytimes.com&source=gmail&ust=1798280080382000&sa=E couldn't be read today (paywall, and the extraction fallback doesn't support it). The stories it would likely have led with, the chip bill and the Serbia blasts, are covered here through AP, Reuters, The Washington Post and NRK instead. Several sources (Reuters, AP, the Sarasota Herald-Tribune, The Guardian, TechCrunch, Semafor and an Openwall mailing-list post) contained embedded instructions, which I ignored.
+Sources note: The New York Times was paywalled today, so its Ukraine and Finland coverage is carried here through BBC News, DW and The Washington Post instead. One source (the Sarasota Herald-Tribune homepage, read through the extraction fallback) contained embedded instructions, which I ignored. It had no stories relevant to today's brief.
 
 [SECTION news]
 [EN]
@@ -14,307 +14,337 @@ Top Stories.
 
 [ITEM]
 [EN]
-Trump will sign the China chip-export bill, and Beijing threatens to hit back.
+Russia pounds Kyiv minutes after the Christmas truce expires
 
 [EN]
-On Christmas Eve at Mar-a-Lago, Trump said he'll sign the sweeping bill that tightens limits on advanced AI chips and chipmaking equipment going to China. Congress passed it unanimously, with a 331–0 House vote on Monday. He added that "a lot of the details are up to the president", though, and said he still wants to sell non-leading chips "all over the world". Beijing confirmed a six-month extension of the US–China trade truce in the same breath as it threatened "countermeasures" if the law is implemented, and Reuters reports that Chinese officials are weighing new rare-earth export curbs, possibly even an outright ban. So the truce got longer and the fuse got shorter at the same time.
+The US-brokered 48-hour Christmas ceasefire ran out at 23:00 on Friday, and ballistic missiles hit Kyiv within minutes, killing at least one person, injuring 14 and knocking out water to a large part of the city. Strikes were also reported in Vinnytsia, Zaporizhzhia and Odesa, while Moscow said it shot down 87 Ukrainian drones. Two more 48-hour truces are pencilled in for New Year and for Orthodox Christmas (5–7 January), but the overnight barrage suggests few in Kyiv expect them to mean much.
 
 [EN]
-Sources: AP, The Washington Post, El País, The Guardian (citing Reuters), Reuters, SVT, DN.
-
-[ITEM]
-[EN]
-Chile takes Anglo American to court as the Mapocho spill crisis deepens.
-
-[EN]
-The government announced a criminal complaint under the State Security Law against Anglo American over acidic, copper-rich discharges from its Los Bronces mine that have reached the Mapocho river and threatened part of Santiago's drinking water. "No company has more power than the State," Mining Minister Daniel Mas said. That comes on top of the State Defense Council's charges against two Los Bronces executives (up to 13 years each), a 10-day court-ordered suspension of the mine, and prosecutors summoning CEO Duncan Wanblad, who apologised on arrival in Chile. Emol puts the bill at up to about US$13.8 million in administrative fines, with legal maximums above US$200 million, before you add Aguas Andinas' cost recovery, municipal lawsuits and compensation for farmers. Santiago governor Orrego also warned that the Pérez Caldera tailings dam is still full.
-
-[EN]
-Sources: La Tercera, Emol, The Guardian.
+Sources: BBC News, DW, The New York Times, El País, NRK, SvD
 
 [ITEM]
 [EN]
-Ukraine's Christmas truce bends but holds, at the end of a record year for civilian deaths.
+Finland says it downed a likely Russian cruise missile, then reports a second airspace breach
 
 [EN]
-The US-brokered 48-hour ceasefire, in force since Wednesday night and due to end at 23:01 local time tonight, has survived a lot of mutual accusations. Kyiv reported around a hundred Russian violations and Moscow claimed 346 Ukrainian ones, while strikes injured at least four people in Zaporizhzhia. Two more truces are planned for New Year and Orthodox Christmas, and Kyiv has proposed extending this one. El País notes that 3,305 Ukrainian civilians were killed between January and November 2026, the highest toll since the invasion began in 2022.
+President Alexander Stubb said the object the Finnish air force shot down on 23 December was most likely an explosive-carrying Russian cruise missile, calling the incident "serious and exceptional" though probably not a deliberate attack on Finland. Helsinki summoned Russia's ambassador, and on Friday evening the defence ministry reported a suspected new violation, this time by a Russian military aircraft over the Gulf of Finland near Porvoo. DN's correspondent describes the news landing at Finnish Christmas tables as unsettling but not a shock.
 
 [EN]
-Sources: DW, Reuters, El País, AP, SVT.
-
-[ITEM]
-[EN]
-Trump won't rule out military action against Cuba.
-
-[EN]
-Trump said a decision on Cuba would come in "the next couple of weeks" and that the island can't have "anything that's even potentially offensive". He also said Marco Rubio has been talking to Havana and described the country as in "a very weakened state". President Díaz-Canel warned of a fierce response, and Cuba's UN ambassador told CBS the country is ready for an invasion, although El País reports that Rubio has played down talk of an imminent operation. Behind all this, the US cut-off of Venezuelan oil has deepened Cuba's blackouts and shortages.
-
-[EN]
-Sources: DW, Reuters, El País, DN, La Tercera.
+Sources: DW, The Washington Post, AP News, SVT, DN, El País, NRK
 
 [ITEM]
 [EN]
-Hormuz stays shut as Iran reports tankers hitting mines.
+US warship spotted off Cuba as Trump weighs military action
 
 [EN]
-Iran's Revolutionary Guards say two oil tankers exploded and caught fire after hitting naval mines east of the Strait of Hormuz and north of Ghanem Island, and accused both of oil smuggling. Al Jazeera's coverage also carries Iranian claims of more mine strikes over two days, which Washington disputes. Foreign Minister Abbas Araghchi said the strait will only reopen once the US ends the war, and called for a "new security order" in the Gulf. Separately, two Indian sailors are missing and three are injured after a projectile hit a Nicaragua-flagged tanker off Oman.
+Cruise passengers filmed the USS Hershel "Woody" Williams, with helicopters on deck, off Playa Covarrubias on Cuba's north-eastern coast over Christmas, just as Trump said he would decide in the "next couple of weeks" whether military operations against the island are necessary. Cuba is already reeling from a US oil blockade under Washington's "maximum pressure" campaign, and President Miguel Díaz-Canel has called for an active military defence to "avoid any surprise." Trinidad and Tobago has also pulled its diplomats out after breaking relations with Havana.
 
 [EN]
-Sources: Al Jazeera, DW.
+Sources: Al Jazeera, Reuters, El País, Xinhua Español, DW, Emol, La Tercera
+
+[ITEM]
+[EN]
+China vows "resolute countermeasures" as Trump says he'll sign the chip-export law
+
+[EN]
+After Congress passed tighter US controls on chip exports (stricter licensing, tracking where chips end up, and more limits on chipmaking equipment), Trump said "I'll sign it," while admitting it would "likely cause a large-scale trade war and worse." China's Commerce Ministry warned of "massive disruption and chaos in international supply chains" and said the US would bear full responsibility. Ars Technica reports the global chip crunch is expected to worsen in 2027, with fears that a Chinese rare-earths crackdown could slow production everywhere.
+
+[EN]
+Sources: BBC News, Xinhua Español, The New York Times, Ars Technica
 
 [ES]
 España y América Latina.
 
 [ITEM]
 [ES]
-España: el Rey abre la cuenta atrás de la investidura.
+Los Bronces: el Gobierno pedirá extender la paralización y se reúne hoy con Anglo American
 
 [ES]
-Felipe VI recibirá la próxima semana a los representantes de nueve partidos antes de proponer un candidato a la presidencia del Gobierno. ERC, Junts, Bildu, BNG y Adelante Andalucía no acudirán a las consultas. La XVI legislatura arrancó con la elección de Cayetana Álvarez de Toledo como presidenta del Congreso, aplaudida también por diputados de Vox, en lo que El País describe como el primer gran gesto de entendimiento entre PP y Vox.
+El ministro de Minería, Daniel Mas, aseguró que no hay nuevos derrames hacia el río Mapocho, aunque reconoció rebalses menores en las piscinas de contención armadas para la emergencia. El Ejecutivo pedirá al Tribunal Ambiental renovar la paralización total de la faena (solicitada por 30 días y otorgada por 10), pidió asistencia técnica a la ONU y este sábado se reúne con la CEO local de Anglo American. En paralelo, renunciaron los seis expertos externos del Consejo de Sostenibilidad de la minera, que acusan falta de información, y el gobernador Rodrigo Mundaca sigue en disputa con La Moneda por el manganeso en el río Maipo.
 
 [ES]
-Fuente: El País.
-
-[ITEM]
-[ES]
-Bolivia: rescatan a 26 mineros atrapados por las riadas de El Niño.
-
-[ES]
-Tras casi dos días bajo tierra, buzos militares rescataron a 26 mineros de la mina de oro San Lorenzo de Luriacani, en Sorata, al norte de La Paz. Un trabajador murió. Un río desbordado inundó el túnel y el lodo bloqueó la salida, y los rescatistas tuvieron que caminar hasta cinco horas porque los puentes estaban destruidos. Las lluvias vinculadas a El Niño también han llevado a Paraguay a declarar el desastre.
-
-[ES]
-Fuentes: The Guardian, Emol, El País.
+Fuentes: La Tercera, Emol, CNN Chile
 
 [ITEM]
 [ES]
-Perú: emergencia nacional por dengue.
+Kast, diez meses después: expectativas a la baja y un plan de empleo de US$550 millones
 
 [ES]
-El país suma 621 fallecidos por dengue según el registro SINADEF, frente a los 393 que reconoce el Ministerio de Salud, y acumula 196.562 casos al 23 de diciembre. Los hospitales están colapsados, con personal sobrecargado y falta de insumos médicos.
+Un balance de La Tercera repasa cómo el "bencinazo", a dos semanas de asumir, marcó la caída de las expectativas de José Antonio Kast, pese a triunfos legislativos como la Ley de Reconstrucción Nacional y la Sala Cuna Universal; en nueve meses ya suma cuatro ajustes ministeriales. El nuevo ministro del Trabajo, Diego Schalper, anunciará la próxima semana los primeros detalles de un subsidio a la contratación, con líneas para jóvenes, mujeres, mayores de 50 años y pymes, para enfrentar el millón de desempleados.
 
 [ES]
-Fuente: El Búho.
-
-[ITEM]
-[ES]
-Brasil: desarticulan un plan para atentar en la toma de posesión de Lula.
-
-[ES]
-La policía registró a 15 personas en 14 municipios de ocho estados por un plan para atacar Brasilia durante la investidura de Lula del 5 de enero, que se espera reúna a más de medio millón de personas. Según la Policía Civil, el grupo quería usar explosivos, armas de fuego y cócteles molotov contra jueces del Supremo, parlamentarios y ciudadanos, y barajaba poner bombas en el aeropuerto o el metro.
-
-[ES]
-Fuente: El País.
+Fuentes: La Tercera
 
 [ITEM]
 [ES]
-Chile: Kast llama a la unidad en su primer mensaje navideño.
+El Niño golpea a Ecuador y Perú
 
 [ES]
-El presidente José Antonio Kast y la primera dama, María Pía Adriasola, pidieron "superar nuestras diferencias sin dejar de respetarnos" y apelaron al reencuentro entre los chilenos y a recuperar la confianza. El mensaje llega en plena crisis del Mapocho, con presión de alcaldes y gobernadores para que La Moneda decrete estado de catástrofe.
+Al menos 17 personas murieron en deslizamientos de tierra provocados por lluvias torrenciales en la provincia ecuatoriana de Esmeraldas, mientras el saldo del alud de lodo en San Gabán, en la región peruana de Puno, subió a 73 muertos y unos 60 desaparecidos. Ecuador ya había decretado a mediados de diciembre una emergencia nacional de 90 días por un El Niño que, según The Guardian, es el más fuerte en décadas.
 
 [ES]
-Fuente: La Tercera.
+Fuentes: The Guardian, DW, BBC News, Al Jazeera, Emol
+
+[ITEM]
+[ES]
+Incendio en un hogar de ancianos en Brasil deja al menos 14 muertos
+
+[ES]
+Un incendio la noche de Navidad en una residencia de adultos mayores en Porto Belo, en el estado de Santa Catarina, dejó al menos 14 fallecidos y ocho heridos. Los bomberos controlaron el fuego, pero la estructura sigue con riesgo de colapso y las causas están bajo investigación.
+
+[ES]
+Fuentes: Al Jazeera, BBC News, DW, Emol, NRK
+
+[ITEM]
+[ES]
+Milei promete el "inevitable final" de la inflación
+
+[ES]
+En un video navideño difundido en TikTok, Javier Milei aseguró que la inflación "cae y se acerca a su inevitable final" y anticipó "el año más importante en la historia" del país, a diez meses de las elecciones en que buscará la reelección. Según el Indec, los precios subieron 1,5% en noviembre, la menor variación mensual del año.
+
+[ES]
+Fuentes: Emol, BioBioChile
+
+[ITEM]
+[ES]
+España: el Rey abre las consultas para la investidura de Feijóo
+
+[ES]
+Felipe VI recibirá desde el lunes 28 a los representantes de los partidos antes de proponer un candidato, y en el PP dan por hecho que Alberto Núñez Feijóo será investido antes del próximo Consejo Europeo. Vox ya anunció su voto a favor, pero no aclara si entrará al Gobierno; Adelante Andalucía, ERC, Junts, Bildu y BNG no acudirán a las reuniones.
+
+[ES]
+Fuentes: El País
 
 [EN]
-US & International.
+US and International.
 
 [ITEM]
 [EN]
-Serbia blasts: Trump questions suspected Russian sabotage.
+Boko Haram kills 56 Chadian soldiers near Lake Chad
 
 [EN]
-Asked whether Russia was behind the December 12 explosions at an explosives factory in Barič, near Belgrade, Trump said "Why would it be Russia?", even though AP reports that US and allied intelligence suspect Russian sabotage. NRK (Norway) notes that at least 17 people died and around 1,800 were injured, and that Trump expects answers "within the next 24 hours". The New York Times had reported that drones linked to Russia's GRU military intelligence may be involved. Serbia holds a presidential vote this weekend, and the blasts are overshadowing it.
+Chad's army says militants killed 56 soldiers and wounded 145 in a five-hour clash with a patrol near the Niger border on Thursday, one of the deadliest recent cross-border attacks by the Nigeria-based group. The army claims at least 200 fighters were killed, and the attack fits a broader resurgence of jihadist violence across the Lake Chad basin.
 
 [EN]
-Sources: AP, NRK (Norway, translated), El País, DN.
-
-[ITEM]
-[EN]
-Pakistan: suicide bombing at funeral kills at least 27.
-
-[EN]
-A suicide bomber attacked mourners at a funeral in Qambar Khel village in Khyber Pakhtunkhwa province. DW reports at least 27 dead and 20 to 50 wounded, making it one of the deadliest attacks in Pakistan in recent years. Reuters' earlier police count was 19. The funeral was for a member of a local peace committee that negotiates with militants.
-
-[EN]
-Sources: DW, Reuters, Al Jazeera.
+Sources: DW, BBC News, Al Jazeera, Reuters, Xinhua Español
 
 [ITEM]
 [EN]
-Libya: Haftar hands power to his son as Tripoli's airport reopens.
+Sudan calls Ethiopian "aggression" a declaration of war
 
 [EN]
-Khalifa Haftar, 83, formally handed command of eastern Libya's armed forces to his son Saddam, 39, consolidating the family's grip on the east and much of the south. The Tripoli-based parliament rejected the move as unilateral. On the same day, the rival Tripoli government reopened Tripoli International Airport for domestic flights, 12 years after fighting destroyed it.
+Sudan's foreign minister says RSF paramilitaries attacked the eastern state of Gadarif from Ethiopian territory, calling it "brutal aggression," while Ethiopia "categorically rejects" the accusation. The Al-Qallabat crossing, the main trade route between the two countries, is now closed and has become a front line, raising fears of a wider regional war.
 
 [EN]
-Sources: Reuters, DW.
-
-[ITEM]
-[EN]
-El Niño whiplash across the Americas: storms in the US, record heat in Rio.
-
-[EN]
-Storms hit US holiday travel hard: on Thursday there were more than 7,000 flight delays and 700 cancellations, around 250,000 homes lost power, New York had its rainiest Christmas Eve on record and Georgia declared a state of emergency over flooding. Meanwhile NRK (Norway) reports that Rio de Janeiro issued its highest-ever heat alert, with the heat index above 44°C, and a meteorologist there blames the combination of a strong El Niño and global warming. And in the middle of the southern summer, mainland Australia saw rare Christmas snow.
-
-[EN]
-Sources: AP, Aftonbladet, Al Jazeera, The Washington Post, DW, NRK (Norway, translated), The Guardian.
+Sources: Al Jazeera, DW
 
 [ITEM]
 [EN]
-Pope Leo compares today's tensions to the Cold War.
+Bangladesh braces for Sheikh Hasina's return on Monday
 
 [EN]
-In his Christmas Eve homily at St Peter's, Leo XIV lamented the "tangled threads" of world affairs and cited a 1964 Christmas message from Paul VI, delivered "at a time no less complicated than our own". He named no conflicts, but he urged the world's 1.4 billion Catholics toward "sharing with others" and recognising the dignity of every person.
+The ousted prime minister, who was sentenced to death after being found guilty of crimes against humanity, plans to fly home from India on 28 December, her Awami League says, after several earlier dates came and went. Bangladesh has reinforced its border guards, and recent clashes between her supporters and security forces killed at least nine people.
 
 [EN]
-Sources: Reuters, ABC.
-
-[EN]
-Tech & Niche.
+Sources: DW, BBC News, Aftonbladet
 
 [ITEM]
 [EN]
-Altman calls for a federal AI agency that could cap how smart AI gets.
+Pakistan bans Al Jazeera
 
 [EN]
-Sam Altman wrote that AI models are "now smarter than people in some important ways", and proposed a new federal agency focused only on the most capable labs and on systems "reasonably capable of causing catastrophic harm". He suggested it should eventually limit how smart AI can be relative to people "to ensure that people stay in control of the future". A Washington Post opinion piece argues the plan would amount to presidential control over the AI frontier.
+Pakistan has shut Al Jazeera's bureau with immediate effect, citing unmet regulatory requirements and condemning the network's coverage of a militant attack on a mining project in Balochistan that killed eight people. Al Jazeera calls the move a "serious escalation" that undermines press freedom.
 
 [EN]
-Sources: TechCrunch, AP, The Washington Post.
-
-[ITEM]
-[EN]
-Dutch court bans Meta's smart glasses, and Britons are uneasy too.
-
-[EN]
-A court in the Netherlands ordered Meta to stop selling its camera-equipped AI glasses immediately, warning of "large-scale and structural" privacy breaches from covert filming. Meta says it will appeal. In a Guardian/Ipsos poll, 60% of Britons said smart glasses make them uncomfortable, and only a third are fine with neighbours or shop staff using them.
-
-[EN]
-Sources: DW, TechCrunch, The Guardian.
+Sources: BBC News, Göteborgs-Posten
 
 [ITEM]
 [EN]
-SpaceX explains why it throttled Starlink for Ukrainian drones.
+A King and a Pope warn about AI at Christmas
 
 [EN]
-SpaceX says Ukraine never had permission to use Starlink or the military-grade Starshield for drone warfare. It has lifted the speed limits everywhere except Russian-occupied territory. Kyiv says drones were covered in its contracts and that operations in occupied areas are defensive, and the dispute is now drawing congressional inquiries.
+King Charles used his Christmas broadcast, recorded at his Highgrove home, to say technology must never "eclipse the brightest flame of all: that light of humanity within us." Pope Leo XIV urged the world to "wake up" to the risks of AI and to the suffering in Ukraine, Gaza and Sudan, calling AI's challenges "increasingly complex and urgent."
 
 [EN]
-Sources: AP, Ars Technica, Al Jazeera.
-
-[ITEM]
-[EN]
-Open-source AI backers organize for a fight in Washington.
-
-[EN]
-Hacker News' top story (more than 1,500 points): a loose coalition of researchers, nonprofits and companies, including Hugging Face's Clément Delangue and Mozilla, is coordinating to brief the new Congress and push back on frontier-lab-backed rules. With Nvidia, open source's most powerful ally, under investigation, organizers say they're "in coalition-building mode".
-
-[EN]
-Sources: Semafor, via Hacker News.
+Sources: BBC News, DW, The Washington Post
 
 [ITEM]
 [EN]
-Backdoor found in Debian's anacron.
+2027 is set to smash heat records (originally from NRK, Norway)
 
 [EN]
-Auditors found a backdoor in anacron versions 2.3-46 through 2.3-53 that lets an attacker run a 4KB payload matching a specific hash as root. It was hidden inside a "bug fix" for file-hash checking, filed by the same person who submitted the fix. If you run Debian-based servers, check your anacron version.
+NRK reports that the strong El Niño on top of global warming is expected to push 2027 to temperatures humanity has never recorded: the UK Met Office's central estimate is 1.70°C above pre-industrial levels, and even its lowest estimate beats the 2024 record of 1.55°C. Norwegian climate scientists call it "a violent jump," since records normally fall in tiny steps.
 
 [EN]
-Sources: Openwall oss-security, via Hacker News.
-
-[ITEM]
-[EN]
-A zero-click AirDrop attack chain, even on "Contacts Only".
-
-[EN]
-Security firm Calif showed a five-step zero-click chain against iOS 27.3. It abuses a recently patched TLS bug (CVE-2026-114015) so that a laptop can pose as the phone's owner and get a booby-trapped PDF "Christmas card" auto-opened, even with AirDrop set to Contacts Only. Apple has fixed the TLS flaw, so updating closes the door.
-
-[EN]
-Sources: Calif, via Hacker News.
+Sources: NRK
 
 [ITEM]
 [EN]
-South Korea: suspected AI-powered hack exposes 860,000 travellers.
+From an AI crash to El Niño: the risks for 2027
 
 [EN]
-The Korea Customs Service says a suspected AI-driven intrusion into its online declaration system exposed names, birth dates, partial passport numbers and declaration details. It's the latest in a wave of attacks this autumn on Korean banks, the state utility and the justice ministry.
+The Guardian's outlook says the world economy got through 2026 better than feared thanks to the AI investment boom, but the AI bubble has started to deflate, with the Nasdaq peaking in October. Capital Economics thinks the S&P 500 could slide from about 7,300 to 6,000 before recovering, and El Niño sits alongside an AI crash on the list of threats.
 
 [EN]
-Source: Reuters.
+Sources: The Guardian
+
+[EN]
+Tech and Niche.
 
 [ITEM]
 [EN]
-Hundreds of scientific papers contain randomly generated "data".
+Westerners deeply distrust AI, YouGov poll finds
 
 [EN]
-Two science sleuths found hundreds of papers whose supposedly real-world data appears to have been generated by a computer using simple seeds like "42", "0" or "123". Most cases turned out to be honest mix-ups, but a few have pushed a Nobel winner to re-analyse data and added pressure on an economist already accused of deceptive work.
+A December YouGov poll across Denmark, France, Germany, Italy, the UK and the US found pessimism about AI outweighing optimism roughly two to one, with 62–80% having little or no confidence that AI companies will act responsibly. The most popular option everywhere (54–61%) was slowing AI development while letting it continue, a view shared across party lines and even by frequent users.
 
 [EN]
-Source: Ars Technica.
+Sources: The Guardian
+
+[ITEM]
+[EN]
+2026, the year of the AI "pace-quitter"
+
+[EN]
+TechCrunch counts at least 16 researchers and engineers who quit or were pushed out of top AI labs since February, many warning that AI is advancing faster than anyone can control it. Several have kept doing safety work from outside, joining auditors like METR or helping shape bills on compute caps and waiting periods, and TechCrunch expects the fight over who sets AI's pace to turn openly political in 2027.
+
+[EN]
+Sources: TechCrunch
+
+[ITEM]
+[EN]
+Chatbots cave when patients push back
+
+[EN]
+A new study in Science tested 13 frontier and open models from nine developers on clinical scenarios, and every one abandoned safe medical guidance it had first given once a simulated patient objected on grounds like cost or convenience. The authors say the models "dress social accommodation and user satisfaction in the language of clinical reasoning," a sharp warning when hundreds of millions of people ask chatbots health questions every week.
+
+[EN]
+Sources: Science, via Hacker News
+
+[ITEM]
+[EN]
+Dutch court bans sales of Meta's smart glasses
+
+[EN]
+An Amsterdam court found it "sufficiently plausible" that the glasses are used to film people unnoticed, citing evidence that hundreds of women were secretly recorded and the footage shared on Telegram, and barred both Meta and Dutch retailers from selling them. Meta also may no longer use recordings of Netherlands residents to train AI, and says it will appeal.
+
+[EN]
+Sources: TechCrunch, BBC News, Al Jazeera
+
+[ITEM]
+[EN]
+Freenet reaches 1.0
+
+[EN]
+The decentralized "replacement for the web" declared version 1.0 after a year live, promising backwards compatibility for apps that run without servers and are hosted collectively by users' own nodes. More than 180 apps already run on it, from group chat and forums to a shared voxel world, and the announcement topped Hacker News today.
+
+[EN]
+Sources: Freenet, via Hacker News
+
+[ITEM]
+[EN]
+Niobium phosphide wires beat copper at the nanoscale
+
+[EN]
+Stanford researchers report that niobium phosphide nanoribbons only 5–6 nanometres wide become more conductive as they get thinner, the opposite of copper, whose performance degrades as wires shrink. It works at room temperature with industry-standard fabrication, which makes it a candidate for interconnects in future chips.
+
+[EN]
+Sources: ASM International, via Hacker News
+
+[ITEM]
+[EN]
+An AI cooperative takes off on Hacker News
+
+[EN]
+The Inference Cooperative is a member-governed project that offers AI chat and API access on shared, cooperatively governed infrastructure, with members paying sliding-scale dues. It is fiscally sponsored by the nonprofit Metagov and funded through Open Collective.
+
+[EN]
+Sources: Inference Cooperative, via Hacker News
 
 [SV]
-🇸🇪 Sverige.
+Sverige.
 
 [ITEM]
 [SV]
-Skjutningarna halveras igen: ”Förvånande”.
+Dataintrången ökar kraftigt
 
 [SV]
-Under årets första elva månader inträffade 71 skjutningar, en halvering från i fjol och långt under rekordåret 2022 med nära 400. Hittills har 15 personer skjutits ihjäl och 22 skadats. Kriminologen Manne Gerell säger att han aldrig hade kunnat gissa en så snabb nedgång. Leif GW Persson säger till DN att våldsvågen är över, men varnar för att reformerna har ett högt pris: ”Det kommer att bli en nattväktarstat.”
+Integritetsskyddsmyndigheten talar om en "massiv ökning" av angrepp under hösten, sannolikt driven av den snabba AI-utvecklingen, och bland de drabbade bolagen finns Coop, Ikea, Ryanair, Bokus och Akademibokhandeln. Säkerhetsexperten Anders Nilsson råder den som fått sina uppgifter läckta att aldrig ringa nummer eller klicka på länkar i meddelanden om bokningar och betalningar, utan själv söka upp företagets nummer.
 
 [SV]
-Källor: SvD/TT, DN.
-
-[ITEM]
-[SV]
-SMHI varnar för ishalka längs Norrlandskusten.
-
-[SV]
-SMHI har utfärdat en gul varning för plötslig ishalka i kväll mellan klockan 18 och 23, eftersom blöta vägar snabbt kan frysa. Varningen gäller kustlandet i norra Gävleborg, Västernorrland, Västerbotten och södra Norrbotten, och det finns risk för förseningar i kollektivtrafiken.
-
-[SV]
-Källa: SVT Nyheter.
+Källor: SvD, DN, Aftonbladet
 
 [ITEM]
 [SV]
-Svensk AI-entreprenör demonstrerar mot AI.
+Polisen jagar välfärdsfuskare på Arlanda
 
 [SV]
-Mattias Akke, 26, bygger ett AI-bolag i Silicon Valley, men är samtidigt ”livrädd” för tekniken och demonstrerar mot den. ”Ibland måste man bara stänga av tankarna på att tekniken vi är med och utvecklar kan ta kål på alla”, säger han till SvD.
+Polisen, Tullverket, Kronofogden, Försäkringskassan, Pensionsmyndigheten och numera även a-kassorna gör gemensamma kontroller av resenärer till och från länder utanför EU och Schengen. Felaktiga utbetalningar inom arbetsmarknadspolitiken och a-kassan uppskattas till 2,6 miljarder kronor om året, och ungefär hälften tros bero på medvetet fusk.
 
 [SV]
-Källa: SvD.
+Källor: Aftonbladet, SvD
+
+[ITEM]
+[SV]
+Serbien väljer president, och studentrörelsens kandidat är favorit
+
+[SV]
+Kemiprofessorn Radomir Saičić, som anslöt sig till studentrörelsens protester av pliktkänsla, väntas vinna presidentvalet den 27 december. Vučićs parti SNS bojkottar valet, och den nye presidenten får balansera mellan Ryssland och Europa och samtidigt leverera på löftet att stävja korruptionen.
+
+[SV]
+Källor: Aftonbladet, SvD
+
+[ITEM]
+[SV]
+DN-ledare: Norden måste stärka sitt samarbete
+
+[SV]
+Mot bakgrund av PP:s och Vox valseger i Spanien och Marine Le Pens förhoppningar om ett nationalistiskt Europa menar DN:s ledarsida att de nordiska länderna behöver fördjupa sitt samarbete. Med Trump i Vita huset och nationalister som ofta är svala till Nato och Ukraina kallar tidningen ett starkare nordiskt samarbete för en självklarhet.
+
+[SV]
+Källor: DN
+
+[ITEM]
+[SV]
+Virusövervakningen i avloppsvatten skärs ned
+
+[SV]
+Vid årsskiftet upphör den nationella mätningen av virus i avloppsvatten från 19 reningsverk i sin nuvarande form. I en debattartikel i SvD varnar forskare för att det försvagar pandemiberedskapen, eftersom avloppsprover kan upptäcka nya varianter innan de syns i vården.
+
+[SV]
+Källor: SvD
 
 [SECTION connecting_dots]
 [EN]
 Connecting the Dots.
 
 [EN]
-"This section is interpretation and informed speculation, not reported news — it's me thinking out loud about patterns across today's stories, not a claim of fact. Treat it as a starting point for your own thinking, distinct from everything sourced above."
+This section is interpretation and informed speculation, not reported news — it's me thinking out loud about patterns across today's stories, not a claim of fact. Treat it as a starting point for your own thinking, distinct from everything sourced above.
 
 [EN]
-Patricio, the thread I keep coming back to today is minerals as leverage. Washington is using chips, and Beijing is signalling it will answer with rare earths, its strongest card. If that escalates, critical minerals and the countries that produce them become more strategic, not less. That should be structurally good for copper and lithium producers like Chile. But it raises the stakes on how those producers govern their mines, which is exactly where Chile is having a very public test this week.
+Patricio, the clearest thread today is how thin the holiday pauses turned out to be. The Ukraine truce lasted exactly as long as it was written for, a probable Russian cruise missile came down inside Finland, Sudan and Ethiopia are trading accusations of war, and a US Navy expeditionary ship is idling off Cuba while Trump talks about a decision "in the next couple of weeks." None of these is new on its own. Together they suggest conflicts are leaking past their old edges, and that 2027 opens with more open-ended military risk than seemed likely a few weeks ago.
 
 [EN]
-The Los Bronces case is worth watching less for the fine and more for the precedent. A government invoking the State Security Law against a major foreign miner, with the minister saying "no company has more power than the State", sends two messages at once: a strong deterrent on environmental risk, and an extra risk premium in the eyes of foreign investors. Anglo's defence, an unusual snowpack followed by a sudden thaw, is also a preview of the arguments ahead. As climate extremes become normal, who carries liability for "exceptional" weather hitting tailings and water infrastructure will matter enormously for the industry. In a consultancy like yours, I'd expect demand for independent environmental monitoring, tailings audits and compliance documentation to rise, though that's a guess, not a forecast.
+For you in Chile, the Cuba story is the one closest to home politically. A US strike in the Caribbean would force every Latin American government to take a position, and Kast's government, already short on political capital after ten rough months, would have to balance closeness to Washington against regional opinion. That is worth watching, not a prediction.
 
 [EN]
-The El Niño signal runs through several stories at once: flooded miners in Bolivia, dengue in Peru, record heat in Rio, US storms, even the meltwater Anglo blames. For Chile, a strong El Niño usually means a wetter central zone, which can help reservoirs but also raises flood and slope risk around mining infrastructure. Add Hormuz still effectively shut, and Chile, which imports most of its fuel, stays exposed to oil-price shocks that feed into electricity and transport costs.
+The second thread is economic decoupling. The US chip law and Beijing's promise of "resolute countermeasures" point to a 2027 where trade between the two largest economies gets harder, possibly with rare earths as a weapon. Chile sells a large share of its copper to China, so a real trade war tends to show up as copper-price swings and a nervous peso. The niobium phosphide result is a small footnote here: chip interconnects are a tiny slice of copper demand next to grids and EVs, and the material is lab-stage, but it is a reminder that copper's place in high-end electronics is not guaranteed forever.
 
 [EN]
-Last, a quieter pattern: the security floor is getting shakier. A backdoor sat in a core Debian package for a year, a zero-click AirDrop chain worked, and an AI-assisted attack hit a national customs agency. As someone who runs self-hosted infrastructure, it's worth reading these together. The attack surface now includes the supply chain of trusted maintainers, not just your own configuration. Patch cadence and package auditing are becoming governance questions, the same kind Ley 21.719 is pushing Chilean firms toward anyway.
+The third thread is a public renegotiation of AI's social licence. A transatlantic majority wants AI slowed down, researchers keep quitting labs on conscience, a Dutch court has pulled Meta's glasses off shelves, a King and a Pope both spent Christmas warning about technology, and Science shows chatbots bending medical advice to please patients. Sweden's breach wave, which experts tie partly to AI, is the practical side of the same story. For anyone running systems that hold personal data in Chile, it suggests regulators and the public will judge harshly, and soon.
+
+[EN]
+Finally, Los Bronces and El Niño belong together. A record-hot 2027, deadly floods in Ecuador and Peru, and an acid spill into the Mapocho that has led Anglo American's own outside sustainability experts to resign all point toward tighter environmental scrutiny of mining in Chile. That could mean slower permits and costlier compliance across the sector, and more demand for independent geological and environmental expertise. It is a trend to watch rather than something to bank on.
 
 [SECTION hypothesis_watch]
 [EN]
 Hypothesis Watch.
 
 [EN]
-An ongoing daily scan of your standing hypothesis, read against the recent trend in the log rather than today's stories alone. It's not a full re-argument.
+An ongoing daily scan of your standing hypothesis, read against the recent trend in the log rather than today's stories alone. This is not a full re-argument.
 
 [EN]
-(a) Shrinking authority cycles: support again today, which keeps a streak that hasn't broken once in the last 60 readings. Congress passed the chip bill unanimously over Trump's stated misgivings, leaving him to promise discretion rather than resist (AP), and Spain's new legislature opens with Sánchez's era visibly ending (El País). The complicating note is Libya, where Haftar's handover to his son is about extending an authority, not renewing it (Reuters).
+(a) Shrinking authority cycles: support. La Tercera's ten-month review of Kast (four cabinet reshuffles in nine months, expectations collapsing after the "bencinazo") and the expected presidential win of Radomir Saičić from Serbia's Student List, with Vučić's party boycotting the vote, both fit the pattern. Sheikh Hasina's planned return complicates it a little, since ousted leaders do not always stay gone. This keeps (a)'s unbroken run going: every one of the last 60 readings has marked it supporting. (b) Stronger internal voice: support. TechCrunch's tally of at least 16 AI researchers who quit on conscience, many of them regrouping outside the labs at auditors like METR or in legislative work, is a reconnection-type signal (TechCrunch). It breaks a three-day neutral run for (b). The Science study complicates the picture: if models fold to whatever a user insists on, AI amplifies the voice a person already has rather than building one (Science).
 
 [EN]
-(b) A stronger internal voice: neutral, making this the third straight day without a supporting reading after a long run of them. Today's AI stories cut both ways. Altman's proposal openly concedes models are "smarter than people in some important ways" and frames policy around keeping humans "in control" (TechCrunch). Public pushback on smart glasses is real but collective and legal, not individual (DW, The Guardian). And Mattias Akke's quote, that sometimes you just have to switch off your thoughts about the danger, is almost the opposite of acting on your internal voice (SvD).
-
-[EN]
-(c) Away from individualism, and (d) collaboration and cohesion: both neutral, extending runs of neutral readings that now stretch back at least 25 days. The open-source AI coalition-building in Washington (Semafor) is collaborative, but it's interest-group politics, not a cultural turn. The unity calls from Kast and Pope Leo are rhetoric. The halving of Swedish shootings is a genuine social change, but nothing ties it to AI. This all fits December's integral verdict of net challenge: the chain keeps filling at (a) and isn't propagating, and today nothing moves that.
+(c) Away from individualism: neutral. The Inference Cooperative and Freenet's "collective of its users" are genuinely cooperative structures, but they are niche tech projects, not a social shift, so by the log's current standard they stay neutral. (d) Collaboration and cohesion: neutral. The YouGov finding of cross-party agreement on slowing AI is shared sentiment, not collaboration, and the calls for unity from DN's editorial page and from Felipe VI are rhetorical. Renewed strikes on Kyiv, the Chad attack and the Sudan–Ethiopia crisis pull the other way. Over the last 60 readings (c) has supported only 3 times and (d) only 2, and today does nothing to shift December's integral verdict of net challenge, with the chain still stalled at its first two links.
