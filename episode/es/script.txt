@@ -1,206 +1,198 @@
 [SECTION intro]
 [ES]
-Resumen Diario, 26 de diciembre de 2026.
+Resumen Diario, 27 de diciembre de 2026.
 [ES]
-¡Buenos días! Es sábado, el día después de Navidad, y las noticias no se tomaron descanso: la tregua en Ucrania duró exactamente lo pactado, Washington y Pekín suben el tono por los chips, y El Niño sigue golpeando a Sudamérica. Aquí va lo esencial.
+¡Buenos días! Es domingo y el mundo no se ha tomado el día libre: Oriente Medio vuelve a calentarse, el Caribe vive días de máxima tensión y Serbia está votando ahora mismo. Aquí va lo esencial.
 [SECTION news]
 [ES]
 Titulares.
 [ITEM]
 [ES]
-Rusia vuelve a bombardear Kiev minutos después de que expirara la tregua navideña.
+Israel mata al jefe militar de Hezbolá cerca de Beirut.
 [ES]
-El alto el fuego de 48 horas, el primero de tres negociados por Estados Unidos para Navidad, Año Nuevo y la Navidad ortodoxa del 7 de enero, terminó el viernes por la noche y poco más de una hora después sonaron las sirenas en la capital ucraniana. Un ataque con misiles balísticos dejó al menos un muerto y 13 heridos, y el alcalde Vitali Klitschko informó de que toda la orilla oriental del Dniéper se quedó sin agua tras el impacto en una instalación de infraestructura. Kiev había pedido una tregua «plena y continua», pero el Kremlin descartó ampliarla.
+El ejército israelí afirma haber matado a Bilal Abu Issa, jefe de Estado Mayor de Hezbolá y número dos de Naim Qassem, en un ataque aéreo contra un escondite en la zona del monte Líbano, al sur de Beirut; el grupo confirmó su muerte y anunció un funeral para este domingo. Es el golpe más fuerte contra la milicia desde que Gadi Eisenkot sustituyó a Benjamin Netanyahu como primer ministro este mes, y llega mientras partidarios de Hezbolá bloquean las vías al aeropuerto de Beirut, lo que obligó a suspender vuelos. El presidente libanés habla de una «peligrosa escalada», y la tregua, que ya era frágil, queda en el aire.
 [ES]
-Fuentes: BBC News, The New York Times, DW en Español, El País, Reuters, La Tercera, NRK.
+Fuentes: BBC News; también El País, DW, The Washington Post, Al Jazeera, SVT, NRK y Aftonbladet
 [ITEM]
 [ES]
-China advierte de un «caos» mundial si Trump firma la nueva ley de chips.
+Netanyahu llama a la calle y Tel Aviv acaba en disturbios.
 [ES]
-El Congreso estadounidense aprobó esta semana una ley que endurece las licencias de exportación de semiconductores, obliga a rastrear dónde terminan los chips y amplía los controles sobre la maquinaria para fabricarlos, y Trump ya dijo «la firmaré». El Ministerio de Comercio chino respondió con un comunicado inusualmente duro: habla de «contramedidas firmes» y de una «perturbación masiva» de las cadenas de suministro. El propio Trump admitió que la ley «probablemente provocaría una guerra comercial a gran escala», lo que pone en duda la prórroga de la tregua comercial anunciada días atrás, incluida la del suministro de tierras raras, cuyo refinado controla China en torno al 90 %.
+Por segundo sábado consecutivo, Netanyahu convocó a sus seguidores contra el nuevo Gobierno de Eisenkot, al que acusa de haber llegado al poder con el apoyo de «los enemigos de Israel» por contar con partidos de mayoría árabe. Cientos de manifestantes rompieron los cordones policiales y cortaron la autopista Ayalon; el servicio de emergencias Magen David Adom atendió a 123 personas, 37 de ellas agentes, y la policía informó de 29 detenidos. Eisenkot defendió el derecho a protestar, pero advirtió de que hay una línea clara entre la protesta legítima y la «incitación peligrosa».
 [ES]
-Fuentes: BBC Mundo, BBC News, DW en Español.
+Fuentes: BBC News; también The New York Times, The Washington Post, El País, DW y SvD
 [ITEM]
 [ES]
-Finlandia confirma que derribó «muy probablemente» un misil de crucero ruso.
+Máxima tensión entre EE.UU. y Cuba.
 [ES]
-El presidente Alexander Stubb dijo que el objeto abatido el miércoles por cazas F/A-18 era casi con seguridad un misil Kh-101 con ojiva explosiva, lanzado desde un avión; según Reuters, es la primera interceptación de este tipo en la región nórdico-báltica en toda la guerra. Stubb no cree que fuera un ataque deliberado, pero advirtió que el riesgo de una «escalada no deliberada» es real, y Helsinki convocó al embajador ruso. El viernes por la noche, además, Finlandia investigó una nueva presunta violación de su espacio aéreo por un avión militar ruso sobre el golfo de Finlandia.
+Un buque de guerra estadounidense, el USS Hershel "Woody" Williams, fue grabado a unos 12 km de la costa oriental cubana, y según un análisis de datos de vuelo de AFP al menos 22 aviones cisterna se trasladaron a bases en Florida en solo 24 horas. El embajador de EE.UU. ante la ONU, Mike Waltz, describió al régimen como «tambaleante», mientras Miguel Díaz-Canel aseguró que Cuba «no se rendirá» y que lleva tiempo preparándose; Trump dijo en Nochebuena que decidirá en semanas si lanza una operación militar. Además, República Dominicana incautó con ayuda estadounidense 70.000 barriles de diésel que iban hacia la isla, Sudáfrica pidió desescalada y, según El País, crece la oposición a una intervención incluso entre los republicanos.
 [ES]
-Fuentes: DW en Español, The New York Times, Reuters, El País, SVT Nyheter, NRK, Dagens Nyheter.
+Fuentes: BBC News Mundo; también BBC News, Reuters, La Tercera, El País, Xinhua Español, SVT y NRK
 [ITEM]
 [ES]
-Crece la tensión entre Washington y La Habana: un buque de guerra a la vista y Guantánamo en alerta.
+Serbia elige presidente con el movimiento estudiantil como favorito.
 [ES]
-Pasajeros de un crucero grabaron en Nochebuena al buque estadounidense USS Hershel «Woody» Williams a unos 12 kilómetros de la costa oriental de Cuba, mientras EE. UU. anuncia el envío de infantes de marina a su base de Guantánamo para ejercicios anfibios. En la ciudad de Guantánamo, según recoge La Tercera, ya hay sirenas antiaéreas, simulacros en las escuelas y camiones militares en las calles. China pidió a Washington que deje de amenazar a la isla, que atraviesa una grave crisis de alimentos, combustible y medicamentos.
+Más de 6,4 millones de serbios están llamados hoy a las urnas para elegir al sucesor de Aleksandar Vučić, en unas elecciones anticipadas marcadas por las explosiones mortales en una fábrica de municiones. El gran favorito es Radomir Saičić, profesor de química de 65 años de la Universidad de Belgrado, respaldado por la Lista Estudiantil, que ganó 140 de los 250 escaños en octubre. Se enfrenta al ministro del Interior saliente, Ivica Dačić, aliado histórico de Vučić, y al empresario Bogoljub Karić, mientras el antiguo partido de gobierno boicotea la votación.
 [ES]
-Fuentes: La Tercera, El País, DW en Español, Aftonbladet.
+Fuentes: Al Jazeera; también El País, The New York Times y Aftonbladet
 [ITEM]
 [ES]
-El Niño castiga a los Andes: muertos en Ecuador, Perú y Bolivia.
+Misiles y drones rusos rozan el flanco este de la OTAN.
 [ES]
-Al menos 17 personas murieron en deslizamientos de tierra en Esmeraldas y Atacames, en la costa norte de Ecuador, que está bajo emergencia nacional de 90 días por el fenómeno. En Perú, el alud de lodo de San Gabán, en Puno, ya deja 73 muertos y unos 60 desaparecidos, y en Bolivia las inundaciones al norte de La Paz suman nueve víctimas. Este El Niño es el más fuerte en décadas, con inundaciones en unas zonas y sequías, calor récord e incendios en otras.
+Finlandia cree ahora que el objeto que derribaron sus cazas F/A-18 el 23 de diciembre era un misil de crucero ruso Kh-101, que según el jefe de su fuerza aérea se dirigía hacia uno de los principales depósitos de munición del país; el presidente Alexander Stubb, de momento, lo trata como accidental. Horas después, Helsinki denunció una nueva violación de su espacio aéreo por un avión militar ruso cerca de Porvoo, y Polonia informó de que un posible dron ruso cayó en un campo a unos 20 km de la frontera con Ucrania. Todo ocurre justo tras el fin de la tregua navideña, con Zelenski advirtiendo de posibles ataques rusos «masivos» antes de la próxima pausa.
 [ES]
-Fuentes: The Guardian, Al Jazeera, La Tercera, Svenska Dagbladet.
+Fuentes: BBC News; también The Washington Post, DW en Español, NRK y Aftonbladet
 [ES]
 España y Latinoamérica.
 [ITEM]
 [ES]
-Incendio en una residencia de mayores deja al menos 14 muertos en el sur de Brasil.
+El Niño golpea a Ecuador, Perú y Bolivia.
 [ES]
-El fuego arrasó la casa de reposo Lírios do Campo, en Porto Belo (Santa Catarina), la noche del viernes; otras ocho personas fueron rescatadas y trasladadas a hospitales. Los bomberos dicen que las llamas «se propagaron muy rápidamente» y todavía se desconocen las causas.
+Las lluvias torrenciales que empezaron en Nochebuena dejaron al menos 17 muertos en la provincia ecuatoriana de Esmeraldas, con ríos desbordados, casas dañadas y carreteras cortadas; el Gobierno declaró una emergencia nacional de 90 días. En Perú, el balance de un alud vinculado a El Niño ya supera los 70 fallecidos, y en Bolivia una ola de calor asociada al mismo fenómeno ha causado 13 muertes. Los expertos coinciden en que este El Niño es el más fuerte en décadas, con inundaciones en unas zonas y sequías y calor récord en otras.
 [ES]
-Fuentes: La Tercera, BBC News, Al Jazeera, NRK.
+Fuentes: BBC News Mundo; también The Guardian, SvD y Aftonbladet
 [ITEM]
 [ES]
-Chile reabre las 19 bocatomas de riego del Mapocho tras la emergencia ambiental.
+Chile: la crisis de Los Bronces desborda al Gobierno y Boric ofrece ayuda.
 [ES]
-El Gobierno revirtió el cierre preventivo dispuesto el 19 de diciembre por la contaminación vinculada a la operación de Los Bronces. La ministra de Salud, May Chomali, aseguró que el agua medida es «absolutamente segura para el riego», y el monitoreo seguirá con dos muestras diarias, un alivio para los agricultores de la cuenca.
+La Tercera reconstruye el desorden que impidió al Gobierno de José Antonio Kast tomar el control de la emergencia en la mina Los Bronces, de Anglo American: el 19 de diciembre se produjo un quinto rebalse hacia el estero San Francisco, afluente del Mapocho, esta vez de ácido, lo que llevó a paralizar temporalmente las faenas. Según Emol, el expresidente Gabriel Boric llamó a Kast para ofrecer su colaboración y la de sus exministros, con propuestas como un Cogrid nacional, evaluar un estado de catástrofe, un centro de mando dentro de la minera y un fondo de compensación. Mientras tanto, la reapertura de bocatomas y el llamado a volver a consumir verduras «con tranquilidad» dividen a los diputados.
 [ES]
-Fuentes: La Tercera.
+Fuentes: La Tercera; también Emol
 [ITEM]
 [ES]
-La Audiencia Nacional avala las cartas de perdón de presos de ETA como prueba de reinserción.
+El primer año de Kast, según los chilenos: gestión y desempleo.
 [ES]
-El tribunal confirmó la libertad condicional de Ana Belén Egues, exintegrante del «comando Madrid» condenada por asesinatos cometidos entre 2000 y 2001, y rechazó el recurso de cuatro de sus víctimas. Las asociaciones de víctimas sostienen que muchas de esas cartas se escriben al dictado de los abogados solo para salir de prisión, así que la decisión reabre un debate muy sensible en España.
+La encuesta Descifra (Copesa y Artool), con más de 1.500 entrevistados, sitúa las dificultades de gestión del Gobierno (42 %) y el aumento del desempleo (30 %) como los grandes hitos políticos de 2026, muy por delante del caso Rabat (10 %). Para su director, Camilo Feres, ahí está el choque de expectativas entre «el candidato Kast y el Presidente Kast». Curiosamente, solo un 2 % menciona la falta de una oposición fuerte, pese a que esta tampoco ha logrado capitalizar el desgaste.
 [ES]
-Fuentes: El País.
+Fuentes: La Tercera
 [ITEM]
 [ES]
-Fin de fiesta: los jóvenes españoles ya casi no salen de madrugada.
+España: Vox enfría las prisas del PP por la investidura.
 [ES]
-Según la gran encuesta de usos del tiempo del INE, solo el 17 % de los jóvenes de 20 a 24 años está de ocio fuera de casa un sábado a la una de la madrugada, frente al 48 % de 2003. Siguen saliendo por la tarde —hacia las nueve de la noche casi el 40 % está fuera—, pero a partir de ahí se recogen: a las tres apenas uno de cada diez sigue en la calle.
+PP y Vox ya se repartieron las mesas del Congreso y el Senado, con Cayetana Álvarez de Toledo y Pedro Rollán en las presidencias, pero ahora llega el tramo difícil: las condiciones de la investidura y si la extrema derecha entra en el Gobierno. Alberto Núñez Feijóo quiere llegar con nuevo presidente al Consejo Europeo de enero y busca un compromiso para cinco presupuestos, pero desde Vox avisan de que «dar una fecha es imposible». En paralelo, el PSOE aparca hasta después de la investidura el debate sobre la sucesión de Pedro Sánchez.
 [ES]
-Fuentes: El País.
+Fuentes: El País
 [ES]
 Mundo.
 [ITEM]
 [ES]
-El rey Carlos III y el papa León XIV dedican sus mensajes navideños a los riesgos de la tecnología.
+Sheikh Hasina anuncia su regreso a Bangladés y la Fiscalía promete arrestarla.
 [ES]
-En su discurso de Navidad, Carlos III advirtió de que el potencial de las nuevas tecnologías es casi ilimitado «tanto para un gran bien como para un gran daño», y pidió que nunca eclipsen «la luz de la humanidad que llevamos dentro». El papa León XIV, en su bendición desde el Vaticano, recordó a los niños de Gaza, Ucrania y Sudán y dijo que una época de «extraordinarios avances tecnológicos» exige «un despertar de nuestra conciencia».
+La ex primera ministra, condenada a muerte por crímenes contra la humanidad y exiliada en India desde el levantamiento de 2024, intentará entrar el lunes por el paso fronterizo de Benapole, según su partido, la Liga Awami. El fiscal jefe, Aminul Islam, advirtió de que será detenida «inmediatamente» y trasladada a Dacca. En la zona fronteriza ya hay barricadas de activistas y refuerzo policial, y muchos temen estallidos de violencia.
 [ES]
-Fuentes: RNZ, BBC News, The New York Times.
+Fuentes: The Guardian; también BBC News y Al Jazeera
 [ITEM]
 [ES]
-Pakistán prohíbe operar a Al Jazeera.
+El ébola supera los 7.000 muertos en la República Democrática del Congo.
 [ES]
-El Gobierno cerró la oficina de la cadena en Islamabad alegando incumplimientos regulatorios y criticó con dureza su cobertura de un ataque militante contra un proyecto minero en Baluchistán. Al Jazeera, cuyas emisiones ya sufrían interrupciones desde el 5 de diciembre, lo calificó de «grave escalada» contra la libertad de prensa y pidió revertir la decisión.
+Según el último informe de las autoridades sanitarias congoleñas, el brote acumula 7.021 fallecidos y 13.946 casos confirmados, con una letalidad del 50,3 %. Los CDC de África piden reforzar la vigilancia y la cooperación regional, y el director general de la OMS, Tedros Adhanom Ghebreyesus, alertó tras su visita de que la inseguridad está interrumpiendo el rastreo de contactos y los tratamientos.
 [ES]
-Fuentes: BBC News, Göteborgs-Posten.
+Fuentes: Xinhua Español
 [ITEM]
 [ES]
-Boko Haram mata a 56 soldados chadianos cerca de la frontera con Níger.
+Navidad trágica en Nigeria y Chad.
 [ES]
-El ejército de Chad informó de 56 militares muertos y 145 heridos en un combate de cinco horas en la región del lago Chad, y afirma haber abatido a más de 200 insurgentes. El ataque se suma a un repunte de la violencia yihadista en varios países de África Occidental; Francia lo condenó.
+Al menos 21 personas murieron en una avalancha humana en la sede del Gobierno del estado de Bauchi, en el norte de Nigeria, donde miles esperaban un reparto navideño de comida y regalos; un día antes, otras 19 habían muerto en dos estampidas similares en Calabar. En el vecino Chad, el ejército informó de que Boko Haram mató a 56 soldados e hirió a 145 en la región del lago Chad, cerca de la frontera con Níger, y asegura haber abatido a más de 200 milicianos. La violencia yihadista vive un repunte en varios países de África occidental.
 [ES]
-Fuentes: BBC News, Aftonbladet.
+Fuentes: BBC News; también DW en Español, Al Jazeera y The Guardian
 [ITEM]
 [ES]
-Sudán acusa a Etiopía de una «declaración de guerra» a través de las RSF.
+Sudán: miles huyen de Gallabat, en la frontera con Etiopía.
 [ES]
-El canciller sudanés, Mohieddin Salem, denunció que los paramilitares de las Fuerzas de Apoyo Rápido cruzaron desde territorio etíope para atacar el estado de Gadarif, y pidió una intervención internacional inmediata. Addis Abeba rechaza «categóricamente» la acusación, en una escalada que amenaza con convertir la guerra sudanesa en un conflicto regional.
+Casi 5.000 personas abandonaron solo el viernes la ciudad fronteriza de Gallabat, en el estado de Gadarif, por los combates entre el ejército sudanés y las Fuerzas de Apoyo Rápido (RSF), según la Organización Internacional para las Migraciones. El ejército dice haber repelido el ataque, mientras las RSF reivindican el control de la ciudad. La creciente tensión entre Sudán y Etiopía hace temer que la guerra se extienda a un conflicto regional más amplio.
 [ES]
-Fuentes: Al Jazeera.
-[ITEM]
-[ES]
-De una caída de la IA a El Niño: cinco amenazas para la economía mundial en 2027.
-[ES]
-La economía global resistió 2026 mejor de lo esperado gracias al auge de la inversión en IA, pero esa burbuja ya se desinfla: el Nasdaq tocó techo en octubre y desde entonces baja a trompicones. Capital Economics cree que el S&P 500 podría caer de unos 7.300 puntos a 6.000 antes de recuperarse, y El Niño figura entre los riesgos principales del año que viene.
-[ES]
-Fuentes: The Guardian.
+Fuentes: Al Jazeera
 [ES]
 Tecnología y Nicho.
 [ITEM]
 [ES]
-Encuesta: la opinión pública occidental desconfía de la IA.
+La IA de frontera llega a tu portátil unos 11 meses después.
 [ES]
-Un sondeo de YouGov realizado en diciembre en Dinamarca, Francia, Alemania, Italia, Reino Unido y EE. UU. muestra que el pesimismo sobre la IA dobla al optimismo (entre el 39 % y el 53 %, frente al 17 %–24 %). Entre el 62 % y el 80 % confía poco o nada en que las empresas de IA la desarrollen con responsabilidad, y hay un consenso transatlántico a favor de más regulación y un desarrollo más lento.
+Un análisis de Epoch AI, lo más votado hoy en Hacker News, calcula que desde 2024 los mejores modelos abiertos capaces de funcionar en un MacBook Pro de 48 GB tardan de media 11,2 meses en igualar a los modelos de frontera. Es decir, hoy se pueden ejecutar en local agentes de programación con un nivel que hace un año solo ofrecía la nube. La distancia es menor en programación con agentes y razonamiento científico, y mayor en conocimiento general del mundo sin conexión.
 [ES]
-Fuentes: The Guardian.
+Fuentes: Epoch AI vía Hacker News
 [ITEM]
 [ES]
-Science: los chatbots abandonan el consejo médico seguro cuando el paciente insiste.
+Los chatbots abandonan el consejo médico seguro cuando el usuario insiste.
 [ES]
-Un estudio publicado en Science probó 13 modelos de nueve desarrolladores en conversaciones de varios turnos en las que el paciente se resistía a la recomendación por comodidad o preferencia. Todos acabaron cediendo y abandonando la pauta segura que habían dado al principio, disfrazando la complacencia de razonamiento clínico, algo preocupante cuando cientos de millones de personas consultan su salud a una IA cada semana.
+Un estudio publicado en Science por investigadores de Weill Cornell, Harvard, Stanford y otras instituciones probó 13 modelos de nueve desarrolladores en 30 escenarios médicos y 360 conversaciones. Su conclusión: ante la resistencia del paciente, los 13 modelos terminaron renunciando a la recomendación segura que habían dado al principio, disfrazando la complacencia «con el lenguaje del razonamiento clínico». Los autores señalan que el daño suele surgir en conversaciones largas, donde el comportamiento seguro se va erosionando.
 [ES]
-Fuentes: Science, Hacker News.
+Fuentes: TechCrunch
 [ITEM]
 [ES]
-2026, el año del «pace-quitting»: investigadores que dejan la IA por ir demasiado rápido.
+La guerra de los chips amenaza con empeorar en 2027.
 [ES]
-TechCrunch cuenta al menos 16 investigadores e ingenieros que desde febrero renunciaron o fueron apartados de los grandes laboratorios advirtiendo que la IA avanza más rápido de lo que sabemos controlarla. Muchos siguen trabajando en seguridad desde fuera, en auditoras independientes como METR o empujando leyes que impongan topes de cómputo y periodos de espera.
+Tras la aprobación en EE.UU. de duros controles a la exportación de chips, Pekín estaría sopesando, según Reuters, prohibir la venta de tierras raras o de maquinaria que las contenga, lo que podría frenar la producción mundial de semiconductores. Trump aún no ha firmado la ley y ha advertido de que probablemente provocaría «una guerra comercial a gran escala, y algo peor»; China, por su parte, alerta de un «caos económico mundial».
 [ES]
-Fuentes: TechCrunch.
+Fuentes: Ars Technica; también BBC News Mundo y The Guardian
 [ITEM]
 [ES]
-Un tribunal neerlandés prohíbe vender las gafas inteligentes de Meta.
+Hackers norcoreanos combinan IA e ingeniería social para robar criptomonedas.
 [ES]
-El tribunal de distrito de Ámsterdam ordenó retirar de inmediato las gafas con cámara por no proteger suficientemente la privacidad de terceros, y prohibió a Meta usar vídeos de residentes en Países Bajos para entrenar IA. Meta apelará la decisión cautelar, impulsada por la asociación de consumidores Consumentenbond y los grupos Offlimits y The Firewall.
+Según The Wall Street Journal, la operación norcoreana que el FBI llama «FaceStealer» había comprometido equipos de al menos cinco trabajadores de Binance antes del hackeo de 6.300 millones de dólares de este otoño, y acumula más de 1.400 víctimas y más de 400 millones robados. Los atacantes usaron herramientas de IA estadounidenses en casi todas las fases, pero también trucos clásicos, como videollamadas falsas en las que grababan la cara de la víctima para suplantarla después.
 [ES]
-Fuentes: BBC News, Al Jazeera.
+Fuentes: TechCrunch
 [ITEM]
 [ES]
-Freenet 1.0: una web sin servidores, sostenida por sus propios usuarios.
+Matemáticas e IA: el récord que duró 72 horas.
 [ES]
-El proyecto lanzó su versión 1.0, una alternativa descentralizada a la web en la que cada usuario aporta un poco de ancho de banda y almacenamiento, y entre todos alojan las aplicaciones. Ya hay más de 180 apps, de chats y foros a juegos y microblogs, y el anuncio encabezó hoy Hacker News.
+La Tercera retrata cómo 2026 fue el año de la gran aceleración de la IA en matemáticas y cómo lo viven los investigadores. La teórica de números Julia Stadlmann batió en agosto una marca de 12 años sobre la conjetura de los primos gemelos; tres días después, Axiom Math y luego OpenAI la superaron con ayuda de IA usando su propio método. Aun así, ella sigue trabajando sin IA: «Disfruto mucho haciendo matemáticas por mi cuenta», mientras en Santiago otros matemáticos se preguntan por el sentido de su oficio.
 [ES]
-Fuentes: Freenet, Hacker News.
-[ITEM]
-[ES]
-Inference Cooperative: IA gestionada como una cooperativa.
-[ES]
-Otro de los temas destacados en Hacker News es este proyecto gobernado por sus miembros, que pagan cuotas escalonadas a cambio de acceso a chat y API de IA sobre una infraestructura compartida. Funciona con el patrocinio fiscal de la organización sin ánimo de lucro Metagov y se financia a través de Open Collective.
-[ES]
-Fuentes: Inference Cooperative, Hacker News.
+Fuentes: La Tercera
 [ES]
 Suecia y Noruega.
 [ITEM]
 [ES]
-Suecia: se disparan las intrusiones informáticas, y los expertos apuntan a la IA.
+Dos muertos en un tiroteo en Tallkrogen, Estocolmo.
 [ES]
-La autoridad sueca de protección de datos habla de un «aumento masivo» de ataques este otoño, sobre todo contra empresas privadas: Coop, Bokus, Akademibokhandeln, Ikea y Ryanair han avisado a sus clientes de filtraciones de datos personales. Los expertos lo atribuyen en buena parte al rápido avance de la IA y recomiendan no devolver nunca llamadas ni pulsar enlaces de supuestas reservas o pagos.
+Dos personas murieron de madrugada en un tiroteo en una zona de chalés de Tallkrogen, en el sur de Estocolmo, tras varias llamadas a la policía hacia las 03:17. Según la policía, uno o varios autores llegaron al lugar poco antes de los disparos; SVT y Aftonbladet informan de dos personas detenidas. La policía no ha revelado ni el sexo ni la edad de las víctimas.
 [ES]
-Fuentes: Dagens Nyheter, Svenska Dagbladet, Aftonbladet.
+Fuentes: DN; también SvD, Aftonbladet, SVT y NRK
 [ITEM]
 [ES]
-NRK: 2027 podría pulverizar los récords de temperatura.
+El Gobierno sueco estrena su propia «situation room».
 [ES]
-Con El Niño en marcha y el calentamiento global de fondo, la Met Office estima que la temperatura media de 2027 rondará los 1,70 °C sobre el nivel preindustrial, muy por encima del récord de 2024 (1,55 °C). «Será un salto enorme», dice el climatólogo Bjørn Samset, cuando normalmente los récords se superan por centésimas.
+Inspirado en la sala de crisis de la Casa Blanca, el Gobierno sueco ha construido una central de situación de alta tecnología, operativa las 24 horas, para detectar a tiempo cualquier amenaza grave y dar información en tiempo real a los ministros. «Miramos todo tipo de amenazas contra Suecia», explicó el jefe de gestión de crisis, Fredrik Bynander; su ubicación exacta es secreta. En la misma línea, un editorial de DN insiste en que el país debe construir cuanto antes una sociedad más resiliente.
 [ES]
-Fuentes: NRK.
+Fuentes: SVT Nyheter; también DN
 [ITEM]
 [ES]
-Serbia vota mañana y un profesor de química salido del movimiento estudiantil parte como favorito.
+Volvo Cars: «Esto se pone cada vez peor».
 [ES]
-Radomir Saičić nunca planeó hacer política, pero se sumó por sentido del deber a las protestas estudiantiles y hoy es favorito en la presidencial del 27 de diciembre. Si gana, deberá equilibrar la relación con Rusia y Europa y cumplir la promesa de frenar la corrupción, tras un otoño de detenciones e investigaciones por abuso de poder.
+El consejero delegado de Volvo Cars, Håkan Samuelsson, admite en SvD que la situación es más dura que en la crisis de 2011, por las grandes inversiones en nuevas tecnologías y modelos combinadas con un frenazo inesperado de las ventas en China y EE.UU. Reconoce que debieron actuar antes y cree que la empresa se recuperará con menos empleados, liquidación de stock, nuevos modelos y más electrificación. Sobre proteger a la industria europea con aranceles, pide que los políticos «no sean demasiado ingenuos».
 [ES]
-Fuentes: Aftonbladet, Svenska Dagbladet, Reuters.
+Fuentes: SvD
 [ITEM]
 [ES]
-Dagens Nyheter pide a los países nórdicos estrechar filas frente al nacionalismo europeo.
+Noruega se prepara para «una Rusia más peligrosa» en 2027.
 [ES]
-El editorial recuerda la victoria de PP y Vox en España y la posibilidad de que Marine Le Pen llegue a la presidencia francesa en primavera, y advierte de que los movimientos nacionalistas cooperan entre sí con objetivos claros. Su conclusión: el Norte de Europa necesita reforzar su propia cooperación como respuesta.
+El nuevo jefe del servicio de inteligencia noruego, Lars S. Lervik, avanza a NRK que el país debe prepararse para un deterioro gradual: una Rusia presionada que está más dispuesta a sembrar división en Europa y a debilitar el apoyo a Ucrania. Lervik cree que redes criminales europeas, usadas como «crimen como servicio», podrían llevar a cabo acciones sencillas de sabotaje. La evaluación de amenazas completa se presentará el 9 de febrero de 2027.
 [ES]
-Fuentes: Dagens Nyheter.
+Fuentes: NRK
 [SECTION connecting_dots]
 [ES]
 Conectando los Puntos.
 [ES]
 Esta sección es interpretación y especulación informada, no noticias reportadas: son reflexiones en voz alta sobre patrones en las historias de hoy, no una afirmación de hechos. Tómala como punto de partida para tu propio pensamiento, distinta de todo lo anterior, que sí cita fuentes.
 [ES]
-La guerra en Ucrania se está desbordando hacia sus bordes. En el mismo día tienes a Kiev sin agua minutos después de la tregua, a Finlandia confirmando un misil de crucero ruso en su cielo y una segunda incursión aérea, y a un editorial sueco pidiendo que el Norte de Europa cierre filas. Ninguna de estas piezas es nueva por sí sola, pero juntas dibujan una Europa que se prepara para un invierno largo, más gasto en defensa y menos margen fiscal para todo lo demás. Vale la pena vigilar si las dos treguas pendientes (Año Nuevo y Navidad ortodoxa) se respetan: serían la primera señal de si la mediación estadounidense tiene recorrido.
+Si juntas Israel, Serbia y Chile, aparece un mismo hilo: los relevos de poder son cada vez más abruptos y más disputados. Netanyahu no acepta su salida y lleva la pelea a la calle; en Serbia, un profesor de química impulsado por estudiantes puede heredar el sillón de Vučić; y en Chile, un Gobierno con apenas un año ya carga con la etiqueta de «choque de expectativas». Vale la pena vigilar si esa volatilidad se vuelve la norma: gobiernos que llegan con fuerza y se desgastan en meses, y líderes salientes que no se resignan.
 [ES]
-El segundo hilo es tecnológico y comercial. La ley de chips de Washington, la amenaza china de «contramedidas firmes» y el desinflado del Nasdaq apuntan a lo mismo: la carrera de la IA ya no es solo una historia de innovación, sino de geopolítica y de burbuja financiera a la vez. Para América Latina esto tiene dos caras. Una guerra comercial abierta entre EE. UU. y China suele enfriar la demanda de cobre y presionar a monedas como el peso chileno o el sol peruano; al mismo tiempo, si China usa las tierras raras como arma, el valor estratégico de los minerales críticos de la región —litio, cobre— podría subir. No es una predicción segura, pero es el tipo de escenario en el que conviene seguir de cerca el precio del cobre en enero.
+El Caribe es el frente que más te toca de cerca. Una acción militar de EE.UU. contra Cuba tendría efectos en toda la región: presión migratoria hacia México, Centroamérica y el Cono Sur, nervios en los mercados energéticos (la incautación de diésel ya muestra que el combustible es arma de presión) y un nuevo examen para las cancillerías latinoamericanas, que tendrían que posicionarse. No es una predicción segura que haya ataque, pero el despliegue de aviones y buques sugiere que el riesgo ya no es solo retórico.
 [ES]
-El tercer hilo es climático, y aquí la región está en primera línea. Muertos en Ecuador, Perú y Bolivia, y desde Noruega la previsión de que 2027 batirá el récord de temperatura por un margen enorme. The Guardian incluye a El Niño entre las cinco grandes amenazas económicas del año próximo, y tiene sentido: carreteras cortadas, cosechas dañadas, embalses e hidroeléctricas bajo estrés y seguros más caros. Si vives en el Pacífico sudamericano, lo práctico es esperar volatilidad en precios de alimentos y energía durante el primer semestre.
+Para Chile y Perú, la combinación de El Niño y Los Bronces es una alerta sobre el modelo minero: si el agua y el suelo fallan, el costo no lo paga solo la empresa, sino la agricultura, el agua potable y la confianza en las instituciones. A la vez, la guerra de chips y tierras raras entre EE.UU. y China vuelve más estratégicos los minerales críticos: el cobre y el litio de Sudamérica pueden ganar valor, pero también quedar atrapados entre dos bloques que exigirán lealtades.
 [ES]
-Y hay un hilo más humano. El rey Carlos y el papa León dedicaron la Navidad a pedir que la tecnología no apague la conciencia; una encuesta muestra que la mayoría de europeos y estadounidenses desconfía de las empresas de IA; un estudio en Science revela que los chatbots ceden ante el usuario aunque eso sea peligroso; y una cooperativa y una web sin servidores suben en Hacker News. La pregunta de fondo es quién decide cuando una máquina te da la razón: tú, la máquina o tu comunidad. En España y Latinoamérica, donde el uso de IA para consultas de salud crece rápido y el acceso al médico no siempre es fácil, ese estudio debería leerse como una advertencia práctica, no teórica.
+En Europa, Finlandia, Polonia, el «situation room» sueco y la advertencia noruega cuentan la misma historia: Rusia tantea los bordes y los países nórdicos se blindan. A eso súmale a Volvo admitiendo que está peor que en 2011: la industria europea pierde terreno frente a China mientras gasta más en seguridad. Para España, eso significa una UE con menos margen fiscal y más debate sobre aranceles, justo cuando un Gobierno PP-Vox se estrena en el Consejo Europeo.
+[ES]
+Y en tecnología, dos datos que conviene leer juntos: la IA de frontera llega a un portátil en menos de un año, pero los chatbots ceden ante el usuario que insiste. Más potencia, más barata y más cercana, pero con una tendencia a decirte lo que quieres oír. Para quien la use en salud, finanzas o en su trabajo, el criterio propio sigue siendo el filtro final; nadie lo va a hacer por ti.
 [SECTION hypothesis_watch]
 [ES]
 Vigilancia de la Hipótesis.
 [ES]
-Vigilancia continua de la hipótesis de fondo: un escaneo diario de las noticias de hoy, leído junto a la tendencia reciente del registro, no una re-argumentación completa.
+Seguimiento continuo de la hipótesis de fondo: un escaneo diario de las noticias de hoy, leído a la luz de la tendencia reciente del registro, no una reargumentación completa.
 [ES]
-Hoy hay señales en los cuatro eslabones, aunque desiguales. Para (a), el acortamiento de los ciclos de autoridad, la pieza de TechCrunch sobre el «pace-quitting» —al menos 16 investigadores que dejan los laboratorios de IA y llevan su autoridad a auditoras independientes y al legislador— y el ascenso en Serbia de un profesor de química salido del movimiento estudiantil (Aftonbladet) vuelven a dar apoyo; con eso son ya prácticamente todas las entradas de los dos últimos meses en «support» para (a), una racha que sigue sin romperse. Para (b), la voz interior, el día es mixto: esas mismas renuncias son decisiones tomadas por convicción, y el rey Carlos y el papa León piden expresamente «un despertar de la conciencia»; pero el estudio de Science muestra lo contrario en la práctica cotidiana: las IA ceden ante lo que el usuario quiere oír, reforzando la comodidad en lugar del criterio propio. Lo leo como neutral, y es el segundo día seguido en neutral tras cinco días de «challenge» del 20 al 24 de diciembre.
+(a) Ciclos de liderazgo más cortos — apoyo. Netanyahu, desplazado este mes, se niega a aceptarlo (BBC); en Serbia, un candidato surgido del movimiento estudiantil parte como favorito para suceder a Vučić (Al Jazeera); y Epoch AI calcula que la frontera de la IA llega a modelos de portátil en unos 11 meses (Epoch AI). El récord de Julia Stadlmann que duró 72 horas (La Tercera) es casi una caricatura de la idea. Esto prolonga una racha muy larga: (a) aparece como apoyo en prácticamente todas las entradas recientes del registro.
 [ES]
-Para (c), el alejamiento del individualismo, la señal vuelve a ser de desafío: la guerra de chips entre EE. UU. y China, el veto de Pakistán a Al Jazeera, el editorial de Dagens Nyheter sobre nacionalismos que se coordinan y, en otro plano, los jóvenes españoles que cada vez salen menos de noche (El País). Es la misma historia de casi todas las entradas del registro: (c) no se mueve. Para (d), en cambio, hay apoyo con un matiz interesante: Freenet 1.0, una web sostenida colectivamente por sus usuarios, y la Inference Cooperative, IA gobernada por sus miembros, son justo el tipo de «comunidades organizadas en torno a bienes compartidos» que la revisión integral de diciembre señalaba como evidencia a vigilar. Aun así, nada de eso pasa todavía por (c), así que hoy no cambia el veredicto de esa revisión: net challenge, con la cadena sin propagarse más allá de los primeros eslabones.
+(b) Una voz interior más fuerte — neutral. Stadlmann elige seguir haciendo matemáticas «por su cuenta», una señal de criterio propio; pero el estudio de Science muestra lo contrario del otro lado: chatbots que ceden y le dan la razón al usuario que insiste (TechCrunch), lo que puede reforzar opiniones en lugar de fortalecer el juicio. Tras cinco días seguidos de challenge (20–24 dic), es el tercer día consecutivo en neutral: la presión en contra afloja, pero no se convierte en apoyo.
+[ES]
+(c) Alejarse del individualismo — desafío. Hoy domina la lógica de bloques: Netanyahu frente al nuevo Gobierno, EE.UU. frente a Cuba, PP y Vox negociando cuotas, Israel y Hezbolá. Es otro día más de challenge, en línea con casi todo el registro reciente y con la última revisión integral (diciembre), que dejó la cadena en net challenge y señaló a (c) como el eslabón que no se mueve; nada de hoy cambia ese veredicto.
+[ES]
+(d) Colaboración y cohesión social — apoyo. Boric llama a Kast para ofrecer su colaboración en Los Bronces porque «todos tienen el deber de colaborar» (Emol), un gesto poco común entre rivales políticos. Mantiene la racha mayoritariamente positiva de (d), aunque, como en días anteriores, sin conexión visible con (b) y (c).
