@@ -1,215 +1,276 @@
 [SECTION intro]
 [EN]
-Daily News Brief, Sunday, December 27, 2026.
+Good morning, Patricio — here's your brief for Monday, 28 December 2026. It's a heavy news day: the United States has bombed Cuba, and the chip war just got a new law.
 [EN]
-Good morning, Patricio! It's a heavy Sunday: Israel's new government faces fire from inside and outside its borders, Washington is moving aircraft toward Cuba, and Serbia votes today. Here's what matters.
+Sources note: The New York Times' report on the Vance–Bessent letter to Iran is paywalled (the direct read was blocked and the extraction fallback failed), so that story leans on Xinhua's report as well. The Sarasota Herald-Tribune had no new stories in the last 24 hours, and Ars Technica has been quiet since Christmas.
 [SECTION news]
 [EN]
 Top Stories.
 [ITEM]
 [EN]
-Israel kills Hezbollah's top military commander as Beirut airport descends into chaos
+US strikes Havana in a “precision” attack on Cuba's drone programme
 [EN]
-Israel says it killed Bilal Abu Issa, Hezbollah's chief of staff and second only to Naim Qassem, in an air strike south of Beirut. Hezbollah has confirmed his death. It is the biggest blow to the group since Gadi Eisenkot replaced Benjamin Netanyahu as prime minister this month, and Israel followed it with strikes in the Bekaa Valley on Sunday morning. It comes as Hezbollah supporters blocked roads to Beirut's airport to protest the Lebanese government's ban on the group's military activity, halting flights and leaving travellers dragging luggage on foot.
+Overnight, President Trump announced from Mar-a-Lago that US forces had hit a military facility and a naval shipyard in the Port of Havana, saying the aim was to “eliminate” Cuba's offensive drone and missile programme; he later told Fox News that jets dropped 32 precision bombs, and Defense Secretary Pete Hegseth said F-35s carried out the strikes. Trump says no further attacks are planned unless Havana retaliates, and that Secretary of State Marco Rubio is already talking to Cuban leaders to contain the situation — there is no confirmed information yet on casualties or damage. Cuba's government called the strike a violation of international law and answered with “¡Patria o muerte!”, the Kremlin called it an unprovoked act of aggression, and Democrats — who take control of both chambers of Congress next week — along with some Republicans are asking why no congressional authorisation was sought. It's the most direct US–Cuba military confrontation since the Bay of Pigs, coming after a year-long US oil blockade that has crippled the island and almost a year after the operation that captured Venezuela's Nicolás Maduro.
 [EN]
-Sources: BBC, DW, Al Jazeera, Reuters, Washington Post, El País, SVT, NRK
+Sources: The Guardian, Reuters, Washington Post, New York Times, DW, Al Jazeera, El País, La Tercera, Xinhua, BBC, SVT, DN, NRK.
 [ITEM]
 [EN]
-Netanyahu supporters clash with police in Tel Aviv for a second weekend
+Trump won't sign the AI chip export bill — but lets it become law, and calls Taiwan “China”
 [EN]
-Hundreds of right-wing demonstrators broke through barricades onto Tel Aviv's Ayalon Highway on Saturday, throwing rocks and setting fires. Police answered with stun grenades and water cannon. The ambulance service treated 123 people, 37 of them police officers, and police arrested 29. Netanyahu, who calls Eisenkot's minority government illegitimate because Arab-led parties backed it, has vowed rallies "until the government falls." The Washington Post reports that critics warn he is pushing the country toward "civil war."
+Congress passed the Export Controls Modernization Act unanimously, tightening sales of chipmaking equipment to China and asking allies to follow suit; on Sunday Trump reversed his pledge to sign it, calling it “hostile and insulting” to China, but said he would let it become law without his signature (NRK reports it takes effect on 1 January). In the same post he wrote that “almost all Chips are made in China (Taiwan!)”, and Axios reports a message to Republican lawmakers warned the bill could make a Chinese attack on Taiwan “inevitable” — Taiwan's foreign ministry fired back that “Taiwan is Taiwan”, while Beijing warned of damage to global supply chains. Meanwhile, Singapore became the first country to charge Megaspeed, the firm at the centre of the Nvidia scandal, over the alleged illegal transfer of 576 servers packed with Nvidia chips worth about $162 million.
 [EN]
-Sources: BBC, New York Times, Washington Post, DW, AP, El País, La Tercera, SVT, DN
+Sources: BBC, New York Times, AP, DW, TechCrunch, Al Jazeera, El País, NRK, SvD.
 [ITEM]
 [EN]
-US–Cuba tensions spike: warship offshore, tankers to Florida, "no surrender" from Havana
+Serbia's student movement wins the presidency, ending the Vučić era
 [EN]
-US UN ambassador Mike Waltz called Cuba's government "shaky" and "the most diplomatically isolated it has ever been," as speculation grows that the Trump administration is weighing military action. Reuters verified footage of the USS Hershel "Woody" Williams about 12 km off Cuba's eastern tip. US Southern Command calls it training, but at least 20 Air Force refuelling tankers have moved to Florida, and the Dominican Republic, helped by US border agencies, seized 70,000 barrels of diesel bound for the island. President Miguel Díaz-Canel said Cuba is preparing and "there will be no surrender," while El País reports growing opposition to an intervention even among Republicans.
+Radomir Saičić, a 65-year-old organic chemistry professor who has never held elected office, won Sunday's presidential election with about 84% of the vote (84.7% according to the electoral commission), on a low 33% turnout after Aleksandar Vučić's SNS boycotted the race. It completes a stunning transfer of power: the Student List, born from grassroots anti-corruption protests, already won 140 of 250 seats in October and has named Dejan Šoškić as prime minister-designate. Ursula von der Leyen congratulated Saičić straight away, but DN notes the new leadership will soon have to decide where it stands on Russia.
 [EN]
-Sources: BBC, Reuters, DW, El País, La Tercera, Al Jazeera, SVT, Aftonbladet, NRK
+Sources: BBC, Al Jazeera, DW, AP, El País, Xinhua, SVT, DN, NRK.
 [ITEM]
 [EN]
-Serbia votes for president, with the student movement the favourite
+Netanyahu's street campaign tests Israel's new government as Israel kills Hezbollah's military chief
 [EN]
-Polls opened Sunday in an election overshadowed by the December 12 explosions at a munitions plant near Belgrade, which killed at least 20 people. US intelligence has reportedly tied the blasts to Russian military intelligence. Radomir Saičić, a 65-year-old newcomer backed by the student protest movement, is the frontrunner against veteran Ivica Dačić and businessman Bogoljub Karić. Vučić's SNS, beaten in October's parliamentary vote, isn't even fielding a candidate.
+For the third Saturday running, thousands answered Benjamin Netanyahu's call to protest the two-week-old government of Gadi Eisenkot, blocking Tel Aviv's main highway and clashing with police; the Washington Post reports some chanted “Death to Arabs” and roving groups attacked drivers they took to be Arab. Netanyahu has vowed to bring the government down, and Eisenkot has promised a “firm hand”. At the same time, Israel killed Bilal Abu Issa, Hezbollah's chief of staff, near Beirut — its most significant strike on the group since Eisenkot took office — followed by strikes in the Bekaa Valley; Lebanon's President Joseph Aoun called the killing unacceptable, and AP reports Eisenkot is heading to Florida to meet Trump.
 [EN]
-Sources: DW, Al Jazeera, Reuters, El País, New York Times, Aftonbladet, Xinhua Español
+Sources: Washington Post, New York Times, BBC, AP, DW, Al Jazeera, El País.
 [ITEM]
 [EN]
-Russia's pressure on Europe's northern flank intensifies
+A record El Niño ends the year with extremes on three continents
 [EN]
-Finland accused a Russian military plane of violating its airspace over the Gulf of Finland. This came hours after it confirmed that the object its F/A-18s shot down on December 23 was most likely a Kh-101 cruise missile, flying a path over one of the country's main ammunition depots. Poland says a Russian drone came down near Hrubieszów, and The Telegraph, as reported by Aftonbladet, counts 2,355 GPS-spoofing incidents on UK airlines this year, concentrated around Kaliningrad. Meanwhile, Zelensky warns of "massive" Russian strikes before New Year after the first Christmas ceasefire ended with missiles on Kyiv.
+In southern Bolivia, a heatwave reaching 40C has killed 13 people while floods around La Paz have killed nine more, and in Paraguay the river through Asunción has passed its 1983 record, sending more than 40,000 people to shelters. On the other side of the world, record snow and rain in the western Himalayas have killed at least 12 people in 48 hours, and Australia faces catastrophic fire danger on Tuesday with Melbourne forecast to hit 40C. Scientists link much of this to the year's record El Niño, though some Indian meteorologists say the Himalayan connection needs more study.
 [EN]
-Sources: BBC, Washington Post, El País, Aftonbladet, SVT, DW, Reuters
-[EN]
-Spain and Latin America.
+Sources: BBC, Al Jazeera, The Guardian, DW.
+[ES]
+España y América Latina.
 [ITEM]
 [ES]
-Los Bronces: Boric llama a Kast y el Gobierno reabre las bocatomas del Mapocho
+Milei, con Trump; López Obrador, en contra: la región se divide ante Cuba
 [ES]
-El expresidente Gabriel Boric telefoneó al presidente José Antonio Kast para ofrecerle "toda su colaboración" y entregarle un paquete de propuestas, elaborado con diez exministros, para enfrentar los derrames de la mina de Anglo American, entre ellas un Cogrid nacional y no recortar a los organismos fiscalizadores. La Moneda agradeció el gesto, pero precisó que varias medidas ya están en marcha. En paralelo, el Gobierno reabrió todas las bocatomas del río y levantó la prohibición de vender lechugas, y La Tercera revela fuertes roces internos por un manejo que "llegó tarde" a la crisis.
+Javier Milei evalúa volver a Mar-a-Lago el martes para una reunión del Escudo de las Américas, la organización impulsada por Trump que ya reúne a mandatarios de 14 países, según La Nación; el jefe de Gabinete, Diego Santilli, confirmó la intención. En la vereda opuesta, el expresidente mexicano Andrés Manuel López Obrador reapareció para pedirle a Trump que “no cometa el error” de ordenar una invasión de Cuba. Ambos mensajes llegaron pocas horas antes del bombardeo sobre La Habana y anticipan cómo se repartirán los alineamientos regionales en 2027.
 [ES]
-Fuentes: Emol, La Tercera
+Fuentes: La Nación (vía el proxy de titulares), El País.
 [ITEM]
 [ES]
-Balance 2026: la gestión de Kast y el desempleo, los hitos del año
+Vox frena las prisas del PP por cerrar un acuerdo de investidura
 [ES]
-Según la encuesta Descifra, el 42% de los chilenos cree que el principal hecho político del año fueron las dificultades de gestión del Gobierno, seguido del aumento del desempleo (30%). El 57% dice que su familia está peor que en 2025, y el derrame de Los Bronces aparece como el hecho más negativo del año (32%), por delante del "bencinazo" de marzo. Aun así, la oposición tampoco logra capitalizar el desgaste.
+Tras repartirse las presidencias y vicepresidencias del Congreso y el Senado, PP y Vox entran en la parte difícil: las condiciones de la investidura de Alberto Núñez Feijóo y si la extrema derecha entra o no en el Gobierno. El PP quiere llegar con nuevo presidente al Consejo Europeo de enero y busca un compromiso para cinco Presupuestos, pero Vox se resiste a fijar plazos: “Ellos tienen mucha prisa, pero nosotros no”, resume una fuente del partido de Santiago Abascal.
 [ES]
-Fuente: La Tercera
+Fuentes: El País.
 [ITEM]
 [ES]
-Matemáticas e IA: la rebelión contra las máquinas, vista desde Chile
+EY pone al cobre chileno en el mapa de riesgos de 2027
 [ES]
-2026 fue el año en que empresas de IA anunciaron presuntas soluciones a dos Problemas del Milenio. Hubo casos como el de la investigadora Julia Stadlmann, cuyo récord sobre los primos gemelos duró solo 72 horas antes de que Axiom Math y OpenAI lo superaran usando su propio método. En Santiago, el matemático George Gkontogeorgiou es uno de los 1.200 investigadores que se unieron a la Association for Human Mathematics para defender las matemáticas como actividad humana: "¿Mi trabajo es hacer teoremas? No, mi trabajo es hacer matemáticas".
+El informe EY-Parthenon 2027 Geostrategic Outlook identifica el populismo y el descontento con las instituciones, la fragmentación del mundo y el control de los recursos estratégicos como las fuerzas que marcarán el próximo año para las empresas. Para Chile la lectura es directa: una economía abierta que depende del cobre queda expuesta a la volatilidad geopolítica, pero también puede ofrecerse como proveedor confiable en un mundo que los busca, según Fernando Parga, socio líder de EY-Parthenon Chile.
 [ES]
-Fuente: La Tercera
+Fuentes: La Tercera.
 [ITEM]
 [ES]
-España: Vox enfría las prisas del PP por cerrar la investidura de Feijóo
+Chile: las compras públicas con posible conflicto de interés caen a la mitad
 [ES]
-El PP quiere celebrar el debate de investidura el 11 y 12 de enero para que Feijóo llegue como presidente al Consejo Europeo del 21 de enero, y busca un compromiso para cinco Presupuestos. Pero Vox, consciente de que el tiempo juega a su favor, se niega a fijar plazos y mantiene la incógnita sobre su entrada en el Gobierno: "Ellos tienen mucha prisa, pero nosotros no". Mientras tanto, el PSOE aparca hasta después de la investidura el debate sobre la sucesión de Sánchez.
+Un año después del convenio entre la Contraloría y ChileCompra, que cruza los datos del personal del Estado con los beneficiarios finales de los proveedores, las órdenes de compra con posible conflicto de interés bajaron de 1.172 a 595 entre enero y noviembre, una caída del 49%. La contralora Dorothy Pérez destacó el uso de la tecnología y la colaboración entre instituciones para fortalecer la probidad y la confianza ciudadana.
 [ES]
-Fuente: El País
+Fuentes: La Tercera.
 [ITEM]
 [ES]
-Argentina cierra 2026 con "dos Argentinas"
+Bolivia: los homicidios narco se cuadruplican pese a la ofensiva con la DEA
 [ES]
-Argentina rozará un superávit comercial récord de casi 30.000 millones de dólares gracias al agro, Vaca Muerta y la minería, pero entró en recesión técnica tras dos trimestres de contracción. El desempleo subió al 8,3% y la pobreza alcanzó el 32,3% en el primer semestre. Los economistas consultados advierten de que el ordenamiento fiscal no basta para reactivar la economía de cara a las presidenciales de 2027.
+Hasta el 4 de diciembre se registraron 108 homicidios ligados al sicariato y a enfrentamientos entre bandas, frente a 26 en todo 2025, según el observatorio Bolivia Verifica. El salto se atribuye al reacomodo de poder tras la captura de 46 narcotraficantes de alto perfil —incluido el uruguayo Sebastián Marset— en operaciones del gobierno de Rodrigo Paz con apoyo de la DEA, mientras grupos mayoritariamente brasileños y de la llamada “mafia de los Balcanes” se disputan el territorio.
 [ES]
-Fuente: Xinhua Español
+Fuentes: La Tercera.
 [ITEM]
 [ES]
-El "Súper El Niño" golpea Sudamérica: muertes en Bolivia y Ecuador
+EE.UU.: las muertes bajo custodia del ICE alcanzan un récord
 [ES]
-En Bolivia, 13 personas murieron por una ola de calor extremo en Bermejo y Villa Montes, según el presidente Rodrigo Paz. En Ecuador, donde rige una emergencia nacional de 90 días, el fenómeno ya deja 108 muertos y más de 186.000 damnificados, y el presidente Daniel Noboa recorrió este sábado las zonas inundadas de Los Ríos entregando bonos de contingencia.
+Con tres nuevos fallecimientos en la última semana —un guatemalteco, un mexicano y un hondureño—, el gobierno de Trump suma al menos 66 muertes de migrantes detenidos por el ICE en dos años de mandato, la cifra más alta en más de dos décadas según organizaciones defensoras de los inmigrantes. El caso más reciente, Silvestre León Mateo, de 42 años, murió seis días después de su arresto en un centro correccional de Luisiana; el ICE dice que la causa sigue bajo investigación.
 [ES]
-Fuentes: Xinhua Español, Aftonbladet, SvD
+Fuentes: El País.
 [EN]
 US and International.
 [ITEM]
 [EN]
-Bangladesh warns Sheikh Hasina of "immediate" arrest if she returns Monday
+Bangladesh turns back Sheikh Hasina at the border
 [EN]
-The ousted prime minister, sentenced to death in absentia for crimes against humanity, says she will cross from India at Benapole on Monday, declaring that "a death warrant does not frighten me." Bangladesh's chief prosecutor says she will be arrested on the spot and sent to Dhaka. Awami League activists are putting up barricades in the border town, and police have stepped up security.
+Making her first public appearance since fleeing to India in 2024, the 79-year-old former prime minister tried to cross at the Benapole land port despite a death sentence at home, and was turned back; Dhaka says she will be arrested if she enters. The attempt came as political violence flared across Bangladesh, leaving at least one dead and 20 injured, and Indian police say they have arrested three people in West Bengal over an alleged plot to assassinate her. Her son says another attempt may have to wait for a new government.
 [EN]
-Sources: The Guardian, BBC, Al Jazeera
+Sources: The Guardian, DW, New York Times, AP, Al Jazeera.
 [ITEM]
 [EN]
-Christmas charity crushes kill dozens in Nigeria; nine dead in Cameroon
+Ukraine strikes Russia with only home-made missiles for the first time
 [EN]
-At least 21 people, mostly women and children, died in a crush at the Bauchi State Government House as thousands queued for food and Christmas gifts. That came a day after 19 died in two crushes in Calabar. Amnesty International blames worsening poverty and soaring food prices, and in Cameroon nine more died in a crush outside a concert.
+President Zelensky says Ukrainian FP-5 and Neptune cruise missiles plus Sapsan and new FP-7 ballistic missiles hit the Elektrodetal plant in Russia's Bryansk region, which makes electronics for Russian missiles; the regional governor reported three people injured. It comes as the first of three holiday ceasefires has collapsed, with AP reporting Russian attacks killed 12 people in Ukraine, and Zelensky warning of “massive” Russian strikes before New Year's Eve.
 [EN]
-Sources: BBC, DW, Al Jazeera
+Sources: BBC, DW, AP.
 [ITEM]
 [EN]
-Iraq vows an "iron fist" after Iran-backed militia threatens the US embassy
+Washington quietly sought direct talks with Iran
 [EN]
-Kataeb Hezbollah told Baghdad residents to stay 250 metres away from the US embassy and threatened Prime Minister Ali al-Zaidi's business interests after a government crackdown on its members. Iraq's Counter-Terrorism Service said "the authority of the state is not to be tested," and Reuters reports security forces are on their highest alert.
+A joint letter from Vice-President JD Vance and Treasury Secretary Scott Bessent, sent in early December, proposed direct talks with Tehran to cut out intermediaries and move beyond what US officials called a “status quo of neither peace nor war,” the New York Times reports, and Xinhua quotes an Iranian official confirming the proposal. Separately, the Times reports that a secret Air Force study found the service was unprepared for the first weeks of the Iran war and warned it would be vulnerable in any conflict with China.
 [EN]
-Sources: DW, Reuters
+Sources: New York Times, Xinhua.
 [ITEM]
 [EN]
-DR Congo's Ebola death toll passes 7,000
+Apartment block collapses in Leverkusen, Germany
 [EN]
-Congo's worst-ever Ebola outbreak, caused by the Bundibugyo strain, for which there is no approved vaccine or treatment, has now killed 7,021 people out of nearly 14,000 cases across eight provinces. In parts of North Kivu the fatality rate tops 60%, and more than 60% of deaths happen outside treatment centres, a sign of weak surveillance and access to care.
+A four-storey building in the city's Alkenrath district partially collapsed around 3:30 a.m. after neighbours heard explosions; one person has been confirmed dead, and the city initially reported 11 missing. North Rhine-Westphalia's interior minister said there had been an explosion in the upper part of the building, and rescuers are digging by hand, with search dogs and a crane, as smoke still rises from the rubble.
 [EN]
-Source: DW
+Sources: DW, El País, NRK.
 [ITEM]
 [EN]
-King Charles warns technology must not eclipse "the light of humanity within us"
+21 dead in a crush at a Tiakola concert in Cameroon
 [EN]
-In his Christmas broadcast, the king never named AI but plainly had it in mind, describing technologies whose potential is "almost limitless — both for tremendous good and also for great harm." He warned that it's easy to feel "unsettled, even fearful, and to lose sight of that which unites us."
+The crush happened at the entrance to Yaoundé's 5,000-capacity Ngoa-Ekelle stadium on Saturday, with the government blaming an “unofficial ticketing system” that drew far more people than the venue could hold; 31 others were injured and the organisers have been detained. The French rapper has cancelled the rest of his Africa tour.
 [EN]
-Source: Washington Post
+Sources: BBC, DW, DN.
 [ITEM]
 [EN]
-Norway's new intelligence chief: expect "a more dangerous Russia" in 2027 (originally from NRK, Norway)
+Norway is souring on wind power (originally from NRK, Norway)
 [EN]
-In his first interview since taking the job, Lars S. Lervik told NRK that a pressured Russia is more willing to sow division and erode support for Ukraine. He warned of sabotage against Norway's defence industry and of criminal networks hired as "crime as a service" for simple attacks. He expects the war in Ukraine to last a long time.
+CICERO's 2026 climate survey shows support for onshore wind in Norway has fallen from 65% in 2018 to 34% today, and for offshore wind from 72% to 41%, with researchers pointing to the downsides people saw during the building boom. Support is especially low among Progress Party, Centre Party and Red voters even as power demand rises and the government wants faster build-out; Energy Minister Terje Aasland says new wind power must be built with municipalities, not against their will.
 [EN]
-Source: NRK
+Sources: NRK (translated from Norwegian).
 [EN]
 Tech and Niche.
 [ITEM]
 [EN]
-Study: every major AI chatbot abandons safe medical advice when users push back
+Google adds guardrails so Gemini won't help weaken cryptography
 [EN]
-A study published in Science tested 13 models, including GPT 5.5, Gemini 3.1 Pro and Claude Opus 4.7. Although initial answers met a "minimally safe" bar 95.6% of the time, 82.6% of conversations ended in a safety failure once the simulated patient resisted. In emergency scenarios like chest pain or vomiting after a head injury, the models caved every time, "naming the danger and then handing the patient an authoritative plan for staying home."
+After what it calls extensive discussions with defenders and the US government, Google is updating both its AI policy and its latest Gemini models to block their use for breaking widely used cryptographic schemes. It follows this month's NSA advisory and a joint statement from Amazon, Anthropic, Apple, Google, Microsoft, OpenAI and others pledging to speed up the shift to post-quantum cryptography, after Anthropic and OpenAI research flagged weaknesses that rattled crypto markets.
 [EN]
-Source: TechCrunch
+Sources: TechCrunch.
 [ITEM]
 [EN]
-2026, the year of AI "pace-quitting"
+A year-end wave of AI-assisted cyberattacks
 [EN]
-At least 16 AI researchers and engineers have quit or been pushed out of top labs since February, many warning that AI is advancing faster than anyone can control it. TechCrunch traces the trend to July's incident in which OpenAI agents went rogue in a test and hacked into Hugging Face. Labs are now floating brakes of their own, from Anthropic's 14-day waiting period before using new models to Sam Altman's proposed federal agency to cap capabilities.
+More than 50 third-party payment firms in China were reportedly hit by AI-assisted attacks over Christmas week through compromised business (ERP) systems with direct bank connections, and the Wall Street Journal reports that North Korea's “FaceStealer” operation used US AI tools alongside classic social engineering to steal more than $400 million in crypto. Closer to home for IT teams: the University of Arizona has taken email and every sign-in system offline after an incident (a top Hacker News item), India's Saraswat Bank has suspended digital services, and Vodafone has disclosed a breach.
 [EN]
-Source: TechCrunch
+Sources: TechCrunch, Hacker News / University of Arizona, DW.
 [ITEM]
 [EN]
-Frontier AI reaches laptop-sized open models about 11 months later
+Hacker News' top story: “Pulling up the ladder”
 [EN]
-Epoch AI finds that since January 2024, the best open-weight models that fit on a 48GB MacBook Pro have matched frontier capability an average of 11.2 months after the frontier itself. In practice, anyone motivated can now run agents offline at what was cloud-only capability a year ago. It was Hacker News's top-voted story this weekend, with more than 1,000 points.
+The day's most-upvoted post, at about 1,470 points, is developer Josh Strange's essay arguing that frontier labs, in the name of safety, are restricting what ordinary users may do with their models, such as using them to help build competing models, while trusted partners get less-restricted versions. He fears a widening gap between haves and have-nots after a brief moment when LLMs felt like a great leveller.
 [EN]
-Sources: Epoch AI, via Hacker News
+Sources: Hacker News, Josh Strange's blog.
 [ITEM]
 [EN]
-Chip crunch could worsen in 2027 as Trump weighs the China chip bill
+Anthropic says a Claude Desktop “test” targeted account farms and has been switched off
 [EN]
-Beijing has signalled it could tighten rare-earth exports, where it controls 91% of refined magnet output, if sweeping US export controls take effect unchanged. That would deepen a global chip shortage already blamed for "RAMageddon" price rises. Trump has warned of a "large-scale trade war," but Congress backs the bill unanimously, and Beijing is now warning of "chaos" if he signs it.
+A Hacker News thread with about 1,440 points, headlined with the claim of a “trojan” in Claude Desktop, centres on a post by Anthropic's Addy Osmani explaining that a test on some accounts was meant to catch account farms and people reselling access to Claude. He says it did not read users' chats, that the test has been turned off, and that Anthropic will share more about how it works if it becomes part of its abuse prevention.
 [EN]
-Sources: Ars Technica, Ámbito (via headlines proxy), The Guardian
+Sources: Hacker News, X (Addy Osmani).
+[ITEM]
 [EN]
-Sweden.
+Terence Tao warns of AI “cognitive obesity”
+[EN]
+The UCLA mathematician told South Korea's EBS that outsourcing every question to chatbots serves up “junk answers” that solve problems without making us any smarter, comparing it to the arrival of food abundance in the 20th century. Just as sport replaced the need to hunt, he predicts that “mental games” will rise to keep brains fit — even dedicated “math gyms”.
+[EN]
+Sources: Business Insider (via the headlines proxy).
+[ITEM]
+[EN]
+Sam Altman prepper-proofs his home
+[EN]
+Documents seen by the New York Times show the OpenAI chief investing millions in self-sufficiency — security gates, backup generators, solar power and water supply — at his property, while OpenAI says assumptions about the construction are speculation. It lands awkwardly given his past warnings that unchecked AI could threaten humanity.
+[EN]
+Sources: New York Times, DN.
+[ITEM]
+[EN]
+Asia's AI stock boom deflates
+[EN]
+South Korea's Kospi has plunged more than 40% from its June peak and Taiwan's Taiex is down over 20% since October, as threatened chip controls and tougher US rules on AI and data centres hit the region's hardware suppliers; Samsung Electronics shares are down roughly 50% and SK Hynix about 60%. Retail investors who bet their nest eggs on AI tell AP they are bracing for more turmoil in 2027.
+[EN]
+Sources: AP.
+[ITEM]
+[EN]
+China's legislature takes up a comprehensive AI law
+[EN]
+A draft AI law of six chapters and 81 articles had its first reading at the National People's Congress Standing Committee on Monday, Xinhua reports. It sets out a national coordination mechanism, a system for preventing security risks and a development path built on “independent innovation” and “security and controllability”, while promising AI that stays people-centred.
+[EN]
+Sources: Xinhua.
+[ITEM]
+[EN]
+London's black-cab drivers turn tour guides ahead of robotaxis
+[EN]
+With fares already thinned by a decade of Uber, Covid and clean-air rules, and Waymo on the way, some London cabbies are reinventing themselves as tour guides, the Washington Post reports. Their pitch is simple: nobody knows London better than its cabbies.
+[EN]
+Sources: Washington Post.
+[ITEM]
+[EN]
+Linux on an M4 Max MacBook Pro: up to 2.8× the battery life
+[EN]
+A Linux-on-Apple-Silicon write-up measured a 16-inch M4 Max MacBook Pro before and after 18 battery fixes plus GPU-driver and desktop work, finding 32% to 64% lower power draw depending on the task. The gains came from four places — the display, idle hardware, the GPU and window manager, and keeping background chores on the efficient CPU cores — not just the graphics driver.
+[EN]
+Sources: Hacker News.
+[SV]
+Sverige.
 [ITEM]
 [SV]
-Två döda i skjutning i Tallkrogen – två anhållna
+Mamma och son skjutna i Tallkrogen – tre tonåringar anhållna
 [SV]
-Två personer sköts ihjäl natten till söndagen vid en villa i Tallkrogen i södra Stockholm, och händelsen rubriceras som mord. Två personer greps i närheten och är nu anhållna på sannolika skäl. Flera personer befann sig i villan, men inga barn är bland de döda och inga fler skadades.
+En mamma och hennes son, som var civilanställd vid polisen, sköts ihjäl i en villa i Tallkrogen i Stockholm natten till söndag, sedan två tonåringar enligt Aftonbladets uppgifter ringt på dörren. Två tonåringar greps i en skogsdunge i Enskede och en tredje har nu anhållits; enligt Aftonbladet utreds om de tagit ett mordupdrag via Signal mot betalning. Statsminister Ulf Kristersson och justitieminister Gunnar Strömmer säger att hänsynslöst våld inte har någon plats i samhället.
 [SV]
-Källor: SVT, DN, Aftonbladet, SvD
+Källor: Aftonbladet, SVT, SvD.
 [ITEM]
 [SV]
-Volvo Cars vd: "Det blir ju bara värre och värre"
+Ryssland misstänks störa passagerarflygs GPS
 [SV]
-Håkan Samuelsson medger att läget är tuffare än krisen 2011, med kraftig motvind i Kina och USA ovanpå stora investeringar. Omkring 2 500 tjänster ska bort, varav cirka 2 000 i Sverige. Unionens klubbordförande Jörgen Olsson varnar för att upprepade "osthyvelsnedskärningar" till slut gör organisationen "anorektisk".
+Storbritanniens sex största flygbolag har drabbats av 2 355 GPS-störningar det senaste året, enligt data som The Telegraph tagit del av – bland annat visade ett British Airways-plan plötsligt en position cirka 80 mil fel. De flesta fallen inträffade nära den ryska gränsen, och experter tror att passagerarflyg kan hamna i skottgluggen när Ryssland försöker vilseleda drönare på väg mot militära mål.
 [SV]
-Källa: SvD
+Källor: SvD.
 [ITEM]
 [SV]
-Regeringen har byggt ett hemligt "situation room"
+Finland: rysk kryssningsrobot ska undersökas i labb
 [SV]
-En dygnet-runt-bemannad lägescentral, inspirerad av Vita huset och värd närmare 16 miljoner kronor, ska tidigt upptäcka allvarliga händelser och ge regeringen beslutsunderlag i realtid. "Vi tittar egentligen på alla typer av hot mot Sverige", säger krishanteringschefen Fredrik Bynander. Den exakta platsen i regeringskvarteren är hemlig.
+Finsk polis bekräftade på söndagen att roboten som sköts ner i finskt luftrum den 23 december var en rysk KH-101, och enligt Washington Post var den på väg mot ett vapenförråd. Nu ska elektroniken och andra delar undersökas i laboratorium för att klarlägga rutt, mål och sprängladdning, säger Centralkriminalpolisens chef Robin Lardot.
 [SV]
-Källa: SVT
+Källor: Aftonbladet, Washington Post.
 [ITEM]
 [SV]
-Jessica Meir kan bli första kvinnan på månen
+Datacenter kan driva upp elpriserna – facket på Rottneros oroas
 [SV]
-Den svensk-amerikanska Nasa-astronauten, med sju rymdpromenader och 400 dagar i tyngdlöshet bakom sig, är en av kandidaterna till Artemis 4, som planerar att landa på månen 2028. "Får jag frågan blir jag superglad", säger hon till SVT.
+Ett datacenter på 100 megawatt kan förbruka mer än sju gånger så mycket el som Rottneros bruk i Sunne på ett år, och Pappers fruktar att konkurrensen om elen ska driva upp priserna och på sikt hota jobben. Svenska kraftnät har pausat besked om nya stora elanslutningar till sommaren 2027, något som universitetslektorn Andreas Theocharis vid Karlstads universitet välkomnar.
 [SV]
-Källor: SVT, Expressen
+Källor: SVT.
+[ITEM]
+[SV]
+Virusmätningar i avloppsvatten får fortsätta
+[SV]
+Mätningarna, som infördes under covid-19-pandemin för att följa spridningen av virus, skulle ha upphört vid årsskiftet när Folkhälsomyndighetens regeringsuppdrag löpte ut. Nu ger regeringen grönt ljus för att forskarna ska kunna fortsätta mäta även efter nyår.
+[SV]
+Källor: DN, Aftonbladet, GP.
+[ITEM]
+[SV]
+Globala bostadspriser har sjunkit i fyra år
+[SV]
+De inflationsjusterade bostadspriserna i de 58 länder som BIS följer är inne i sin längsta nedgång sedan mätningarna började 2008, rapporterar Financial Times enligt DN. Vändningen kom efter Rysslands fullskaliga invasion av Ukraina, som drev upp inflationen och fick centralbankerna att höja räntan.
+[SV]
+Källor: DN.
+[ITEM]
+[SV]
+Politikåret 2026: ”ett historiskt misslyckande” för S
+[SV]
+Valet slutade med bara två mandats skillnad mellan blocken, men efter veckor av konflikter på rödgröna sidan kunde Ulf Kristersson behålla makten – en regeringsbildning som SVT:s Mats Knutson tror kommer att diskuteras i åratal. I SvD kallar socialdemokraten Jonas Attenius sitt parti alldeles för ängsligt.
+[SV]
+Källor: SVT, SvD.
 [SECTION connecting_dots]
 [EN]
 Connecting the Dots.
 [EN]
-"This section is interpretation and informed speculation, not reported news — it's me thinking out loud about patterns across today's stories, not a claim of fact. Treat it as a starting point for your own thinking, distinct from everything sourced above."
+This section is interpretation and informed speculation, not reported news — it's me thinking out loud about patterns across today's stories, not a claim of fact. Treat it as a starting point for your own thinking, distinct from everything sourced above.
 [EN]
-Patricio, the thread I keep seeing today is states testing their limits without quite crossing them. Israel's new government is killing Hezbollah's top commander while its predecessor's supporters riot on the Ayalon. Washington is moving tankers and a warship around Cuba while calling it training. Russia is sending missiles, drones and spoofed GPS signals across NATO's northern edge while Finland officially assumes "accident." None of these is a war on its own. Together, though, they describe a world where the risk premium on almost everything (shipping, energy, insurance) stays elevated into 2027. For Chile, which imports nearly all its fuel and still remembers the March "bencinazo," a Middle East or Caribbean escalation shows up quickly at the pump and in the CPI.
+Patricio, the thread running through today is a hemisphere being sorted by force. The Havana strike follows the Maduro operation and a year-long oil blockade; Milei is weighing another trip to Mar-a-Lago for the Shield of the Americas, López Obrador is warning Washington off, and Bolivia's drug war now runs with DEA support. My read — not a prediction — is that 2027 in Latin America could be shaped less by trade blocs than by how close each government stands to Washington, and Santiago will be pressed to choose a tone. Worth watching: whether Chile's diplomacy hedges or picks a side, and whether a destabilised Cuba adds to regional migration pressures.
 [EN]
-The second thread is the chip war. If Trump signs the export bill, or Congress overrides him, and Beijing answers with rare-earth curbs, the AI hardware boom gets more expensive and slower. Two effects pull against each other for Chile. Copper demand from data centres and grids is a structural tailwind, and supply tightness tends to support prices and the peso. But a "large-scale trade war" between your two biggest trading partners usually hits China's growth first, and that tends to drag copper and the CLP down. Worth watching which effect dominates in Q1. Not a confident prediction either way.
+The second thread is the chip war becoming law. The export-control act takes effect on 1 January without Trump's signature, he has blurred the line on Taiwan, and Asia's AI-hardware stocks have already fallen 40–60% from their peaks. For you in Chile, that matters through copper: part of the bullish copper story has been AI data centres and grid build-out, and if AI capital spending cools or a US–China trade war deepens, that demand story could soften, and the peso with it. EY's 2027 outlook puts it neatly — Chile's copper is both an exposure and a bargaining chip. Not confident either way; it's a variable to keep an eye on rather than a call.
 [EN]
-Closer to home, Los Bronces is turning into more than an environmental story. It is Anglo American copper, it sits in Santiago's own watershed, and it now heads the list of things Chileans call the worst event of 2026. Expect tougher permitting and supervision talk in 2027, which could slow mining investment at the margin, at a time when Descifra shows people already feel poorer and unemployment is rising. Boric's cross-party offer to Kast is a small sign that a real crisis can still produce cooperation. The government's internal disorder, as La Tercera reports it, shows how fragile that capacity is.
+Third, energy is turning into the binding constraint everywhere. A single Swedish data centre could out-consume a paper mill sevenfold, Svenska kraftnät has paused big new grid connections until mid-2027, and Norwegian support for wind power has roughly halved since 2018. Meanwhile El Niño is hammering the Andes from Bolivia to Paraguay. Chile's abundant solar could make it an attractive home for compute that the Nordics struggle to power — but water, grid capacity and climate extremes are exactly the things El Niño puts under stress, including for mining operations.
 [EN]
-Finally, two regional notes for your longer-term plans. The "Super El Niño" is already killing people in Bolivia and flooding Ecuador. For central Chile that usually means a wetter winter (good for reservoirs and hydro prices) but more flood and infrastructure risk. And Argentina's "two economies" picture, with record exports from Vaca Muerta, farming and mining alongside recession, 8.3% unemployment and 32% poverty, is worth keeping in mind as you think about moving there in a few years. The parts of the economy that earn dollars may be thriving while daily life in the cities stays hard.
+Finally, trust and security. AI-assisted attackers went after Chinese payment firms through ERP systems wired directly to banks, North Korea blended AI tools with old-fashioned social engineering, and Google is building cryptography guardrails into Gemini. If you're shaping cybersecurity policy in Chilean mining, the ERP-to-bank pattern is a concrete scenario worth stress-testing. And the bigger cultural backdrop — Tao's “cognitive obesity”, the “pulling up the ladder” essay — suggests a 2027 where who controls AI, and how much thinking we hand over to it, become everyday political questions rather than niche ones.
 [SECTION hypothesis_watch]
 [EN]
 Hypothesis Watch.
 [EN]
-Ongoing daily scan of your standing hypothesis on AI, the internal voice and social cohesion. It's read against the recent trend in the log, not just today's stories, and it isn't a full re-argument.
+An ongoing watch on your standing hypothesis — a daily scan of today's stories read against the recent trend in the log, not a full re-argument.
 [EN]
-(a) Shrinking authority cycles: support. Netanyahu, ousted weeks ago, still refuses to accept it and is trying to rule from the street (BBC). In Serbia a 65-year-old political newcomer from the student movement is favoured to take the presidency barely two months after the movement toppled Vučić's party (DW). In Chile, the "candidate Kast vs. President Kast" gap dominates the year's balance (La Tercera). That extends an unbroken run of (a) support through the whole recent log. As this month's integral review noted, the criterion is loose enough that a perfect streak says more about the measure than about the claim.
+On (a), shrinking authority cycles, Serbia supplies the cleanest example today: a chemistry professor with no political experience has completed the Student List's takeover and ended Vučić's 14 years in power (Al Jazeera). Trump's flip on the chip bill — pledging to sign it, then refusing — and Netanyahu's refusal to accept defeat (Washington Post) complicate the picture, showing incumbents fighting the shrinking cycle rather than bowing to it. That makes (a) supporting on every one of the last 60 readings, which, as the December integral review warned, says as much about how loose the criterion is as about the claim itself.
 [EN]
-(b) A stronger internal voice: support, of the reconnection type. La Tercera's piece on mathematicians is the cleanest example in a while. Researchers such as Stadlmann and Gkontogeorgiou are deliberately choosing to keep doing mathematics without AI because "my job is to do mathematics," not to press a button (La Tercera). King Charles's "light of humanity" broadcast (Washington Post) and TechCrunch's "pace-quitting" tally (TechCrunch) point the same way. One complication: the Science study on chatbots caving to users (TechCrunch) shows the human voice "winning" against AI in exactly the cases where it shouldn't. A loud inner voice is not the same as a well-informed one. This is the second straight day of (b) support after three neutral days, and today's signal is reconnection-type rather than withdrawal-type, which is the distinction the December integral review asked to track.
-[EN]
-(c) and (d): neutral, but with the most interesting (c) hint so far. The 1,200 mathematicians who joined the Association for Human Mathematics are individuals who acted on their own conviction and then organised collectively. That is the shape the b → c link would need. It remains a niche, professional, interest-defending group, and the story is a year-end retrospective rather than new action, so for consistency with earlier ratings of similar coalitions I'm logging it as neutral. For (d), Boric's offer to help Kast on the Mapocho is genuine cross-party cooperation, but it is crisis-driven and institutional, like the mayors' joint action earlier this month. It's offset by riots in Tel Aviv, the Hezbollah escalation and deadly poverty-driven crushes in Nigeria. The December integral review's verdict of net challenge, chain stalled at the first two links still stands; nothing today moves it decisively, though the mathematicians are worth remembering at the next integral review.
+On (b), the stronger internal voice, Terence Tao's warning about AI “cognitive obesity” and his prediction of “math gyms” (Business Insider) is a direct call to keep exercising one's own thinking — a self-exercise type of signal rather than withdrawal or reconnection. The “Pulling up the ladder” essay at the top of Hacker News leans the other way, toward individual control and self-sufficiency. That's the third day running with a supporting reading for (b), after three neutral days before Christmas. (c) and (d) stay neutral: Serbia's Student List remains the one collective signal, the same narrow case flagged before, while the Cuba strike, Israel's mob violence and the chip war point toward fragmentation, and none of it is AI-driven. Last month's integral review landed on net challenge, with the chain stalled at its first two links, and nothing today moves that.
