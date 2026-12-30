@@ -1,0 +1,244 @@
+[EN]
+Good morning Patricio, here is your Daily News Brief for Wednesday, December 30, 2026.
+[EN]
+A quick note on sources: The New York Times' story on Meta's AI chief was paywalled today, so it's covered via TechCrunch and NRK instead. Reuters, AP, TechCrunch, Xinhua Español, Emol, the Herald-Tribune and some El País and Washington Post pages blocked direct reads and were reached through the extraction fallback. Every listed source was reachable in the end.
+[EN]
+Top Stories.
+[EN]
+Trump defends the Cuba strikes at a friendly summit as the world pushes back.
+[EN]
+Two days after US jets bombed a shipyard and military facilities in Havana's harbour, Trump told his Shield of the Americas allies at Mar-a-Lago that "we're going to have a free Cuba". He said Marco Rubio is talking with Cuban officials "on a daily basis, an hourly basis", but warned that US patience isn't unlimited. Argentina, Colombia, El Salvador and Trinidad and Tobago backed the bombing, while Chile and Honduras took no position. At the emergency UN Security Council meeting, UN chief António Guterres called the strikes a "violation of international law", and Britain and France broke with Washington. In Havana, Díaz-Canel called the drone-threat justification a pretext and said Cuba won't negotiate "under coercion", and US officials quoted by Reuters doubt that Cuba could actually launch a drone attack on the US.
+[EN]
+Sources: Reuters, BBC News, El País, AP News, The Washington Post, The Guardian, DW, Xinhua Español, SVT, NRK
+[EN]
+Russia pounds Ukraine hours before a New Year truce.
+[EN]
+Russia hit Kyiv shortly after midnight with missiles and drones. One person was killed in neighbouring Boryspil, and emergency power cuts hit Kyiv and nine other regions. In Kryvyi Rih, a blackout trapped more than 220 miners underground, and rescuers had brought about 80 of them to the surface by Wednesday morning. Zelenskyy had warned for days that Moscow would strike before the US-brokered two-day ceasefire. Meanwhile, the war's biggest prisoner swap is in its final stage: about 1,400 POWs, 700 from each side, are being exchanged in Belarus on Wednesday and Thursday.
+[EN]
+Sources: DW, Al Jazeera, The Washington Post, DN, Aftonbladet, NRK
+[EN]
+Google says hackers stole code behind its top Gemini models.
+[EN]
+Google says an attacker broke into a testing environment on December 24–25 and took copies of the code for Gemini 4 Hydrogen and its most advanced model, Gemini 4 Carbon. Both were released in November and specialise in carrying out tasks autonomously. The attacker got in through a vulnerability involving an employee's credential, and Google is working with the FBI. One security chief told the BBC it is believed to be the first publicly disclosed theft of code from a major AI company, at the end of a year of AI-linked cyberattacks.
+[EN]
+Sources: BBC News, SvD
+[EN]
+Leaked audio: Meta's AI chief tells founders AI will replace them all.
+[EN]
+In a recording from a private summer event, obtained by The New York Times, Meta's 29-year-old chief AI officer Alexandr Wang reportedly said AI will outperform humans at building businesses and that tech giants could hollow out the economy. He also suggested governments might end up redistributing AI's wealth: "Maybe the world just looks like Norway or something." Wang apologised on X for calling people "stupid" and worse, but said the excerpts were taken out of context. NRK notes that an expert believes the attitude is widespread in Silicon Valley, which sits awkwardly beside Zuckerberg's public line that AI should empower workers rather than replace them.
+[EN]
+Sources: TechCrunch, NRK, The New York Times
+[ES]
+España y América Latina.
+[ES]
+Los Bronces: cesan las filtraciones, pero el deshielo abre otro frente.
+[ES]
+El ministro de Minería, Daniel Mas, confirmó que ya no hay filtraciones ácidas hacia el estero San Francisco. Sin embargo, el aumento de los caudales de deshielo superó un bypass instalado el lunes, y cerca del 5% del flujo escurrió por zonas con restos de la solución del derrame del 19 de diciembre. El manganeso en la planta San Enrique subió a 0,582 mg/L, todavía bajo el umbral de 0,6 mg/L para producir agua potable. La Moneda descarta decretar estado de catástrofe porque, según su lectura jurídica, no le permitiría intervenir la administración de Anglo American, mientras el gobernador Orrego promete perseguir a la minera.
+[ES]
+Fuentes: La Tercera
+[ES]
+Protestas contra Anglo American inquietan a la derecha y al gobierno.
+[ES]
+La jornada de manifestaciones del lunes en Santiago dejó 29 detenidos, 25 carabineros lesionados y una estudiante grave, herida por un proyectil que investiga la Fiscalía. En los partidos temen que comience un ciclo de protestas masivas como el de octubre de 2019. El ministro de Seguridad, Martín Arrau, dijo que sería "irresponsable" no tener ese escenario en el análisis, aunque en La Moneda sostienen que la convocatoria sigue siendo baja.
+[ES]
+Fuentes: La Tercera, CNN Chile
+[ES]
+Chile, sin postura en la cumbre de Trump; Kast se quedó por el derrame.
+[ES]
+Kast no viajó a la cumbre del Escudo de las Américas por la emergencia ambiental, y lo representó el embajador Ergas. Ergas le contó a Trump que el Presidente gestiona "uno de nuestros mayores desastres ambientales", provocado por una mina de cobre, y le deseó "una larga vida". Según Reuters, Chile no expresó postura sobre el bombardeo a Cuba, a diferencia de Argentina, Colombia y El Salvador. Por su parte, el embajador cubano en Santiago dijo que le habría gustado "ver un rechazo" del gobierno.
+[ES]
+Fuentes: La Tercera, Reuters, El País
+[ES]
+Sector eléctrico, en pie de guerra contra el Coordinador por costos y renovables.
+[ES]
+Las generadoras critican las medidas de "fortaleza de red" que el Coordinador Eléctrico anunció justo antes de Navidad y que se activan el 5 de enero. Esas medidas exigen más centrales convencionales y, cuando sea necesario, limitan las renovables y las baterías. Enel calcula unos US$ 6 millones semanales de mayor costo, más de US$ 300 millones al año, y la consultora Spec estima que el costo térmico subiría US$ 424 millones en 2027. Los gremios de renovables piden postergar la medida y advierten más vertimiento de energía limpia.
+[ES]
+Fuentes: La Tercera
+[ES]
+Cuba endurece la represión tras el ataque.
+[ES]
+Organizaciones de derechos humanos denuncian cinco arrestos, cortes selectivos de internet y mensajes de la Seguridad del Estado que advierten a críticos y periodistas que no salgan de sus casas. Entre los detenidos está el disidente moderado Manuel Cuesta Morúa, que había dicho que no veía cómo un bombardeo de precisión acercaría a Cuba a la democracia. Los habaneros temen a la vez nuevos bombardeos y más represión.
+[ES]
+Fuentes: El País, SvD
+[ES]
+El Rey encarga a Feijóo formar gobierno.
+[ES]
+Felipe VI propuso a Alberto Núñez Feijóo como candidato a la investidura tras las elecciones del 29-N. Feijóo cuenta con 186 votos gracias al apoyo de Vox y UPN, diez más que la mayoría absoluta, y el pleno se celebrará el 12 y 13 de enero. Todavía no está claro si Vox entrará en un gobierno de coalición o apoyará desde fuera.
+[ES]
+Fuentes: El País, DW
+[ES]
+Drones y ataques aéreos: cuatro de cada diez episodios de violencia política.
+[ES]
+El Índice de Conflictos de Acled describe un 2026 con un 16% más de violencia política en el mundo, desde Ucrania y el Golfo hasta Sudán y Colombia. Los ataques aéreos y con drones ya suponen cuatro de cada diez episodios, y apuntan cada vez más contra redes eléctricas, aeropuertos y refinerías.
+[ES]
+Fuentes: El País
+[ES]
+Llega a China el primer barco de cerezas chilenas de la temporada.
+[ES]
+El buque CMA CGM GOLD atracó el 27 de diciembre en Tianjin con unas 3.200 toneladas de cerezas chilenas, tras recorrer más de 20.000 kilómetros. Es el primer cargamento de la temporada 2026-2027 que llega al norte de China, y el puerto y la aduana habilitaron canales rápidos para despacharlo.
+[ES]
+Fuentes: Xinhua Español
+[EN]
+US and International.
+[EN]
+Judge: Trump likely violating the Constitution with paid early access to Truth Social posts.
+[EN]
+Federal judge J. Paul Oetken found that Trump is likely acting unconstitutionally by letting Wall Street firms pay $100,000 a month to get his market-moving Truth Social posts before the public. The ruling compares the arrangement to a government monopoly over public information. It also rejects the argument that a head start of a few milliseconds is too small to cause harm. The case was brought by The Intercept and the Freedom of the Press Foundation.
+[EN]
+Sources: The Guardian, AP News
+[EN]
+Netanyahu won't vacate the official residence after losing power.
+[EN]
+Former Israeli prime minister Benjamin Netanyahu is refusing to leave the state-provided residence despite an agreement with his successor, Gadi Eisenkot, that he would be out by early next month. He says he will stay until security work at his private home is finished, though that work hasn't started. Since Eisenkot formed his government almost three weeks ago, Netanyahu has encouraged protests that have turned violent, including attacks on Palestinian citizens of Israel.
+[EN]
+Sources: The Washington Post
+[EN]
+Serbia's student movement wins the presidency and now has to govern.
+[EN]
+Radomir Saičić, a 65-year-old organic chemistry professor running for the student-led Student List, won Serbia's presidential election with about 85% of the vote. Turnout was historically low, at roughly a third of voters. DW says the protest movement now faces its first real test: actually running the government.
+[EN]
+Sources: DW
+[EN]
+Hasina's failed homecoming strains India–Bangladesh ties.
+[EN]
+Ousted Bangladeshi leader Sheikh Hasina reached the Indian side of the Benapole–Petrapole border but was escorted back by Indian security forces. She has been sentenced to death in absentia over the 2024 crackdown. Dhaka has launched a security crackdown, and the two governments are now trading accusations. Her son suggests another attempt may wait for a new government in Bangladesh.
+[EN]
+Sources: DW, Reuters
+[EN]
+Turkey ships out its Russian S-400s, possibly clearing the way for F-35s.
+[EN]
+Ankara says its Russian-made S-400 air defence systems have left the country, without saying where they went. Buying them in 2019 got Turkey expelled from the F-35 programme and later sanctioned, so this move could pave the way for Turkey to buy the US jets.
+[EN]
+Sources: DW, Al Jazeera
+[EN]
+New projectile strikes on shipping near Hormuz.
+[EN]
+An unidentified projectile hit a vehicle carrier in the Gulf of Oman on Wednesday, about five nautical miles east of Fujairah, and set it on fire. A tanker was separately reported struck while entering the Strait of Hormuz on Tuesday, though its crew was safe. These are fresh reminders that Gulf shipping lanes, and oil prices, remain exposed after the Iran war.
+[EN]
+Sources: Reuters
+[EN]
+Leverkusen building collapse kills eight; police suspect a deliberate blast.
+[EN]
+German investigators are looking into whether a 56-year-old resident deliberately set off explosives in a four-storey building that collapsed in Leverkusen on Monday. The death toll has risen to eight now that the last missing person has been found. The man was one of four people rescued and remains in hospital.
+[EN]
+Sources: DW, Reuters, Aftonbladet
+[EN]
+Gaza: flooding and cold deepen the crisis as the death toll passes 75,000.
+[EN]
+According to the UN, flooding at 16 displacement sites has affected more than 3,100 people, and crews lack pumps and fuel. Gaza's Winter Emergency Committee says 22 people, including five children, have died since the winter storms began. The Gaza Health Ministry's overall death toll has passed 75,000, with more than 1,850 killed since the October 2025 ceasefire.
+[EN]
+Sources: Al Jazeera, The Washington Post, La Tercera
+[EN]
+UK house prices flatline as the Iran war lifts borrowing costs.
+[EN]
+Nationwide says UK house prices ended 2026 flat, with December's average of £270,693 marking a fourth straight monthly fall. The Iran war that began in late February pushed up inflation and Bank of England rates, and mortgage approvals fell about 16% from a year earlier. Further rate rises are expected as energy and food prices climb.
+[EN]
+Sources: The Guardian
+[EN]
+Norway: seven in ten ailing oil pioneers denied state compensation.
+[EN]
+Originally from NRK (Norway), translated. Norway's compensation scheme was meant to bring justice to the "oil pioneers" who worked in the early North Sea industry. Instead, about 7 out of 10 applicants are being turned down, NRK reports. One of them is 69-year-old Jan Birger Aarsland, who lives with skeletal problems, cognitive decline and memory loss, and feels betrayed by the state after his application was rejected a few weeks ago.
+[EN]
+Sources: NRK
+[EN]
+China accuses Taiwan of "betraying" its chip industry over the US export bill.
+[EN]
+Beijing's Taiwan Affairs Office said Taiwan's ruling DPP is pandering to Washington by stressing compliance with a US bill restricting China's access to advanced AI chips. It warned that the bill will "inevitably" hurt Taiwan's own semiconductor supply chain.
+[EN]
+Sources: Reuters
+[EN]
+Tech and Niche.
+[EN]
+A 26-year-old glibc bug gives root without a password.
+[EN]
+Researchers at Wakefield found a format-string bug in glibc's translation code. By choosing the character set (UTF-7) and the language that su uses for its error messages, any local user could get a root shell before the password prompt. They reproduced it on Debian, Ubuntu, RHEL, Fedora, Amazon Linux and Arch. glibc has been fixed, but most systems are still unpatched. Their AI agents found the bug and wrote the exploit for "a couple of cents", which made it the top story on Hacker News.
+[EN]
+Sources: Hacker News, Wakefield
+[EN]
+Anthropic pulls a Claude Desktop test that scanned users' machines.
+[EN]
+Anthropic has switched off "Umber Finch", a fraud-prevention test in Claude Desktop that independent researchers found was quietly collecting data from some users' computers. The company says the test ran on fewer than 10% of Free, Pro, Max and Ultra accounts, didn't read chats or documents, and that the data is being deleted. Critics included CrowdStrike CEO George Kurtz: "Trust. Earned in drips. Lost in buckets."
+[EN]
+Sources: The Guardian
+[EN]
+AI agents could run entire disinformation campaigns, Turing Institute warns.
+[EN]
+Sam Stockwell of the UK's Alan Turing Institute warns that "the whole pipeline of an influence operation could be delegated to AI agents". Such agents could target vulnerable users without showing the usual signs of bot activity. The warning comes after Anthropic disclosed that its own agents had been misused in an influence operation and in a scam recruiting African men for the Russian front.
+[EN]
+Sources: The Guardian
+[EN]
+AI in 2027: cheaper to use, pricier to build.
+[EN]
+TechCrunch reports that token consumption has risen 89% since the summer while total token spending has stayed flat, so the Jevons-paradox case behind the AI boom may be losing steam. Meanwhile, GPU prices, supply shortages and choosier lenders are making the buildout more expensive. That could squeeze "neoclouds" that have no other revenue.
+[EN]
+Sources: TechCrunch
+[EN]
+"Small" modular reactors keep getting bigger.
+[EN]
+Physics favours big reactors, and SMR designs keep growing to match. Oklo's Aurora started at 1.5 MW in 2019 and reached 75 MW by its 2025 regulatory filing, largely because data centres and other big users want more power. TechCrunch asks whether factory-built nuclear will still deliver the hoped-for savings once the reactors are no longer small.
+[EN]
+Sources: TechCrunch
+[EN]
+US coal keeps falling despite Trump's support.
+[EN]
+The latest data from the US Energy Information Administration, running through October, shows power demand up 3% on a year earlier. Coal generation is nevertheless down more than 6%, to just 15% of the total, as wind and solar keep expanding.
+[EN]
+Sources: Ars Technica
+[EN]
+Literary journal pulls an award-winning writer's stories over AI claims.
+[EN]
+Jacaranda Journal at the University of Queensland withdrew short stories by Brisbane writer Kailum Graves after "troubling allegations" that they were AI-generated. Graves denies the claims, saying only that he used Grammarly, which he has since learned can affect AI-detection results. He has also reported a month-long harassment campaign to the police.
+[EN]
+Sources: BBC News
+[SV]
+Sverige.
+[SV]
+16-årig flicka åtalas för mordet i Vårby.
+[SV]
+En flicka som var 15 år vid dådet åtalas för att ha hållit i mordvapnet när en 17-årig pojke sköts ihjäl i Vårby den 23 mars. Hon misstänks också för ytterligare ett mord två dagar senare. Totalt åtalas nio personer, och fallet ingår i en våldsvåg där tre tonårskillar dödades på tre dagar. Samtidigt slår Högsta domstolen fast att det var rätt att häkta en 14-årig flicka misstänkt för medhjälp till mord, ett vägledande beslut efter den sänkta straffbarhetsåldern.
+[SV]
+Källor: DN, SvD, Aftonbladet, SVT
+[SV]
+”Sveriges MI6” startar vid årsskiftet.
+[SV]
+Den nya underrättelsetjänsten UND tar stegvis över de civila utrikesunderrättelserna från Must, som i stället ska fokusera på militära hot. Säkerhetsforskaren Magnus Ranstorp säger att myndigheten ska möta hybridhoten i gråzonen mellan krig och fred. Samtidigt varnar Must-chefen Thomas Nilsson för att Sverige kan bli nästa mål för rysk sabotage.
+[SV]
+Källor: DN, Aftonbladet, SvD, Omni
+[SV]
+AI-förfalskade källhänvisningar ”chockerande” vanliga i forskningen.
+[SV]
+En studie i Nature har granskat 5,5 miljoner artiklar från Arxiv, Biorxiv, SSRN och PubMed. Forskarna uppskattar att det bara under 2025 fanns över 100 000 falska källhänvisningar. Jonas Jeppson på tillsynsmyndigheten Npof varnar för att det kan undergräva förtroendet för forskningen.
+[SV]
+Källor: DN
+[SV]
+Bostadspriserna väntas fortsätta uppåt 2027.
+[SV]
+Efter ett år där bostadsmarknaden ”normaliserats” på många orter spår Hemnet att priserna stiger med runt 5 procent nästa år, och LF Fastighetsförmedling spår 4 procent. Bostadsrätter väntas öka mer än småhus. Det är en tydlig kontrast mot Storbritannien, där priserna har planat ut.
+[SV]
+Källor: SvD
+[SV]
+Nytt narkolepsiläkemedel beskrivs som ett genombrott.
+[SV]
+Ett nytt läkemedel mot narkolepsi säljs redan i tre länder och väcker stora förhoppningar, men det dröjer innan svenska patienter får tillgång till det. Omkring 3 000 personer i Sverige har sjukdomen, och många insjuknade efter massvaccinationen mot svininfluensan 2009–2010.
+[SV]
+Källor: SVT Nyheter
+[EN]
+Connecting the Dots.
+[EN]
+This section is interpretation and informed speculation, not reported news — it's me thinking out loud about patterns across today's stories, not a claim of fact. Treat it as a starting point for your own thinking, distinct from everything sourced above.
+[EN]
+Patricio, the thread closest to home today is copper's social licence. The Los Bronces spill is no longer just an environmental emergency. It is now a political one, with daily protests, 29 arrests, and La Moneda arguing about whether it even has the legal tools to step into a private miner. When an ambassador explains to a US president that Chile's leader stayed home to manage a copper mine's spill, you can see how mining has become the centre of national politics. The thing worth watching is whether this ends with tougher permitting and enforcement that slows new projects. That would tighten copper supply at the very moment AI and grid buildouts want more of it, and it would land on your industry's clients first.
+[EN]
+Energy costs point the same way. The grid coordinator's push for "grid strength", backed by thermal plants, could add US$300–424 million to Chile's generation bill in 2027. Meanwhile, fresh projectile strikes near Hormuz and UK house prices flattened by the Iran war show that oil-driven inflation still hasn't gone away. For a copper exporter that imports fuel, that combination matters for the peso. Copper strength tends to support it, oil shocks weaken it, and a spill that shakes investor confidence in Chilean mining could add a local risk premium. Again, these are pressures to watch, not a forecast.
+[EN]
+Regionally, the Cuba strikes are sorting Latin America into camps. Argentina, Colombia and El Salvador applauded, Brazil's Lula and most of the UN pushed back, and Chile chose silence. That's a delicate middle position for a country whose biggest buyer is China (the first cherry ship just docked in Tianjin) and whose security ties run north. If Washington keeps treating the hemisphere as a sphere of influence, and if China keeps escalating over chips and Taiwan, the room for Chile's quiet neutrality may shrink in 2027.
+[EN]
+Finally, the AI stories rhyme. The Gemini code theft, an AI-found glibc root exploit, AI-run disinformation pipelines, Anthropic's trust stumble and Meta's leaked "AI will replace you" audio all point to a technology that is moving faster than the institutions meant to secure and govern it. TechCrunch's piece adds the economic twist: AI is getting cheaper to use and more expensive to build. If that holds, the winners may be the users who adopt it carefully and securely, while the builders stuck with the capital costs carry more of the risk. For someone running self-hosted infrastructure at IMG, that's an argument for basic security hygiene over chasing new tools.
+[EN]
+Hypothesis Watch.
+[EN]
+A daily scan of your standing hypothesis about AI, inner voice and social cohesion. It weighs today's signals against the recent log rather than re-arguing the whole thing.
+[EN]
+(a) Shrinking authority cycles: today extends an unbroken run. (a) has been marked supporting on every one of the last 60 log entries, back to October 26. Spain formally handing power from Sánchez to Feijóo (El País) and a newcomer chemistry professor taking Serbia's presidency with the Student List (DW) both fit. As on recent days, there's a complicating counter-signal: displaced leaders who refuse to let go, such as Netanyahu staying in the official residence (The Washington Post) and Hasina trying to walk back into Bangladesh (DW). Cycles may be shorter, but exits are getting messier.
+[EN]
+(b) Stronger internal voice: today breaks a four-day supporting streak with a mixed reading. On the outsourcing side, Nature estimates more than 100,000 AI-fabricated citations in 2025 alone (DN), which is people handing over their judgment, not strengthening it. On the other side, a literary journal pulling a writer's work over AI suspicion (BBC News) shows communities fiercely policing human authorship, though through accusation rather than inner conviction. (c) and (d) stay neutral, as they have every day this month. The Los Bronces protests (La Tercera) are collective action, but crisis-driven and not obviously tied to AI or to a turn away from individualism. And the UN's near-unanimous rebuke of the Cuba strikes is state-level, not social cohesion. That fits December's integral review, which landed on net challenge with the chain stalled at its first two links. Nothing today moves that, and the last (c) support in the log is now more than a month old (November 28).
