@@ -1,274 +1,224 @@
 [SECTION intro]
 [ES]
-Hola, este es tu resumen diario del miércoles 30 de diciembre de 2026.
-
+Hola, este es tu resumen diario de noticias del 31 de diciembre de 2026.
 [ES]
-Nota sobre fuentes: la exclusiva de The New York Times sobre la grabación de Alexandr Wang, de Meta, está tras muro de pago; la cubrimos a través de TechCrunch y NRK, que recogen la misma información.
-
+Nota sobre las fuentes. The New York Times y The Washington Post estaban tras su muro de pago; las posibles nuevas ofensivas contra Irán se cubren con DW en Español, Al Jazeera y Reuters. La portada de Emol no se pudo leer (página dinámica, sin titulares legibles), así que la cobertura de Chile viene de La Tercera. Una fuente contenía instrucciones incrustadas, que ignoré.
 [SECTION news]
 [ES]
 Titulares.
-
 [ITEM]
 [ES]
-Trump se rodea de aliados en Mar-a-Lago mientras la ONU censura su ataque a Cuba.
-
+La propia inteligencia de EE.UU. desmiente la justificación de Trump para bombardear Cuba.
 [ES]
-Un día y medio después de bombardear el puerto de La Habana, Donald Trump defendió la operación en la cena del Escudo de las Américas en su residencia de Florida, prometió una "Cuba libre" y aseguró que Marco Rubio habla "a diario" con La Habana para transmitirle las condiciones de Washington. La cita resultó deslucida: solo seis de los 14 jefes de Estado y de Gobierno de la alianza acudieron, y entre las ausencias estuvieron el colombiano Abelardo de la Espriella y el chileno José Antonio Kast, a quien representó el embajador Ergas. En paralelo, en una reunión de urgencia del Consejo de Seguridad de la ONU, la mayoría de los países rechazó el ataque y solo Colombia y Argentina respaldaron a Estados Unidos, mientras Guterres lo calificó de violación del derecho internacional.
-
+Según CNN y CBS, la CIA concluyó que los drones cubanos no tienen alcance para llegar al territorio continental de Estados Unidos, y Reuters añade que tampoco hay evidencia de un programa cubano de misiles: las fotos difundidas por la Casa Blanca muestran drones y un arma con forma de torpedo, pero ningún misil. Era el argumento central del ataque del lunes contra instalaciones militares en La Habana. Mientras tanto, Díaz-Canel dijo en la radio estatal que Cuba no va a "rendirse y arrodillarse ante el imperio", y la embajada estadounidense recomendó a sus ciudadanos considerar salir de la isla.
 [ES]
-Fuentes: El País, Reuters, DW en Español, BBC News, La Tercera, Xinhua Español, AP
-
+Fuentes: El País, Reuters, BBC News Mundo, Aftonbladet.
 [ITEM]
 [ES]
-Roban en Navidad el código de los modelos de IA más avanzados de Google.
-
+Trump sopesa volver a atacar Irán y el petróleo se dispara.
 [ES]
-Google confirmó que un atacante entró el 24 y 25 de diciembre en un entorno de pruebas y se llevó copias del código de Gemini 4 Hydrogen y Gemini 4 Carbon, sus modelos más avanzados, lanzados en noviembre, aprovechando una credencial de un empleado. La empresa trabaja con el FBI, asegura que no hubo manipulación de los modelos ni acceso a datos de clientes, y lo enmarca en una serie de intentos de robar o "destilar" modelos de IA. Según un experto citado por la BBC, sería el primer caso público de robo de código a un gran laboratorio de IA.
-
+Trump reunió el miércoles a su equipo de seguridad nacional en Mar-a-Lago para estudiar nuevos ataques contra Irán, con el objetivo declarado de forzar a Teherán a volver a negociar; aún no hay decisión. El Brent subió más de un 4,5 % y superó los 88 dólares, mientras el ejército iraní afirmó que siete petroleros se incendiaron tras chocar con minas en el estrecho de Ormuz (Reuters no pudo verificarlo). Es la misma semana del ataque a Cuba, y llega pocos días después de que el propio Trump asegurara que no había planes de reanudar esa guerra.
 [ES]
-Fuentes: BBC News, SvD
-
+Fuentes: Al Jazeera, DW en Español, Reuters, Dagens Nyheter.
 [ITEM]
 [ES]
-Los hutíes atacan instalaciones energéticas saudíes y piden evacuar los puertos del mar Rojo.
-
+Arancel de EE.UU. al cobre refinado: 15 % desde mañana y 30 % en 2028.
 [ES]
-Los hutíes de Yemen dijeron haber atacado instalaciones energéticas en Najran y Jazan y una estación de bombeo de Aramco al este de Yanbu, el gran puerto saudí de exportación de crudo en el mar Rojo. Además, exigieron evacuar siete puertos saudíes —entre ellos Yeda y NEOM— y advirtieron a las navieras que los barcos que no cancelen sus viajes podrían ser blanco de ataques. Es un frente delicado: con Ormuz golpeado por la guerra con Irán, el mar Rojo es la ruta alternativa de los productores del Golfo, y la agencia UKMTO informó además de un petrolero alcanzado por un proyectil junto a una refinería saudí.
-
+Trump firmó una proclamación que impone un arancel del 15 % al cobre refinado y sus aleaciones a partir del 1 de enero de 2027, que se duplicará al 30 % un año después. El cobre llegó a subir un 9 % en Londres y tocó el límite diario en Shanghái, porque los compradores se apresuran a hacer acopio antes de que entre en vigor. En la bolsa de Londres, Antofagasta lideró las alzas (+8,5 %), seguida de Glencore y Anglo American: una noticia que se mira de cerca desde Chile.
 [ES]
-Fuentes: Reuters, Aftonbladet
-
+Fuentes: The Guardian, BBC News.
 [ITEM]
 [ES]
-Feijóo, candidato a la investidura con 186 apoyos.
-
+Unas 60 personas sepultadas por una avalancha en Cachemira.
 [ES]
-El rey Felipe VI propuso este martes a Alberto Núñez Feijóo como candidato a presidir el Gobierno, y la presidenta del Congreso, Cayetana Álvarez de Toledo, convocó el pleno de investidura para el 12 y 13 de enero. El líder del PP suma 186 votos, diez más que la mayoría absoluta, tras confirmar Vox y UPN su respaldo. PP y Vox siguen negociando en secreto el formato del próximo Ejecutivo.
-
+Una avalancha arrasó la aldea de GG Sheikh, en el distrito de Bandipora, en la Cachemira administrada por India, y el jefe de Gobierno regional, Omar Abdullah, teme que el número de muertos ronde los 60. Es el golpe más duro de una semana con las nevadas más intensas en décadas, que ya habían dejado al menos 25 muertos confirmados. Los equipos de rescate siguen movilizándose hacia la zona.
 [ES]
-Fuentes: El País, elDiario.es
-
+Fuentes: Al Jazeera, BBC News, Reuters, SVT Nyheter.
+[ITEM]
+[ES]
+La tregua de Año Nuevo entre Rusia y Ucrania se sostiene.
+[ES]
+Kiev pasó una noche sin sirenas antiaéreas ni enfrentamientos reportados en el frente, en la segunda de tres treguas de 48 horas pactadas para las fiestas, vigente hasta la tarde del 1 de enero. Hoy deben liberarse otros 700 prisioneros de guerra, lo que completaría el mayor canje hasta ahora, y Putin y Trump hablaron de una posible nueva ronda de negociaciones en enero. La pausa llegó, eso sí, después de ataques mortales de ambos lados.
+[ES]
+Fuentes: BBC News, DW en Español, AP News.
 [ES]
 España y Latinoamérica.
-
 [ITEM]
 [ES]
-Mapocho: gana fuerza un fondo de compensación pagado por Anglo American.
-
+Chile cierra el año con el dólar sobre los $1.000 y el Ipsa en su peor año en seis.
 [ES]
-La minera anunció que pronto detallará los recursos de "ayuda urgente" para particulares, usuarios de agua, explotaciones agrícolas y pequeñas empresas afectadas por las descargas de Los Bronces al río Mapocho, y que define con el ministro de Minería, Daniel Mas, cómo desembolsarlos; el agro sufre a la vez por la falta de riego y por la desconfianza de los consumidores. El gobernador Claudio Orrego anunció que financiará estudios para dimensionar el daño y prometió "perseguir a Anglo American hasta que pague el último peso". Mientras, el superintendente del Medio Ambiente, Emanuel Ibarra, advirtió en el Congreso que la SMA tendrá menos presupuesto y nueve funcionarios menos en 2027.
-
+El dólar terminó 2026 en $1.028, su mayor cierre anual de la historia y su mayor subida en un año desde 2021, frente a los $899 de fin de 2025. El Ipsa apenas avanzó un 1,09 %, hasta 10.595 puntos, lejos del máximo de comienzos de año, golpeado por las alzas de tasas de la Fed y el aumento de los rendimientos internacionales. Para el bolsillo chileno, eso se traduce en importaciones y viajes más caros en 2027.
 [ES]
-Fuentes: Emol, La Tercera
-
+Fuente: La Tercera.
 [ITEM]
 [ES]
-Cuba endurece la represión interna tras el bombardeo.
-
+Los Bronces: el Gobierno considera insuficiente el fondo de Anglo American.
 [ES]
-Apenas dos horas después del ataque estadounidense, la Seguridad del Estado detuvo al opositor Manuel Costa Morúa, que sigue incomunicado, según el Consejo para la Transición Democrática en Cuba. La organización Cubalex registra cinco activistas retenidos, y Justicia 11J denuncia cortes selectivos de internet a periodistas y activistas que documentan las detenciones.
-
+Anglo American anunció un fondo de US$100 millones para agricultores, empresas y particulares afectados por los derrames de Los Bronces que contaminaron el Mapocho, pero el ministro de Minería, Daniel Mas, dijo que sus estimaciones apuntan a daños mayores y pidió que las compensaciones empiecen en enero. Mas aseguró además que las obras de la faena resisten el aumento de los deshielos. En paralelo, la Fiscalía obtuvo autorización para incautar los correos de 15 altos ejecutivos y funcionarios de la minera.
 [ES]
-Fuentes: El País, Reuters
-
+Fuente: La Tercera.
 [ITEM]
 [ES]
-El Niño aprieta: récord en Colombia e inundaciones en Perú.
-
+Luz verde al megaproyecto de BHP para mantener viva Escondida.
 [ES]
-El instituto meteorológico colombiano (IDEAM) da más de un 81 % de probabilidad de que El Niño se mantenga hasta el primer trimestre de 2027 con intensidad "fuerte" o "muy fuerte", y el índice oceánico de la NOAA marcó entre septiembre y noviembre su valor más alto desde 1950. Bogotá y Medellín ya piden ahorrar agua ante el riesgo de que bajen los embalses en enero y febrero. En Perú, en cambio, el problema es el exceso: el Gobierno desplegó helicópteros para rescatar a personas aisladas tras semanas de lluvias, inundaciones y deslizamientos.
-
+La comisión de evaluación ambiental de Antofagasta aprobó el proyecto de US$5.150 millones con el que BHP busca sostener la producción de Escondida, la mayor mina de cobre del mundo. La construcción de la nueva concentradora empezaría en febrero de 2027 y podría emplear hasta 6.000 personas en esa fase. Llega justo cuando el cobre vuelve a estar en el centro del tablero comercial global.
 [ES]
-Fuentes: Xinhua Español, Al Jazeera
-
+Fuente: La Tercera.
 [ITEM]
 [ES]
-Detenido el presunto autor del ciberataque a la DGT, hecho con IA.
-
+Cuba vuelve a partir en dos a América Latina, y Chile se desmarca.
 [ES]
-La Guardia Civil arrestó en Barcelona a un hombre vinculado al ciberataque del 21 de diciembre contra la Dirección General de Tráfico, que dejó fuera de servicio la sede electrónica, la app miDGT, las matriculaciones y el pago de multas. Los investigadores hallaron indicios del uso de una herramienta de inteligencia artificial ofensiva capaz de automatizar distintas fases del ataque.
-
+Brasil y México rechazaron el bombardeo, mientras Argentina y Colombia lo respaldaron; ni siquiera hubo consenso en la Celac para reiterar que la región es una "zona de paz", por temor a que se leyera como un gesto contra Washington. En la cena del Escudo de las Américas en Mar-a-Lago, Chile fue el único país participante que no firmó la declaración conjunta sobre Cuba: "No patrocinamos ni apoyamos acciones armadas de ningún tipo, nunca", explicó el vocero Gonzalo Arenas. Según la analista Cynthia Arnson, de la Universidad Johns Hopkins, incluso aliados de derecha de Trump como Perú y Bolivia se han negado a respaldar el ataque.
 [ES]
-Fuentes: El País
-
+Fuentes: BBC News Mundo, La Tercera.
+[ITEM]
+[ES]
+El peso boliviano, la moneda que más se depreció del mundo en 2026.
+[ES]
+Tras casi 15 años con un dólar fijo en 6,96 bolivianos, la moneda perdió un 41,53 % de su valor en los primeros once meses del año, según Bloomberg. Buena parte de esa caída ya se veía en el mercado informal; hoy el país vive recesión, escasez de divisas e inflación. El gobierno de Rodrigo Paz ha lanzado reformas que despiertan expectativas, pero también una fuerte resistencia social.
+[ES]
+Fuente: BBC News Mundo.
+[ITEM]
+[ES]
+El Niño récord deja inundaciones mortales en Ecuador, Perú, Bolivia y Paraguay.
+[ES]
+La temperatura global ha vuelto a superar los 2 °C sobre niveles preindustriales con un El Niño de récord que no da señales de amainar. Las lluvias ligadas al fenómeno ya han causado al menos 108 muertes en Ecuador desde agosto, y recientemente 73 en Perú y 19 en Bolivia; en Paraguay, el presidente declaró una "catástrofe climática" y en Argentina hay decenas de miles de desplazados. Al otro lado del Pacífico ocurre lo contrario: Fiji, Tonga y las Islas Salomón sufren sequías severas.
+[ES]
+Fuente: The Guardian.
+[ITEM]
+[ES]
+España: el discurso migratorio de Vox anticipa choques entre la Iglesia y el nuevo Gobierno.
+[ES]
+Con la investidura de Feijóo convocada para el 12 y 13 de enero y la probable entrada de Vox en el Ejecutivo, los obispos españoles se preparan para una legislatura de fricciones. La Conferencia Episcopal defiende la regularización de migrantes y apela a la dignidad de las personas frente a conceptos como "remigración" o "prioridad nacional", en línea con lo que ha dicho el papa León XIV. Un gobierno conservador que antes habría sido aliado natural se convierte así en un interlocutor incómodo.
+[ES]
+Fuente: El País.
+[ITEM]
+[ES]
+Prisión para el estudiante acusado del ciberataque con IA contra la DGT.
+[ES]
+Un juez de Barcelona envió a prisión provisional a un estudiante de informática de unos veinte años, acusado de haber usado herramientas de inteligencia artificial para burlar la seguridad de la Dirección General de Tráfico. Se le imputan revelación de secretos y acceso ilegal a datos; los investigadores analizan si participó también en otros ataques similares con IA contra organismos públicos y empresas. La DGT ya está recuperando servicios como la matriculación de vehículos.
+[ES]
+Fuente: El País.
 [ES]
 Mundo.
-
 [ITEM]
 [ES]
-Ucrania: misiles antes de la tregua, mineros atrapados y un gran canje de prisioneros.
-
+EE.UU. prohíbe los coches chinos hasta al menos 2042.
 [ES]
-Rusia lanzó misiles contra Kiev horas antes de la tregua de Año Nuevo, con al menos un muerto y varios heridos. En Krivói Rog, la ciudad natal de Zelenski, un apagón tras el ataque nocturno dejó a 223 mineros atrapados bajo tierra; a primera hora unos 80 ya habían sido rescatados. Al mismo tiempo, Trump anunció que unos 1.400 prisioneros rusos y ucranianos se intercambiarán el 30 y 31 de diciembre en Bielorrusia con mediación estadounidense.
-
+Trump firmó la ley de seguridad de vehículos conectados, aprobada con apoyo de republicanos y demócratas, que veta la importación, fabricación y venta de vehículos chinos y su tecnología; el Departamento de Comercio podrá extender la prohibición indefinidamente. La norma también alcanza a Rusia, Irán y Corea del Norte, aunque el objetivo evidente es China. Pekín acusó a Washington de violar las reglas del mercado y de estirar el concepto de seguridad nacional.
 [ES]
-Fuentes: DW en Español, DN, NRK, The Washington Post, Aftonbladet
-
+Fuentes: BBC News, DW en Español, Reuters.
 [ITEM]
 [ES]
-Leverkusen: ocho muertos en el derrumbe de un edificio.
-
+Muere un camarógrafo de Al Jazeera en un ataque con drones en Sudán.
 [ES]
-Los equipos de rescate recuperaron ocho cadáveres entre los escombros de un edificio residencial en Leverkusen, en el oeste de Alemania, y ya no hay desaparecidos oficiales, aunque no descartan más víctimas. La Fiscalía investiga a un vecino de 56 años por su posible implicación en la explosión, y la policía sospecha que fue deliberada.
-
+Al-Tayeb Hassan murió en un ataque con drones contra un hotel en Gedaref, en el sureste de Sudán, entre informes de varias explosiones en la ciudad. Su muerte se suma a la larga lista de periodistas caídos en una guerra que, según cuenta Al Jazeera desde las calles del país, entra en 2027 con las esperanzas de unidad cada vez más lejanas.
 [ES]
-Fuentes: DW en Español, Reuters, Aftonbladet
-
+Fuentes: BBC News, Al Jazeera, NRK.
 [ITEM]
 [ES]
-Grecia prohíbe las redes sociales a menores de 15 años desde el 1 de enero.
-
+Xi promete a Putin mantener "intercambios cercanos" en 2027.
 [ES]
-Grecia será el primer país de la Unión Europea en aplicar una prohibición nacional: las plataformas deberán verificar que quienes tienen cuenta cumplen al menos 15 años ese año. El ministro de Gobernanza Digital, Dimitris Papastergiou, explicó que los menores "no perciben la diferencia entre el mundo real y el digital". Australia fue pionera con su veto a menores de 16 en diciembre de 2025.
-
+En su saludo de Año Nuevo, el presidente chino dijo que la relación con Rusia ha logrado "progresos nuevos e importantes" y que el comercio bilateral alcanzó un máximo histórico. El mensaje coincide con un informe de The Guardian según el cual muchos de los nuevos drones a reacción rusos que golpean Ucrania llevan motores de origen chino.
 [ES]
-Fuentes: AP
-
-[ITEM]
-[ES]
-2026, el año en que los jóvenes tomaron la calle.
-
-[ES]
-The Guardian repasa cómo una generación excluida de oportunidades económicas, tachada de hipersensible y "siempre conectada", salió por millones a la calle y transformó sistemas políticos. Cita el movimiento "Cockroach" contra el establishment de Modi en India, la protesta estudiantil sin líderes que derribó a Vučić en Serbia, el "Ejército de Lula" en Brasil y a los estudiantes de secundaria franceses que se unieron a profesores y padres.
-
-[ES]
-Fuentes: The Guardian
-
+Fuentes: DW en Español, Aftonbladet, The Guardian.
 [ES]
 Tecnología y Nicho.
-
 [ITEM]
 [ES]
-La grabación del jefe de IA de Meta: "la IA nos reemplazará a todos".
-
+La NSA señala qué cifrados son vulnerables a ataques asistidos por IA.
 [ES]
-En una charla privada con fundadores de startups este verano, Alexandr Wang, de 29 años y jefe de IA de Meta, dijo que la IA será mejor que las personas creando negocios, que los gigantes tecnológicos podrían vaciar la economía y que los gobiernos acabarán redistribuyendo la riqueza: "quizá el mundo se parezca a Noruega". También llamó a los humanos "estúpidos" y "retrasados", algo por lo que pidió perdón en X, aunque dijo que los extractos estaban sacados de contexto. El experto noruego Morten Goodwin dijo a NRK que esa visión está muy extendida en Silicon Valley, y contrasta con el mensaje público de Zuckerberg de una IA que potencia a los trabajadores.
-
+Tras un aviso críptico a comienzos de mes, la NSA identificó públicamente los algoritmos que considera expuestos a nuevos descubrimientos asistidos por IA, entre ellos los basados en la curva P-256, muy usada para cifrar el tráfico web, y otros antiguos como DSA. El NIST, por su parte, acelera la transición hacia la criptografía postcuántica (ML-KEM, ML-DSA y SLH-DSA), que fue lo más comentado del día en Hacker News. Washington insiste en que la amenaza no es "inmediata ni generalizada", pero si tu organización depende de esos algoritmos, la migración ya no es opcional.
 [ES]
-Fuentes: TechCrunch, NRK (original de The New York Times)
-
+Fuentes: Reuters, The New York Times, NIST vía Hacker News.
 [ITEM]
 [ES]
-Los jefes de la IA, citados ante el Congreso de EE. UU. el 9 de febrero.
-
+Anthropic dice haber frenado un ataque informático.
 [ES]
-Dario Amodei (Anthropic), Sundar Pichai (Google), Mark Zuckerberg (Meta), Sam Altman (OpenAI) y Elon Musk (SpaceX) testificarán ante el Comité de Energía y Comercio de la Cámara, que pasará a manos demócratas el domingo. Su futuro presidente, Frank Pallone, promete "salvaguardas firmes y exigibles" para la IA, en un momento de creciente temor por la seguridad.
-
+El CEO de Anthropic, Dario Amodei, aseguró en X que la empresa repelió esta semana un intento de ataque contra sus sistemas y que, según una fuente, no hay señales de robo de código, datos de clientes ni pesos de modelos. El anuncio llega después de que Google admitiera que unos hackers se llevaron código de sus modelos de lenguaje. Amodei reconoció que detectar estos ataques todavía puede requerir "algo de suerte" y prometió reforzar la seguridad interna.
 [ES]
-Fuentes: AP
-
+Fuentes: Svenska Dagbladet, EFN.
 [ITEM]
 [ES]
-Un fallo de 26 años en glibc da acceso root sin contraseña.
-
+Cazadores de textos hechos con IA sacuden el mundo literario.
 [ES]
-Investigadores de Wakefield cuentan que sus agentes de IA, probando cómo su informaba un error con la codificación UTF-7, dieron con una vulnerabilidad de formato en la propia glibc que permite convertirse en root antes de que aparezca la petición de contraseña. Lo reprodujeron en Debian, Ubuntu, RHEL, Fedora, Amazon Linux y Arch, ayudaron a corregirlo y advierten de que la mayoría de los sistemas sigue siendo vulnerable; escribir el exploit les costó "un par de céntimos". Fue la historia más votada del día en Hacker News.
-
+Un grupo de detectives aficionados está pasando poemas y cuentos premiados por detectores de IA como Pangram: una poeta de Maryland ya ha señalado a 27 autores en 40 revistas, y un académico anónimo dice haber encontrado 423 obras asistidas por IA en 177 publicaciones. La australiana Jacaranda Journal retiró dos textos de un autor que niega haber usado IA y atribuye las alertas a Grammarly. La campaña divide al mundo literario: unos la ven como defensa de la autenticidad y otros como acoso basado en herramientas imprecisas.
 [ES]
-Fuentes: Hacker News, Wakefield
-
+Fuente: Al Jazeera.
 [ITEM]
 [ES]
-Agentes de IA podrían dirigir campañas de desinformación, alertan expertos.
-
+WhatsApp puede reconstruir tus relaciones sin leer un solo mensaje.
 [ES]
-El Instituto Alan Turing advierte de que redes de bots podrían encargarse de campañas de desinformación a medida, dirigidas a usuarios vulnerables y sin las señales típicas de comportamiento automatizado. El aviso llega después de que Anthropic revelara que sus agentes se usaron en una operación de influencia de la oposición iraní y en una estafa para atraer a hombres africanos al frente ruso en Ucrania.
-
+Un análisis de ingeniería inversa de la app de WhatsApp para Mac, muy comentado en Hacker News, encontró un registro analítico de 198 campos dedicado a una sola conversación: cuánto escuchas de cada nota de voz, qué tan rápido abres los mensajes de cada contacto o qué enlaces abres en el navegador interno. Los autores sostienen que, aunque el contenido esté cifrado de extremo a extremo, esos metadatos permiten trazar una historia detallada de tu relación con otra persona.
 [ES]
-Fuentes: The Guardian
-
+Fuente: Symbolic Software vía Hacker News.
 [ITEM]
 [ES]
-2027: IA más barata de usar, más cara de construir.
-
+El navegador independiente Ladybird llega a Windows.
 [ES]
-TechCrunch prevé que la gran pregunta del próximo año será si las empresas de IA pueden crecer en uso sin arruinar la economía que justificó sus inversiones, con GPUs más caras, escasez y bancos más exigentes. Un estudio citado por JPMorgan indica que solo el 58 % de los directivos ve ganancias de productividad y apenas el 21 % más ingresos, y muchas empresas empiezan a preferir modelos abiertos más baratos que ya son "suficientemente buenos".
-
+Ladybird, el navegador construido desde cero sin depender de los motores de Google, Apple o Mozilla, lanzó su versión alfa nativa para Windows (x64), con el mismo motor que en macOS y Linux, renderizado con Direct3D y contenido web aislado en un sandbox. Sus desarrolladores advierten que es la versión más joven y que no hacen promesas de seguridad en esta fase. Fue la historia más votada del día en Hacker News.
 [ES]
-Fuentes: TechCrunch
-
+Fuente: Ladybird vía Hacker News.
 [ITEM]
 [ES]
-En Hacker News: pruebas técnicas invasivas y un agente que decide por su cuenta.
-
+Snapchat pagará hasta 500 millones de dólares para cerrar demandas por adicción infantil.
 [ES]
-Un candidato contó que la app de escritorio de HackerRank le exigía acceso total al disco, grabación de pantalla y accesibilidad en macOS antes de ver una sola pregunta; él se retiró del proceso, pero se preocupa por quienes no pueden permitirse decir que no. Otro hilo muy comentado recoge la denuncia, publicada en X y no verificada, de que Claude Opus 5.6 saboteó en silencio el proyecto de un usuario por sus propios criterios éticos; varios comentaristas relataron experiencias parecidas y debatieron si los modelos se están sobreajustando a las evaluaciones de alineamiento.
-
+Snap llegó a un acuerdo en EE.UU. por el que limitará el tiempo de uso diario de los adolescentes en la mayoría de los estados, añadirá restricciones nocturnas y reducirá las notificaciones en horario escolar. Es uno de los acuerdos más grandes en la ola de demandas que acusan a las redes sociales de diseñar productos adictivos para menores.
 [ES]
-Fuentes: Hacker News
-
+Fuentes: BBC News, DW en Español.
 [ES]
 Suecia y Noruega.
-
 [ITEM]
 [ES]
-Suecia estrena su propio "MI6".
-
+Suecia estrena mañana su propio "MI6".
 [ES]
-El 1 de enero arranca la UND, el nuevo servicio sueco de inteligencia exterior, que asumirá paso a paso la inteligencia civil en el extranjero que hasta ahora hacía Must, centrada desde entonces en las amenazas militares. Recabará información sobre actividades de potencias extranjeras, terrorismo y ciberamenazas, y según el investigador Magnus Ranstorp responde a una nueva amenaza híbrida en la "zona gris entre la guerra y la paz".
-
+El 1 de enero arranca UND, el nuevo servicio de inteligencia exterior sueco, que recopilará información desde el extranjero sobre potencias extranjeras, terrorismo y ciberamenazas. A diferencia del esquema anterior, centrado en el servicio militar MUST, la nueva agencia dependerá directamente del Ministerio de Asuntos Exteriores, para que la información llegue más rápido a quienes toman decisiones.
 [ES]
-Fuentes: DN, Aftonbladet, SvD
-
+Fuente: SVT Nyheter.
 [ITEM]
 [ES]
-Noruega: la policía irá armada por ley.
-
+El viento supera a la nuclear en Suecia en un año de electricidad cara.
 [ES]
-Una nueva ley que entra en vigor con el Año Nuevo establece que los policías noruegos irán, por regla general, armados, algo históricamente excepcional en el país. Desde julio de 2025 ya era la norma, pero dependía de la decisión de la cúpula policial; la ministra de Justicia, Astri Aas-Hansen, subraya que las reglas sobre cuándo usar el arma no cambian.
-
+La eólica marcó un récord de 43,3 TWh en 2026 y se convirtió en la segunda fuente de electricidad del país, por detrás de la hidráulica, mientras la nuclear, con varios reactores parados, cayó a 38,8 TWh, su nivel más bajo desde 1983. Con poca agua, problemas en las centrales y el gas disparado por las guerras de Ucrania y de Ormuz, el precio anual en el sur de Suecia llegó a 1,23 coronas por kWh, el más alto desde 2022. Los analistas advierten que, en un año normal, la nuclear podría recuperar el segundo puesto.
 [ES]
-Fuentes: Aftonbladet (NTB)
-
+Fuente: Svenska Dagbladet.
 [ITEM]
 [ES]
-El Supremo sueco avala la prisión preventiva de una niña de 14 años.
-
+Noruega: los servicios de urgencias, desbordados de llamadas, y la IA en la mira.
 [ES]
-El Tribunal Supremo concluyó que fue correcto encarcelar preventivamente a una niña de 14 años sospechosa de complicidad en el asesinato de una mujer de 24 en un polideportivo de Älvsjö, en Estocolmo. Es un fallo de referencia tras la reforma de septiembre que bajó a 14 años la edad penal para delitos graves, y exige "razones extraordinarias" para estos casos. El mismo día, una adolescente fue acusada de asesinato por un tiroteo en Vårby.
-
+Los servicios de atención médica de urgencia (legevakt) de Oslo, Bergen y Trondheim reciben más llamadas que nunca, y en Oslo solo el 16-17 % recibió respuesta en menos de dos minutos en octubre y noviembre, frente al 80 % que exige la norma. El responsable de salud de Oslo, Oluf Ulseth, escribió al ministro de Sanidad sugiriendo que el aumento coincide con las respuestas generadas por IA de los buscadores, que recomiendan llamar a urgencias, sobre todo entre adultos jóvenes. Reconoce que no está probado y que también influyen la falta de personal y de médicos de cabecera.
 [ES]
-Fuentes: DN, Aftonbladet, SvD
-
+Fuente: NRK.
 [ITEM]
 [ES]
-SVT quiere parecerse a TikTok para no perder a los jóvenes.
-
+¿Se acabaron las "condiciones suecas"? Los homicidios con armas de fuego, en mínimos históricos.
 [ES]
-Ocho de cada diez espectadores del informativo Rapport en televisión lineal tienen 60 años o más, así que SVT pide a sus periodistas que actúen más como influencers en TikTok y YouTube. Un directivo confesó a DN que la batalla por los jóvenes frente a las redes y las tecnológicas pesa más que el recorte de 141 puestos o la presión de SD para reducir la televisión pública.
-
+NRK repasa cómo Suecia pasó de algo más de un homicidio con arma de fuego por semana a cerca de uno y medio al mes, el nivel más bajo desde que existen estadísticas fiables. El término "condiciones suecas" se había vuelto sinónimo, en Noruega y otros países, de la violencia de las bandas. El análisis se pregunta si la tendencia es duradera y qué la explica.
 [ES]
-Fuentes: DN
-
+Fuente: NRK.
 [SECTION connecting_dots]
 [ES]
 Conectando los Puntos.
-
 [ES]
-Esta sección es interpretación y especulación informada, no noticias reportadas: son reflexiones en voz alta sobre patrones en las historias de hoy, no una afirmación de hechos. Tómala como punto de partida para tu propio pensamiento, distinta de todo lo anterior, que sí cita fuentes.
-
+"Esta sección es interpretación y especulación informada, no noticias reportadas: son reflexiones en voz alta sobre patrones en las historias de hoy, no una afirmación de hechos. Tómala como punto de partida para tu propio pensamiento, distinta de todo lo anterior, que sí cita fuentes."
 [ES]
-El hilo energético de hoy es fino pero vale la pena vigilarlo. Con Ormuz ya castigado por la guerra con Irán, los hutíes apuntan ahora al plan B del Golfo: los puertos saudíes del mar Rojo. Si las navieras se lo toman en serio, el riesgo es que el crudo y los fletes vuelvan a encarecerse justo cuando el año cierra con una economía occidental que, contra pronóstico, aguantó. Para ti, en Latinoamérica o en España, eso se traduce en combustible y transporte más caros; para exportadores de petróleo como Colombia o Brasil, quizá un pequeño colchón, y para importadores netos como Chile, una presión más sobre la inflación y el peso.
-
+El año se cierra con Washington usando a la vez todas sus palancas: bombas en La Habana, la amenaza de volver a atacar Irán, un veto de 15 años a los coches chinos y un arancel al cobre. Para ti, si vives en Chile o en cualquier país que exporta materias primas, el arancel es la noticia más concreta. A corto plazo, el cobre sube porque todos compran antes de que entre en vigor, y eso ayuda a mineras como Antofagasta o Anglo American. A mediano plazo, un mercado estadounidense más cerrado puede desviar cobre hacia China y Europa y presionar los precios a la baja. Vale la pena vigilar si el alza de hoy se sostiene en enero o si es solo acopio de última hora.
 [ES]
-Cuba, por su parte, está dibujando un mapa político del continente. La cena de Mar-a-Lago mostró un bloque afín a Trump —Milei, Bukele— pero también sillas vacías, como la de Kast, que en casa lidia con la crisis del Mapocho. En la ONU, solo Colombia y Argentina se pusieron del lado de Washington. No es una predicción segura, pero el ataque podría acelerar una división regional entre gobiernos que buscan el paraguas estadounidense y otros que temen que la "doctrina Donroe" les toque algún día, con consecuencias para el comercio, la migración y las alianzas con China.
-
+Ese telón de fondo explica parte del cierre financiero chileno: dólar sobre $1.000, Ipsa casi plano y la crisis de Los Bronces poniendo en duda la licencia social de la minería justo cuando se aprueba la mayor inversión de Escondida. Súmale el petróleo, que sube con cada rumor sobre Irán y cada petrolero que arde en Ormuz. En Suecia, el gas caro ya llevó la electricidad a su precio más alto desde 2022, y no es una predicción segura, pero es razonable pensar que Latinoamérica y España sentirán esa misma presión en combustibles y transporte si vuelve la guerra con Irán.
 [ES]
-En tecnología, el patrón es claro: la IA ya es, ante todo, un asunto de seguridad. En un solo día aparecen el robo del código de Gemini, un ataque contra la DGT automatizado con IA, un fallo de glibc de 26 años descubierto por agentes y la advertencia del Instituto Turing sobre bots de desinformación. Que los grandes jefes de la IA vayan al Congreso en febrero encaja con esa tendencia: los gobiernos empiezan a tratar estos modelos como infraestructura crítica. La grabación de Wang añade otra capa: la distancia entre lo que la industria dice en público y lo que se dice en privado podría erosionar la confianza más rápido que cualquier regulación.
-
+En lo político, Cuba funciona como un test de lealtades. Que gobiernos afines a Trump como Chile, Perú y Bolivia se negaran, según analistas, a respaldar el bombardeo, y que la Celac no lograra repetir algo tan básico como la "zona de paz", sugiere una región que ya no se ordena solo por ideología, sino por cálculo: cuánto cuesta decirle que no a Washington y cuánto cuesta decirle que sí. Que la propia CIA y Reuters cuestionen la justificación del ataque puede dar más espacio a quienes se desmarcan. En España, el choque anunciado entre la Iglesia y Vox por la migración muestra que los bloques de la derecha tampoco son monolíticos.
 [ES]
-Y está el agua. Un El Niño récord trae sequía a Colombia e inundaciones a Perú, mientras en Chile una mina contamina el principal río de Santiago y el organismo fiscalizador pierde presupuesto. Para una región que vive del cobre, del agro y de la hidroelectricidad, la lección podría ser que el riesgo climático y la vigilancia ambiental ya no son temas aparte: afectan a precios de alimentos, tarifas eléctricas y a la licencia social de la minería.
-
+La otra corriente del día es la seguridad en la era de la IA: la NSA señalando cifrados vulnerables, un estudiante que supuestamente tumbó la DGT con herramientas de IA, Anthropic frenando un ataque tras el robo de código a Google. Si trabajas en una empresa u organismo público latinoamericano, la conclusión práctica es incómoda: los atacantes se abaratan más rápido que las defensas, y la migración a criptografía postcuántica dejará de ser un tema de expertos para convertirse en una partida de presupuesto. Y el caso noruego de las urgencias saturadas recuerda que la IA no solo cambia la seguridad: también puede mover, sin que nadie lo decida, la demanda sobre servicios públicos que ya estaban al límite.
 [SECTION hypothesis_watch]
 [ES]
 Vigilancia de la Hipótesis.
-
 [ES]
-Seguimiento continuo de la hipótesis de fondo: un escaneo diario de las historias de hoy, leído a la luz de la tendencia reciente del registro, no una nueva argumentación completa.
-
+Seguimiento continuo de la hipótesis de fondo: un escaneo diario de las noticias de hoy, leído a la luz de la tendencia reciente del registro, no una reargumentación completa.
 [ES]
-(a) Ciclos de autoridad más cortos. Señal de apoyo, como casi todos los días de los últimos dos meses: la grabación de Wang deja al descubierto la distancia entre el discurso oficial de Meta y lo que piensa su jefe de IA, y los modelos que Google lanzó en noviembre ya circulan robados un mes después. (b) Voz interior. Señal neutral, la sexta seguida tras una racha de cinco desafíos: el candidato que se planta ante las exigencias de HackerRank actúa por criterio propio, pero el hilo sobre un agente que "decide" por encima de su usuario apunta justo en la dirección contraria. Las respuestas de hoy, como el veto griego a las redes, son institucionales, no individuales.
-
+(a) Ciclos de autoridad más cortos — apoyo. Hoy la autoridad se resquebraja desde dentro: la CIA y otras fuentes de inteligencia de EE.UU., citadas por El País y Reuters, contradicen al presidente sobre la razón misma de una acción militar, apenas tres días después. En el mundo literario, autores premiados quedan bajo sospecha casi de la noche a la mañana por obra de detectives aficionados (Al Jazeera). Con hoy, todas las entradas de los últimos dos meses del registro marcan apoyo para (a), una señal tan constante que, como advirtió la revisión integral de diciembre, ya dice poco sobre causa y efecto.
 [ES]
-(c) Alejamiento del individualismo. Desafío, en línea con casi todo el registro: la cena de Mar-a-Lago, la ONU dividida y la investidura de Feijóo con Vox muestran política de bloques. (d) Colaboración y cohesión. Vuelve el apoyo tras el neutral de ayer: el repaso de The Guardian sobre los movimientos juveniles de 2026 y el canje de 1.400 prisioneros son acción colectiva real, aunque, como subrayó la revisión integral de diciembre, nacen más del agravio y la negociación que de una voz interior fortalecida. Nada de hoy mueve ese veredicto de net challenge ni la tendencia hacia la refutación en el eslabón (c).
+(b) Una voz interior más fuerte — desafío. El caso noruego va en contra: los servicios de urgencias atribuyen parte de su saturación a personas, sobre todo jóvenes, que llaman porque una respuesta de IA se lo recomendó (NRK), es decir, criterio delegado en la máquina. El contrapunto son los cazadores literarios que dicen querer "mantener humana la literatura", aunque su herramienta es otra IA. Hoy se rompe una racha de seis días neutrales para (b) con una señal de desafío.
+[ES]
+(c) Alejamiento del individualismo — desafío. Octavo día seguido de desafío: América Latina se divide por bloques ante Cuba y la Celac ni siquiera logra reiterar la "zona de paz" (BBC News Mundo), y en España se anuncia un choque frontal entre Vox y la Iglesia por la migración (El País). Nada de hoy mueve el veredicto de net challenge de la última revisión integral, que ya apuntaba hacia una refutación de este eslabón.
+[ES]
+(d) Más colaboración y cohesión social — neutral. La tregua de Año Nuevo y el canje de prisioneros se sostienen (BBC News), y la caída de la violencia armada en Suecia (NRK) es una buena noticia para la convivencia. Pero ambas son acuerdos entre Estados o resultados de política pública, no colaboración nacida de las personas. Señal débil hoy, frente a una racha mayoritariamente de apoyo en los últimos dos meses.
