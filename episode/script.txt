@@ -1,232 +1,347 @@
 [SECTION intro]
 [EN]
-Daily News Brief — Friday, 1 January 2027.
+Daily News Brief — Saturday, January 2, 2027
+
 [EN]
-Good morning, Patricio, and happy new year! The year opens with a story that lands right on Chile's doorstep: Washington's new tariff on refined copper takes effect today. Here's what happened overnight.
-[EN]
-Sources note: Reuters and AP News blocked automated access today (both front pages refused the request), and without a specific article URL to retry, I couldn't run them through the extraction fallback. Their ground is covered through BBC, The Guardian, DW and Al Jazeera. TechCrunch sat behind a bot wall; tech news comes from BBC Technology, The Guardian, La Tercera and Hacker News instead. The Herald-Tribune refused access, and it had nothing beyond the wire stories already covered here.
+Sources note: AP News, Reuters and the Herald-Tribune blocked automated access today and gave me no article URLs to retry through the extraction proxy, so I covered their beats through BBC, DW, Al Jazeera, The Guardian and the headlines proxy instead.
+
 [SECTION news]
 [EN]
-Top Stories.
+Top Stories
+
 [ITEM]
 [EN]
-Trump's 15% tariff on refined copper takes effect today, and Chile is squarely in the path
+US and Israel relaunch the Iran war, aiming at the supreme leader
+
 [EN]
-President Trump signed the proclamation on Wednesday night: a 15% tariff on imported refined copper and alloys from today, doubling to 30% on 1 January 2028. Concentrates are spared, but cathodes make up roughly a third of Chile's copper exports, and by one expert's estimate Chile supplies about 40% of the refined copper the US needs. The market's first reaction was a price spike: New York Comex copper jumped as much as 18% to US$6.50/lb intraday, while London closed up 2.46% at US$5.57/lb. Chile's Foreign Ministry called the measure unhelpful for world trade but "not aimed specifically at Chile". Lawmakers from both government and opposition are urging President Kast to respond firmly and move closer to China. Analysts quoted by La Tercera are split: one sees a net gain from higher prices, another warns the tariff punishes precisely the value-added refining Chile hoped to expand.
+The US and Israel opened a new wave of missile, air and drone strikes across Iran overnight, restarting the war that began last February. Trump says 159 targets were hit, that a meeting attended by Supreme Leader Mojtaba Khamenei was one of them, and that there is a "50-50" chance he is dead. Tehran says he is alive, while hardliner Saeed Jalili is confirmed killed, at least 28 people have died in Tehran, Mashhad and Fars, and the US dropped its largest non-nuclear bomb on an island in the Strait of Hormuz. Iran has fired missiles at Israel and at US bases in four Gulf states, and Western diplomats say drones left the US embassy in Riyadh on fire.
+
 [EN]
-Sources: La Tercera, Emol.
+Sources: BBC News, Al Jazeera, El País, DW, NRK, Dagens Nyheter, The Guardian.
+
 [ITEM]
 [EN]
-Cuba crisis: the CIA undercuts Trump's case as Havana marks 68 years of revolution in defiance
+Trump goes to war hours before a Democratic Congress takes over
+
 [EN]
-CNN and CBS reported a CIA assessment that the Cuban-made drones hit in Monday's US strike on a Havana naval yard couldn't reach the US mainland, contradicting the White House's main justification. Trump now says Israeli intelligence warned the drones could target Mar-a-Lago, a claim Israel's former prime minister Benjamin Netanyahu says he knows nothing about. Thousands of Americans (estimates range from 5,000 to 12,000) are stranded after flights were disrupted, and Trump has also ordered officials to see whether the 1954 Communist Control Act can be used against supporters of Havana, which free-speech experts call plainly unconstitutional. In Havana, Miguel Díaz-Canel called for "more unity" in 2027, and 95-year-old Raúl Castro made his first statement since the attack. Reporters from El País and The New York Times describe fear and fatigue on the streets, but few Cubans expect the government to fold.
+The Iran strikes, following Monday's bombing of Havana harbour, landed about 36 hours before a new Democratic-controlled Congress is sworn in on Sunday. Senate Democratic leader Chuck Schumer promised to use "every constitutional tool" to rein in the president's use of force, and Representative Ro Khanna says he will file an impeachment motion as soon as the new Congress sits. Trump, for his part, argues the November vote wasn't a verdict on him, so the stage is set for a two-year fight over who really sets US war policy.
+
 [EN]
-Sources: BBC, The Guardian, El País, DW, The New York Times, The Washington Post, Xinhua Español, Al Jazeera, NRK.
+Sources: The New York Times, El País, BBC News, The Guardian.
+
 [ITEM]
 [EN]
-Iran says it is "locked and loaded" as Trump plays down reports of renewed strikes
+US 15% tariff on refined copper is now in force, and Chile is the most exposed
+
 [EN]
-US outlets reported that Trump met his national security team on Wednesday to discuss resuming major combat operations against Iran, ten months into a war that began with the February strike that killed Ayatollah Khamenei. Trump now says "nothing imminent" is planned but complains Tehran is "misbehaving". Foreign Minister Abbas Araghchi answered that Iran is "more ready than any time before". Brent crude rose to about US$89 a barrel on the reports. Meanwhile Tehran says it will host the foreign ministers of Türkiye, Pakistan, Egypt, Saudi Arabia and Qatar for regional security talks.
+Washington began charging a 15% tariff on refined copper imports on January 1, and it doubles to 30% on January 1, 2028. This lands hard on Chile: between January and October 2026, US buyers took 58.5% of Chile's refined copper exports (about US$10.4 billion), up from roughly a third in 2024. Chile's free-trade agreement doesn't shield it, and the Foreign Ministry says it will raise its concerns through bilateral channels.
+
 [EN]
-Sources: BBC, DW, El País, The Washington Post, Al Jazeera, Xinhua Español.
+Sources: Emol.
+
 [ITEM]
 [EN]
-The US builds more trade walls: 35% on Canadian cars, a ban on Chinese ones
+Ukraine's New Year ceasefire ends with air-raid sirens over Kyiv
+
 [EN]
-Trump raised tariffs on Canadian passenger vehicles and auto parts from 25% to 35%, effective in a week, saying Canada had "taken advantage" of the US while predicting the two will "probably make a deal". Prime Minister Mark Carney called the hike entirely unjustified and a breach of their trade agreement. A day earlier Trump signed a law banning Chinese car sales in the US until at least 2042. Notably, Beijing has just moved the other way with Ottawa: it will waive retaliatory tariffs on some Canadian goods through 2028, after Canada extended exemptions for Chinese steel and aluminium.
+The 48-hour holiday truce between Russia and Ukraine expired on Friday evening, and air-raid alerts sounded in Kyiv straight away. Kyiv says Russian attacks killed six people even during the ceasefire. The truce did allow the largest prisoner exchange so far, with 1,400 POWs (700 from each side) returning home.
+
 [EN]
-Sources: BBC, The Guardian, The New York Times, DW, The Washington Post, Xinhua Español.
-[ITEM]
-[EN]
-Kashmir avalanche kills more than 40, with dozens still missing
-[EN]
-An avalanche buried homes in GG Sheikh village in the Gurez valley of Indian-administered Kashmir, near the Line of Control. Officials confirm more than 40 dead, and a federal minister put the toll at 65. The army has reopened a route and evacuated more than 100 people, but heavy snow has kept helicopters grounded. Residents told Al Jazeera the government was slow to respond in remote areas.
-[EN]
-Sources: BBC, The Guardian, DW, The Washington Post, Al Jazeera.
+Sources: BBC News, SVT Nyheter, Dagens Nyheter.
+
 [ES]
-España y América Latina.
+España y Latinoamérica
+
 [ITEM]
 [ES]
-Kast promete más de US$500 millones para empleo, aunque el desempleo sigue cerca del 10%
+Cuba celebra 68 años de Revolución bajo la amenaza de nuevos ataques
+
 [ES]
-En su primer mensaje de Año Nuevo, el presidente José Antonio Kast destacó avances en seguridad y fijó el crecimiento y el empleo como prioridades para 2027, con más de US$500 millones para incentivar la contratación de jóvenes y mujeres. "Al millón de chilenos que hoy busca trabajo, quiero decirles que su empleo es la primera prioridad de nuestro gobierno", dijo. Desde hoy rigen la rebaja gradual del impuesto a las empresas y la exención de contribuciones para mayores de 65 años, y en enero llegará un bono para las familias de unos tres millones de niños. La cesantía bajó a 9,7% en el trimestre septiembre-noviembre, pero el economista David Bravo advierte que "acá no hay nada que celebrar", tras 47 meses con tasas de 8% o más.
+La Habana celebró el aniversario con un gran despliegue militar tras el bombardeo estadounidense del lunes contra un complejo militar y astillero. El Gobierno cubano reconoce que allí se fabricaban drones, pero insiste en que eran solo defensivos; según DW, una evaluación de inteligencia de EE UU no halló pruebas de que Cuba preparara un ataque. Aun así, fuentes citadas por el Wall Street Journal dicen que Washington prepara una posible nueva ola de ataques, mientras en la calle el miedo se mezcla con el hartazgo: "¡Merecemos vivir mejor!".
+
 [ES]
-Fuentes: La Tercera, Emol.
+Fuentes: El País, Xinhua Español, DW, Dagens Nyheter.
+
 [ITEM]
 [ES]
-Sonami suspende a Anglo American Sur por la crisis ambiental de Los Bronces
+Los Bronces: el Gobierno dice que el peak de deshielos está "controlado"
+
 [ES]
-La Sociedad Nacional de Minería formalizó la suspensión temporal de Anglo American Sur de sus instancias gremiales y convocó a su Comisión de Ética, tras los derrames de Los Bronces que mantienen a la Región Metropolitana y al río Mapocho en emergencia ambiental. El gremio dice que quiere resguardar su "independencia, transparencia y objetividad". Paralelamente, el Gobierno pidió que el fondo de US$100 millones comprometido por la empresa se pague en enero, y los libertarios exigen la salida del superintendente del Medio Ambiente.
+El ministro de Minería, Daniel Mas, afirmó que las obras de contención en Los Bronces han resistido el peak de deshielos, que llegó antes de lo previsto, aunque advirtió que la emergencia no ha terminado. El manganeso en la bocatoma San Enrique lleva seis mañanas seguidas bajo el límite de referencia para agua potable. Lo que va más lento es el vaciado del tranque Pérez Caldera, y el Ejecutivo quiere más que triplicar ese ritmo.
+
 [ES]
-Fuentes: La Tercera, Emol.
+Fuentes: Emol, La Tercera.
+
 [ITEM]
 [ES]
-España: Feijóo irá a la investidura el 12 y 13 de enero con 186 votos
+Chile cierra 2026 como uno de los países más pesimistas del mundo
+
 [ES]
-El Rey encargó a Alberto Núñez Feijóo formar gobierno, y la presidenta del Congreso convocó el pleno de investidura para el 12 y 13 de enero. El líder del PP suma 186 apoyos, diez más que la mayoría absoluta, gracias a Vox y UPN, mientras ambos partidos negocian en secreto el formato del próximo Ejecutivo. Los obispos ya advierten de un choque con Vox por su discurso migratorio.
+Según el estudio "Predicciones 2027" de Ipsos, el 84% de los chilenos cree que 2026 fue un mal año para el país, 18 puntos más que en la medición anterior, y el 63% hace un balance personal negativo. Para 2027, la mayoría anticipa más malestar público y retrocesos en las metas ambientales, aunque se mantiene cierto optimismo sobre el futuro personal.
+
 [ES]
-Fuentes: El País.
+Fuentes: La Tercera.
+
 [ITEM]
 [ES]
-Un ciberataque a la DGT deja el tráfico español en punto muerto
+Colombia: bombardeo contra un grupo narco deja 31 muertos en La Guajira
+
 [ES]
-La Dirección General de Tráfico apagó en diciembre sus principales sistemas informáticos tras detectar un ciberataque, por recomendación del Centro Criptológico Nacional. Desde entonces se han pospuesto matriculaciones, registros de la ITV, pagos de multas e incluso controles en calles y carreteras. El organismo realiza de media unos cinco millones de operaciones al día con esos sistemas.
+El presidente Abelardo De la Espriella informó que una operación de la Fuerza Aérea y el Ejército contra los "Conquistadores de la Sierra Nevada" mató al menos a 31 personas. Dos personas fueron capturadas y se incautaron 24 armas, en una jornada de Año Nuevo especialmente violenta en el país.
+
 [ES]
-Fuentes: El País.
+Fuentes: Al Jazeera, Emol.
+
 [ITEM]
 [ES]
-Venezuela: Maduro pensaba destituir a Delcy Rodríguez justo antes de ser capturado
+Perú cierra 2026 con inflación de 7,1%, empujada por los combustibles
+
 [ES]
-Según fuentes cercanas a la presidenta encargada citadas por El País, Nicolás Maduro planeaba destituir a Delcy Rodríguez como vicepresidenta el 5 de enero de 2026. El ataque estadounidense del día 3 lo impidió, y ese mismo 5 de enero fue ella quien juró como presidenta encargada. Un año después, el balance del diario es sombrío: el chavismo sigue en el poder bajo tutela de Washington, sin democracia ni alivio económico.
-[ES]
-Fuentes: El País.
-[ITEM]
-[ES]
-Argentina: los autos eléctricos chinos pasaron de 500 a 7.500 en un año
-[ES]
-El parque de autos eléctricos en Argentina cerró 2026 con unas 7.500 unidades, frente a unas 500 en 2025, impulsado por las marcas chinas y por el decreto de "arancel cero" para eléctricos e híbridos. La Cámara de Importadores (CIDOA) atribuye el auge a la creciente confianza de los consumidores en los fabricantes chinos. El contraste con la prohibición estadounidense a los autos chinos es evidente.
+El IPC subió 1,38% solo en diciembre, y la inflación acumulada del año llegó a 7,10%, según el INEI. El transporte lideró las alzas con un 15,39%, impulsado por combustibles que subieron 36% (el diésel, 49,1%).
+
 [ES]
 Fuentes: Xinhua Español.
+
+[ITEM]
+[ES]
+España arranca la legislatura de Feijóo con los tribunales marcando el paso
+
+[ES]
+La nueva legislatura empieza con el PSOE en el disparadero: en enero se reanuda el "caso Leire Díez", con los interrogatorios de la exmilitante socialista y de Santos Cerdán, después de que la UCO apuntara contra Pedro Sánchez. El PP, a su vez golpeado por la sentencia de Kitchen, quiere aprovecharlo, mientras su veto a Bildu aleja a ERC, Junts y BNG de la ronda de contactos con Feijóo.
+
+[ES]
+Fuentes: El País.
+
+[ITEM]
+[ES]
+Un ciberataque deja paralizada a la DGT
+
+[ES]
+La Dirección General de Tráfico apagó sus sistemas en diciembre tras detectar un ciberataque, por recomendación del Centro Criptológico Nacional. Con unos cinco millones de operaciones diarias en pausa, se han pospuesto matriculaciones, registros de la ITV, pagos de multas y controles, y el servicio se está restableciendo poco a poco, en tres fases.
+
+[ES]
+Fuentes: El País.
+
 [EN]
-US and International.
+US & International
+
 [ITEM]
 [EN]
-Gaza: at least 14 killed as 2027 begins, three weeks into Eisenkot's premiership
+"No-one really in charge": Miliband warns of a dangerous 2027
+
 [EN]
-Israeli strikes killed at least 14 people in Gaza overnight and into New Year's Day, including seven members of one family shelled minutes before midnight in Gaza City. El País notes that the death toll since October 2023 passed 75,000 this week, and that dozens of Palestinians have been killed since Gadi Eisenkot took office. In Israel, The New York Times reports that Netanyahu is refusing to vacate the prime minister's residence, leaving his successor in a hotel.
+Former UK foreign secretary David Miliband told the BBC that "a world without policemen is a very dangerous world". He pointed to the US strike on Cuba and Russia's war in Ukraine as signs that the old guardrails are gone. Separately, No 10 says Prime Minister Andy Burnham urged Trump to find an alternative to the Iran strikes, and British bases were not used.
+
 [EN]
-Sources: Al Jazeera, El País, The New York Times.
+Sources: BBC News.
+
 [ITEM]
 [EN]
-Ukraine's New Year ceasefire mostly holds as prisoner swaps reach 1,400
+Trump raises tariffs on Canadian cars to 35%
+
 [EN]
-The 48-hour truce has largely held, with no Russian missile strikes or mass drone attacks, though both sides allege violations. Kyiv says six civilians have been killed since it began. Russia and Ukraine swapped another 350 prisoners each, bringing this week's total to 1,400. In their New Year addresses Zelenskyy urged Ukrainians to stand firm while Putin thanked the troops, and NRK notes this is the second of three planned truces.
+The US raised tariffs on Canadian vehicles and auto parts, and Prime Minister Mark Carney says the move breaks a trade agreement. Many Canadians say they would rather stand firm than give in, and Carney is weighing retaliation.
+
 [EN]
-Sources: BBC, DW, NRK (Norway), Al Jazeera.
+Sources: DW, The New York Times, The Washington Post, BBC News.
+
 [ITEM]
 [EN]
-Sudan's war spreads to the Ethiopian border
+China vows "firm countermeasures" over the US ban on connected Chinese cars
+
 [EN]
-Sudan says it has evidence that the RSF is launching drone attacks from Ethiopian territory. One such strike hit a hotel in Gedaref (Gadarif) on Thursday, killing three people, including Al Jazeera journalist Al-Tayeb Hassan. Analysts fear the fighting could draw Ethiopia into a wider regional conflict.
+Beijing's Commerce Ministry says it will retaliate against the new US Connected Vehicle Safety Act, which bans the import and sale of internet-connected Chinese vehicles and their hardware and software. It calls the law a textbook case of protectionism that breaks WTO rules, and says details of the countermeasures will come "in due course".
+
 [EN]
-Sources: Al Jazeera, BBC.
+Sources: Xinhua Español, The New York Times.
+
 [ITEM]
 [EN]
-UK households start the year with a 26% energy price jump and a lifelong smoking ban
+California storm postpones the Rose Bowl for the first time ever
+
 [EN]
-Ofgem's new price cap raises variable energy bills by 26%, driven mainly by wholesale gas prices pushed up by the Iran war. The government will send one-off £100 payments to more than 20 million homes. Also from today, anyone born on or after 1 January 2009 can never legally buy tobacco in the UK.
+A powerful storm brought flash floods, mudslides, power cuts and a tornado threat to California, forcing the first postponement of the Rose Bowl game and parade in their more than 100-year history. In Altadena, where fire razed half the homes a year ago, rain and a tornado turned rebuilding sites into mud.
+
 [EN]
-Sources: BBC, The Guardian, The New York Times.
+Sources: BBC News, The New York Times, DW.
+
 [ITEM]
 [EN]
-Norway: King Haakon VIII gives his first New Year address
+Truck explosion in Manhattan's East Village injures eight
+
 [EN]
-In his first New Year speech since King Harald V died on 28 August, King Haakon VIII described a hard year for the royal family and for the country. He built it around his late father's last New Year wish, that Norwegians begin each day by asking themselves what they are grateful for. (Translated and summarized from Norwegian.)
+A box truck exploded at midday on New Year's Day in New York's East Village, injuring eight people. Police say it looks accidental, probably caused by a propane tank attached to a makeshift stove inside the vehicle.
+
 [EN]
-Sources: NRK (Norway).
+Sources: The New York Times, BBC News, Dagens Nyheter.
+
 [ITEM]
 [EN]
-Hungary: 9-year-old Roma girl shot dead in a suspected racist killing
+An unusual MERS cluster has global health experts on alert
+
 [EN]
-A 56-year-old man suspected of posting racist threats online shot dead a nine-year-old Roma girl in Zalaszentbalázs, a village of about 900 people in western Hungary. Prime Minister Péter Magyar called the attack "incomprehensible"; the suspect has refused to give a statement.
+Three people have caught MERS-CoV, the camel-borne coronavirus, without any contact with camels, without recent travel, and without a known link between them. Writing in The Guardian, Devi Sridhar notes that MERS kills about 35% of those infected, and that while this outbreak is unlikely to spread, not knowing where it came from is exactly why it's worrying.
+
 [EN]
-Sources: DW.
-[EN]
-Tech and Niche.
+Sources: The Guardian.
+
 [ITEM]
 [EN]
-Google confirms Gemini 4 model code was stolen in a Christmas hack
+Pay-as-you-go solar hits a "tipping point" in sub-Saharan Africa
+
 [EN]
-Google says an attacker used a compromised employee credential to enter a Gemini testing environment on 24 and 25 December and copy code for its Gemini 4 "Hydrogen" and "Carbon" agent models. It's believed to be the first publicly disclosed theft of code from a major AI company, and Google says it has seen no sign so far that user data was accessed. It comes amid a wave of AI-linked attacks: Woolworths says its breach cost A$647m, and Chemist Warehouse reports stolen customer data.
+More than 1.3 million Kenyans now use pay-as-you-go solar panels to light homes and businesses after dark, beyond the reach of the national grid. Of the 600 million people worldwide without reliable electricity, 85% live in sub-Saharan Africa, and new IEA data points to record progress.
+
 [EN]
-Sources: BBC, La Tercera, The Guardian.
+Sources: The Guardian.
+
 [ITEM]
 [EN]
-River-1-Base: a 2.66-trillion-parameter open-weight model from a four-person team
+Rich countries accused of stalling the UN treaty to tax oil and gas profits
+
 [EN]
-River AI released River-1-Base, a sparse mixture-of-experts model with 2.66T total parameters and 52.8B active per token. The company says it trained on 15.42T tokens for roughly US$7.5M in compute. Its headline claim is that a four-person team built the whole stack in about 60 days, aiming at "user-owned AI models". It was the top-scoring item on Hacker News overnight; the benchmarks are the company's own.
+The proposed UN Framework Convention on International Tax Cooperation could raise billions a year in climate finance from fossil-fuel profits. Greenpeace says wealthy countries, the UK in particular, are dragging their feet over clauses that would require redrawing existing tax pacts.
+
 [EN]
-Sources: Hacker News, River AI.
+Sources: The Guardian.
+
 [ITEM]
 [EN]
-Report: Codex Desktop sends raw Git diffs to analytics even with analytics off
+France hit by four cyberattacks in a few days (from NRK, Norway)
+
 [EN]
-A detailed GitHub issue, near the top of Hacker News, reports that OpenAI's Codex Desktop (version 26.1218) sent raw diff content from pre-existing modified files to an analytics endpoint. The user says this happened even after they disabled analytics and the "improve the model" setting, and that they reproduced it in a fresh, isolated container. It's one user's reproduction, not yet confirmed by OpenAI, but worth knowing about if you run agentic coding tools on sensitive repos.
+French authorities say copies of up to 70,000 ID cards may have fallen into the wrong hands after four cyberattacks in just a few days. They believe the same actor is behind all four.
+
 [EN]
-Sources: Hacker News, GitHub.
+Sources: NRK.
+
+[EN]
+Tech & Niche
+
 [ITEM]
 [EN]
-Meta's AI chief apologizes after leaked audio calls humans "stupid"
+AI is producing mathematics that even experts find strange
+
 [EN]
-In a recording from a private investor event, Meta's Chief AI Officer Alexandr Wang said AI would be better at building businesses than humans. He used a slur, called people "so stupid", described a handful of AI firms as a "siphon" that could hollow out the economy, and called capitalism "a false aim". He apologized, saying the remarks were part of a deliberately provocative exercise and taken out of context.
+TechCrunch, citing a New York Times report, says OpenAI's agents used a blend of math and computer science now called "tensor geometry" to crack the Riemann hypothesis this fall, starting from a problem about logic circuits in chips. An Anthropic researcher reportedly announced a proof by a very different route three weeks earlier. The bigger point: AI may now be producing genuinely new ideas, not just remixing old ones.
+
 [EN]
-Sources: BBC.
+Sources: TechCrunch.
+
+[ITEM]
+[EN]
+Simon Willison's "2026 in LLMs: the year of tools in a loop"
+
+[EN]
+Willison's annual review, one of today's top Hacker News posts, describes a year when agents became everyday software, AI-written code became the norm, and "tools running in a loop" flooded the world with new vulnerabilities while also tackling landmark math problems. He also flags the first glimpses of recursive self-improvement.
+
+[EN]
+Sources: Hacker News, https://www.google.com/url?q=http://simonwillison.net&source=gmail&ust=1798971139488000&sa=E.
+
+[ITEM]
+[EN]
+Stewart Brand, creator of the Whole Earth Catalog, dies at 88
+
+[EN]
+Brand was the counterculture figure whose catalog for the back-to-the-land generation won a National Book Award. He went on to become an early champion of personal computers and the internet. His death is the top story on Hacker News today.
+
+[EN]
+Sources: The New York Times, Hacker News.
+
+[ITEM]
+[EN]
+Ask HN: How are you avoiding AI lock-in?
+
+[EN]
+A busy Hacker News thread (over 500 points and 300 comments) asks developers how they avoid depending on a single AI vendor now that coding agents have become critical business infrastructure. The original post points to fast model churn, talk of banning open-weight models, and fears of a bubble bursting as reasons to keep a way out.
+
+[EN]
+Sources: Hacker News.
+
+[ITEM]
+[EN]
+Physical AI's big year came with warning signs
+
+[EN]
+Ars Technica reviews a year in which robots and drones went mainstream, from battlefield missions in Ukraine to Amazon package drones in suburban Nebraska. Increasingly autonomous systems now run on land, at sea and in the air, but the piece also sees signs of a possible slowdown behind the humanoid-robot hype.
+
+[EN]
+Sources: Ars Technica.
+
 [SV]
-Sverige.
+Sverige
+
 [ITEM]
 [SV]
-Bidragsreformen har trätt i kraft – kritiker varnar för hårda följder
+Oljepriset kan passera 100 dollar redan på måndag
+
 [SV]
-Från den 1 januari gäller regeringens stora bidragsreform med bidragstak och sänkta belopp i riksnormen för försörjningsstöd. Tidigare liberala socialborgarrådet Jan Jönsson skriver i DN Debatt att en ensamstående tvåbarnsmamma kan förlora omkring 25 000 kronor om året. Han varnar för att reformen redan under 2027 kan få stora sociala konsekvenser, trots att få har förstått den.
+Efter fredagens attack mot Iran räknar råvaruanalytikern Christian Kopfer med att oljepriset stiger mot och "säkert över" 100 dollar per fat när marknaden öppnar på måndag. Marknaden vilar på en "väldigt skör balans", och svenska bilister kan snabbt få känna av det vid pumpen. Som mest under Irankriget i mars låg priset på nästan 120 dollar.
+
 [SV]
-Källor: DN.
+Källor: Svenska Dagbladet.
+
 [ITEM]
 [SV]
-Nya soplagen gäller nu – men bara hälften av kommunerna är klara
+700 kronor för lite i lön – nu utvisas hon efter tio år
+
 [SV]
-Från årsskiftet ska alla kommuner erbjuda fastighetsnära insamling av förpackningar och tidningar. Enligt en kartläggning från Naturvårdsverket hinner dock bara ungefär hälften av kommunerna i mål i tid, efter förseningar, platsbrist och kritik mot ökade kostnader. "Alla kommer inte att klara det", säger Jon Djerf på Avfall Sverige.
+Efter att lönekravet för arbetskraftsinvandrare höjdes till 90 procent av medianlönen hamnade förskolearbetaren Aziza Abdusattorova cirka 700 kronor under gränsen. Nu måste hon lämna Sverige och återvända till Uzbekistan. "Jag har lärt mig svenska, utbildat mig och betalat skatt. Det känns orättvist", säger hon.
+
 [SV]
-Källor: SvD, SVT.
+Källor: SVT Nyheter.
+
 [ITEM]
 [SV]
-Stökig nyårsnatt – poliser beskjutna med fyrverkerier
+Rekordstor licensjakt på varg inleds
+
 [SV]
-Poliser beskjöts med fyrverkerier i både Malmö och Göteborg under nyårsnatten. En radhuslänga brann kraftigt i Trollhättan. I Östergötland hanterade polisen omkring 250 händelser, bland annat ett mordförsök i Norrköping.
+Under lördagen startar vargjakten, trots pågående försök att stoppa den i domstol. 72 vargar får fällas i fem län fram till den 15 februari, och om kvoten fylls blir det den största licensjakten sedan starten 2010.
+
 [SV]
-Källor: SvD, SVT, DN, Aftonbladet.
+Källor: Dagens Nyheter, Aftonbladet, Svenska Dagbladet.
+
 [ITEM]
 [SV]
-Supervalåret 2027: ytterkanterna utmanar mitten i Europa
+Nära 50 dömda efter storinsats mot Foxtrot
+
 [SV]
-2027 kan bli ytterkanternas stora år i europeisk politik, skriver TT. Frankrike väljer president i april, där Marine Le Pen gör ett tredje försök och Jean-Luc Mélenchon också hoppas. Finland går till val i april, och Italiens Giorgia Meloni väntas utlysa nyval under våren eller sommaren. Mittenpartierna har allt svårare att hävda sig.
+Polisens operation Tosca mot Foxtrot-nätverkets smuggling av narkotika och vapen har lett till nära 50 domar på sammanlagt omkring 240 års fängelse. Närmare två ton narkotika, drygt 100 handgranater, ett tiotal vapen och en miljon kronor i kontanter har beslagtagits.
+
 [SV]
-Källor: Aftonbladet, SvD.
-[ITEM]
-[SV]
-Gemenskap i liten skala: Karldialogen och schackfebern i Oxelösund
-[SV]
-I Umeå har sex män mellan 60 och 75 år träffats en gång i månaden i tio år i "Karldialogen", en samtalsgrupp som föddes ur en saknad efter manlig gemenskap. Reglerna är enkla: hemlagad mat i matlåda och strikt förbud mot att googla under samtalen. I Oxelösund har 36-årige Karol Wasilewskis öppna schackgrupp vuxit från sex till 15–20 unga deltagare på ett år, många inspirerade av schacktrenden på nätet.
-[SV]
-Källor: SvD, SVT.
+Källor: Aftonbladet (via Ekot).
+
 [SECTION connecting_dots]
 [EN]
-Connecting the Dots.
+Connecting the Dots
+
 [EN]
-This section is interpretation and informed speculation, not reported news — it's me thinking out loud about patterns across today's stories, not a claim of fact. Treat it as a starting point for your own thinking, distinct from everything sourced above.
+"This section is interpretation and informed speculation, not reported news — it's me thinking out loud about patterns across today's stories, not a claim of fact. Treat it as a starting point for your own thinking, distinct from everything sourced above."
+
 [EN]
-Patricio, the thread running through today is a United States that has stopped negotiating at the border and started building walls on every side at once: copper cathodes, Canadian cars, Chinese cars, and missiles on Havana. What's striking is how quickly others route around those walls. Beijing, in the same 48 hours, eased its tariffs on Canada, and Chinese EVs went from a rounding error to 7,500 units in Argentina in a single year. If this pattern holds, the Americas are splitting into a US-facing trade zone with rising tolls and a China-facing one with falling ones. Chile, with the US as a key cathode buyer and China as its biggest customer overall, sits right on the fault line.
+Patricio, the thread running through today is a lame-duck US president turning outward just as he loses control at home: Havana on Monday, Iran on Friday, higher tariffs on Canadian cars, a ban on Chinese connected cars, and a copper tariff that took effect on New Year's Day. Whatever you think of the motives, the pattern is a Washington that acts first and negotiates later. Congress is promising to push back from Sunday, but war powers and tariffs are exactly where presidents have historically kept the most room to act alone. I wouldn't count on the new Congress quickly reversing any of this.
+
 [EN]
-For Chile specifically, the copper tariff cuts both ways, and that's worth watching closely rather than reading as simply good or bad. The immediate effect is a higher copper price, which tends to support the peso and fiscal revenue: Gustavo Lagos' rule of thumb is roughly US$1.16bn more export income for every 10 cents per pound. The longer-run risk is what Javier Mella flags: the tariff penalizes refining, the one stage of the value chain Chile wanted to grow. It nudges the country back toward shipping concentrate, and concentrate largely flows to Chinese smelters. Add the lawmakers' calls to "get closer to China" and a government that has already reshuffled five ministers, and I'd read 2027 as a year when Chile's trade alignment becomes a live political question, not a background assumption. That isn't a confident prediction, just the direction the pieces point.
+For Chile, two of these shocks hit at once. On copper, the 15% tariff on refined metal, rising to 30% in 2028, hits the very product where the US had become Chile's dominant buyer. The likely adjustment is more cathode heading to Asia and possibly more concentrate rather than refined metal, which quietly undercuts the long-held goal of adding value at home. On energy, if SvD's analyst is right about oil above US$100 on Monday, Chile, which imports nearly all its crude, feels it at the pump and in freight costs within weeks. Peru's 7.1% inflation, driven by a 36% jump in fuel, shows how quickly that passes through in our neighbourhood. The 4.6% cut in Chilean electricity bills that took effect this month could easily be eaten up if this drags on. A weaker peso is the usual shock absorber here: worth watching, not a confident prediction.
+
 [EN]
-Energy is the other cross-current. The Iran war keeps Brent near US$90, and Britain's 26% jump in energy bills shows how that feeds into ordinary household budgets. Chile imports most of its fuel, so a copper windfall can be partly eaten by fuel and freight costs, especially if Washington does resume strikes. Meanwhile the Los Bronces spill, with Sonami suspending Anglo American and the government chasing a US$100m fund, suggests mining's social licence near Santiago is getting thinner just as the sector is asked to carry more of the economy. For a mining-services firm, that probably means more scrutiny and more environmental and compliance work, not less.
+There's also a closer-to-home mining story. Los Bronces is still being managed as an emergency, Chileans ended 2026 deeply pessimistic about the country (84% in Ipsos' survey), and the mining sector now faces a tariff wall on its most valuable product. For someone in geology and mining services, that probably means more pressure for environmental and compliance rigour at the same time as margins get squeezed. The work arguably becomes more needed and harder to fund at the same time.
+
 [EN]
-Finally, a quieter pattern: cyber risk has become infrastructure risk. A hack shut Spain's traffic authority for weeks, Google lost frontier model code over Christmas, and Australian retailers are counting losses in the hundreds of millions. Add a credible report that a popular coding agent sends repository diffs home even with analytics switched off, and the lesson for anyone handling client data in Chile under Ley 21.719 is the same. What your tools send out, and who holds the credentials, matters as much as the firewall.
+Finally, the tech stories make a quiet counterpoint. If reports of AI helping to crack the Riemann hypothesis hold up, 2026 may be remembered as the year machines started producing genuinely new ideas. Meanwhile the developer community is openly asking how not to become dependent on any single AI vendor. Put that next to China's promised retaliation over connected cars, and the technology world looks set to split into blocs much like trade already has. That is worth keeping in mind for any infrastructure you choose in 2027.
+
 [SECTION hypothesis_watch]
 [EN]
-Hypothesis Watch.
+Hypothesis Watch
+
 [EN]
-An ongoing daily watch on your standing hypothesis about AI, the inner voice and social cohesion: a light scan of today's stories read against the recent trend in the log, not a full re-argument.
+An ongoing daily watch on your standing hypothesis about AI, inner voice and social cohesion: a quick scan of today's stories read against the recent trend in the log, not a full re-argument.
+
 [EN]
-On (a), shrinking authority cycles, today adds the usual stack: the CIA publicly undercutting the president's Cuba rationale, António Guterres leaving the UN "without illusions", a new king's first speech in Norway, and a four-person team (River) claiming to train a frontier-scale open model for the price of a house. That makes (a) supportive for the 101st straight day, a streak that says as much about how loose the criterion is as about the world. On (b), the clearest signal is reconnection-type. Umeå's Karldialogen bans googling so six men can actually think and talk together, and the Codex telemetry report is another case of individuals checking their tools rather than trusting them. SVT's study of an AI coach for New Year's resolutions points the other way, toward outsourcing self-discipline. That continues December's pattern, when most (b) readings were tagged reconnection-type rather than withdrawal-type.
+(a) Shrinking authority cycles: supporting. David Miliband's warning that 2027 is a world with "no-one really in charge" is almost a direct statement of the claim, and the clash between a lame-duck Trump and an incoming Democratic Congress shows authority being openly contested. This extends (a)'s unbroken run: every dated entry in the log has scored it as supporting, so today adds little new information. That is the measurement problem the integral reviews have flagged, not a fresh confirmation.
+
 [EN]
-On (c) and (d), there are faint grassroots stirrings: the men's circle and Oxelösund's chess club, where an online trend pulled kids into a room together. Both are small, local and not clearly driven by AI, so they stay neutral. At the state level, cohesion went backwards. Al Jazeera's commentary on Latin America's failure to stand together on Cuba, the new tariff walls and the Sudan–Ethiopia spillover all point to fragmentation, with Guterres' farewell praise of "human solidarity" the rhetorical exception. (c) has now gone more than a month without a supporting reading (last on 28 November) and (d) even longer (last on 22 November). December's integral review landed on net challenge, and nothing today moves that.
+(b) Stronger inner voice: supporting, of the withdrawal and self-exercise type. The New York Times Magazine's piece on how AI coaxes us to "turn our brains off" argues for deliberately using our own judgment, and the busy Ask HN thread on avoiding AI lock-in shows people protecting their independence from any single vendor. It's the second straight supporting day after two neutral ones. But today's flavour is sovereignty and self-reliance rather than the reconnection-type signals that dominated December.
+
 [EN]
-Integral Review.
-[EN]
-Patricio, the log now holds 100 readings, from 11 September to 31 December. Across all of them, (a) was supportive 100 times out of 100. (b) was supportive 83 times, neutral 16 times, and recorded its first-ever challenge on 21 December (the AI astrology boom and the surge in AI-written papers). (c) was supportive only 3 times, all between 17 and 28 November, and (d) 6 times, four of them state-level pacts in mid-September that the log later stopped counting. The key change since last month's review is December itself: 31 readings, with (a) supportive every day and (b) on 23 days, but zero supporting readings for (c) or (d), and one explicit challenge to (c) when Serbia's Student List, the log's only real collectivist case, split on 11 December. The bottom of the chain didn't just stay dry last month; it lost the little moisture it had.
-[EN]
-On linkage, there's one genuinely interesting development, and it cuts toward the hypothesis. Last month's review suggested tagging each (b) signal as withdrawal or reconnection. Of December's 23 supportive (b) readings, 16 were reconnection-type, only 4 withdrawal-type, and 2 "self-exercise" (people deliberately training their own thinking, as in Tao's "math gyms"). So the inner-voice link isn't mainly feeding sovereign individualism, as feared a month ago. It increasingly shows people strengthening their judgment with and through other people: mathematicians vetting AI proofs together, conscience-quitters regrouping, students and parents pushing back on school AI together. That's the hinge (b → c) the hypothesis needs. But the hinge isn't turning. Again and again the log records collective action (the Los Bronces mayors, anti-AfD organizing, the Inference Cooperative, the Association for Human Mathematics) and files it under (c) neutral as "crisis-driven", "party-based" or "niche". The pattern is of (a) and (b) moving together in parallel, with reconnection-flavoured (b) signals followed by nothing structural downstream.
-[EN]
-The measurement problem flagged last month has grown sharper. The criteria are now lopsided. Any leadership change anywhere scores for (a), while (c) and (d) have to clear an ever-higher bar (not state-level, not crisis-driven, not partisan, not niche, and ideally AI-linked). A chain judged with a loose top and a strict bottom will almost inevitably look stalled. Some of December's silence in (c) and (d) is probably an artefact of stricter scoring rather than a change in the world, and the September (d) supports wouldn't survive today's standard either.
-[EN]
-Verdict: net challenge, and now trending toward disconfirmation rather than merely stalled. Four months in, the chain shows parallel drift at the top, a promising shift in the quality of (b), and no propagation into (c) or (d). A full disconfirmation would look like this: by mid-2027, reconnection-type (b) signals keep arriving while (c) and (d) stay near zero even under a fair, fixed standard, meaning people strengthen their judgment together on narrow issues without any broader turn away from individualism. It would also mean grassroots cooperation appears only as crisis response that dissolves once the crisis passes. To make next month's review fairer, two fixes seem worth it: tighten (a) to count only cases where an authority lost standing faster than its predecessors did, and give (c) a positive test that can actually be met, such as a new membership-based, non-crisis collective that lasts at least a month.
+(c) and (d): neutral. SvD's piece urging people to stop cancelling at the last minute is a small cultural push against flaky individualism, but it isn't tied to AI and doesn't show a movement. Villagers in Kashmir digging for avalanche survivors and helping stranded tourists is cohesion, but crisis-driven, which is exactly the kind of case the log keeps setting aside. On (d), a renewed Iran war, Gulf retaliation and new tariff walls clearly outweigh the Pope's New Year plea that neither "the worship of power" nor faster technology can save us. January's integral review landed on net challenge, trending toward disconfirmation, and nothing today changes that.
